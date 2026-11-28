@@ -1,11 +1,35 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-11-28 22:20",
+ "fetched_at": "2026-11-29 06:17",
  "items": [
   {
-   "title": "今天看gemini 依然是199刀，我是不是没戏了，本来想等着黑五给新号开99刀。",
-   "url": "https://www.nodeseek.com/post-1089225-1",
+   "title": "熬了3天的夜 黑五 结果屁都抢不到 白熬了",
+   "url": "https://www.nodeseek.com/post-1089857-1",
+   "summary": "骂骂咧咧",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【NQ】ReadyDedis 黑五款NVME大盘鸡 4TB 119刀/年 美东",
+   "url": "https://www.nodeseek.com/post-1089856-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m170.205.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【N&Q】Sixtynet 六六云 Cox 测试留档 感觉这个鸡有点牛逼啊，直连堪比线路机！",
+   "url": "https://www.nodeseek.com/post-1089855-1",
    "summary": "",
    "published": "Sat, 28 Nov 2026",
    "author": "",
@@ -16,9 +40,9 @@
    "media": []
   },
   {
-   "title": "AWS quick新注册账号要接码了，怎么办",
-   "url": "https://www.nodeseek.com/post-1089223-1",
-   "summary": "之前只要用邮箱注册就可以白嫖opus5.5今天之前注册的账号都不能用了，新注册的又要接码，怎么办有没有可以接码AWSquick的接码平台",
+   "title": "人找车",
+   "url": "https://www.nodeseek.com/post-1089854-1",
+   "summary": "人找车，geminipro家庭组的有没有？",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
@@ -28,9 +52,9 @@
    "media": []
   },
   {
-   "title": "pol链出u,6.67",
-   "url": "https://www.nodeseek.com/post-1089222-1",
-   "summary": "有324，支持小额，先钱，可中介",
+   "title": "搓了一个GTA6电台播放器免费开源",
+   "url": "https://www.nodeseek.com/post-1089853-1",
+   "summary": "ViceRadiov1.0.0(UnsignedIPA)1:1还原GTAVI电台交互：支持横向轮播条&经典360°圆形轮盘，液态玻璃UI，适配横屏/竖屏收录全部23个官方GTAVI直播电台+OnDemand播客点播24/7共享电台时间轴（歌曲、DJ串词、广告、台呼与新闻编排）原生iOS灵动岛动态播放&",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
@@ -40,9 +64,9 @@
    "media": []
   },
   {
-   "title": "[速出]ReadyDedis 49usd/y 16g ram vps订单",
-   "url": "https://www.nodeseek.com/post-1089221-1",
-   "summary": "$49/yr16GBKVMVPS•2vCPU(IntelXeonE5-2690v4)•16GBRAM•100GBNVMeRAID5•10TB@1Gbps•1IPv4📍机房:NewJersey,US💰$49/yr15r出订单账号.ns转移",
+   "title": "抢到了dart35刀，总价600慢出一台bero 49o",
+   "url": "https://www.nodeseek.com/post-1089852-1",
+   "summary": "慢慢出，不急",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
@@ -52,9 +76,9 @@
    "media": []
   },
   {
-   "title": "[出] 1700出 1个 1Panel 专业版 永久授权 带 1个社区节点 + 1个 Halo 商业版 永久授权",
-   "url": "https://www.nodeseek.com/post-1089220-1",
-   "summary": "用不到了，看论坛里有8节点报价2000的，我就报个1700好了，没这么多节点改邮箱出可以走闲鱼，可以走口令、可以走中介（中介费自付）",
+   "title": "受不了DartNode背刺了，已经退款",
+   "url": "https://www.nodeseek.com/post-1089851-1",
+   "summary": "昨天35刀抢了台2C4G的9950X，没想到1个小时前又出了4C8G的，价格还是35刀背刺实在太狠了，受不了了直接退款",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
@@ -64,9 +88,9 @@
    "media": []
   },
   {
-   "title": "100r 收gemini 20x ultra的colab积分",
-   "url": "https://www.nodeseek.com/post-1089219-1",
-   "summary": "收20x的2500colab积分，无不良用途，用于科研模拟计算出的请pm，口令红包交易",
+   "title": "DartNode又放货了，但没啥意思",
+   "url": "https://www.nodeseek.com/post-1089850-1",
+   "summary": "让被背刺的我吃点aff吧年付的话不赖，月付不行吧",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
@@ -76,9 +100,9 @@
    "media": []
   },
   {
-   "title": "出一个手持驾照和高清驾照正反",
-   "url": "https://www.nodeseek.com/post-1089218-1",
-   "summary": "出一个手持驾照和高清驾照正反（带ssn）不保证用途包过。要的带价pm。",
+   "title": "一直在放货，还给不给我睡",
+   "url": "https://www.nodeseek.com/post-1089849-1",
+   "summary": "熬夜熬得脑子不灵光了",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
@@ -88,8 +112,104 @@
    "media": []
   },
   {
-   "title": "裂开了兄弟们，dartnode 这波闪购的杜甫平常得多久才开通啊",
-   "url": "https://www.nodeseek.com/post-1089217-1",
+   "title": "【nodequality】vpsnerds 1-1-25 韩国 7TB 7刀/年",
+   "url": "https://www.nodeseek.com/post-1089848-1",
+   "summary": "💻基本信息[H[J[3J++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m64.176.*.*[0m[4mhttps://github.com/xykt/HardwareQ",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "dartnode绝对是背刺王",
+   "url": "https://www.nodeseek.com/post-1089847-1",
+   "summary": "一天一背刺",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【nodequality】dartnode 1-1-10 12刀 10Gbps 无限流量",
+   "url": "https://www.nodeseek.com/post-1089846-1",
+   "summary": "💻基本信息[H[J[3J++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m108.165.*.*[0m[4mhttps://github.com/xykt/Hardware",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【nodequality】solid 2-2-31 6TB 15刀/年 西雅图",
+   "url": "https://www.nodeseek.com/post-1089845-1",
+   "summary": "💻基本信息[H[J[3J++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m154.3.*.*[0m[4mhttps://github.com/xykt/HardwareQu",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【nodequality】cloudnium 0.79刀/月 2-2-20",
+   "url": "https://www.nodeseek.com/post-1089844-1",
+   "summary": "💻基本信息[H[J[3J++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4mhttps://github.com/xykt/HardwareQ",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【NQ·不出】真·背刺：dartnode 闪购9950x-4c-8g 35刀性能机",
+   "url": "https://www.nodeseek.com/post-1089843-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m108.165.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "AMD Ryzen (4 vCPU / 8GB / 200GB) - $35/年",
+   "url": "https://www.nodeseek.com/post-1089842-1",
+   "summary": "AMDRyzen(4vCPU/8GB/200GB)-$35/年affhttps://dartnode.com/?aff=ChubbyRaccoon758",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "DartNode又在背刺？",
+   "url": "https://www.nodeseek.com/post-1089841-1",
+   "summary": "DartNode又在背刺？怎么放了4c8c35刀的，那个是9950x吗",
+   "published": "Sat, 28 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "溢价450，出dartnode杜甫订单，$69/年 + $229 一次性硬件费",
+   "url": "https://www.nodeseek.com/post-1089840-1",
    "summary": "",
    "published": "Sat, 28 Nov 2026",
    "author": "",
@@ -100,9 +220,9 @@
    "media": []
   },
   {
-   "title": "收 bero49o 或者 bero69o 十周年 自用不炒",
-   "url": "https://www.nodeseek.com/post-1089215-1",
-   "summary": "",
+   "title": "分析一下DartNode的排队",
+   "url": "https://www.nodeseek.com/post-1089839-1",
+   "summary": "根据我几次抢购的经验来看已锁单未付款这家也会显示成有货而付款方式选加密货币可以锁一个小时的单所以看到几十上百号人真的就不用排了当然，不信邪的可以试试",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
@@ -112,93 +232,9 @@
    "media": []
   },
   {
-   "title": "【人找车】找美西家宽，主要用于ai",
-   "url": "https://www.nodeseek.com/post-1089214-1",
-   "summary": "找美西家宽，主要用于ai",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "【NQ】cloudnium 0.79/LA 牛马云 听说你们的U才200分？",
-   "url": "https://www.nodeseek.com/post-1089213-1",
-   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "求周杰伦mp3音乐资源",
-   "url": "https://www.nodeseek.com/post-1089212-1",
-   "summary": "送鸡腿求",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "在电脑端登录nodeseek",
-   "url": "https://www.nodeseek.com/post-1089211-1",
-   "summary": "在电脑端搜索以后，进了一个后缀，是CC的网站，硬是登录不上去，我怀疑我记错了邮箱和密码，改了好几遍，发现都不是一个东西，这两个有什么区别？一个是后缀com，一个是后缀CC，都是nodeseek",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "100出个懒猫云新加坡狗妈",
-   "url": "https://www.nodeseek.com/post-1089210-1",
-   "summary": "",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "【NQ】NL-VPSNerds-1h1g-25G-7T@250M 7刀/年 黑五闪购",
-   "url": "https://www.nodeseek.com/post-1089209-1",
-   "summary": "上游应该是vultr，他家的所有的机就别想着落地了，CF盾吃到饱联通快乐鸡欧洲方向的走京德4837，很稳，德国说没货了选的荷兰💻基本信息[H[2J++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "【人找车】rfc jp jinx ti 400g双 带价来，不懂行情",
-   "url": "https://www.nodeseek.com/post-1089208-1",
-   "summary": "rt",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "发现很多规则谷歌商店没分流好",
-   "url": "https://www.nodeseek.com/post-1089207-1",
-   "summary": "导致谷歌商店app更新出问题",
+   "title": "dartnode杜甫订单有人要吗",
+   "url": "https://www.nodeseek.com/post-1089838-1",
+   "summary": "能锁单一个小时",
    "published": "Sat, 28 Nov 2026",
    "author": "",
    "source": "a09",
