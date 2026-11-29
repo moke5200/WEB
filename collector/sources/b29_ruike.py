@@ -19,7 +19,7 @@ from sources.base import Source
 
 BASE = "https://www.ruike1.com"
 FORUM = BASE + "/forum-51-1.html"
-DEFAULT_CK = r"E:\Google Drive\Agent 规则\Cookies 账号信息\www.ruike1.com_cookies.txt"
+DEFAULT_CK = r"F:\Program Files\DS Harness Space\Cookies 账号信息\www.ruike1.com_cookies.txt"
 
 
 class Ruike(Source):
