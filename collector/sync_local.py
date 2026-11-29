@@ -26,6 +26,8 @@ import urllib.request
 sys.stdout.reconfigure(encoding='utf-8')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # 让 core 可导入
 
+from core.watermark import read_watermark, append_watermark  # 新增：通用水位线模块
+
 TOKEN_FILE = r'F:\Program Files\DS Harness Space\测试薅羊毛 26-11-07\Token.txt'
 COLLECT_ROOT = r'E:\Google Drive\Agent 收集'
 LOCAL_001 = os.path.join(COLLECT_ROOT, 'linux.do', 'linux.do资源收集-001.md')
@@ -35,6 +37,10 @@ REPO = 'moke5200/WEB'
 def token():
     t = io.open(TOKEN_FILE, encoding='utf-8').read().strip()
     return t.split('=')[-1].strip() if '=' in t else t
+
+# 同步水位线文件（JSON 格式，保持兼容）
+WATERMARK = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                         'state', 'sync_watermark.json')
 
 
 def fetch_remote_file(path, repo=REPO):
@@ -73,6 +79,60 @@ def pull_ledger():
     n = len(json.loads(remote).get('items', {}))
     print('  台账 → 本地 %d 条' % n)
     return n
+
+
+def pull_ledger_only():
+    return pull_ledger()
+
+
+def check_rules_changed():
+    """检查规则文档是否有变更，返回变更的文档列表。"""
+    cache = load_md5_cache()
+    changed = []
+    rule_files = [RULE_INDEX] + [os.path.join(RULES_DIR, f)
+                                 for f in os.listdir(RULES_DIR) if f.endswith('.md')]
+    for path in rule_files:
+        if os.path.exists(path):
+            m = file_md5(path)
+            if cache.get(path) != m:
+                changed.append(path)
+    return changed
+
+
+def update_md5_cache(changed):
+    cache = load_md5_cache()
+    for path in changed:
+        cache[path] = file_md5(path)
+    save_md5_cache(cache)
+
+
+# 增量同步：对比本地已存在的今天文件，只下载有变化的源
+def get_local_stats():
+    """读取本地已落地的各源条数（用于增量对比）。"""
+    stats = {}
+    root = COLLECT_ROOT
+    today = datetime.datetime.now().strftime('%Y-%m-%d')
+    if os.path.exists(root):
+        for d in os.listdir(root):
+            fp = os.path.join(root, d, '%s_%s.md' % ('', today))
+        # 简单实现：扫描所有目录下的 *_today.md
+        for d in os.listdir(root):
+            dpath = os.path.join(root, d)
+            if not os.path.isdir(dpath):
+                continue
+            for f in os.listdir(dpath):
+                if f.endswith('_' + today + '.md'):
+                    m = re.match(r'([a-z]\d+)', f)
+                    if m:
+                        sid = m.group(1)
+                        p = os.path.join(dpath, f)
+                        try:
+                            txt = io.open(p, encoding='utf-8').read()
+                            mm = re.search(r'条数：(\d+)', txt)
+                            stats[sid] = int(mm.group(1)) if mm else 0
+                        except Exception:
+                            stats[sid] = -1
+    return stats
 
 
 def item_to_md(it):
@@ -154,11 +214,47 @@ def pull_sources():
         outfile = os.path.join(outdir, '%s_%s.md' % (sid, today))
         head = ('# %s · %s\n\n> 源：%s ｜ 抓取：%s ｜ 条数：%d\n\n---\n\n'
                 % (name, today, sid, j.get('fetched_at', ''), len(items)))
-        body = '\n\n'.join(item_to_md(it) for it in items)
+        # smzdm 走表格：每行 4 个，每个格子一个商品（标题可点、图片可见、价格标签）
+        if sid == 'a03':
+            body = smzdm_table(items)
+        else:
+            body = '\n\n'.join(item_to_md(it) for it in items)
         io.open(outfile, 'w', encoding='utf-8').write(head + body + '\n')
         print('  %-4s %-24s %3d 条 → %s\\%s' % (sid, name, len(items), folder, os.path.basename(outfile)))
         total += len(items)
     return total
+
+
+def smzdm_table(items, per_row=4):
+    """smzdm 商品表格：每行 per_row 个，每个格子：标题(可点) / 图片 / 价格标签。"""
+    cells = []
+    for it in items:
+        title = (it.get('title') or '').strip()
+        summary = (it.get('summary') or '').strip()
+        tags = it.get('tags') or []
+        tag_str = '、'.join(tags[:2]) if tags else ''
+        img = ''
+        for m in (it.get('media') or []):
+            if isinstance(m, (list, tuple)) and len(m) >= 2:
+                if m[0] == 'photo':
+                    img = m[1]
+                    break
+            elif isinstance(m, dict):
+                if str(m.get('type') or m.get('kind') or '') == 'photo':
+                    img = m.get('url', '')
+                    break
+        cell = '## %s\n\n![商品图](%s)\n\n%s\n\n%s' % (title, img, summary, tag_str)
+        cells.append(cell)
+    rows = []
+    for i in range(0, len(cells), per_row):
+        row_cells = cells[i:i + per_row]
+        # 补齐空单元格
+        while len(row_cells) < per_row:
+            row_cells.append('')
+        rows.append('| %s |' % ' | '.join(row_cells))
+    header = '| %s |' % ' | '.join(['商品 %d' % (i + 1) for i in range(per_row)])
+    sep = '| %s |' % ' | '.join(['---'] * per_row)
+    return '\n'.join([header, sep] + rows) + '\n'
 
 
 def parse_entries(text):
