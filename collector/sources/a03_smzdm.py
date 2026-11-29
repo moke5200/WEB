@@ -194,7 +194,7 @@ class Smzdm(Source):
             if r.get("img"):
                 media.append(("photo", r["img"]))
             items.append(self.item(
-                title=r["name"], url=url or ("https://www.smzdm.com/p/%s/" % pid if pid else r["name"]),
+                title="[%s](%s)" % (r["name"], url or ("https://www.smzdm.com/p/%s/" % pid if pid else r["name"])),
                 author="", published="",
                 summary="[%s] ¥%s · %s · %s" % (tier, r["price"], r["mall"] or "-", why or "普通好价"),
                 tags=[tier, r["cat"] or "好价"], media=media,
