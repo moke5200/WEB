@@ -42,7 +42,7 @@ sys.path.insert(0, HERE)
 from core.wbi import Wbi
 from core.ledger import Ledger
 
-CK = r"E:\Google Drive\Agent 规则\Cookies 账号信息\www.bilibili.com_cookies.txt"
+CK = r"F:\Program Files\DS Harness Space\Cookies 账号信息\www.bilibili.com_cookies.txt"
 INSTR = r"E:\Google Drive\Agent 规则\07-定时任务\00-DSH-多源信息收集指令.md"
 WATERLINE = r"E:\Google Drive\Agent 收集\B站\DSH用 B站转写水位线.md"
 OUTROOT = r"E:\Google Drive\Agent 收集\B站\B站 视频文稿"
