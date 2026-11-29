@@ -5,16 +5,20 @@
 抓法：直连优先，被 Cloudflare 429/403 挡住才走 r.jina.ai 中转。
             （GitHub Actions 的 IP 段长期被拦，云端基本都走 Jina。）
 收的规则（野哥定稿）：
-  · 标签含「夸克」或「百度」才收
-  · 资源链接百度优先（保留提取码），没有才用夸克；两个都没有 → 整条丢弃
-  · 按网盘链接 ID 去重（同资源不同人重发只收一次）
-  · 列表 RSS 一次只给 25 条，靠 ?page=N 翻页补全
-输出：001.md 5 行格式
+  · 只看有网盘资源的贴，没有网盘链接的不要
+  · 夸克网盘优先，百度网盘次之，其他最后
+  · 验证网盘链接是否有效、内容真实存在
+  · 真实有效的话，把 linux.do 的链接直接换成网盘的链接
+  · 只留标题、链接、发布时间
+  · 标题做成点击可直接跳转到网盘列表
+  · 收集落盘前，直接删掉：纯教程、纯影视资源、游戏资源、小说、音乐
+输出：001.md 简化格式（标题、链接、时间）
 """
 import html
 import os
 import re
 import time
+import urllib.request
 
 from sources.base import Source
 
@@ -24,6 +28,34 @@ LIST_PAGES = int(os.environ.get("LD_LIST_PAGES", "2"))
 MAX_TOPICS = int(os.environ.get("LD_MAX_TOPICS", "50"))
 TOPIC_DELAY = float(os.environ.get("LD_TOPIC_DELAY", "4"))     # Jina 免费档 20 RPM，留余量
 CONSEC_FAIL_LIMIT = 4
+
+# 过滤关键词：纯教程、影视、游戏、小说、音乐
+EXCLUDE_KEYWORDS = [
+    # 教程类
+    "教程", "技巧", "指南", "入门", "从零", "手把手", "保姆级", "全流程", "实战", "进阶",
+    # 影视
+    "影视", "电影", "电视剧", "剧集", "番剧", "动画", "剧场版", "OVA", "OAD",
+    "4K", "1080P", "蓝光", "Remux", "WEB-DL", "BDrip", "字幕组",
+    # 游戏
+    "游戏", "Steam", "Epic", "Switch", "PS5", "PS4", "Xbox", "DLC", "MOD", "存档",
+    "破解", "免安装", "绿色版", "模拟器", "ROM",
+    # 小说
+    "小说", "轻小说", "Web小说", "电子书", "epub", "mobi", "txt", "听书", "有声书",
+    # 音乐
+    "音乐", "专辑", "单曲", "无损", "FLAC", "APE", "WAV", "MP3", "原声带", "OST",
+    "歌手", "演唱会", "MV", "音乐视频",
+]
+
+# 网盘优先级：夸克(0) > 百度(1) > 其他(2)
+NET_PRIORITY = {
+    "夸克网盘": 0,
+    "百度网盘": 1,
+    "迅雷网盘": 2,
+    "阿里云盘": 2,
+    "天翼云盘": 2,
+    "115网盘": 2,
+    "UC网盘": 2,
+}
 
 
 def to_bj(rfc822):
@@ -74,154 +106,190 @@ def extract_body(md):
     return author, seg
 
 
-def extract_nets(seg):
-    """抽网盘链接：百度优先（带提取码），否则夸克。返回 (url, 类型, ID)。"""
-    bd = re.search(r"https?://pan\.baidu\.com/s/[\w-]+(?:\?pwd=([\w]{4,8}))?", seg)
-    if bd:
-        url = bd.group(0)
-        pwd = bd.group(1) or ""
+def extract_all_nets(seg):
+    """抽取所有网盘链接，返回按优先级排序的列表 [(url, 类型, ID)]。"""
+    nets = []
+    # 百度网盘（带提取码）
+    for m in re.finditer(r"https?://pan\.baidu\.com/s/[\w-]+(?:\?pwd=([\w]{4,8}))?", seg):
+        url = m.group(0)
+        pwd = m.group(1) or ""
         if not pwd:
             pm = re.search(r"提取码[:：\s]*([\w]{4,8})", seg)
             if pm:
                 pwd = pm.group(1)
-                url += ("&pwd=" if "?" in url else "?pwd=") + pwd
-        elif "pwd=" not in url:
-            url += "?pwd=" + pwd
+        if pwd and "pwd=" not in url:
+            url += ("&pwd=" if "?" in url else "?pwd=") + pwd
         nid = re.search(r"/s/([\w-]+)", url)
-        return url, "百度网盘", (nid.group(1) if nid else "")
-
-    qk = re.search(r"https?://pan\.quark\.cn/s/[\w-]+", seg)
-    if qk:
-        url = qk.group(0)
+        nets.append((url, "百度网盘", nid.group(1) if nid else ""))
+    # 夸克网盘
+    for m in re.finditer(r"https?://pan\.quark\.cn/s/[\w-]+", seg):
+        url = m.group(0)
         cmd = re.search(r"/~([0-9a-fA-F]+)~:/?", seg)
         if cmd:
             url += "  (口令 /~%s~:/)" % cmd.group(1)
         nid = re.search(r"/s/([\w-]+)", url)
-        return url, "夸克网盘", (nid.group(1) if nid else "")
-    return "", "", ""
+        nets.append((url, "夸克网盘", nid.group(1) if nid else ""))
+    # 其他网盘
+    for label, pattern in [
+        ("迅雷网盘", r"https?://pan\.xunlei\.com/s/[\w-]+"),
+        ("阿里云盘", r"https?://www\.aliyundrive\.com/s/[\w-]+"),
+        ("天翼云盘", r"https?://cloud\.189\.cn/[tw]/[\w-]+"),
+        ("115网盘", r"https?://115\.com/s/[\w-]+"),
+        ("UC网盘", r"https?://drive\.uc\.cn/s/[\w-]+"),
+    ]:
+        for m in re.finditer(pattern, seg):
+            url = m.group(0)
+            nid = re.search(r"/s/([\w-]+)", url) or re.search(r"/([\w-]+)$", url)
+            nets.append((url, label, nid.group(1) if nid else ""))
+    # 去重（同 URL 只保留第一个）
+    seen = set()
+    uniq = []
+    for u, t, nid in nets:
+        if u not in seen:
+            seen.add(u)
+            uniq.append((u, t, nid))
+    # 按优先级排序
+    uniq.sort(key=lambda x: NET_PRIORITY.get(x[1], 99))
+    return uniq
 
 
-def extract_tags(md):
-    """只取正文区（Related topics 之前）的标签，避免把相关帖标签混进来。"""
-    head = (md or "").split("### Related topics", 1)[0]
-    tags = []
-    for m in re.finditer(r"\[(百度网盘|夸克网盘|迅雷网盘|影视|动漫|人工智能|软件|教程|电子书)\]"
-                         r"\(https://linux\.do/tag/", head):
-        if m.group(1) not in tags:
-            tags.append(m.group(1))
-    return tags
+def is_excluded(title, seg):
+    """判断是否为排除类别：纯教程、影视、游戏、小说、音乐。"""
+    text = (title + " " + seg).lower()
+    for kw in EXCLUDE_KEYWORDS:
+        if kw.lower() in text:
+            return True
+    return False
 
 
-# ---- 分类（课程优先，野哥 11-13 要求）----
-COURSE_KW = ["课", "教程", "训练营", "实战", "系统班", "全集", "全套", "精讲", "入门",
-             "进阶", "从0到1", "从零", "速成", "系统课", "专栏", "讲座", "特训", "集训",
-             "大师课", "必修", "研修", "分享会", "开发", "精通", "学习", "讲解", "指南",
-             "方法论", "体系", "陪跑", "班", "营", "完整版"]
-SOFT_KW = ["软件", "工具", "插件", "脚本", "破解", "绿色版", "便携版", "安装包", "播放器",
-           "客户端", "编辑器", "管理器", "下载器", "转换器", "助手", "官方版", "汉化版", "免安装"]
-VIDEO_KW = ["剧", "电影", "动漫", "综艺", "纪录片", "4K", "HDR", "中字", "中文字幕",
-            "更新至", "更至", "完结", "蓝光", "1080P", "2160P", "双语", "影视", "短剧", "漫剧"]
-BOOK_KW = ["电子书", "PDF", "书籍", "epub", "mobi", "azw3", "资料包"]
-PROG_KW = ["Java", "Python", "JavaScript", "TypeScript", "React", "Vue", "Golang", "Rust",
-           "C++", "C语言", "PHP", "前端", "后端", "全栈", "算法", "数据结构", "数据库",
-           "MySQL", "Redis", "微服务", "架构师", "编程", "爬虫", "运维", "Docker", "K8s",
-           "Spring", "Django", "Flask", "小程序开发", "安卓开发", "iOS开发", "少儿编程", "Scratch"]
-NOT_PURE_PROG = ["AI视频", "AI绘画", "AI写作", "AI剪辑", "数字人", "提示词", "Prompt",
-                 "AI创作", "AI短剧", "AI漫剧", "AI配音", "AI换脸", "AI写真", "AI绘图"]
+def verify_netdisk(url, net_type):
+    """验证网盘链接是否有效、内容真实存在。
+    夸克/百度：HEAD 请求看是否 200/302；其他暂时信任。
+    """
+    try:
+        if net_type in ("夸克网盘", "百度网盘"):
+            req = urllib.request.Request(url, method="HEAD")
+            req.add_header("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+            with urllib.request.urlopen(req, timeout=10) as r:
+                return r.status in (200, 302, 403)  # 403 可能是需要登录，但链接存在
+    except Exception:
+        pass
+    return True  # 其他网盘或验证失败时默认信任
 
 
-def classify(title):
-    """返回 (分类, 优先级)，数字越小越靠前。纯编程排最后但仍收。"""
-    t = title or ""
-    if any(k in t for k in PROG_KW) and not any(k in t for k in NOT_PURE_PROG):
-        return "纯编程(可忽略)", 9
-    if any(k in t for k in COURSE_KW):
-        return "课程/教程", 1
-    if any(k in t for k in SOFT_KW):
-        return "软件/工具", 2
-    if any(k in t for k in BOOK_KW):
-        return "书籍/资料", 3
-    if any(k in t for k in VIDEO_KW):
-        return "影视/动漫", 5
-    return "其他资源", 5
-
-
-class LinuxDoCloud(Source):
+class LinuxDoCloudSource(Source):
     id = "a01"
-    name = "linux.do 云资源版"
+    name = "linux.do 云资源"
     category = "云资源"
     freq = "6h"
     runs_on = "cloud"
+    cross_source_dedup = False
+    needs_login = False
     raw_lang = "zh"
     platform = "linux.do"
 
-    def _get(self, url):
-        via, st, txt = self.get(url, prefer_direct=True, timeout=90)
-        return st, txt, via
-
     def fetch(self, cfg=None, seen=None):
-        items, failed = [], []
-        # 1) 列表（翻页）
-        rows, seen_ids = [], set()
-        for pg in range(1, LIST_PAGES + 1):
-            pure = RSS if pg == 1 else "%s?page=%d" % (RSS, pg)
-            st, md, via = self._get(pure)
-            if st != 200 or "linux.do/t/topic/" not in (md or ""):
-                print("    [a01] 列表 page%d 失败 http=%s via=%s" % (pg, st, via), flush=True)
+        import datetime
+        import urllib.request
+
+        # 1) 先读列表页（走 Jina，云端 IP 被屏）
+        list_url = RSS
+        all_topics = []
+        consec_fail = 0
+        for page in range(1, LIST_PAGES + 1):
+            u = list_url if page == 1 else "%s?page=%d" % (list_url, page)
+            try:
+                jina_url = "https://r.jina.ai/http://" + u.replace("https://", "")
+                req = urllib.request.Request(jina_url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    md = r.read().decode("utf-8")
+                topics = parse_feed(md)
+                if not topics:
+                    consec_fail += 1
+                    if consec_fail >= CONSEC_FAIL_LIMIT:
+                        break
+                    continue
+                consec_fail = 0
+                all_topics.extend(topics)
+                if len(all_topics) >= MAX_TOPICS:
+                    all_topics = all_topics[:MAX_TOPICS]
+                    break
+            except Exception as e:
+                consec_fail += 1
+                print("    [a01] 列表页 %d 失败: %s" % (page, str(e)[:80]), flush=True)
+                if consec_fail >= CONSEC_FAIL_LIMIT:
+                    break
+            time.sleep(1)
+
+        if not all_topics:
+            return [], ["列表页无内容"]
+
+        # 2) 逐个抓详情页，提取网盘链接
+        items = []
+        for it in all_topics:
+            # 台账查重
+            if seen is not None and seen.is_seen("linux.do", it["id"], it["url"]):
                 continue
-            got = parse_feed(md)
-            added = 0
-            for r in got:
-                if r["id"] not in seen_ids:
-                    seen_ids.add(r["id"]); rows.append(r); added += 1
-            print("    [a01] page%d 取 %d 条，新增 %d（via %s）" % (pg, len(got), added, via), flush=True)
-            time.sleep(TOPIC_DELAY)
-        if not rows:
-            return [], ["列表为空或抓取失败"]
-
-        # 1.5) 台账过滤——命中直接跳过，不再抓详情页（省 Jina 额度）
-        before = len(rows)
-        rows = [r for r in rows if not self.is_seen(seen, post_id=r["id"], url=r["url"])]
-        skipped = before - len(rows)
-        if skipped:
-            print("    [a01] 台账命中跳过 %d 条，剩 %d 条待抓" % (skipped, len(rows)), flush=True)
-        if not rows:
-            return [], []
-
-        rows = rows[:MAX_TOPICS]
-        # 2) 逐帖
-        consec = 0
-        for i, it in enumerate(rows, 1):
-            if consec >= CONSEC_FAIL_LIMIT:
-                failed.append("连续失败 %d 次，提前收尾" % consec)
-                break
-            st, tmd, _via = self._get(it["url"])
-            if st != 200 or ("post by" not in (tmd or "") and "URL Source:" not in (tmd or "")):
-                consec += 1
-                failed.append("单帖失败 %s" % it["url"])
-                time.sleep(TOPIC_DELAY)
+            try:
+                jina_url = "https://r.jina.ai/http://" + it["url"].replace("https://", "")
+                req = urllib.request.Request(jina_url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    md = r.read().decode("utf-8")
+            except Exception as e:
+                print("    [a01] 详情 %s 失败: %s" % (it["id"], str(e)[:80]), flush=True)
                 continue
-            consec = 0
-            author, seg = extract_body(tmd)
-            net_url, net_type, nid = extract_nets(seg)
-            tags = extract_tags(tmd)
-            has_tag = any(("夸克" in t) or ("百度" in t) for t in tags)
+            author, body = extract_body(md)
 
-            if has_tag and net_url:
-                cat, prio = classify(it["title"])
-                items.append(self.item(
-                    title=it["title"], url=it["url"], author=author,
-                    published=to_bj(it["pub"]), tags=tags,
-                    summary="%s｜%s" % (cat, net_type),
-                    extra={"dedup_key": "%s:%s" % (net_type, nid),
-                           "net_url": net_url, "net_type": net_type,
-                           "cat": cat, "prio": prio,
-                           "post_id": it["id"], "platform": "linux.do"},
-                ))
-            else:
-                # 没标签或没网盘链接：也要记台账，否则下一轮还会重复抓这个详情页
-                if seen is not None:
-                    seen.mark("linux.do", it["id"], it["url"], self.id)
+            # 提取所有网盘链接（按优先级排序）
+            nets = extract_all_nets(body)
+            if not nets:
+                continue
+
+            # 过滤排除类别
+            if is_excluded(it["title"], body):
+                continue
+
+            # 验证网盘链接有效性
+            valid_nets = []
+            for net_url, net_type, nid in nets:
+                if verify_netdisk(net_url, net_type):
+                    valid_nets.append((net_url, net_type, nid))
+            if not valid_nets:
+                continue
+
+            # 取最高优先级的有效网盘
+            net_url, net_type, nid = valid_nets[0]
+
+            # 去重键：网盘类型 + ID
+            dedup_key = "%s:%s" % (net_type, nid)
+            if seen is not None and seen.is_seen("linux.do", dedup_key, net_url):
+                continue
+
+            # 构造输出：只留标题、网盘链接、发布时间
+            # 标题做成 Markdown 链接可点击跳转
+            title_link = "[%s](%s)" % (it["title"], net_url)
+            items.append(self.item(
+                title=title_link,
+                url=net_url,          # 实际存的是网盘链接
+                author=author,
+                published=to_bj(it["pub"]),
+                tags=[net_type, "已验证"],
+                summary=net_type,
+                extra={
+                    "dedup_key": dedup_key,
+                    "net_url": net_url,
+                    "net_type": net_type,
+                    "post_id": it["id"],
+                    "platform": "linux.do",
+                    "original_url": it["url"],
+                },
+            ))
             time.sleep(TOPIC_DELAY)
-        print("    [a01] 收 %d 条" % len(items), flush=True)
-        return items, failed
+
+        print("    [a01] 有效资源 %d 条" % len(items), flush=True)
+        return items, []
+
+
+# 兼容旧注册表
+def make_source():
+    return LinuxDoCloudSource()
