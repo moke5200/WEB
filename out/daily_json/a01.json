@@ -1,53 +1,13 @@
 {
  "id": "a01",
  "name": "linux.do 云资源版",
- "fetched_at": "2026-11-29 06:17",
+ "fetched_at": "2026-11-29 21:26",
  "items": [
   {
-   "title": "Muse零基础实操教学课，重点流程一站式讲清",
-   "url": "https://linux.do/t/topic/3265457",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-29 00:45",
-   "author": "October1899",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘",
-    "百度网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "【泰剧】她的法则【4k】【更新至第4集】",
-   "url": "https://linux.do/t/topic/3265405",
-   "summary": "影视/动漫｜百度网盘",
-   "published": "2026-11-29 00:34",
-   "author": "tracylee",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "百度网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "【韩剧】百日谎言【4k】【更新至第15集】",
-   "url": "https://linux.do/t/topic/3265394",
-   "summary": "影视/动漫｜百度网盘",
-   "published": "2026-11-29 00:33",
-   "author": "tracylee",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "百度网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "AI动态漫剧创作全流程 ，抓住风口实现月入过万",
-   "url": "https://linux.do/t/topic/3265312",
-   "summary": "影视/动漫｜夸克网盘",
-   "published": "2026-11-29 00:15",
+   "title": "牛客网-算法基础入门+算法基础提升+算法中级+算法高级 - 带源码",
+   "url": "https://linux.do/t/topic/3269270",
+   "summary": "纯编程(可忽略)｜夸克网盘",
+   "published": "2026-11-29 21:02",
    "author": "tomm",
    "source": "a01",
    "tags": [
@@ -57,23 +17,38 @@
    "media": []
   },
   {
-   "title": "60-90年代经典老歌1100首，你想听的这里都有！",
-   "url": "https://linux.do/t/topic/3265263",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-29 00:01",
-   "author": "fu8",
+   "title": "无声的回响 (2026)【全14集】【4K 60帧】",
+   "url": "https://linux.do/t/topic/3269267",
+   "summary": "影视/动漫｜夸克网盘",
+   "published": "2026-11-29 21:02",
+   "author": "EchoX",
    "source": "a01",
    "tags": [
     "人工智能",
-    "夸克网盘"
+    "夸克网盘",
+    "百度网盘",
+    "影视"
    ],
    "media": []
   },
   {
-   "title": "AI全自动爆款复刻，一键做出破百万播放儿歌",
-   "url": "https://linux.do/t/topic/3265210",
+   "title": "告别销售电话！线上迷你研讨会轻松签单，新手老手都能成签单达人",
+   "url": "https://linux.do/t/topic/3269253",
+   "summary": "其他资源｜百度网盘",
+   "published": "2026-11-29 20:59",
+   "author": "yezi",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "百度网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "公众号贴图玩法，减脂餐图文手把手教你复刻",
+   "url": "https://linux.do/t/topic/3269167",
    "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 23:49",
+   "published": "2026-11-29 20:38",
    "author": "gdpnk",
    "source": "a01",
    "tags": [
@@ -83,156 +58,10 @@
    "media": []
   },
   {
-   "title": "老胡数学《 1-6年级数学思维训练课》，系统提升逻辑能力与解题思维",
-   "url": "https://linux.do/t/topic/3265107",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-28 23:26",
-   "author": "cunshao",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "2026年12月四级刘晓燕全程班",
-   "url": "https://linux.do/t/topic/3265101",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-28 23:25",
-   "author": "lxwh",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘",
-    "教程"
-   ],
-   "media": []
-  },
-  {
-   "title": "抖音车模小姐姐500部（精致美女短视频",
-   "url": "https://linux.do/t/topic/3265099",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 23:24",
-   "author": "tomm",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "香港资金与港美股投资合规",
-   "url": "https://linux.do/t/topic/3264981",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 22:59",
-   "author": "cunshao",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "比特币挖矿手册：从基础到商业与幽默，全面揭秘挖矿世界",
-   "url": "https://linux.do/t/topic/3264947",
-   "summary": "其他资源｜百度网盘",
-   "published": "2026-11-28 22:52",
-   "author": "jiete",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "百度网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "揭秘Etsy成功之道：22天赚2172美元，教你月入3000美元的利基",
-   "url": "https://linux.do/t/topic/3264761",
-   "summary": "其他资源｜百度网盘",
-   "published": "2026-11-28 22:17",
-   "author": "jiete",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "百度网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "抖音很火的娃姐英语全套课",
-   "url": "https://linux.do/t/topic/3264695",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-28 22:04",
-   "author": "tomm",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "豆包AI实体门店获客，低成本撬动本地精准客流",
-   "url": "https://linux.do/t/topic/3263316",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 17:16",
-   "author": "October1899",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘",
-    "百度网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "AI创意视频实战课 ，提示词撰写+爆款案例拆解",
-   "url": "https://linux.do/t/topic/3263228",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-28 17:03",
-   "author": "yezi",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "AI提效新方案：精通WorkBuddy操作，自定义AI技能，轻松搞定报表、PPT与视频剪辑",
-   "url": "https://linux.do/t/topic/3263223",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-28 17:02",
-   "author": "tassel",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘",
-    "迅雷网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "万芳演唱会视频",
-   "url": "https://linux.do/t/topic/3263145",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 16:47",
-   "author": "fu8",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "街头霸王（2026） iT 4K DV&HDR 内封简英双语字幕",
-   "url": "https://linux.do/t/topic/3263141",
+   "title": "无声的回响(2026) 全14集【4K】",
+   "url": "https://linux.do/t/topic/3269161",
    "summary": "影视/动漫｜百度网盘",
-   "published": "2026-11-28 16:46",
+   "published": "2026-11-29 20:37",
    "author": "lxwh",
    "source": "a01",
    "tags": [
@@ -244,36 +73,10 @@
    "media": []
   },
   {
-   "title": "慕课网-Java高级工程师（风间影月",
-   "url": "https://linux.do/t/topic/3263128",
-   "summary": "纯编程(可忽略)｜夸克网盘",
-   "published": "2026-11-28 16:42",
-   "author": "tomm",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "Nina英语易错题",
-   "url": "https://linux.do/t/topic/3263098",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 16:38",
-   "author": "yezi",
-   "source": "a01",
-   "tags": [
-    "人工智能",
-    "夸克网盘"
-   ],
-   "media": []
-  },
-  {
-   "title": "作手逍遥风极道黑金系列交易系统全新构建",
-   "url": "https://linux.do/t/topic/3263064",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 16:31",
+   "title": "TikTok Shop跨境小店实战课",
+   "url": "https://linux.do/t/topic/3269109",
+   "summary": "课程/教程｜夸克网盘",
+   "published": "2026-11-29 20:23",
    "author": "cunshao",
    "source": "a01",
    "tags": [
@@ -283,11 +86,11 @@
    "media": []
   },
   {
-   "title": "网络安全通用知识培训 一套可以自学 可以宣讲 61页纯干货不容错过",
-   "url": "https://linux.do/t/topic/3262999",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 16:17",
-   "author": "TheMars",
+   "title": "张千里&左手】大神教你玩转手机摄影，随手拍出好照片（9课）",
+   "url": "https://linux.do/t/topic/3269096",
+   "summary": "课程/教程｜夸克网盘",
+   "published": "2026-11-29 20:19",
+   "author": "cunshao",
    "source": "a01",
    "tags": [
     "人工智能",
@@ -296,10 +99,23 @@
    "media": []
   },
   {
-   "title": "转化点赞和浏览为盈利收入！成为数字文案策划师，吸引您的理想客户",
-   "url": "https://linux.do/t/topic/3262943",
+   "title": "已完结-epub-仙子，再哈气你真有点欠爱了 - 合雪丶",
+   "url": "https://linux.do/t/topic/3269090",
+   "summary": "书籍/资料｜百度网盘",
+   "published": "2026-11-29 20:18",
+   "author": "user367",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "百度网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "揭秘富豪心法！教你掌握金钱心态的秘诀",
+   "url": "https://linux.do/t/topic/3269065",
    "summary": "其他资源｜百度网盘",
-   "published": "2026-11-28 16:05",
+   "published": "2026-11-29 20:14",
    "author": "jiete",
    "source": "a01",
    "tags": [
@@ -309,10 +125,77 @@
    "media": []
   },
   {
-   "title": "滴水】网络逆向破解 基础+中级+就业班合集（完结）",
-   "url": "https://linux.do/t/topic/3262917",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-28 15:59",
+   "title": "螺蛳大语文_螺蛳小学低中高段作文",
+   "url": "https://linux.do/t/topic/3269043",
+   "summary": "其他资源｜夸克网盘",
+   "published": "2026-11-29 20:09",
+   "author": "neonb",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "别再瞎忙！Pinterest 图钉制作新革命，AI 助力 30 分钟搞定，还能终身学",
+   "url": "https://linux.do/t/topic/3268980",
+   "summary": "其他资源｜百度网盘",
+   "published": "2026-11-29 19:57",
+   "author": "yezi",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "百度网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "扫描全能王v7.12.0.2602040000 VIP破解版-解锁高级账户特权",
+   "url": "https://linux.do/t/topic/3268926",
+   "summary": "软件/工具｜夸克网盘",
+   "published": "2026-11-29 19:43",
+   "author": "neonb",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "视频号专注力训练新玩法，批量生成+一稿多发",
+   "url": "https://linux.do/t/topic/3268913",
+   "summary": "其他资源｜夸克网盘",
+   "published": "2026-11-29 19:40",
+   "author": "gdpnk",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "【仙逆】更新至169集｜动漫｜4k",
+   "url": "https://linux.do/t/topic/3268828",
+   "summary": "影视/动漫｜夸克网盘",
+   "published": "2026-11-29 19:20",
+   "author": "guaika",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘",
+    "百度网盘",
+    "动漫"
+   ],
+   "media": []
+  },
+  {
+   "title": "极客时间-Python进阶训练营(2期完结",
+   "url": "https://linux.do/t/topic/3268777",
+   "summary": "纯编程(可忽略)｜夸克网盘",
+   "published": "2026-11-29 19:10",
    "author": "tomm",
    "source": "a01",
    "tags": [
@@ -322,10 +205,206 @@
    "media": []
   },
   {
-   "title": "老千4：别西卜之歌(2026)【4K.高码率】【内嵌简中】【剧情/犯罪】",
-   "url": "https://linux.do/t/topic/3262898",
+   "title": "仙逆 (2023) 4K 臻彩 杜比音效 更169集",
+   "url": "https://linux.do/t/topic/3268748",
+   "summary": "影视/动漫｜百度网盘",
+   "published": "2026-11-29 19:03",
+   "author": "962482",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "百度网盘",
+    "动漫"
+   ],
+   "media": []
+  },
+  {
+   "title": "仙逆 更至169集 4K臻彩 | 附剧场版",
+   "url": "https://linux.do/t/topic/3268708",
    "summary": "影视/动漫｜夸克网盘",
-   "published": "2026-11-28 15:54",
+   "published": "2026-11-29 18:54",
+   "author": "EchoX",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘",
+    "百度网盘",
+    "影视",
+    "动漫"
+   ],
+   "media": []
+  },
+  {
+   "title": "只是异性朋友(2026) 更新中【韩语中文字幕】",
+   "url": "https://linux.do/t/topic/3267148",
+   "summary": "影视/动漫｜百度网盘",
+   "published": "2026-11-29 13:30",
+   "author": "lxwh",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘",
+    "百度网盘",
+    "影视"
+   ],
+   "media": []
+  },
+  {
+   "title": "CG迷李辰《B站精品课：全面掌握Comfyui系统教程",
+   "url": "https://linux.do/t/topic/3267143",
+   "summary": "课程/教程｜夸克网盘",
+   "published": "2026-11-29 13:28",
+   "author": "tomm",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "【玩具总动员5】4K.REMUX UHD原盘 DV&HDR10 内封简繁英双语字幕",
+   "url": "https://linux.do/t/topic/3267073",
+   "summary": "影视/动漫｜夸克网盘",
+   "published": "2026-11-29 13:08",
+   "author": "baiiyang",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘",
+    "百度网盘",
+    "影视"
+   ],
+   "media": []
+  },
+  {
+   "title": "抖音热门歌曲500首",
+   "url": "https://linux.do/t/topic/3266996",
+   "summary": "其他资源｜夸克网盘",
+   "published": "2026-11-29 12:49",
+   "author": "fu8",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "张校长随手拍出仪式感手机0基础拍摄剪辑教学",
+   "url": "https://linux.do/t/topic/3266992",
+   "summary": "其他资源｜夸克网盘",
+   "published": "2026-11-29 12:48",
+   "author": "gdpnk",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "泥面人 (2026)【海外未删减】【1080P 流媒体偷跑版】【内封中英双字】",
+   "url": "https://linux.do/t/topic/3266976",
+   "summary": "影视/动漫｜夸克网盘",
+   "published": "2026-11-29 12:46",
+   "author": "EchoX",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘",
+    "百度网盘",
+    "影视"
+   ],
+   "media": []
+  },
+  {
+   "title": "全网稀有电子书大合集azw",
+   "url": "https://linux.do/t/topic/3266859",
+   "summary": "书籍/资料｜夸克网盘",
+   "published": "2026-11-29 12:18",
+   "author": "tomm",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "在萧条中飞跃的大智慧 稻盛和夫 领悟适合自己的“破局”之路。",
+   "url": "https://linux.do/t/topic/3266786",
+   "summary": "其他资源｜夸克网盘",
+   "published": "2026-11-29 12:03",
+   "author": "TheMars",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "牧神记 (2024) 4K 臻彩 高码率 更111集",
+   "url": "https://linux.do/t/topic/3266760",
+   "summary": "影视/动漫｜百度网盘",
+   "published": "2026-11-29 11:58",
+   "author": "962482",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "百度网盘",
+    "动漫"
+   ],
+   "media": []
+  },
+  {
+   "title": "400+款宝藏音效素材合集！含动作、转场、揭示、出现、消失、电影音效和强调音等，中文分类",
+   "url": "https://linux.do/t/topic/3266746",
+   "summary": "影视/动漫｜夸克网盘",
+   "published": "2026-11-29 11:55",
+   "author": "cunshao",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "全网付费文章 - 大佬文集圈 学习先锋 精选研报 11月28日更新",
+   "url": "https://linux.do/t/topic/3266722",
+   "summary": "课程/教程｜夸克网盘",
+   "published": "2026-11-29 11:50",
+   "author": "tomm",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "牧神记 更新第111集【4K高码】",
+   "url": "https://linux.do/t/topic/3266649",
+   "summary": "影视/动漫｜百度网盘",
+   "published": "2026-11-29 11:37",
+   "author": "lxwh",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘",
+    "百度网盘",
+    "影视",
+    "动漫"
+   ],
+   "media": []
+  },
+  {
+   "title": "天才谋杀法(2026)【WEB-DL.1080p】【外挂简英双语字幕】【惊悚/犯罪】",
+   "url": "https://linux.do/t/topic/3266610",
+   "summary": "影视/动漫｜夸克网盘",
+   "published": "2026-11-29 11:31",
    "author": "October1899",
    "source": "a01",
    "tags": [
@@ -338,10 +417,54 @@
    "media": []
   },
   {
-   "title": "自媒体合集几千套（涵盖多个方向",
-   "url": "https://linux.do/t/topic/3262882",
-   "summary": "其他资源｜夸克网盘",
-   "published": "2026-11-28 15:51",
+   "title": "牧神记（第111集）【4K高码】臻享",
+   "url": "https://linux.do/t/topic/3266484",
+   "summary": "影视/动漫｜百度网盘",
+   "published": "2026-11-29 11:09",
+   "author": "mofeng",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "夸克网盘",
+    "百度网盘",
+    "影视",
+    "动漫",
+    "迅雷网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "🚢 【跨境电商】老陈聊跨境·亚马逊实操通关训练营",
+   "url": "https://linux.do/t/topic/3266447",
+   "summary": "课程/教程｜百度网盘",
+   "published": "2026-11-29 11:01",
+   "author": "iShareOne",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "百度网盘",
+    "教程"
+   ],
+   "media": []
+  },
+  {
+   "title": "【韩剧】谎言【4k】【更新至第10集】",
+   "url": "https://linux.do/t/topic/3266366",
+   "summary": "影视/动漫｜百度网盘",
+   "published": "2026-11-29 10:48",
+   "author": "tracylee",
+   "source": "a01",
+   "tags": [
+    "人工智能",
+    "百度网盘"
+   ],
+   "media": []
+  },
+  {
+   "title": "六哥 -Ai终点站，全系统商业闭环矩阵打造，帮电商、视频、设计降70%成本，12款Ai联合深度实战",
+   "url": "https://linux.do/t/topic/3266174",
+   "summary": "课程/教程｜夸克网盘",
+   "published": "2026-11-29 10:02",
    "author": "tomm",
    "source": "a01",
    "tags": [
@@ -351,15 +474,15 @@
    "media": []
   },
   {
-   "title": "抖音老k多年超短线实战经验",
-   "url": "https://linux.do/t/topic/3262862",
-   "summary": "课程/教程｜夸克网盘",
-   "published": "2026-11-28 15:47",
-   "author": "gdpnk",
+   "title": "创意人士必学！文案写作 + 网站改造，轻松打造 24 小时销售机器，转化率飙升",
+   "url": "https://linux.do/t/topic/3266168",
+   "summary": "其他资源｜百度网盘",
+   "published": "2026-11-29 10:01",
+   "author": "yezi",
    "source": "a01",
    "tags": [
     "人工智能",
-    "夸克网盘"
+    "百度网盘"
    ],
    "media": []
   }

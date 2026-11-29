@@ -1,27 +1,28 @@
 ============================================================
-本轮跑 14 个源：a02, a03, a04, a06, a08, a09, a10, a11, a12, a15, a16, a20, a21, a26
+本轮跑 7 个源：a01, a02, a03, a04, a08, a09, a21
 ============================================================
-台账 seen_items.json：已有 749 条（更新于 2026-11-29 06:17）
+台账 seen_items.json：已有 892 条（更新于 2026-11-29 11:39）
+[a01] linux.do 云资源版 开始
+    [a01] page1 取 21 条，新增 21（via jina）
+    [a01] page2 取 22 条，新增 22（via jina）
+    [a01] 收 35 条
+[a01] 写入 001.md 35 条 → /home/runner/work/WEB/WEB/out/001.md
+[a01] 完成：抓 35 / 新 35 / 台账重复 0
 [a02] linux.do 福利版 开始
     [a02] page1 取 25 条，新增 25（via jina）
-    [a02] 台账命中跳过 18 条
-    [a02] 收 7 条（强相关 2 / 普通 5）
-[a02] 完成：抓 7 / 新 7 / 台账重复 0
+    [a02] 收 25 条（强相关 12 / 普通 13）
+[a02] 完成：抓 25 / 新 25 / 台账重复 0
 [a03] 什么值得买 开始
     [a03] 精选好价 p1 商品 0
     [a03] 精选好价 p2 商品 20
     [a03] 发现频道 p1 商品 20
-    [a03] 发现频道 p2 商品 19
-    [a03] 抓 59 → 收 53（强相关 1 / 普通 52，整类排除 6）
-[a03] 完成：抓 53 / 新 53 / 台账重复 0
+    [a03] 发现频道 p2 商品 20
+    [a03] 抓 57 → 收 45（强相关 0 / 普通 45，整类排除 12）
+[a03] 完成：抓 45 / 新 45 / 台账重复 0
 [a04] 少数派 开始
     [a04] RSS 取 10 条（via direct）
-    [a04] 收 0 条（过滤 0）
-[a04] 完成：抓 0 / 新 0 / 台账重复 0
-[a06] GitHub Trending 开始
-    [a06] RSS 取 16 条（via direct）
-    [a06] 收 0 条（过滤 0）
-[a06] 完成：抓 0 / 新 0 / 台账重复 0
+    [a04] 收 1 条（过滤 0）
+[a04] 完成：抓 1 / 新 1 / 台账重复 0
 [a08] 异次元 开始
     [a08] RSS 取 30 条（via direct）
     [a08] 收 0 条（过滤 0）
@@ -30,26 +31,6 @@
     [a09] RSS 取 20 条（via direct）
     [a09] 收 20 条（过滤 0）
 [a09] 完成：抓 20 / 新 20 / 台账重复 0
-[a10] V2EX 推广 开始
-    [a10] V2EX 取 38 条 → 收 14 条（过滤 24）
-[a10] 完成：抓 14 / 新 14 / 台账重复 0
-[a11] aihot.news 开始
-    [a11] RSS 取 0 条（via jina）
-    [a11] 收 0 条（过滤 0）
-[a11] 完成：抓 0 / 新 0 / 台账重复 0
-[a12] AgentUseCases 开始
-    [a12] RSS 取 60 条（via direct）
-    [a12] 收 22 条（过滤 0）
-[a12] 完成：抓 22 / 新 22 / 台账重复 0
-[a15] HackerNews 开始
-    [a15] HN 取 23 条 → 收 23 条
-[a15] 完成：抓 23 / 新 23 / 台账重复 0
-[a16] Simon Willison 开始
-    [a16] RSS 取 30 条（via direct）
-    [a16] 收 4 条（过滤 0）
-[a16] 完成：抓 4 / 新 4 / 台账重复 0
-[a20] B站指定 UP 主投稿 开始
-[a20] 完成：抓 0 / 新 0 / 台账重复 0
 [a21] 知乎热榜 开始
 [a21] 异常：[Errno 2] No such file or directory: 'E:\\Google Drive\\Agent 规则\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
 Traceback (most recent call last):
@@ -62,30 +43,19 @@ Traceback (most recent call last):
     with open(filename) as f:
          ^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'E:\\Google Drive\\Agent 规则\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
-[a26] YouTube 精选博主 RSS 开始
-    [a26] @luananye 取 7 条视频
-[a26] 完成：抓 0 / 新 0 / 台账重复 0
-    [台账] 写入 seen_items.json：892 条
+    [台账] 写入 seen_items.json：1026 条
 
 ============================================================
 汇总
 ============================================================
-OK  a02   linux.do 福利版             抓   7 新   7 重复   0
-OK  a03   什么值得买                    抓  53 新  53 重复   0
-OK  a04   少数派                      抓   0 新   0 重复   0
-OK  a06   GitHub Trending          抓   0 新   0 重复   0
+OK  a01   linux.do 云资源版            抓  35 新  35 重复   0
+OK  a02   linux.do 福利版             抓  25 新  25 重复   0
+OK  a03   什么值得买                    抓  45 新  45 重复   0
+OK  a04   少数派                      抓   1 新   1 重复   0
 OK  a08   异次元                      抓   0 新   0 重复   0
 OK  a09   NodeSeek                 抓  20 新  20 重复   0
-OK  a10   V2EX 推广                  抓  14 新  14 重复   0
-OK  a11   aihot.news               抓   0 新   0 重复   0
-OK  a12   AgentUseCases            抓  22 新  22 重复   0
-OK  a15   HackerNews               抓  23 新  23 重复   0
-OK  a16   Simon Willison           抓   4 新   4 重复   0
-OK  a20   B站指定 UP 主投稿              抓   0 新   0 重复   0
-        ! 水位线文件没读到 UP 列表
 FAIL a21   知乎热榜                     抓   0 新   0 重复   0
         ! FileNotFoundError: [Errno 2] No such file or directory: 'E:\\Google Drive\\Agent 规则\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
-OK  a26   YouTube 精选博主 RSS         抓   0 新   0 重复   0
 
-Jina 请求数：2
-台账：892 条 → /home/runner/work/WEB/WEB/state/seen_items.json
+Jina 请求数：46
+台账：1026 条 → /home/runner/work/WEB/WEB/state/seen_items.json
