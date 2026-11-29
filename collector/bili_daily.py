@@ -11,7 +11,18 @@ r"""B站白天流程（跟着采集轮跑）：
 输出文稿：E:\Google Drive\Agent 收集\B站\B站 视频文稿\<UP名>\<标题>.md
 音频队列：collector/state/audio_queue/ 下 <BV号>.m4a + <BV号>.json(元数据)
 
-用法：python bili_daily.py [--dry-run] [--max N]
+水位线（倒序追加，---分隔，增量读取前 N 条，避免每次读整个文档）：
+  时间：2026-11-29 11:00
+  UP主：瓜子项目社
+  UID：3546785467337088
+  已扫到BV：BV1Xjsq6WEc3
+  发布日期：2026-11-20
+  ---
+  时间：2026-11-29 11:00
+  UP主：网赚库
+  ...
+
+用法：python bili_daily.py [--dry-run] [--max N] [--ups 名单1,名单2] [--full-scan]
 """
 import datetime
 import http.cookiejar
@@ -38,12 +49,14 @@ OUTROOT = r"E:\Google Drive\Agent 收集\B站\B站 视频文稿"
 AUDIO_Q = os.path.join(HERE, "state", "audio_queue")
 PY = sys.executable
 
+# 仅读前 N 条水位线记录（倒序，最新在上），避免每次读整个文档
+WL_MAX_RECORDS = 200
+
 
 def load_ups():
     """从整合指令「UP主名单」表读（29 个，含 11-28 新加的瓜子项目社/网赚库）。
     他们的 UID 在表里；没写的从水位线表补。"""
     ups, seen = [], set()
-    # 1) 新指令：| # | UP主 | UID | 备注 |
     if os.path.exists(INSTR):
         txt = io.open(INSTR, encoding='utf-8').read()
         sec = txt.split('### UP主名单', 1)[-1].split('### 待转写链接清单', 1)[0] \
@@ -52,7 +65,6 @@ def load_ups():
             name, uid = m.group(1).strip(), (m.group(2) or '').strip()
             if name and name not in seen:
                 seen.add(name); ups.append((name, uid))
-    # 1.5) 新指令的「UP主清单」表（27 个带主页 URL）
     if os.path.exists(INSTR):
         txt = io.open(INSTR, encoding='utf-8').read()
         sec = txt.split('### UP主清单', 1)[-1].split('---', 1)[0] if '### UP主清单' in txt else ''
@@ -64,19 +76,16 @@ def load_ups():
                 idx = [u[0] for u in ups].index(name)
                 if not ups[idx][1]:
                     ups[idx] = (name, uid)
-    # 2) 水位线：| # | UP主 | 主页URL | ...
     if os.path.exists(WATERLINE):
         txt = io.open(WATERLINE, encoding='utf-8').read()
         for m in re.finditer(r'\|\s*\d+\s*\|\s*([^|]+?)\s*\|\s*https://space\.bilibili\.com/(\d+)', txt):
             name, uid = m.group(1).strip(), m.group(2)
             if name in seen:
-                # 补 UID（新指令表里很多人 UID 空着）
                 idx = [u[0] for u in ups].index(name)
                 if not ups[idx][1]:
                     ups[idx] = (name, uid)
             else:
                 seen.add(name); ups.append((name, uid))
-    # 别名归一（指令里简称 vs 水位线全称）——按 UID 补齐后保留
     return [(n, u) for n, u in ups if u]
 
 
@@ -136,13 +145,85 @@ def download_audio(bvid, meta):
         if r.returncode != 0:
             print("    [bili] yt-dlp 失败 %s: %s" % (bvid, r.stderr.decode('utf-8', 'replace')[-200:]), flush=True)
             return False
-        # 写元数据
         mf = os.path.join(AUDIO_Q, bvid + ".json")
         io.open(mf, 'w', encoding='utf-8').write(json.dumps(meta, ensure_ascii=False, indent=1))
         return True
     except Exception as e:
         print("    [bili] 下载异常 %s: %s" % (bvid, str(e)[:100]), flush=True)
         return False
+
+
+# ---------- 水位线：倒序追加，---分隔，增量读取 ----------
+
+
+def read_wl_records(filepath, max_records=WL_MAX_RECORDS):
+    """只读前 max_records 条记录（倒序，最新在上），避免读整个文档。
+
+    返回：{UP名: 已扫到BV}。
+    """
+    if not os.path.exists(filepath):
+        return {}
+    txt = io.open(filepath, encoding='utf-8').read()
+    parts = txt.split('---')
+    if len(parts) <= 1:
+        return {}
+    # parts[0] 是头部，parts[1:] 是记录段
+    wl = {}
+    count = 0
+    for seg in parts[1:]:
+        seg = seg.strip()
+        if not seg:
+            continue
+        name = None
+        bv = None
+        for line in seg.splitlines():
+            line = line.strip()
+            if line.startswith('UP主：'):
+                name = line[3:].strip()
+            elif line.startswith('已扫到BV：'):
+                bv = line[6:].strip()
+        if name and bv:
+            wl[name] = bv
+            count += 1
+            if count >= max_records:
+                break
+    return wl
+
+
+def append_wl_records(filepath, new_records, header=None):
+    """把新记录追加到文件头部（最新在上），保留旧记录。
+
+    new_records: 列表，每项为 dict，建议包含 时间、UP主、UID、已扫到BV、发布日期。
+    """
+    if header is None:
+        header = [
+            '# DSH用 B站转写水位线',
+            '> 各 UP主已扫到哪条视频，下轮从水位线继续。DSH 自动维护。',
+            '> 格式：倒序追加，最新在上；--- 分隔；增量读取读前 N 条',
+            '---'
+        ]
+    # 读旧内容（去掉头部后的记录体）
+    old_body = ''
+    if os.path.exists(filepath):
+        txt = io.open(filepath, encoding='utf-8').read()
+        parts = txt.split('---')
+        if len(parts) > 1:
+            old_body = '---'.join(parts[1:])
+    # 新记录段
+    new_segs = []
+    for r in new_records:
+        seg = (
+            '时间：%s\n'
+            'UP主：%s\n'
+            'UID：%s\n'
+            '已扫到BV：%s\n'
+            '发布日期：%s'
+        ) % (r.get('时间', ''), r.get('UP主', ''), r.get('UID', ''),
+             r.get('已扫到BV', ''), r.get('发布日期', ''))
+        new_segs.append(seg)
+    # 组装：头部 + 新记录 + 旧记录体
+    out_lines = header + [''] + new_segs + [''] + [old_body.strip()] if old_body.strip() else header + [''] + new_segs
+    io.open(filepath, 'w', encoding='utf-8').write('\n'.join(out_lines).rstrip() + '\n')
 
 
 def main():
@@ -173,21 +254,18 @@ def main():
     print("B站白天流程 | 登录 %s | %d 个UP" % (uname, len(ups)), flush=True)
 
     lg = Ledger()
-    # 收集每个UP最新视频（只处理水位线之后的）
-    wl = {}
-    if os.path.exists(WATERLINE):
-        t = io.open(WATERLINE, encoding='utf-8').read()
-        for m in re.finditer(r'\|\s*\d+\s*\|\s*([^|]+?)\s*\|[^|]*\|\s*(BV[0-9A-Za-z]+)\s*\|', t):
-            wl[m.group(1).strip()] = m.group(2).strip()
+    # 仅读前 WL_MAX_RECORDS 条水位线（倒序，最新在上）
+    wl = read_wl_records(WATERLINE, WL_MAX_RECORDS)
 
     processed = 0
     newest_bv = {}      # name -> (bv, date) 本轮扫到的最新
+    now_str = datetime.datetime.now().strftime('%Y-%m-%d %H:%M')
+    today_str = datetime.datetime.now().strftime('%Y-%m-%d')
     for name, uid in ups:
         if processed >= max_n:
             break
         try:
             vlist = []
-            # full_scan：翻页直到 6/1（新UP回填）；否则只取第 1 页
             max_pages = 30 if full_scan else 1
             for pn in range(1, max_pages + 1):
                 url = wbi.sign_url("/x/space/wbi/arc/search",
@@ -199,7 +277,6 @@ def main():
                 vlist.extend(page)
                 if not full_scan:
                     break
-                # 翻到 6/1 之前就停
                 if page[-1].get("created", 0) < CUTOFF_TS:
                     break
             # 从最新往下，遇到水位线就停（full_scan 时用 6/1 截止）
@@ -231,7 +308,7 @@ def main():
                 else:
                     meta = {"bvid": bvid, "up": name, "title": title,
                             "url": "https://www.bilibili.com/video/%s" % bvid,
-                            "queued": datetime.datetime.now().strftime("%Y-%m-%d %H:%M")}
+                            "queued": now_str}
                     if download_audio(bvid, meta):
                         lg.mark("bilibili", bvid, meta["url"], "bili_audio_queued")
                         print("    [bili] %s 无字幕 → 音频已排队" % bvid, flush=True)
@@ -246,35 +323,27 @@ def main():
             if tb and tc:
                 newest_bv[name] = (tb, datetime.datetime.fromtimestamp(
                     tc, datetime.timezone(datetime.timedelta(hours=8))).strftime('%Y-%m-%d'))
-                if dry:
-                    print("    [dry] 水位线 %s → %s (%s)" % (name, tb, newest_bv[name][1]), flush=True)
 
     if not dry:
         lg.save()
-        # 更新水位线：每个 UP 记本轮扫到的最新 BV 和日期
         if newest_bv:
-            update_waterline(newest_bv)
+            new_records = []
+            for name, (bv, date) in newest_bv.items():
+                uid = ''
+                for n, u in ups:
+                    if n == name:
+                        uid = u
+                        break
+                new_records.append({
+                    '时间': now_str,
+                    'UP主': name,
+                    'UID': uid,
+                    '已扫到BV': bv,
+                    '发布日期': date,
+                })
+            append_wl_records(WATERLINE, new_records)
+            print("  水位线已追加 %d 个 UP（头部，最新在上）" % len(new_records), flush=True)
     print("本轮处理 %d 个视频" % processed, flush=True)
-
-
-def update_waterline(newest_bv):
-    """把本轮每个 UP 扫到的最新 BV 写回水位线（保留 UID 和未扫到的行）。"""
-    if not os.path.exists(WATERLINE):
-        return
-    t = io.open(WATERLINE, encoding='utf-8').read()
-    lines = t.splitlines()
-    out = []
-    for ln in lines:
-        m = re.match(r'\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(https://space\.bilibili\.com/\d+)\s*\|'
-                     r'\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|', ln)
-        if m:
-            idx, name, home, bv, dt = m.groups()
-            if name.strip() in newest_bv:
-                nbv, ndt = newest_bv[name.strip()]
-                ln = '| %s | %s | %s | %s | %s |' % (idx, name.strip(), home, nbv, ndt)
-        out.append(ln)
-    io.open(WATERLINE, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
-    print("  水位线已更新 %d 个 UP" % len(newest_bv), flush=True)
 
 
 if __name__ == '__main__':
