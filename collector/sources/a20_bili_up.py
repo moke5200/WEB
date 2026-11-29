@@ -16,7 +16,7 @@ import re
 from sources.base import Source
 from core.wbi import Wbi
 
-CK = r"E:\Google Drive\Agent 规则\Cookies 账号信息\www.bilibili.com_cookies.txt"
+CK = r"F:\Program Files\DS Harness Space\Cookies 账号信息\www.bilibili.com_cookies.txt"
 WATERLINE = r"E:\Google Drive\Agent 收集\B站\DSH用 B站转写水位线.md"
 
 
