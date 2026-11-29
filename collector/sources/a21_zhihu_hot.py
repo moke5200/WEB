@@ -13,7 +13,7 @@ import urllib.request
 
 from sources.base import Source
 
-CK = r"E:\Google Drive\Agent 规则\Cookies 账号信息\www.zhihu.com_cookies.txt"
+CK = r"F:\Program Files\DS Harness Space\Cookies 账号信息\www.zhihu.com_cookies.txt"
 API = "https://www.zhihu.com/api/v3/feed/topstory/hot-lists/total?limit=50&desktop=true"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
