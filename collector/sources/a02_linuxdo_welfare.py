@@ -118,7 +118,8 @@ class LinuxDoWelfare(Source):
                 continue
             tier = "强相关" if is_strong(r["title"]) else "普通"
             items.append(self.item(
-                title=r["title"], url=r["url"], author="",
+                title="[%s](%s)" % (r["title"], r["url"]),   # 标题可点击跳转
+                url=r["url"], author="",
                 published=to_bj(r["pub"]),
                 tags=[tag_of(r["title"]), tier],
                 summary="[%s] %s" % (tier, tag_of(r["title"])),
