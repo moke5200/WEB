@@ -40,9 +40,9 @@ X_CITE_COUNT_FILE = os.path.join(COLLECT_ROOT, "X", "被引用计数.md")
 X_INSTR = r"E:\Google Drive\Agent 规则\07-定时任务\00-DSH 取X帖子指令.md"
 
 # Cookie / 登录态
-SRC = r"F:\Program Files\DS Harness Space\测试薅羊毛 26-11-07"
-COOKIE_POS = os.environ.get("X_COOKIE_POS", os.path.join(SRC, "X cookie.txt"))
-COOKIE_NEG = os.environ.get("X_COOKIE_NEG", os.path.join(SRC, "X 小号 cookie.txt"))
+SRC = r"F:\Program Files\DS Harness Space\Cookies 账号信息"
+COOKIE_POS = os.environ.get("X_COOKIE_POS", os.path.join(SRC, "x.com_cookies.大号.txt"))
+COOKIE_NEG = os.environ.get("X_COOKIE_NEG", os.path.join(SRC, "x.com_cookies.小号.txt"))
 RUIKE_COOKIE = os.environ.get("RUIKE_COOKIE", "")
 
 # 是否写 Google Drive（云端关掉）
