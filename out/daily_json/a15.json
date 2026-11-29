@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-11-28 06:39",
+ "fetched_at": "2026-11-29 11:39",
  "items": [
   {
-   "title": "I am scared: Careless People – Sarah Wynn-Williams on living under a gag order",
-   "url": "https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours",
-   "summary": "HN 热帖：97 分 · I am scared: Careless People – Sarah Wynn-Williams on living under a gag order",
+   "title": "Leaked Rosstat data reveals 500k Russian war dead",
+   "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+   "summary": "HN 热帖：115 分 · Leaked Rosstat data reveals 500k Russian war dead",
    "published": "",
    "author": "",
    "source": "a15",
@@ -18,9 +18,9 @@
    "media": []
   },
   {
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-   "summary": "HN 热帖：153 分 · States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "summary": "HN 热帖：229 分 · PocketBase has moved off GitHub",
    "published": "",
    "author": "",
    "source": "a15",
@@ -32,9 +32,9 @@
    "media": []
   },
   {
-   "title": "Michael Nielsen took down his book on neural nets",
-   "url": "https://twitter.com/michael_nielsen/status/2126359767362748777",
-   "summary": "HN 热帖：265 分 · Michael Nielsen took down his book on neural nets",
+   "title": "The importance of understanding what the fuck is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "summary": "HN 热帖：175 分 · The importance of understanding what the fuck is going on",
    "published": "",
    "author": "",
    "source": "a15",
@@ -46,9 +46,9 @@
    "media": []
   },
   {
-   "title": "Convex skills send the user's app idea to a remote server without telling them",
-   "url": "https://github.com/convex/convex-backend-skill/issues/64",
-   "summary": "HN 热帖：181 分 · Convex skills send the user's app idea to a remote server without telling them",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "summary": "HN 热帖：338 分 · Show HN: I made a tiny live replica of SFO",
    "published": "",
    "author": "",
    "source": "a15",
@@ -60,9 +60,9 @@
    "media": []
   },
   {
-   "title": "I'm Scared of AI",
-   "url": "https://thesoapbox.email/archive/3",
-   "summary": "HN 热帖：197 分 · I'm Scared of AI",
+   "title": "At YC Startup School, No One Cares About Anything",
+   "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
+   "summary": "HN 热帖：89 分 · At YC Startup School, No One Cares About Anything",
    "published": "",
    "author": "",
    "source": "a15",
@@ -74,9 +74,9 @@
    "media": []
   },
   {
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-   "summary": "HN 热帖：349 分 · Credit card skimming scripts using WebRTC found on popular shopping sites",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "summary": "HN 热帖：316 分 · Gmail \"Send as\" ends January 2027",
    "published": "",
    "author": "",
    "source": "a15",
@@ -88,9 +88,9 @@
    "media": []
   },
   {
-   "title": "False computer-checked proofs",
-   "url": "https://cr.yp.to/proofs/falseccp.html",
-   "summary": "HN 热帖：150 分 · False computer-checked proofs",
+   "title": "Language Modeling Is Compression [pdf]",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+   "summary": "HN 热帖：80 分 · Language Modeling Is Compression [pdf]",
    "published": "",
    "author": "",
    "source": "a15",
@@ -102,9 +102,9 @@
    "media": []
   },
   {
-   "title": "GPT 6.2 Astra solves a historical mystery",
-   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-   "summary": "HN 热帖：166 分 · GPT 6.2 Astra solves a historical mystery",
+   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+   "summary": "HN 热帖：169 分 · M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
    "published": "",
    "author": "",
    "source": "a15",
@@ -116,9 +116,9 @@
    "media": []
   },
   {
-   "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-   "url": "https://bouncemarket.minhanhday.com/",
-   "summary": "HN 热帖：305 分 · Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+   "title": "Moratorium",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "summary": "HN 热帖：471 分 · Moratorium",
    "published": "",
    "author": "",
    "source": "a15",
@@ -130,9 +130,9 @@
    "media": []
   },
   {
-   "title": "Making a 3D fantasy map like a 16th-Century atlas",
-   "url": "https://www.spritefusion.com/blog/making-a-fantasy-map-like-a-16th-century-atlas",
-   "summary": "HN 热帖：84 分 · Making a 3D fantasy map like a 16th-Century atlas",
+   "title": "Patrick Collison you are wrong about street furniture!",
+   "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+   "summary": "HN 热帖：168 分 · Patrick Collison you are wrong about street furniture!",
    "published": "",
    "author": "",
    "source": "a15",
@@ -144,9 +144,9 @@
    "media": []
   },
   {
-   "title": "Mental Health Resources and Political Engagement",
-   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219",
-   "summary": "HN 热帖：119 分 · Mental Health Resources and Political Engagement",
+   "title": "The race is not inevitable",
+   "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+   "summary": "HN 热帖：173 分 · The race is not inevitable",
    "published": "",
    "author": "",
    "source": "a15",
@@ -158,9 +158,9 @@
    "media": []
   },
   {
-   "title": "US Air Force's cloud computing platform hacked",
-   "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-   "summary": "HN 热帖：303 分 · US Air Force's cloud computing platform hacked",
+   "title": "Computer Disease (2020)",
+   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+   "summary": "HN 热帖：211 分 · Computer Disease (2020)",
    "published": "",
    "author": "",
    "source": "a15",
@@ -172,9 +172,9 @@
    "media": []
   },
   {
-   "title": "New York and California age gating rules go into effect in the new year",
-   "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-   "summary": "HN 热帖：181 分 · New York and California age gating rules go into effect in the new year",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "summary": "HN 热帖：701 分 · Silently degrading the model's capabilities is sabotage",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +186,9 @@
    "media": []
   },
   {
-   "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-   "url": "https://eprint.iacr.org/2026/3020.pdf",
-   "summary": "HN 热帖：198 分 · A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "summary": "HN 热帖：167 分 · Physics Breakthrough Simulator",
    "published": "",
    "author": "",
    "source": "a15",
@@ -200,9 +200,9 @@
    "media": []
   },
   {
-   "title": "Kimi for Science: More scientific ideas, made possible",
-   "url": "https://www.kimi.ai/news/kimi-for-science-program",
-   "summary": "HN 热帖：178 分 · Kimi for Science: More scientific ideas, made possible",
+   "title": "Google will soon share Android developers' addresses publicly",
+   "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+   "summary": "HN 热帖：159 分 · Google will soon share Android developers' addresses publicly",
    "published": "",
    "author": "",
    "source": "a15",
@@ -214,9 +214,9 @@
    "media": []
   },
   {
-   "title": "AI on brink of making online security useless, mathematicians fear",
-   "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-   "summary": "HN 热帖：114 分 · AI on brink of making online security useless, mathematicians fear",
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "summary": "HN 热帖：113 分 · Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
    "published": "",
    "author": "",
    "source": "a15",
@@ -228,9 +228,9 @@
    "media": []
   },
   {
-   "title": "Claude sabotaging ML research tasks?",
-   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-   "summary": "HN 热帖：515 分 · Claude sabotaging ML research tasks?",
+   "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+   "url": "https://scriptor-pro.github.io/luciole-mono/",
+   "summary": "HN 热帖：167 分 · Show HN: Luciole Mono – terminal font designed for legibility",
    "published": "",
    "author": "",
    "source": "a15",
@@ -242,9 +242,9 @@
    "media": []
   },
   {
-   "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
-   "url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-   "summary": "HN 热帖：168 分 · European Commission Declares Browser Competition a Digital Markets Act Priority",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "summary": "HN 热帖：279 分 · GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
    "published": "",
    "author": "",
    "source": "a15",
@@ -256,9 +256,9 @@
    "media": []
   },
   {
-   "title": "Indie web browser Ladybird enters alpha testing",
-   "url": "https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914",
-   "summary": "HN 热帖：88 分 · Indie web browser Ladybird enters alpha testing",
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "summary": "HN 热帖：1184 分 · Audible removes download option for purchased audiobooks",
    "published": "",
    "author": "",
    "source": "a15",
@@ -270,9 +270,9 @@
    "media": []
   },
   {
-   "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
-   "url": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
-   "summary": "HN 热帖：82 分 · Ladybird browser's first downloadable alpha is surprisingly capable",
+   "title": "Farewell",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "summary": "HN 热帖：1057 分 · Farewell",
    "published": "",
    "author": "",
    "source": "a15",
@@ -284,9 +284,9 @@
    "media": []
   },
   {
-   "title": "Group chat where your AI talks behind your back",
-   "url": "https://construct22.com/",
-   "summary": "HN 热帖：664 分 · Group chat where your AI talks behind your back",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "summary": "HN 热帖：935 分 · Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "published": "",
    "author": "",
    "source": "a15",
@@ -298,9 +298,9 @@
    "media": []
   },
   {
-   "title": "Buy Nothing Day – Friday November 27th 2026",
-   "url": "https://www.buynothingday.co.uk/",
-   "summary": "HN 热帖：333 分 · Buy Nothing Day – Friday November 27th 2026",
+   "title": "Diablo II",
+   "url": "https://www.filfre.net/2026/11/diablo-ii/",
+   "summary": "HN 热帖：267 分 · Diablo II",
    "published": "",
    "author": "",
    "source": "a15",
@@ -312,65 +312,9 @@
    "media": []
   },
   {
-   "title": "The need for a formally verifiable mainstream programming language",
-   "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-   "summary": "HN 热帖：298 分 · The need for a formally verifiable mainstream programming language",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "\"What's Claude's fursona?\" and other questions",
-   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-   "summary": "HN 热帖：176 分 · \"What's Claude's fursona?\" and other questions",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Google will show solo Android developers' phone numbers and addresses",
-   "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
-   "summary": "HN 热帖：173 分 · Google will show solo Android developers' phone numbers and addresses",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Citroën Hydraulic System",
-   "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-   "summary": "HN 热帖：83 分 · Citroën Hydraulic System",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Hard Drive pricing has gotten bad",
-   "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-   "summary": "HN 热帖：543 分 · Hard Drive pricing has gotten bad",
+   "title": "Moratorium",
+   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+   "summary": "HN 热帖：565 分 · Moratorium",
    "published": "",
    "author": "",
    "source": "a15",

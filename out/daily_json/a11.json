@@ -1,19 +1,6 @@
 {
  "id": "a11",
  "name": "aihot.news",
- "fetched_at": "2026-11-28 22:20",
- "items": [
-  {
-   "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-   "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-   "summary": "AI 额度：MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。 🔗 阅读原文 via AIHOT · https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a11",
-   "tags": [
-    "AI 额度"
-   ],
-   "media": []
-  }
- ]
+ "fetched_at": "2026-11-29 11:38",
+ "items": []
 }
