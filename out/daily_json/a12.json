@@ -1,291 +1,137 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-11-29 11:39",
+ "fetched_at": "2026-11-30 05:48",
  "items": [
   {
-   "title": "Turn a dream into a playable web game",
-   "url": "https://agentusecases.ai/use-case/turn-a-dream-into-a-playable-web-game",
-   "summary": "Agent 案例：Done with Claude Code. The author used Claude Code over four hours of iterative design and play-testing to build a playable web game, Glass Divers, from a dream idea.",
-   "published": "Sat, 28 Nov 2026",
+   "title": "自动删除讨论帖子并将其重新发布到替代帐户",
+   "url": "https://agentusecases.ai/use-case/auto-delete-discourse-posts-and-republish-them-to-an-alt-acc",
+   "summary": "特工案例：作者向特工提供了 Bluesky 应用程序密码，因此特工删除了他们有关 discourse 的帖子，并将其重新发布到一个不起眼的替代帐户。",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Organize messy folders and notes with an agent librarian",
-   "url": "https://agentusecases.ai/use-case/organize-messy-folders-and-notes-with-an-agent-librarian",
-   "summary": "Agent 案例：Done with Claude Code. The writer uses Claude Code to compare related files, spot repeated material and show where versions diverged, reviewing its plan before it renames,",
-   "published": "Sat, 28 Nov 2026",
+   "title": "向代码库中的每个文件添加解释性摘要注释",
+   "url": "https://agentusecases.ai/use-case/add-explanatory-summary-comments-to-every-file-in-a-codebase",
+   "summary": "代理案例：用光标完成，克劳德。开发人员使用 Cursor 的后台代理和 Claude 4 Opus 来浏览代码库并添加有关目的、引用和可能性的文件顶部注释",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Write a full romance novel from a bible and blueprint",
-   "url": "https://agentusecases.ai/use-case/write-a-full-romance-novel-from-a-bible-and-blueprint",
-   "summary": "Agent 案例：Done with Claude Code. Christopher Penn gave Claude Code a writer's bible and blueprint, and it produced an outline then wrote the book chapter by chapter.",
-   "published": "Sat, 28 Nov 2026",
+   "title": "将简单的英语想法转化为可行的 n8n 工作流程",
+   "url": "https://agentusecases.ai/use-case/turn-plain-english-ideas-into-working-n8n-workflows",
+   "summary": "代理案例：用n8n完成。个人代理根据描述构建 n8n 自动化，运行每个节点，检查输出并修复故障；使用了三个月。",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Let Codex operate an Android phone locally",
-   "url": "https://agentusecases.ai/use-case/let-codex-operate-an-android-phone-locally",
-   "summary": "Agent 案例：Done with Codex. The poster built an Android app that gives Codex computer use on the phone itself, so the agent can operate the device without adb.",
-   "published": "Sat, 28 Nov 2026",
+   "title": "使用 n8n 代理挑选并读取 Markdown 文件",
+   "url": "https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent",
+   "summary": "代理案例：用n8n完成。发布者尝试了 n8n 的代理节点从 JSON 摘要中选择一个 .md 文件并从磁盘读取它，但发现它的性能很差。",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Build a remote web IDE for Codex with Codex",
-   "url": "https://agentusecases.ai/use-case/build-a-remote-web-ide-for-codex-with-codex",
-   "summary": "Agent 案例：Done with Codex. The author had Codex build a mobile/web UI with chat and autopilot to manage Codex remotely, though it still doesn't match the VS Code extension's behavio",
-   "published": "Sat, 28 Nov 2026",
+   "title": "在 n8n 中测试会话式 SDR 代理",
+   "url": "https://agentusecases.ai/use-case/test-a-conversational-sdr-agent-in-n8n",
+   "summary": "代理案例：用n8n完成。发布者将电子邮件和 CRM 工具连接到 n8n 代理以进行 SDR 式对话，但测试显示对话历史记录并未保留。",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Build a film-industry networking platform with Codex",
-   "url": "https://agentusecases.ai/use-case/build-a-film-industry-networking-platform-with-codex",
-   "summary": "Agent 案例：Done with Codex. A commenter built a small professional-networking platform for the film industry with Codex, now used by real former film school students; another is maki",
-   "published": "Sat, 28 Nov 2026",
+   "title": "编排 Claude 代理在生产 n8n 工作流程中运行",
+   "url": "https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows",
+   "summary": "代理案例：n8n 完成，Claude。发布者使用 Claude API 构建了生产 n8n 工作流程六个月，其中 n8n 启动代理、路由输出并写入结果",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Build a menu bar app showing Codex and Claude Code resets",
-   "url": "https://agentusecases.ai/use-case/build-a-menu-bar-app-showing-codex-and-claude-code-resets",
-   "summary": "Agent 案例：Done with Codex, Claude Code. A commenter built a Mac menu bar app with Codex that shows when Codex and Claude Code usage limits reset.",
-   "published": "Sat, 28 Nov 2026",
+   "title": "使用代码现代化插件重写遗留科学软件",
+   "url": "https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization",
+   "summary": "代理案例：用 Claude Code 完成。关于使用 Claude Code 的代码现代化插件与代理重写科学软件、验证结果而不是阅读 co 的文章",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Build an Android app to a working APK in two prompts",
-   "url": "https://agentusecases.ai/use-case/build-an-android-app-to-a-working-apk-in-two-prompts",
-   "summary": "Agent 案例：Done with Codex. The poster says Codex built an entire Android app from scratch to a working APK in two prompts.",
-   "published": "Sat, 28 Nov 2026",
+   "title": "完成会计师的年度簿记清单",
+   "url": "https://agentusecases.ai/use-case/complete-the-annual-bookkeeping-checklist-for-the-accountant",
+   "summary": "代理案例：用 Claude Code 完成。一位公司老板让 Claude Code 通过搜索 Gmail、查询 Companies House、提取 Xero 发票和 Fi 来回答包含 37 个问题的会计师清单。",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Build and submit a work-tracking iOS app",
-   "url": "https://agentusecases.ai/use-case/build-and-submit-a-work-tracking-ios-app",
-   "summary": "Agent 案例：Done with Codex, ChatGPT. The author used Codex to build a personal work-in-progress tracking app, then had ChatGPT help upload it to App Store Connect and submit for revi",
-   "published": "Sat, 28 Nov 2026",
+   "title": "从 Telegram 语音笔记中运行语音指令",
+   "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes",
+   "summary": "代理案例：用OpenClaw完成。 OpenClaw 用户发送 Telegram 语音留言；触发词使智能体转录它们，显示所听到的内容，并执行指令。",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Build a company booth builder web app in a day",
-   "url": "https://agentusecases.ai/use-case/build-a-company-booth-builder-web-app-in-a-day",
-   "summary": "Agent 案例：Done with Codex, ChatGPT. The author used Codex in VS Code to implement a booth builder web app for their company in a day.",
-   "published": "Sat, 28 Nov 2026",
+   "title": "在群聊机器人中转录会议录音",
+   "url": "https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot",
+   "summary": "代理案例：一位贡献者在QQ群聊代理中添加了音频转文本工具，可以将58MB的会议录音变成会议记录，在生产中端到端地工作。",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Let two Codex agents coordinate a task and report back",
-   "url": "https://agentusecases.ai/use-case/let-two-codex-agents-coordinate-a-task-and-report-back",
-   "summary": "Agent 案例：Done with Codex. The author leaves two Codex threads to work out a task together and report back when finished.",
-   "published": "Sat, 28 Nov 2026",
+   "title": "与代理人一起搜索公开文件",
+   "url": "https://agentusecases.ai/use-case/search-public-filings-with-an-agent",
+   "summary": "代理案例：与 Zapier Agents 合作完成。海报上有一名代理人在搜索公开文件，这在前一天晚上就起作用了，尽管有时当它不遵循指示时需要变通办法",
+   "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Triage a 1,600-email inbox and diagnose site errors",
-   "url": "https://agentusecases.ai/use-case/triage-a-1-600-email-inbox-and-diagnose-site-errors",
-   "summary": "Agent 案例：Done with Claude Code. The author used Claude Code to search, categorize and bulk-close inbox emails, then SSH into servers for 15 sites to read error logs and diagnose pr",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Set up transactional email for an app",
-   "url": "https://agentusecases.ai/use-case/set-up-transactional-email-for-an-app",
-   "summary": "Agent 案例：Done with Claude Code. Claude Code set up transactional email for the author's app, added the sending domain's DNS records itself when asked, and built signup, password re",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Organize browser bookmarks into categories",
-   "url": "https://agentusecases.ai/use-case/organize-browser-bookmarks-into-categories",
-   "summary": "Agent 案例：Done with Codex. Codex sorted 108 Chrome and Brave bookmarks into 13 categories and removed duplicate URLs, and the organization persisted after restarting Chrome.",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Pull website data into Excel for P&L statements",
-   "url": "https://agentusecases.ai/use-case/pull-website-data-into-excel-for-p-l-statements",
-   "summary": "Agent 案例：Done with Gemini. A user had Gemini's agent mode gather data from different websites into Excel for business profit-and-loss statements, until hitting the monthly limit.",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Sort utility bills in Gmail into folders",
-   "url": "https://agentusecases.ai/use-case/sort-utility-bills-in-gmail-into-folders",
-   "summary": "Agent 案例：Done with Gemini. Gemini Spark created folders and moved utility invoices in Gmail, though it required permission at each step.",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Find hotel rooms and fill a TCGplayer cart",
-   "url": "https://agentusecases.ai/use-case/find-hotel-rooms-and-fill-a-tcgplayer-cart",
-   "summary": "Agent 案例：Done with Perplexity Comet, ChatGPT Agent. Comet searched for hotels near the San Diego Convention Center within dates and a price cap in about 30 seconds, and priced a ca",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Build software and continue browser tasks on a cloud computer",
-   "url": "https://agentusecases.ai/use-case/build-software-and-continue-browser-tasks-on-a-cloud-compute",
-   "summary": "Agent 案例：The user had an autonomous agent build Midnight Commander on its cloud computer and continue browser tasks like shopping after signing in on its virtual computer.",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "File voice notes to an Obsidian Kanban board",
-   "url": "https://agentusecases.ai/use-case/file-voice-notes-to-an-obsidian-kanban-board",
-   "summary": "Agent 案例：Done with Hermes Agent. Voice notes are transcribed and sent to Hermes, which confirms on Telegram and files them in Obsidian Kanban; it also helped build a homelab dashbo",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Talk to your agent by voice through an iOS shortcut",
-   "url": "https://agentusecases.ai/use-case/talk-to-your-agent-by-voice-through-an-ios-shortcut",
-   "summary": "Agent 案例：Done with Hermes Agent. An iOS shortcut sends voice to Hermes, which replies via iOS text-to-speech for morning summaries, home assistant status, and as a Siri replacement",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Run a voice assistant in a Discord voice channel",
-   "url": "https://agentusecases.ai/use-case/run-a-voice-assistant-in-a-discord-voice-channel",
-   "summary": "Agent 案例：Done with Hermes Agent. Hermes joins a Discord voice channel, transcribes speech with a local speech-to-text server, and replies aloud through text-to-speech.",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Keep an assistant's long-term memory in Obsidian",
-   "url": "https://agentusecases.ai/use-case/keep-an-assistant-s-long-term-memory-in-obsidian",
-   "summary": "Agent 案例：Done with Hermes Agent. Hermes reads from and writes to an Obsidian vault, creating and updating daily notes autonomously as the assistant's long-term memory.",
-   "published": "Sat, 28 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   }

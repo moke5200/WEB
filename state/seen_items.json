@@ -364,6 +364,13 @@
    "source": "a05",
    "url": "https://www.apprcn.com/menu-drop.html"
   },
+  "auc:https://agentusecases.ai/use-case/add-explanatory-summary-comments-to-every-file-in-a-codebase": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/add-explanatory-summary-comments-to-every-file-in-a-codebase"
+  },
   "auc:https://agentusecases.ai/use-case/add-unit-tests-to-a-forgotten-node-js-backend": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -377,6 +384,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/answer-canadian-statistics-questions-from-official-data-sour"
+  },
+  "auc:https://agentusecases.ai/use-case/auto-delete-discourse-posts-and-republish-them-to-an-alt-acc": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/auto-delete-discourse-posts-and-republish-them-to-an-alt-acc"
   },
   "auc:https://agentusecases.ai/use-case/automate-pr-reviews-and-changelogs-with-github-actions": {
    "first_seen": "2026-11-28",
@@ -483,6 +497,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/clean-up-a-facebook-timeline-ended-in-suspension"
   },
+  "auc:https://agentusecases.ai/use-case/complete-the-annual-bookkeeping-checklist-for-the-accountant": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/complete-the-annual-bookkeeping-checklist-for-the-accountant"
+  },
   "auc:https://agentusecases.ai/use-case/file-voice-notes-to-an-obsidian-kanban-board": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -581,6 +602,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/operate-windows-apps-in-the-background-via-an-mcp-server"
   },
+  "auc:https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows"
+  },
   "auc:https://agentusecases.ai/use-case/organize-browser-bookmarks-into-categories": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -594,6 +622,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/organize-messy-folders-and-notes-with-an-agent-librarian"
+  },
+  "auc:https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent"
   },
   "auc:https://agentusecases.ai/use-case/prepare-bulk-social-posts-for-buffer-or-metricool": {
    "first_seen": "2026-11-28",
@@ -629,6 +664,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/qa-your-app-and-check-failed-deployments-from-your-phone"
+  },
+  "auc:https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization"
   },
   "auc:https://agentusecases.ai/use-case/run-a-task-system-with-daily-to-dos-and-reminders": {
    "first_seen": "2026-11-28",
@@ -672,6 +714,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-slow-background-reports-and-research-on-a-mac-mini"
   },
+  "auc:https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes"
+  },
   "auc:https://agentusecases.ai/use-case/scale-ml-innovations-across-ads-ranking-models-with-ai-agent": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -685,6 +734,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/scan-job-listings-and-compile-contact-lists-with-operator"
+  },
+  "auc:https://agentusecases.ai/use-case/search-public-filings-with-an-agent": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/search-public-filings-with-an-agent"
   },
   "auc:https://agentusecases.ai/use-case/self-host-open-source-apps-by-having-an-agent-do-the-setup": {
    "first_seen": "2026-11-28",
@@ -728,6 +784,20 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/test-a-browser-agent-on-business-tasks"
   },
+  "auc:https://agentusecases.ai/use-case/test-a-conversational-sdr-agent-in-n8n": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/test-a-conversational-sdr-agent-in-n8n"
+  },
+  "auc:https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot"
+  },
   "auc:https://agentusecases.ai/use-case/triage-a-1-600-email-inbox-and-diagnose-site-errors": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -748,6 +818,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/turn-a-dream-into-a-playable-web-game"
+  },
+  "auc:https://agentusecases.ai/use-case/turn-plain-english-ideas-into-working-n8n-workflows": {
+   "first_seen": "2026-11-30",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/turn-plain-english-ideas-into-working-n8n-workflows"
   },
   "auc:https://agentusecases.ai/use-case/update-a-website-automatically": {
    "first_seen": "2026-11-28",
@@ -1273,6 +1350,13 @@
    "post_id": "",
    "source": "a08",
    "url": "https://www.iplaysoft.com/mdm.html"
+  },
+  "iplaysoft:https://www.iplaysoft.com/modelflare-ai.html": {
+   "first_seen": "2026-11-30",
+   "platform": "iplaysoft",
+   "post_id": "",
+   "source": "a08",
+   "url": "https://www.iplaysoft.com/modelflare-ai.html"
   },
   "iplaysoft:https://www.iplaysoft.com/news/4313": {
    "first_seen": "2026-11-27",
@@ -3640,6 +3724,97 @@
    "source": "a02",
    "url": "https://linux.do/t/topic/3269294"
   },
+  "linux.do:3269525": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3269525",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3269525"
+  },
+  "linux.do:3269526": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3269526",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3269526"
+  },
+  "linux.do:3269556": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3269556",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3269556"
+  },
+  "linux.do:3269741": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3269741",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3269741"
+  },
+  "linux.do:3269809": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3269809",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3269809"
+  },
+  "linux.do:3270010": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270010",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270010"
+  },
+  "linux.do:3270046": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270046",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270046"
+  },
+  "linux.do:3270336": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270336",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270336"
+  },
+  "linux.do:3270385": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270385",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270385"
+  },
+  "linux.do:3270426": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270426",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270426"
+  },
+  "linux.do:3270442": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270442",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270442"
+  },
+  "linux.do:3270447": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270447",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270447"
+  },
+  "linux.do:3270470": {
+   "first_seen": "2026-11-30",
+   "platform": "linux.do",
+   "post_id": "3270470",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3270470"
+  },
   "nodeseek:https://www.nodeseek.com/post-1086417-1": {
    "first_seen": "2026-11-27",
    "platform": "nodeseek",
@@ -4521,6 +4696,146 @@
    "post_id": "",
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1092030-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092733-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092733-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092734-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092734-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092735-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092735-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092736-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092736-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092737-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092737-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092738-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092738-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092739-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092739-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092740-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092740-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092741-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092741-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092742-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092742-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092744-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092744-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092745-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092745-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092746-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092746-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092747-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092747-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092749-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092749-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092750-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092750-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092751-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092751-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092752-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092752-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092753-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092753-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1092754-1": {
+   "first_seen": "2026-11-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1092754-1"
   },
   "simonw:https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
    "first_seen": "2026-11-28",
@@ -7183,6 +7498,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-11-29 21:27",
+ "updated": "2026-11-30 05:48",
  "version": 1
 }

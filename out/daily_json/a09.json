@@ -1,12 +1,12 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-11-29 21:27",
+ "fetched_at": "2026-11-30 05:48",
  "items": [
   {
-   "title": "【收】溢价800 收netcup rs2000 G12pro 美东 硬盘翻倍",
-   "url": "https://www.nodeseek.com/post-1092030-1",
-   "summary": "RT",
+   "title": "HostDZire 26欧 UK 黑五",
+   "url": "https://www.nodeseek.com/post-1092754-1",
+   "summary": "💻基本信息NodeQuality链接IP质量和线路等会看看价格不错",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
@@ -16,8 +16,44 @@
    "media": []
   },
   {
-   "title": "哪家家宽便宜点",
-   "url": "https://www.nodeseek.com/post-1092029-1",
+   "title": "土区上车",
+   "url": "https://www.nodeseek.com/post-1092753-1",
+   "summary": "刚注册的苹果id和谷歌账号，直接支付成功也没有等72小时啊",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【NQ】HostDZire SG Cloud VPS #1 ( Annually-Special ) €30.00/yr",
+   "url": "https://www.nodeseek.com/post-1092752-1",
+   "summary": "黑五买的最后一台机，收手了不出，自用💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m142.91.*.*[0m[4mhttps://github.com/xyk",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【快讯】DartNode 硬盘 I/O 问题终于定位并将在 4 小时内修复",
+   "url": "https://www.nodeseek.com/post-1092751-1",
+   "summary": "省流版：DartNode的共享存储或镜像配置管线出现了缺陷，导致底层磁盘I/O严重异常，进而引发一系列连锁故障。工单：邮件：",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "[NQ]神秘加拿大家宽",
+   "url": "https://www.nodeseek.com/post-1092750-1",
    "summary": "",
    "published": "Sun, 29 Nov 2026",
    "author": "",
@@ -28,80 +64,8 @@
    "media": []
   },
   {
-   "title": "如何低成本上网",
-   "url": "https://www.nodeseek.com/post-1092028-1",
-   "summary": "如题去年拼车dmit，感觉IP不太好，经常跳cf人机验证有没有低成本还算过得去的上网体验方案平时就用用gemini，刷刷论坛和tg",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "让AI搓了个库存监控和自动下单的半成品小玩意",
-   "url": "https://www.nodeseek.com/post-1092027-1",
-   "summary": "算是半成品小垃圾可以看看能不能用上请无视截图里的价格不对我也不晓得为啥https://github.com/UA-Jin/stock-sentinel",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "【吐槽】身体缺很诚实啊。",
-   "url": "https://www.nodeseek.com/post-1092026-1",
-   "summary": "黑色星期五活动时间过半了。实在是没啥适合穷人的款呐，除了kuroit洛杉矶和naranja还能算凑合之外。别的真没发现呐。估计也是大家实在没啥值得出手的机器tudcloud活动西雅图款机器被扫的一干二净啊。服了。",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "收！TnaHosting 2C4G150G",
-   "url": "https://www.nodeseek.com/post-1092025-1",
-   "summary": "出得私我！！！",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "gemini api调用速度感觉差很多",
-   "url": "https://www.nodeseek.com/post-1092024-1",
-   "summary": "1、agent通过litellm->vertex->300gcp赠金调用很慢2、agent通过aipro赠送的10刀调用就很快。",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "ethena kyc都是人工的吗",
-   "url": "https://www.nodeseek.com/post-1092023-1",
-   "summary": "大概要多久啊",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "试出一个SolidVPS Intel KVM Linux 2 GB LA 15刀",
-   "url": "https://www.nodeseek.com/post-1092022-1",
+   "title": "LET站的动感光波？",
+   "url": "https://www.nodeseek.com/post-1092749-1",
    "summary": "",
    "published": "Sun, 29 Nov 2026",
    "author": "",
@@ -112,9 +76,9 @@
    "media": []
   },
   {
-   "title": "【NQ】DataWave jp std",
-   "url": "https://www.nodeseek.com/post-1092021-1",
-   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m82.108.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
+   "title": "有人抢到Hostdzire SG 了吗？我用JP换",
+   "url": "https://www.nodeseek.com/post-1092747-1",
+   "summary": "4C6G30欧的",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
@@ -124,20 +88,8 @@
    "media": []
   },
   {
-   "title": "Muse 现在 300 亿拉满只要 8 块钱了",
-   "url": "https://www.nodeseek.com/post-1092020-1",
-   "summary": "价格雪崩了啊",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "vmiss 跑TQ会把小鸡跑死吗",
-   "url": "https://www.nodeseek.com/post-1092019-1",
+   "title": "dartnode 账单 Mini Hour - Ryzen 7 7700 Mini Server / 32GB - $59/month",
+   "url": "https://www.nodeseek.com/post-1092746-1",
    "summary": "",
    "published": "Sun, 29 Nov 2026",
    "author": "",
@@ -148,9 +100,9 @@
    "media": []
   },
   {
-   "title": "人找车，Google Ultrax 20x 双人或者独享 用反重力",
-   "url": "https://www.nodeseek.com/post-1092018-1",
-   "summary": "420或210，尽量长期车（后期价格变动可谈），质保，按天退。独享我可能还会再拉一个人，保证不会反代、破限等行为。",
+   "title": "真的没有建站鸡了吗？",
+   "url": "https://www.nodeseek.com/post-1092745-1",
+   "summary": "小厂不考虑，国人的不考虑！NR的4C4G年付47.98$退款了想买个500RMB/年以内美西大厂的太难了。",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
@@ -160,9 +112,9 @@
    "media": []
   },
   {
-   "title": "ai太好用了",
-   "url": "https://www.nodeseek.com/post-1092017-1",
-   "summary": "给旧手机刷了个类原生系统，结果谷歌服务阉割掉了，自己捣鼓几个小时没搞定交给workbuddy几十分钟就搞定了",
+   "title": "iphone 13 mini还能当主力机吗",
+   "url": "https://www.nodeseek.com/post-1092744-1",
+   "summary": "最近很想买个mini当主力机，厌烦了大屏机，小屏机越看越喜爱",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
@@ -172,9 +124,9 @@
    "media": []
   },
   {
-   "title": "【出】剩余包push出vmiss的hk.std.basic月付10.8CAD",
-   "url": "https://www.nodeseek.com/post-1092016-1",
-   "summary": "CN.HK.STD.Basic月付10.8CAD100Mbps/300GB电信CTGGIA/联通10099/移动CMI下个账单日12月16号这台机听我给你吹：嗯，嗯，嗯！剩余价值，包push",
+   "title": "没了Hostdzire 30欧sg 4c",
+   "url": "https://www.nodeseek.com/post-1092742-1",
+   "summary": "https://lowendtalk.com/discussion/comment/4975168/#Comment_4975168没事儿了，手机看发晚了",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
@@ -184,9 +136,9 @@
    "media": []
   },
   {
-   "title": "65折出懒猫余额",
-   "url": "https://www.nodeseek.com/post-1092015-1",
-   "summary": "余额42.5。28出",
+   "title": "没人说dartnode放了一堆mac的事情吗",
+   "url": "https://www.nodeseek.com/post-1092741-1",
+   "summary": "我连网页都进不去，这还抢个毛",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
@@ -196,9 +148,9 @@
    "media": []
   },
   {
-   "title": "【NQ】OVH LE6 AMD7351P 128G 2*1.92T NVme",
-   "url": "https://www.nodeseek.com/post-1092014-1",
-   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m152.228.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
+   "title": "没了 免费送订单 Mini Hour - Mac mini M4 / 16GB / 256GB - $99/month",
+   "url": "https://www.nodeseek.com/post-1092740-1",
+   "summary": "放了2台排到了",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
@@ -208,33 +160,81 @@
    "media": []
   },
   {
-   "title": "出Raksmart CN2+ISP $3.99+$1.81",
-   "url": "https://www.nodeseek.com/post-1092013-1",
-   "summary": "66收的66出,NS邮箱PushNQ:https://www.nodeseek.com/post-1090861-1",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "最终放弃了megabox选择了akko",
-   "url": "https://www.nodeseek.com/post-1092012-1",
-   "summary": "rtmegabox溢价两千还是忍受不了收了台akko449目前电信很快乐啊在考虑搞不搞",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "意外发现Skyline下游日本鸡和CCS下游西雅图鸡的IPv6可以做到低延迟互联",
-   "url": "https://www.nodeseek.com/post-1092011-1",
+   "title": "【求药】U2 / 家园，其他特色站也收",
+   "url": "https://www.nodeseek.com/post-1092739-1",
    "summary": "",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "NEXKR88刀 韩国KT家宽 测评",
+   "url": "https://www.nodeseek.com/post-1092738-1",
+   "summary": "三网直连质量十分不赖，可惜韩国IP不能看nsfw，忘记用优惠券，亏哭了",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "有好用的破限项目吗，感觉最近道德都好高",
+   "url": "https://www.nodeseek.com/post-1092737-1",
+   "summary": "rt",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "DartNode Mini Hour - Ryzen 7 7700 Mini Server / 32GB - $59/month",
+   "url": "https://www.nodeseek.com/post-1092736-1",
+   "summary": "好贵",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "让Claude给我调优三台机器用了我100多Ｇ流量",
+   "url": "https://www.nodeseek.com/post-1092735-1",
+   "summary": "真就大力出机器，每个配置都试试（现在200G了",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "我终于排到独服了，太不容易了",
+   "url": "https://www.nodeseek.com/post-1092734-1",
+   "summary": "终于排到了，家人们",
+   "published": "Sun, 29 Nov 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "DartNode 放货了，放了一堆 Mac mini",
+   "url": "https://www.nodeseek.com/post-1092733-1",
+   "summary": "看来VPS卖完了",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a09",
