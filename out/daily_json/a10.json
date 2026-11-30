@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-11-29 11:38",
+ "fetched_at": "2026-11-30 23:23",
  "items": [
   {
-   "title": "上个月发的无广告老黄历迎来了大改版：新版界面、择吉/穿衣接入天气秒开，Android 正式上架并开放官网 APK 直装",
-   "url": "https://www.v2ex.com/t/1260677",
-   "summary": "V2EX create · 上个月在分享创造发过一次自己做的纯净老黄历「黄历查查」（旧帖 https://www.v2ex.com/t/1250327 ）。当时网站还是第一版布局，Android 也刚起步在跑 Google Pl",
-   "published": "2026-11-29 11:04",
+   "title": "《丝之歌》免费 DLC《悲恸之海》12 月 11 日上线，整理了一份发售前存档备战清单与预告拆解",
+   "url": "https://www.v2ex.com/t/1261093",
+   "summary": "V2EX create · 11 月底 Cherry Time! 公布了《空洞骑士：丝之歌》首个免费扩展《悲恸之海（Sea of Sorrow）》，定档 12 月 11 日全平台免费更新。\r\n\r\n看预告片里海盗入侵城镇、潜艇深潜",
+   "published": "2026-11-30 23:20",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "开源了一个 Obsidian 插件：在库里看微信读书书架、统计和笔记",
-   "url": "https://www.v2ex.com/t/1260676",
-   "summary": "V2EX create · 做了一个 Obsidian 社区插件 WeRead Dashboard，已经上架。\r\n\r\n可以在 Obsidian 里看自己的微信读书数据：书架、阅读统计、划线和想法，也能把笔记同步成每本书一篇 Ma",
-   "published": "2026-11-29 11:01",
+   "title": "给 Krillion 做了个可以连玩的网页：同一道题，答案越冷门，潜得越深",
+   "url": "https://www.v2ex.com/t/1261092",
+   "summary": "V2EX create · 「说出一样有盖子的东西。」给你 25 秒，用英文答，你会填什么？\r\n\r\n这是 Krillion 里的一道题。填 `teapot`（茶壶）能拿 30 分，下潜 300 米。同一道题，如果你想到一个更冷门",
+   "published": "2026-11-30 23:14",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,10 +30,10 @@
    "media": []
   },
   {
-   "title": "给 47.7 万行 Lean 4 广义黎曼猜想证明做了个可交互图谱 & 3D 依赖星云（GRH Atlas）",
-   "url": "https://www.v2ex.com/t/1260675",
-   "summary": "V2EX create · 前几天 Levent Alpöge 和 Anthropic 团队放出了 `lsernau/grh-lean`：一份 477,124 行、803 个文件、23,009 条形式化声明的广义黎曼猜想（GRH",
-   "published": "2026-11-29 10:54",
+   "title": "I made a free 7 Sins Test that scores all seven deadly sins in %",
+   "url": "https://www.v2ex.com/t/1261091",
+   "summary": "V2EX create · Hi V2EX! I built **7 Sins Test**, a free personality quiz for the seven deadly sins.\r\n\r\nYou rate 35 ",
+   "published": "2026-11-30 23:13",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,10 +43,10 @@
    "media": []
   },
   {
-   "title": "开源了一个小工具：把团队的 Skill、MCP、工作流放进一个 Git 仓库，一条命令装进 Claude Code / Codex / OpenCode",
-   "url": "https://www.v2ex.com/t/1260673",
-   "summary": "V2EX create · 用 AI 写代码久了，团队里会冒出一堆调好的 Skill、MCP 配置和工作流。它们散在每个人的 `~/.claude`、`~/.codex` 里，靠群里转压缩包传，十个人用着十个版本。\r\n\r\n所以我",
-   "published": "2026-11-29 10:50",
+   "title": "做了个整理桌面和下载文件夹的小工具 Owlsort（Mac / Windows）：先看预览再动手，随时能撤销",
+   "url": "https://www.v2ex.com/t/1261088",
+   "summary": "V2EX create · 大家好，我是 Owlsort 的开发者，独立开发，再一次在 V2EX 发自己的东西。\r\n\r\n## 起因\r\n\r\n我的桌面和下载文件夹常年堆着截图、PDF、装完忘删的安装包、解压过的压缩包。试过 Haze",
+   "published": "2026-11-30 22:42",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +56,23 @@
    "media": []
   },
   {
-   "title": "Claude / ChatGPT Plus 批量供应：包过 Persona，支持 API 自动化",
-   "url": "https://www.v2ex.com/t/1260665",
-   "summary": "V2EX promotions · 各位 V 友，晚上好。\r\n\r\n最近看到社区里不少朋友在为 AI 账号发愁——要么买的号没几天就封了，要么卡在 Persona 验证上怎么都过不去，确实挺折腾人的。\r\n\r\n我这边正好有一批稳定的渠道，主",
-   "published": "2026-11-29 10:04",
+   "title": "第一次给大型开源项目（KataGo）提 PR，居然被 Merge 了",
+   "url": "https://www.v2ex.com/t/1261073",
+   "summary": "V2EX create · ![IMG_2026-11-30-20-50-11-1.webp](https://cdn.jsdelivr.net/gh/zhen-ke/img@main/202606/IMG_2026-11-30",
+   "published": "2026-11-30 21:09",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "自己做 App 时总要在 AI 里来回切换做图，我想找 5 位独立开发者一起试一下",
+   "url": "https://www.v2ex.com/t/1261072",
+   "summary": "V2EX promotions · 我最近独立做 App 和网站，发现一个挺琐碎的问题：代码是让 Agent 写的，到了 App 图标、引导页插画、网页配图，又要出去找生图工具，复制提示词，下载文件，再回来继续做。\r\n\r\n所以后来我把自",
+   "published": "2026-11-30 21:06",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,10 +82,10 @@
    "media": []
   },
   {
-   "title": "做了个 macOS 数据库客户端，把连接和 SSH 主机一起管起来：DBDock",
-   "url": "https://www.v2ex.com/t/1260664",
-   "summary": "V2EX create · 连接数据库这件事，有时候 SQL 还没写，先要找地址、翻 SSH 配置、确认当前连的是测试还是生产。于是做了个开源小工具 DBDock，想把这些零散的步骤收进同一个窗口。\r\n\r\n它是一个 macOS ",
-   "published": "2026-11-29 10:01",
+   "title": "做了个开源免费的 midi 可视化工具，有对音乐感兴趣的佬们欢迎使用共建",
+   "url": "https://www.v2ex.com/t/1261061",
+   "summary": "V2EX create · 最近业余时间用 AI 写了个纯浏览器端的 MIDI 可视化与录制项目 **ChordVis**，已经开源，发出来和 V 友们交流下，顺便求点反馈和建议。\r\n\r\n**GitHub 地址：** [http",
+   "published": "2026-11-30 20:35",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,23 +95,10 @@
    "media": []
   },
   {
-   "title": "做了一个纯前端 Minecraft AI 模组日志脱敏诊断器 + 离线 .jar/.mcaddon 静态校验脚本",
-   "url": "https://www.v2ex.com/t/1260663",
-   "summary": "V2EX create · 最近在帮玩 Minecraft AI 恐怖模组（Verity JE 6.0.0 / Bedrock 26.60）的朋友排障，发现两个挺普遍的问题：\r\n\r\n1. **API Key 误泄露**：很多玩家",
-   "published": "2026-11-29 09:56",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[LinkAGI] 补了 RikkaHub 安卓接入教程，新用户可领 5 元 API 额度",
-   "url": "https://www.v2ex.com/t/1260660",
-   "summary": "V2EX promotions · 我是 LinkAGI 的站长，这次把安卓手机的接入教程补上了。用 RikkaHub 接 DeepSeek，从添加提供商到聊天都配了截图，流式回复和连续对话已经跑通。\r\n\r\nRikkaHub 是个开源的",
-   "published": "2026-11-29 09:42",
+   "title": "把 pdf 还原成可编辑 ppt 的技能，自取",
+   "url": "https://www.v2ex.com/t/1261058",
+   "summary": "V2EX promotions · 做 PPT 最烦收到 PDF，什么都不能改。搞了个技能把 PDF 和图片还原成可编辑的 PPT，精修后还原度 95% 上下\r\n\r\nhttps://www.workbuddy.cn/share/asse",
+   "published": "2026-11-30 20:30",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,10 +108,10 @@
    "media": []
   },
   {
-   "title": "用两句常见英文邮件，看看打字时到底卡在哪个键",
-   "url": "https://www.v2ex.com/t/1260658",
-   "summary": "V2EX promotions · 之前在「分享创造」介绍过我做的网页打字工具 KeySprint。这次分享一个具体用法：拿两句平时真会写的英文，看看最容易打错的是单词、大小写，还是标点。\r\n\r\n可以先拿这两句试一轮：\r\n\r\n> Tha",
-   "published": "2026-11-29 08:50",
+   "title": "[站长自荐] 维索 API，1 元起充｜聊聊 Codex 接入、分组和实际扣费",
+   "url": "https://www.v2ex.com/t/1261057",
+   "summary": "V2EX promotions · 各位 V 友好，我是维索 API 的站长。\r\n\r\n上次发帖主要介绍了支持哪些模型。这次想讲得具体一点：如果你手上有个项目，想试试 Codex、Claude Code，或者给现有脚本加一路备用 API，",
+   "published": "2026-11-30 20:24",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,49 +121,10 @@
    "media": []
   },
   {
-   "title": "little singapura 19 世纪新加坡背景的 3D 贸易 rpg，全由 gemini 4 carbon 写成",
-   "url": "https://www.v2ex.com/t/1260651",
-   "summary": "V2EX create · 我做了一个 19 世纪新加坡背景的 3D 贸易 rpg，从头到尾都是 gemini 4 carbon（high 档）写的，我一行代码都没手改\n\n你扮演年轻的学徒商人 aero，从驳船码头出发，手里有 ",
-   "published": "2026-11-29 02:12",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个 MAGI-2 视频生成网站，支持文字、图片和参考素材生成视频",
-   "url": "https://www.v2ex.com/t/1260650",
-   "summary": "V2EX create · 大家好，最近做了一个 AI 视频生成网站：**MAGI2 Video**。\r\n\r\n网站接入了 Sand AI 的 MAGI-2 模型，把三种生成方式放在同一个界面里：\r\n\r\n- **文生视频**：用文",
-   "published": "2026-11-29 01:49",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个工具，出门后也能用手机接着处理 Codex、Claude Code、DSH 和 Antigravity 的任务",
-   "url": "https://www.v2ex.com/t/1260649",
-   "summary": "V2EX create · 出门前在电脑上跑了一组测试，走到楼下才想起来，还想让它把失败的用例单独列出来。为这种情况，我做了 CX 远程助手。拿出手机，打开电脑上原来那条对话，就能把漏掉的要求补上。\r\n\r\n目前支持 Codex、",
-   "published": "2026-11-29 01:19",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "我做了个照片转视频工具 Viddit AI：上传图片，生成带声音的短片",
-   "url": "https://www.v2ex.com/t/1260643",
-   "summary": "V2EX promotions · 我最近做了个照片转视频的工具 Viddit AI。起因是自己想让一张照片动起来时，常常要在不同模型之间来回试，所以做了一个可以上传图片、写下动作描述，再按需要切换模型的页面。目前还在持续打磨，发到「推",
-   "published": "2026-11-28 23:07",
+   "title": "不用 PS 从零做一套微信表情包并上架：官方尺寸规格速查、工具流对比与踩坑总结",
+   "url": "https://www.v2ex.com/t/1261048",
+   "summary": "V2EX promotions · 最近断断续续帮朋友和自己做了几套微信表情包（静态和动态都试过），发现网上很多教程还停留在“先用 AI 画图 → 进 PS 扣图改尺寸 → 再画横幅封面图标”的老路子上。对不会 PS 的人来说，真正的劝",
+   "published": "2026-11-30 19:47",
    "author": "",
    "source": "a10",
    "tags": [
@@ -173,10 +134,23 @@
    "media": []
   },
   {
-   "title": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK",
-   "url": "https://www.v2ex.com/t/1260635",
-   "summary": "V2EX create · 分享一个最近在持续迭代的 Android 开源输入法项目 **TypeFree**（当前版本 `v3.9.3`，GPL-3.0 开源）。\r\n\r\n### 动机\r\n\r\n大厂输入法日常够顺手，但 AI 能力",
-   "published": "2026-11-28 22:35",
+   "title": "GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads 全平台覆盖的 MCP",
+   "url": "https://www.v2ex.com/t/1261047",
+   "summary": "V2EX create · ![OCTER Ads MCP 永久免费接入](https://img.octer.cn/uploads/0we72qof/octer-ads-free-forever.png)\r\n\r\n大家好，我们是",
+   "published": "2026-11-30 19:42",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "我给 V2EX 做了个热帖按日归档站，顺便让 site:v2ex.com 下岗了",
+   "url": "https://www.v2ex.com/t/1261046",
+   "summary": "V2EX create · 传送门：[V2EX 历史热帖搜索](https://v2ex-hot-search-21ak.zai.site/)\r\n\r\n一直觉得 V2EX 过去十几年沉淀下来的讨论挺宝贵的，但信息流刷过去就沉底了，",
+   "published": "2026-11-30 19:36",
    "author": "",
    "source": "a10",
    "tags": [

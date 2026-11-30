@@ -1,327 +1,421 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-11-29 11:39",
+ "fetched_at": "2026-11-30 23:24",
  "items": [
   {
-   "title": "Leaked Rosstat data reveals 500k Russian war dead",
-   "url": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
-   "summary": "HN 热帖：115 分 · Leaked Rosstat data reveals 500k Russian war dead",
+   "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
+   "url": "https://weights-as-code.pages.dev/",
+   "summary": "HN 热帖：198 分 · 我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "PocketBase has moved off GitHub",
-   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "summary": "HN 热帖：229 分 · PocketBase has moved off GitHub",
+   "title": "Nvdriver 是一个用于 Nvidia GPU 的洁净室、开源 Rust Linux 内核驱动程序",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "summary": "HN 热帖：215 分 · Nvdriver 是一个用于 Nvidia GPU 的洁净室、开源 Rust Linux 内核驱动程序",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "The importance of understanding what the fuck is going on",
-   "url": "https://blog.jsbarretto.com/post/understanding",
-   "summary": "HN 热帖：175 分 · The importance of understanding what the fuck is going on",
+   "title": "Roc 版本 0.1.0，历时八年制作",
+   "url": "https://rtfeldman.com/roc-0.1.0",
+   "summary": "HN 热帖：176 分 · Roc 版本 0.1.0，历时八年制作",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "url": "https://tinysfo.com/",
-   "summary": "HN 热帖：338 分 · Show HN: I made a tiny live replica of SFO",
+   "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "summary": "HN 热帖：495 分 · 人们报告 Claude 破坏任何与 ML 相关的项目/任务",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "At YC Startup School, No One Cares About Anything",
-   "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
-   "summary": "HN 热帖：89 分 · At YC Startup School, No One Cares About Anything",
+   "title": "问 HN：苹果 69 天前暂停了我的开发帐户，没有人会回应",
+   "url": "https://news.ycombinator.com/item?id=50697631",
+   "summary": "HN 热帖：582 分 · 问 HN：苹果 69 天前暂停了我的开发帐户，没有人会回应",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Gmail \"Send as\" ends January 2027",
-   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-   "summary": "HN 热帖：316 分 · Gmail \"Send as\" ends January 2027",
+   "title": "数独的隐藏规则",
+   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "summary": "HN 热帖：360 分 · 数独的隐藏规则",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Language Modeling Is Compression [pdf]",
-   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-   "summary": "HN 热帖：80 分 · Language Modeling Is Compression [pdf]",
+   "title": "查理·芒格哈佛毕业典礼演讲的教训",
+   "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+   "summary": "HN 热帖：112 分 · 查理·芒格哈佛毕业典礼演讲的教训",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-   "summary": "HN 热帖：169 分 · M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+   "title": "循环模型是快速的多标记预测器",
+   "url": "https://arxiv.org/abs/2611.33896",
+   "summary": "HN 热帖：116 分 · 循环模型是快速的多标记预测器",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Moratorium",
-   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-   "summary": "HN 热帖：471 分 · Moratorium",
+   "title": "据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "summary": "HN 热帖：245 分 · 据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Patrick Collison you are wrong about street furniture!",
-   "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-   "summary": "HN 热帖：168 分 · Patrick Collison you are wrong about street furniture!",
+   "title": "美国的网络锁定：让我们来谈谈加密",
+   "url": "https://ache.one/notes/the-us-lock-of-the-web",
+   "summary": "HN 热帖：85 分 · 美国的网络锁定：让我们来谈谈加密",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "The race is not inevitable",
-   "url": "https://ryo.lu/journal/the-race-is-not-inevitable",
-   "summary": "HN 热帖：173 分 · The race is not inevitable",
+   "title": "Ozempic 间接提高生育能力，导致意外怀孕",
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "summary": "HN 热帖：350 分 · Ozempic 间接提高生育能力，导致意外怀孕",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Computer Disease (2020)",
-   "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-   "summary": "HN 热帖：211 分 · Computer Disease (2020)",
+   "title": "克劳德和我找到了一颗矮行星候选者",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "summary": "HN 热帖：450 分 · 克劳德和我找到了一颗矮行星候选者",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "summary": "HN 热帖：701 分 · Silently degrading the model's capabilities is sabotage",
+   "title": "蓝藻可以适应模拟的火星条件",
+   "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "summary": "HN 热帖：126 分 · 蓝藻可以适应模拟的火星条件",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Physics Breakthrough Simulator",
-   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-   "summary": "HN 热帖：167 分 · Physics Breakthrough Simulator",
+   "title": "自托管软件开发工厂",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "summary": "HN 热帖：265 分 · 自托管软件开发工厂",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Google will soon share Android developers' addresses publicly",
-   "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
-   "summary": "HN 热帖：159 分 · Google will soon share Android developers' addresses publicly",
+   "title": "后量子加密的采用",
+   "url": "https://radar.cloudflare.com/post-quantum",
+   "summary": "HN 热帖：367 分 · 后量子加密的采用",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-   "url": "https://github.com/RiccardoSottini/AffrescoUI",
-   "summary": "HN 热帖：113 分 · Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "title": "大气中的二氧化碳水平是否会降低我们的智力并使我们感到焦虑？",
+   "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+   "summary": "HN 热帖：134 分 · 大气中的二氧化碳水平是否会降低我们的智力并使我们感到焦虑？",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-   "url": "https://scriptor-pro.github.io/luciole-mono/",
-   "summary": "HN 热帖：167 分 · Show HN: Luciole Mono – terminal font designed for legibility",
+   "title": "被谷歌禁止？",
+   "url": "https://bannedfromgoogle.com/",
+   "summary": "HN 热帖：784 分 · 被谷歌禁止？",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "summary": "HN 热帖：279 分 · GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "title": "ICE 加大使用植绒摄像机来逮捕移民",
+   "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
+   "summary": "HN 热帖：139 分 · ICE 加大使用植绒摄像机来逮捕移民",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Audible removes download option for purchased audiobooks",
-   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "summary": "HN 热帖：1184 分 · Audible removes download option for purchased audiobooks",
+   "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论",
+   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "summary": "HN 热帖：291 分 · 麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Farewell",
-   "url": "https://github.com/p-e-w/heretic/issues/601",
-   "summary": "HN 热帖：1057 分 · Farewell",
+   "title": "我他妈的讨厌快照",
+   "url": "https://ifuckinghatesnaps.com/",
+   "summary": "HN 热帖：186 分 · 我他妈的讨厌快照",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "summary": "HN 热帖：935 分 · Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "title": "美国经济如何运作——互动地图",
+   "url": "https://economy.fogpier.com/",
+   "summary": "HN 热帖：135 分 · 美国经济如何运作——互动地图",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Diablo II",
-   "url": "https://www.filfre.net/2026/11/diablo-ii/",
-   "summary": "HN 热帖：267 分 · Diablo II",
+   "title": "俄罗斯的战争将乌克兰转变为世界领先的军事生产国",
+   "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+   "summary": "HN 热帖：103 分 · 俄罗斯的战争将乌克兰转变为世界领先的军事生产国",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Moratorium",
-   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-   "summary": "HN 热帖：565 分 · Moratorium",
+   "title": "Anthropic在理论密码分析领域取得重大突破",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "summary": "HN 热帖：564 分 · Anthropic在理论密码分析领域取得重大突破",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "为什么我不能卖给你 1 欧元的电子邮件收件箱",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "summary": "HN 热帖：928 分 · 为什么我不能卖给你 1 欧元的电子邮件收件箱",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "四起联邦案件追踪价值 9.74 亿美元的 Nvidia 芯片和服务器流向中国",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "summary": "HN 热帖：305 分 · 四起联邦案件追踪价值 9.74 亿美元的 Nvidia 芯片和服务器流向中国",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "被低估的感恩理由 VI",
+   "url": "https://dynomight.net/thanks-6/",
+   "summary": "HN 热帖：217 分 · 被低估的感恩理由 VI",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "家庭灰尘中的微塑料",
+   "url": "https://idw-online.de/en/news881452",
+   "summary": "HN 热帖：203 分 · 家庭灰尘中的微塑料",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "近 2B 凭证暴露在可公开访问的数据库中",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "summary": "HN 热帖：282 分 · 近 2B 凭证暴露在可公开访问的数据库中",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "TrojanMaxxing：具有权重空间编程的一次性 VLM 后门",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "summary": "HN 热帖：244 分 · TrojanMaxxing：具有权重空间编程的一次性 VLM 后门",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "如果您希望故障转移正常工作，请经常使用它",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "summary": "HN 热帖：485 分 · 如果您希望故障转移正常工作，请经常使用它",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "作者称，Nvidia 播种盗版书籍并与 Adob​​e 共享",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "summary": "HN 热帖：352 分 · 作者称，Nvidia 播种盗版书籍并与 Adob​​e 共享",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Perplexity 和 Cloudflare 决策模型存在中国偏见",
+   "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+   "summary": "HN 热帖：111 分 · Perplexity 和 Cloudflare 决策模型存在中国偏见",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
    ],
    "media": []
   }

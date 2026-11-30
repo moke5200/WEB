@@ -1,12 +1,60 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-11-30 05:48",
+ "fetched_at": "2026-11-30 23:24",
  "items": [
   {
-   "title": "自动删除讨论帖子并将其重新发布到替代帐户",
-   "url": "https://agentusecases.ai/use-case/auto-delete-discourse-posts-and-republish-them-to-an-alt-acc",
-   "summary": "特工案例：作者向特工提供了 Bluesky 应用程序密码，因此特工删除了他们有关 discourse 的帖子，并将其重新发布到一个不起眼的替代帐户。",
+   "title": "自动创建文章和社交发布",
+   "url": "https://agentusecases.ai/use-case/automate-article-creation-and-social-posting",
+   "summary": "代理案例：用Replit代理完成，Make。作者使用 Replit Agent v2 将其文章生成系统重建为授权 API 应用程序，并将其连接到 Make，自动化文章",
+   "published": "Mon, 30 Nov 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "使用代理构建客户端应用程序和 SaaS 工具",
+   "url": "https://agentusecases.ai/use-case/build-client-apps-and-saas-tools-with-an-agent",
+   "summary": "代理案例：与 Replit Agent 一起完成。一位审阅者在三个月内使用 Replit Agent 构建了 24 个应用程序，其中包括在客户通话期间制作的反馈工具和大约 500 dai 的 SaaS 应用程序",
+   "published": "Mon, 30 Nov 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "购买商业用品并开展广告活动",
+   "url": "https://agentusecases.ai/use-case/buy-business-supplies-and-launch-ad-campaigns",
+   "summary": "代理案例：与 Replit Agent 一起完成。 Replit Agent 通过 Stripe Link 和 Visa 购买物资，并为一家电子企业推出 Google Ads 广告系列，每项采购均获得业主批准",
+   "published": "Mon, 30 Nov 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "对收据照片进行排序以进行报税季节准备",
+   "url": "https://agentusecases.ai/use-case/sort-receipt-photos-for-tax-season-prep",
+   "summary": "代理案例：Poster 使用人工智能将一堆杂乱的收据照片分类，然后手动检查每个类别，然后再将其发送给电子表格或报税员。",
+   "published": "Mon, 30 Nov 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "让代理在自己的 Linux 服务器上构建并验证项目",
+   "url": "https://agentusecases.ai/use-case/let-an-agent-build-and-verify-a-project-on-its-own-linux-ser",
+   "summary": "代理案例：与爱马仕代理完成。作者为 Hermes Agent 提供了一个远程 Ubuntu VM，它可以在其中检查机器、创建工作区、编写项目、运行代码、记录代码并",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
@@ -16,9 +64,9 @@
    "media": []
   },
   {
-   "title": "向代码库中的每个文件添加解释性摘要注释",
-   "url": "https://agentusecases.ai/use-case/add-explanatory-summary-comments-to-every-file-in-a-codebase",
-   "summary": "代理案例：用光标完成，克劳德。开发人员使用 Cursor 的后台代理和 Claude 4 Opus 来浏览代码库并添加有关目的、引用和可能性的文件顶部注释",
+   "title": "使用浏览器代理重新预订来自战区的航班",
+   "url": "https://agentusecases.ai/use-case/rebook-flights-from-a-war-zone-with-a-browser-agent",
+   "summary": "代理案例：使用 Claude 代码完成，Claude 使用 Chrome。发布者尝试使用 Chrome 来等待人类并向航空公司发送消息以重新预订航班，但运行命中率",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
@@ -28,9 +76,9 @@
    "media": []
   },
   {
-   "title": "将简单的英语想法转化为可行的 n8n 工作流程",
-   "url": "https://agentusecases.ai/use-case/turn-plain-english-ideas-into-working-n8n-workflows",
-   "summary": "代理案例：用n8n完成。个人代理根据描述构建 n8n 自动化，运行每个节点，检查输出并修复故障；使用了三个月。",
+   "title": "通过获得步骤批准的代理预订美联航航班",
+   "url": "https://agentusecases.ai/use-case/book-a-united-flight-through-an-agent-with-step-approval",
+   "summary": "代理案例：发帖人让代理预订了美联航航班，每一步都经过批准，但该航空公司后来在出发前两天取消了预订；代理只是一个带有 A 的脚本",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
@@ -40,9 +88,9 @@
    "media": []
   },
   {
-   "title": "使用 n8n 代理挑选并读取 Markdown 文件",
-   "url": "https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent",
-   "summary": "代理案例：用n8n完成。发布者尝试了 n8n 的代理节点从 JSON 摘要中选择一个 .md 文件并从磁盘读取它，但发现它的性能很差。",
+   "title": "运行电子邮件、日历、费用和约会的私人代理",
+   "url": "https://agentusecases.ai/use-case/run-a-personal-agent-for-email-calendar-expenses-and-appoint",
+   "summary": "代理案例：使用Microsoft Scout、OpenClaw完成。用户加入了名为 Red 的 Microsoft Scout 代理，该代理可以对电子邮件进行分类、安排日历项目、归档费用、预订约会等",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
@@ -52,81 +100,9 @@
    "media": []
   },
   {
-   "title": "在 n8n 中测试会话式 SDR 代理",
-   "url": "https://agentusecases.ai/use-case/test-a-conversational-sdr-agent-in-n8n",
-   "summary": "代理案例：用n8n完成。发布者将电子邮件和 CRM 工具连接到 n8n 代理以进行 SDR 式对话，但测试显示对话历史记录并未保留。",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "编排 Claude 代理在生产 n8n 工作流程中运行",
-   "url": "https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows",
-   "summary": "代理案例：n8n 完成，Claude。发布者使用 Claude API 构建了生产 n8n 工作流程六个月，其中 n8n 启动代理、路由输出并写入结果",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "使用代码现代化插件重写遗留科学软件",
-   "url": "https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization",
-   "summary": "代理案例：用 Claude Code 完成。关于使用 Claude Code 的代码现代化插件与代理重写科学软件、验证结果而不是阅读 co 的文章",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "完成会计师的年度簿记清单",
-   "url": "https://agentusecases.ai/use-case/complete-the-annual-bookkeeping-checklist-for-the-accountant",
-   "summary": "代理案例：用 Claude Code 完成。一位公司老板让 Claude Code 通过搜索 Gmail、查询 Companies House、提取 Xero 发票和 Fi 来回答包含 37 个问题的会计师清单。",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "从 Telegram 语音笔记中运行语音指令",
-   "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes",
-   "summary": "代理案例：用OpenClaw完成。 OpenClaw 用户发送 Telegram 语音留言；触发词使智能体转录它们，显示所听到的内容，并执行指令。",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "在群聊机器人中转录会议录音",
-   "url": "https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot",
-   "summary": "代理案例：一位贡献者在QQ群聊代理中添加了音频转文本工具，可以将58MB的会议录音变成会议记录，在生产中端到端地工作。",
-   "published": "Sun, 29 Nov 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "与代理人一起搜索公开文件",
-   "url": "https://agentusecases.ai/use-case/search-public-filings-with-an-agent",
-   "summary": "代理案例：与 Zapier Agents 合作完成。海报上有一名代理人在搜索公开文件，这在前一天晚上就起作用了，尽管有时当它不遵循指示时需要变通办法",
+   "title": "查找并预订更便宜的家庭旅行航班和酒店",
+   "url": "https://agentusecases.ai/use-case/find-and-book-cheaper-flights-and-hotels-for-a-family-trip",
+   "summary": "代理案例：由 Claude 完成。该帖子声称克劳德可以为家庭旅行预订酒店和航班，并举了一个例子，它找到了更便宜的航班并预订了它。",
    "published": "Sun, 29 Nov 2026",
    "author": "",
    "source": "a12",
