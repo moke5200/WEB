@@ -8,7 +8,7 @@ r"""B站白天流程（跟着采集轮跑）：
   3) 充电专属 → 跳过（拿不到音频）
 
 去重：全部记进统一台账（platform=bilibili, post_id=BV号），处理过的不再碰。
-输出文稿：E:\Google Drive\Agent 收集\B站\B站 视频文稿\<UP名>\<标题>.md
+输出文稿：E:\Google Drive\Agent 收集\a20 B站\<UP名>\<标题>.md
 音频队列：collector/state/audio_queue/ 下 <BV号>.m4a + <BV号>.json(元数据)
 
 水位线（倒序追加，---分隔，增量读取前 N 条，避免每次读整个文档）：
@@ -44,8 +44,8 @@ from core.ledger import Ledger
 
 CK = r"F:\Program Files\DS Harness Space\Cookies 账号信息\www.bilibili.com_cookies.txt"
 INSTR = r"E:\Google Drive\Agent 规则\07-定时任务\00-DSH-多源信息收集指令.md"
-WATERLINE = r"E:\Google Drive\Agent 收集\B站\DSH用 B站转写水位线.md"
-OUTROOT = r"E:\Google Drive\Agent 收集\B站\B站 视频文稿"
+WATERLINE = r"E:\Google Drive\Agent 收集\a20 B站\DSH用 B站转写水位线.md"
+OUTROOT = r"E:\Google Drive\Agent 收集\a20 B站"
 AUDIO_Q = os.path.join(HERE, "state", "audio_queue")
 PY = sys.executable
 
