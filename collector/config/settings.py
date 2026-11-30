@@ -32,11 +32,11 @@ OUT_001 = os.environ.get("OUT_001",
 DAILY_JSON_DIR = os.path.join(OUT_DIR, "daily_json")
 
 # X 收集相关（给 X 源用，复用现有 _xlib.py 的路径）
-X_SAVE_POS = os.path.join(COLLECT_ROOT, "X", "X 有用帖子整理")
-X_SAVE_NEG = os.path.join(COLLECT_ROOT, "X", "X 排毒帖子整理")
-X_DEDUP_FILE = os.path.join(COLLECT_ROOT, "X", "DSH用 已保存帖子ID.md")
-X_REF_INDEX_FILE = os.path.join(COLLECT_ROOT, "X", "引用索引.json")
-X_CITE_COUNT_FILE = os.path.join(COLLECT_ROOT, "X", "被引用计数.md")
+X_SAVE_POS = os.path.join(COLLECT_ROOT, "b35-b36 X", "X 有用帖子整理")
+X_SAVE_NEG = os.path.join(COLLECT_ROOT, "b35-b36 X", "X 排毒帖子整理")
+X_DEDUP_FILE = os.path.join(COLLECT_ROOT, "b35-b36 X", "DSH用 已保存帖子ID.md")
+X_REF_INDEX_FILE = os.path.join(COLLECT_ROOT, "b35-b36 X", "引用索引.json")
+X_CITE_COUNT_FILE = os.path.join(COLLECT_ROOT, "b35-b36 X", "被引用计数.md")
 X_INSTR = r"E:\Google Drive\Agent 规则\07-定时任务\00-DSH 取X帖子指令.md"
 
 # Cookie / 登录态
