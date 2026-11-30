@@ -26,7 +26,7 @@ LEDGER_FILE = os.environ.get("LEDGER_FILE", os.path.join(STATE_DIR, "seen_items.
 # 一源一文件夹（铁律 5）：Agent 收集\<来源名>\
 COLLECT_ROOT = os.environ.get("COLLECT_ROOT", r"E:\Google Drive\Agent 收集")
 OUT_001 = os.environ.get("OUT_001",
-                         os.path.join(COLLECT_ROOT, "linux.do", "linux.do资源收集-001.md"))
+                         os.path.join(COLLECT_ROOT, "a01 linux.do 云资源版", "linux.do资源收集-001.md"))
 
 # 每日页原始 json（供 make_daily.py 组装）
 DAILY_JSON_DIR = os.path.join(OUT_DIR, "daily_json")
