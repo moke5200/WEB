@@ -5,7 +5,7 @@ r"""把云端仓里的采集结果全部拉回本地（野哥要看的落地动�
 云端 → 本地：
   1) out/daily_json/<源>.json → Agent 收集\<来源名>\<源>_YYYY-MM-DD.md（一源一文件夹，铁律5）
   2) state/seen_items.json     → collector/state/seen_items.json（台账）
-  3) out/001.md                → Agent 收集\linux.do\linux.do资源收集-001.md（合并，按链接判重）
+  3) out/001.md                → Agent 收集\a01 linux.do 云资源版\linux.do资源收集-001.md（合并，按链接判重）
 
 幂等：同一条链接不重复写；每天一个 md，重复同步会覆盖当天文件。
 
