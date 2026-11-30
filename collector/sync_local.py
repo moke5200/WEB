@@ -42,6 +42,29 @@ def token():
 WATERMARK = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                          'state', 'sync_watermark.json')
 
+# 文件夹名别名：源 ID -> 实际文件夹名（与野哥整理后的 E:\Google Drive\Agent 收集\ 下的名字对齐）
+FOLDER_ALIAS = {
+    'a01': 'a01 linux.do 云资源版',
+    'a02': 'a02 linux.do 福利版',
+    'a03': 'a03 什么值得买',
+    'a04': 'a04 少数派',
+    'a05': 'a05 反斗软件',
+    'a06': 'a06 GitHub Trending',
+    'a07': 'a07 小众软件',
+    'a08': 'a08 异次元',
+    'a09': 'a09 NodeSeek',
+    'a10': 'a10 V2EX 推广',
+    'a11': 'a11 aihot.news',
+    'a12': 'a12 AgentUseCases',
+    'a15': 'a15 HackerNews',
+    'a16': 'a16 Simon Willison',
+    'a18': 'a18 Epic 喜加一',
+    'a20': 'a20 B站',
+    'a21': 'a21 知乎热榜',
+    'a24': 'a24 AI 平台免费额度（长期）',
+    'a26': 'a26 YouTube 精选博主 RSS',
+}
+
 
 def fetch_remote_file(path, repo=REPO):
     h = {'Authorization': 'Bearer ' + token(),
@@ -206,10 +229,12 @@ def pull_sources():
         except Exception:
             continue
         items = j.get('items') or []
-        # 一源一文件夹：用源名作文件夹名（a01 → linux.do云资源，简单起见用 ID + 名称）
-        name = j.get('name') or sid
-        folder = re.sub(r'[\\/:*?"<>|]', '-', ('%s %s' % (sid, name)))[:60]
-        outdir = os.path.join(COLLECT_ROOT, folder)
+        # 一源一文件夹：用别名（与野哥整理后的 E:\Google Drive\Agent 收集\ 对齐），无别名则用 ID + 名称
+        folder_name = FOLDER_ALIAS.get(sid)
+        if not folder_name:
+            name = j.get('name') or sid
+            folder_name = re.sub(r'[\\/:*?"<>|]', '-', ('%s %s' % (sid, name)))[:60]
+        outdir = os.path.join(COLLECT_ROOT, folder_name)
         os.makedirs(outdir, exist_ok=True)
         outfile = os.path.join(outdir, '%s_%s.md' % (sid, today))
         head = ('# %s · %s\n\n> 源：%s ｜ 抓取：%s ｜ 条数：%d\n\n---\n\n'
@@ -287,10 +312,6 @@ def pull_001():
     io.open(LOCAL_001, 'w', encoding='utf-8').write(out.rstrip('\n') + '\n')
     print('  001.md 新增 %d 条' % len(new))
     return len(new)
-
-
-WATERMARK = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                         'state', 'sync_watermark.json')
 
 
 def load_watermark():
