@@ -5,7 +5,7 @@ r"""B站凌晨流程（每天 03:00）：转写白天排队的音频 → 存文�
 队列：collector/state/audio_queue/<BV号>.m4a + <BV号>.json(元数据)
 转写：调用本地 shared-video-transcriber 的 /api/local/jobs（path + mode:transcript）
 完成后：
-  · 文稿存到 E:\Google Drive\Agent 收集\B站\B站 视频文稿\<UP>\<标题>.md
+  · 文稿存到 E:\Google Drive\Agent 收集\a20 B站\<UP>\<标题>.md
   · 删除音频 .m4a 和 .json
   · 记录到台账（source=bili_transcribed）
 
@@ -30,7 +30,7 @@ from core.ledger import Ledger
 
 BASE = "http://127.0.0.1:7860"
 AUDIO_Q = os.path.join(HERE, "state", "audio_queue")
-OUTROOT = r"E:\Google Drive\Agent 收集\B站\B站 视频文稿"
+OUTROOT = r"E:\Google Drive\Agent 收集\a20 B站"
 POLL_SEC = 15
 MAX_WAIT = 3600     # 单视频最长 1 小时
 
