@@ -17,7 +17,7 @@ from sources.base import Source
 from core.wbi import Wbi
 
 CK = r"F:\Program Files\DS Harness Space\Cookies 账号信息\www.bilibili.com_cookies.txt"
-WATERLINE = r"E:\Google Drive\Agent 收集\B站\DSH用 B站转写水位线.md"
+WATERLINE = r"E:\Google Drive\Agent 收集\a20 B站\DSH用 B站转写水位线.md"
 
 
 def load_ups():
