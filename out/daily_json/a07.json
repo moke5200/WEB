@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-11-29 06:17",
+ "fetched_at": "2026-11-30 11:18",
  "items": [
   {
-   "title": "10 款热门开源项目｜旧手机当控制面板，Mac 刘海变文件架",
-   "url": "https://www.appinn.com/open-source-roundup-20261128/",
-   "summary": "闲置的安卓手机可以放在显示器旁边，拿来调音量、切 OBS 场景。MacBook 的刘海也能派上用场，临时要发的截图，往屏幕顶部一拖就能先存着。这期一共 10 款，还有在本地记会议纪要、给容器配域名、从",
-   "published": "2026-11-28 15:28",
+   "title": "发现频道：10款大家发现的好评软件[2026年第48期]",
+   "url": "https://www.appinn.com/faxian-top10-2648/",
+   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 万能下载 VersaDown· 本文介绍版本：0.3.2 链接：https://meta.appinn.net",
+   "published": "2026-11-30 09:00",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,34 @@
    "media": []
   },
   {
-   "title": "请立即更新你的 iPhone！仅打开网页就可能被入侵，恶意代码已波及全球 178 家机构的网站",
-   "url": "https://www.appinn.com/iphone-web-attacks-coruna-darksword/",
-   "summary": "目前爆出两套攻击工具：Coruna、DarkSword，旧版 iOS 中，只需要打开包含恶意代码的网页，就可能中招。 iPhone 有段时间没更新的同学，先去更新一下。打开 设置 → 通用 → 软件更",
-   "published": "2026-11-28 09:09",
+   "title": "本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》",
+   "url": "https://www.appinn.com/eggs-261127/",
+   "summary": "本周赛博领鸡蛋 Epic 送出 2 款游戏和 1 份礼包：电脑端可领《面包和年糕 / Bread & Fred》，手机端可领《小贴纸故事 / A Tiny Sticker Tale》。《火之石",
+   "published": "2026-11-29 17:45",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper",
+   "url": "https://www.appinn.com/telemetrycleaner/",
+   "summary": "你知道吗？部分国行安卓手机中，预装了一些没有桌面图标、无法通过常规方式卸载的运营商应用。 这些系统应用会在后台收集用户手机信息，并上传手机号码、设备唯一标识、SIM 卡信息、基站位置、定位信息、已安装",
+   "published": "2026-11-29 17:15",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存",
+   "url": "https://www.appinn.com/strata-0-2-23/",
+   "summary": "青小蛙最近一直在使用的本地大模型推理工具 Strata 又更新了。 最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。这个模型拥有 264",
+   "published": "2026-11-29 16:19",
    "author": "",
    "source": "a07",
    "tags": [
