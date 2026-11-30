@@ -30,7 +30,7 @@ from core.watermark import read_watermark, append_watermark  # 新增：通用�
 
 TOKEN_FILE = r'F:\Program Files\DS Harness Space\测试薅羊毛 26-11-07\Token.txt'
 COLLECT_ROOT = r'E:\Google Drive\Agent 收集'
-LOCAL_001 = os.path.join(COLLECT_ROOT, 'linux.do', 'linux.do资源收集-001.md')
+LOCAL_001 = os.path.join(COLLECT_ROOT, 'a01 linux.do 云资源版', 'linux.do资源收集-001.md')
 REPO = 'moke5200/WEB'
 
 
@@ -232,20 +232,21 @@ def pull_sources():
         # 一源一文件夹：用别名（与野哥整理后的 E:\Google Drive\Agent 收集\ 对齐），无别名则用 ID + 名称
         folder_name = FOLDER_ALIAS.get(sid)
         if not folder_name:
-            name = j.get('name') or sid
-            folder_name = re.sub(r'[\\/:*?"<>|]', '-', ('%s %s' % (sid, name)))[:60]
+            src_name = j.get('name') or sid
+            folder_name = re.sub(r'[\\/:*?"<>|]', '-', ('%s %s' % (sid, src_name)))[:60]
+        src_name = j.get('name') or sid
         outdir = os.path.join(COLLECT_ROOT, folder_name)
         os.makedirs(outdir, exist_ok=True)
         outfile = os.path.join(outdir, '%s_%s.md' % (sid, today))
         head = ('# %s · %s\n\n> 源：%s ｜ 抓取：%s ｜ 条数：%d\n\n---\n\n'
-                % (name, today, sid, j.get('fetched_at', ''), len(items)))
+                % (src_name, today, sid, j.get('fetched_at', ''), len(items)))
         # smzdm 走表格：每行 4 个，每个格子一个商品（标题可点、图片可见、价格标签）
         if sid == 'a03':
             body = smzdm_table(items)
         else:
             body = '\n\n'.join(item_to_md(it) for it in items)
         io.open(outfile, 'w', encoding='utf-8').write(head + body + '\n')
-        print('  %-4s %-24s %3d 条 → %s\\%s' % (sid, name, len(items), folder, os.path.basename(outfile)))
+        print('  %-4s %-24s %3d 条 → %s\\%s' % (sid, src_name, len(items), folder_name, os.path.basename(outfile)))
         total += len(items)
     return total
 
