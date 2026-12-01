@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-11-30 11:18",
+ "fetched_at": "2026-12-01 14:53",
  "items": [
   {
-   "title": "发现频道：10款大家发现的好评软件[2026年第48期]",
-   "url": "https://www.appinn.com/faxian-top10-2648/",
-   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 万能下载 VersaDown· 本文介绍版本：0.3.2 链接：https://meta.appinn.net",
-   "published": "2026-11-30 09:00",
+   "title": "123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费",
+   "url": "https://www.appinn.com/123pan-free-upload-download-restrictions/",
+   "summary": "截止2026年12月1日，123云盘已经彻底取消免费服务：免费用户无法上传文件、无法下载文件，也无法下载自己的文件。@Appinn 来自青小蛙的123云盘免费账号显示：您的账号当前无可用上传流量额度，",
+   "published": "2026-12-01 11:10",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》",
-   "url": "https://www.appinn.com/eggs-261127/",
-   "summary": "本周赛博领鸡蛋 Epic 送出 2 款游戏和 1 份礼包：电脑端可领《面包和年糕 / Bread & Fred》，手机端可领《小贴纸故事 / A Tiny Sticker Tale》。《火之石",
-   "published": "2026-11-29 17:45",
+   "title": "CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价",
+   "url": "https://www.appinn.com/cloudcone-cyber-monday-2026/",
+   "summary": "CloudCone 又发来邮件，黑五之后的网络星期一（Cyber Monday）优惠上线了。这次有三款洛杉矶 VPS，最低 11.99 美元/年。邮件发出时，最低档只剩 204 台，先到先得。 三款",
+   "published": "2026-11-30 19:43",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper",
-   "url": "https://www.appinn.com/telemetrycleaner/",
-   "summary": "你知道吗？部分国行安卓手机中，预装了一些没有桌面图标、无法通过常规方式卸载的运营商应用。 这些系统应用会在后台收集用户手机信息，并上传手机号码、设备唯一标识、SIM 卡信息、基站位置、定位信息、已安装",
-   "published": "2026-11-29 17:15",
+   "title": "互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了",
+   "url": "https://www.appinn.com/archive95/",
+   "summary": "在大模型时代之前，想要了解古代互联网是什么样子的，只有互联网档案馆的互联网时光机（Wayback Machine）可以实现。它目前保存了超过1万亿个网页的历史快照。 小众软件也有14000多个快照被保",
+   "published": "2026-11-30 17:02",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存",
-   "url": "https://www.appinn.com/strata-0-2-23/",
-   "summary": "青小蛙最近一直在使用的本地大模型推理工具 Strata 又更新了。 最新的 Strata 0.2.23 继续优化了推理性能，尤其是对新模型 Inkling-2-Mini 的支持。这个模型拥有 264",
-   "published": "2026-11-29 16:19",
+   "title": "SRTQuickLook – 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！",
+   "url": "https://www.appinn.com/srtquicklook/",
+   "summary": "青小蛙今天遇到的问题是下载了字幕，想空格看一下效果，但 macOS 自带的预览并不支持字幕文件，于是按了个寂寞： 但是，在 AI 编程如此发达的今天，我已经不想去再找一款合适的工具了，直接写一个新的就",
+   "published": "2026-11-30 13:59",
    "author": "",
    "source": "a07",
    "tags": [
