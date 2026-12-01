@@ -92,16 +92,44 @@ def list_remote_dir(path, repo=REPO):
 
 
 def pull_ledger():
+    """拉云端台账，与本地台账【合并】（不能覆盖：本地有 B站/X 等云端没有的记录）。"""
     remote = fetch_remote_file('state/seen_items.json')
     if not remote:
         print('  云端没台账，跳过')
         return 0
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'state', 'seen_items.json')
-    os.makedirs(os.path.dirname(p), exist_ok=True)
-    io.open(p, 'w', encoding='utf-8').write(remote)
-    n = len(json.loads(remote).get('items', {}))
-    print('  台账 → 本地 %d 条' % n)
-    return n
+
+    # 读云端
+    try:
+        rj = json.loads(remote)
+        remote_items = rj.get('items') or {}
+    except Exception:
+        print('  云端台账解析失败，跳过')
+        return 0
+
+    # 读本地
+    local_items = {}
+    if os.path.exists(p):
+        try:
+            lj = json.load(io.open(p, encoding='utf-8'))
+            local_items = lj.get('items') or {}
+        except Exception:
+            local_items = {}
+
+    before = len(local_items)
+    # 合并：本地优先（本地有 B站/X 等云端不存在的记录，不能被冲掉）
+    merged = dict(remote_items)
+    merged.update(local_items)
+
+    out = {'updated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
+           'items': merged}
+    io.open(p, 'w', encoding='utf-8').write(
+        json.dumps(out, ensure_ascii=False, indent=1))
+
+    added = len(merged) - before
+    print('  台账合并：云端 %d + 本地 %d → 共 %d 条（本地净增 %d）'
+          % (len(remote_items), before, len(merged), added))
+    return len(merged)
 
 
 def pull_ledger_only():
