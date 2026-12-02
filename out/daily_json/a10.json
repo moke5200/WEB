@@ -1,78 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-11-30 23:23",
+ "fetched_at": "2026-12-02 12:17",
  "items": [
   {
-   "title": "《丝之歌》免费 DLC《悲恸之海》12 月 11 日上线，整理了一份发售前存档备战清单与预告拆解",
-   "url": "https://www.v2ex.com/t/1261093",
-   "summary": "V2EX create · 11 月底 Cherry Time! 公布了《空洞骑士：丝之歌》首个免费扩展《悲恸之海（Sea of Sorrow）》，定档 12 月 11 日全平台免费更新。\r\n\r\n看预告片里海盗入侵城镇、潜艇深潜",
-   "published": "2026-11-30 23:20",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "给 Krillion 做了个可以连玩的网页：同一道题，答案越冷门，潜得越深",
-   "url": "https://www.v2ex.com/t/1261092",
-   "summary": "V2EX create · 「说出一样有盖子的东西。」给你 25 秒，用英文答，你会填什么？\r\n\r\n这是 Krillion 里的一道题。填 `teapot`（茶壶）能拿 30 分，下潜 300 米。同一道题，如果你想到一个更冷门",
-   "published": "2026-11-30 23:14",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "I made a free 7 Sins Test that scores all seven deadly sins in %",
-   "url": "https://www.v2ex.com/t/1261091",
-   "summary": "V2EX create · Hi V2EX! I built **7 Sins Test**, a free personality quiz for the seven deadly sins.\r\n\r\nYou rate 35 ",
-   "published": "2026-11-30 23:13",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个整理桌面和下载文件夹的小工具 Owlsort（Mac / Windows）：先看预览再动手，随时能撤销",
-   "url": "https://www.v2ex.com/t/1261088",
-   "summary": "V2EX create · 大家好，我是 Owlsort 的开发者，独立开发，再一次在 V2EX 发自己的东西。\r\n\r\n## 起因\r\n\r\n我的桌面和下载文件夹常年堆着截图、PDF、装完忘删的安装包、解压过的压缩包。试过 Haze",
-   "published": "2026-11-30 22:42",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "第一次给大型开源项目（KataGo）提 PR，居然被 Merge 了",
-   "url": "https://www.v2ex.com/t/1261073",
-   "summary": "V2EX create · ![IMG_2026-11-30-20-50-11-1.webp](https://cdn.jsdelivr.net/gh/zhen-ke/img@main/202606/IMG_2026-11-30",
-   "published": "2026-11-30 21:09",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "自己做 App 时总要在 AI 里来回切换做图，我想找 5 位独立开发者一起试一下",
-   "url": "https://www.v2ex.com/t/1261072",
-   "summary": "V2EX promotions · 我最近独立做 App 和网站，发现一个挺琐碎的问题：代码是让 Agent 写的，到了 App 图标、引导页插画、网页配图，又要出去找生图工具，复制提示词，下载文件，再回来继续做。\r\n\r\n所以后来我把自",
-   "published": "2026-11-30 21:06",
+   "title": "[LinkAGI] GPT 0.08 倍率起，新用户领 5 元，消费抽奖最高 100 元（附使用日志和检测报告）",
+   "url": "https://www.v2ex.com/t/1261536",
+   "summary": "V2EX promotions · 各位 V 友好，来给自己的中转站 LinkAGI 打个广告。\r\n\r\n主营 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率：\r\n\r\n| ",
+   "published": "2026-12-02 12:15",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,10 +17,10 @@
    "media": []
   },
   {
-   "title": "做了个开源免费的 midi 可视化工具，有对音乐感兴趣的佬们欢迎使用共建",
-   "url": "https://www.v2ex.com/t/1261061",
-   "summary": "V2EX create · 最近业余时间用 AI 写了个纯浏览器端的 MIDI 可视化与录制项目 **ChordVis**，已经开源，发出来和 V 友们交流下，顺便求点反馈和建议。\r\n\r\n**GitHub 地址：** [http",
-   "published": "2026-11-30 20:35",
+   "title": "搓了个纯单文件桌面便笺，打开即用、支持自由拖拽/待办/本地直存",
+   "url": "https://www.v2ex.com/t/1261533",
+   "summary": "V2EX create · 平时想随手记点碎片东西，用重型笔记软件太慢，用系统自带便笺又不好整理和备份。\r\n\r\n干脆自己用 AI 搓了一个纯单文件 HTML 便笺(Pule)，整个程序加数据就是一个 .html 文件，发出来给大",
+   "published": "2026-12-02 11:59",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,10 +30,10 @@
    "media": []
   },
   {
-   "title": "把 pdf 还原成可编辑 ppt 的技能，自取",
-   "url": "https://www.v2ex.com/t/1261058",
-   "summary": "V2EX promotions · 做 PPT 最烦收到 PDF，什么都不能改。搞了个技能把 PDF 和图片还原成可编辑的 PPT，精修后还原度 95% 上下\r\n\r\nhttps://www.workbuddy.cn/share/asse",
-   "published": "2026-11-30 20:30",
+   "title": "感谢 V 友支持我家脐橙! 来一波 抽奖🎁 热闹热闹🎉",
+   "url": "https://www.v2ex.com/t/1261521",
+   "summary": "V2EX promotions · 自家种的赣南脐橙, 来着江西赣州安远县, 现在正是吃脐橙的好季节, 下次就是明年了.\r\n - 随着成熟度提高，正是适合吃橙子的好时候。\r\n - 保留核心功能：自家果园、自然成熟、每天早上现摘现发、不催",
+   "published": "2026-12-02 11:34",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,36 +43,10 @@
    "media": []
   },
   {
-   "title": "[站长自荐] 维索 API，1 元起充｜聊聊 Codex 接入、分组和实际扣费",
-   "url": "https://www.v2ex.com/t/1261057",
-   "summary": "V2EX promotions · 各位 V 友好，我是维索 API 的站长。\r\n\r\n上次发帖主要介绍了支持哪些模型。这次想讲得具体一点：如果你手上有个项目，想试试 Codex、Claude Code，或者给现有脚本加一路备用 API，",
-   "published": "2026-11-30 20:24",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "不用 PS 从零做一套微信表情包并上架：官方尺寸规格速查、工具流对比与踩坑总结",
-   "url": "https://www.v2ex.com/t/1261048",
-   "summary": "V2EX promotions · 最近断断续续帮朋友和自己做了几套微信表情包（静态和动态都试过），发现网上很多教程还停留在“先用 AI 画图 → 进 PS 扣图改尺寸 → 再画横幅封面图标”的老路子上。对不会 PS 的人来说，真正的劝",
-   "published": "2026-11-30 19:47",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads 全平台覆盖的 MCP",
-   "url": "https://www.v2ex.com/t/1261047",
-   "summary": "V2EX create · ![OCTER Ads MCP 永久免费接入](https://img.octer.cn/uploads/0we72qof/octer-ads-free-forever.png)\r\n\r\n大家好，我们是",
-   "published": "2026-11-30 19:42",
+   "title": "从 macOS 换到 Kubuntu，给自己做了个划词翻译工具，叫韩梅梅",
+   "url": "https://www.v2ex.com/t/1261520",
+   "summary": "V2EX create · 以前在 macOS 上一直用 Bob。换到 Kubuntu 之后找过类似的工具，先找到 Pot，一看仓库已经归档了，顺着找过去才知道现在是 Manggo。\r\n\r\n后来干脆参考 Manggo，用 AI ",
+   "published": "2026-12-02 11:34",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,10 +56,153 @@
    "media": []
   },
   {
-   "title": "我给 V2EX 做了个热帖按日归档站，顺便让 site:v2ex.com 下岗了",
-   "url": "https://www.v2ex.com/t/1261046",
-   "summary": "V2EX create · 传送门：[V2EX 历史热帖搜索](https://v2ex-hot-search-21ak.zai.site/)\r\n\r\n一直觉得 V2EX 过去十几年沉淀下来的讨论挺宝贵的，但信息流刷过去就沉底了，",
-   "published": "2026-11-30 19:36",
+   "title": "独立做了一个免费免注册的二次元 Dere 类型性格测试：24 道日常题测 10 种属性",
+   "url": "https://www.v2ex.com/t/1261518",
+   "summary": "V2EX promotions · 最近利用业余时间独立做了一个小而美的二次元娱乐性格测试站 **Dere Type Quiz**，完全免费、免注册登录，想分享给同样喜欢二次元文化或独立小工具的朋友体验一下。\r\n\r\n市面上常见的测 Ts",
+   "published": "2026-12-02 11:22",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点",
+   "url": "https://www.v2ex.com/t/1261517",
+   "summary": "V2EX create · ## 前言\r\n\r\n支持的平台：macOS、Windows、Android / Android TV\r\n\r\n支持的媒体源：Emby、Jellyfin、Plex、WebDAV、SMB、NFS、FTP\r\n\r",
+   "published": "2026-12-02 11:20",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个无后端的网站可以将任意图片用手绘的风格画出来的",
+   "url": "https://www.v2ex.com/t/1261514",
+   "summary": "V2EX create · 灵感就是看见在街边摆摊的手绘抽象画，感觉这种看着线条画出来的感觉很舒服，就做了一个，可以看着画出来还可以上色，风格各异。\r\n\r\n目前还有不少瑕疵，浏览器可用的模型效果还不是很好，正在考虑对接 GPT ",
+   "published": "2026-12-02 11:12",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "大盘云图 dpyt.org 新增 etf/可转债 港美股",
+   "url": "https://www.v2ex.com/t/1261513",
+   "summary": "V2EX create · 主要更新：\r\n1. 新增 etf/可转债 港美股\r\n2. 悬浮板改为对应板块的涨跌 TOP10\r\n\r\n\r\n听劝，把域名切到 laojuelv.com/tu ，不过 dpyt.org jue.lv/tu",
+   "published": "2026-12-02 11:12",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "注册就送 10 元体验金的全模型平台你们还不知道吗？",
+   "url": "https://www.v2ex.com/t/1261508",
+   "summary": "V2EX promotions · 🎉 新站上线・三重惊喜来袭！\r\n\r\n🎁 惊喜①：注册即送 10 元体验金\r\n新用户注册直接到账，先试后用，零风险体验\r\n\r\n🎁 惊喜②：全模型覆盖・一站接入\r\nGPT / Claude / Gemin",
+   "published": "2026-12-02 11:05",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "[完全免费] 怒肝俩月，数轮内测，我把 Codex 做进 Chrome 侧边栏插件啦！AI 浏览器，启动启动启动！",
+   "url": "https://www.v2ex.com/t/1261506",
+   "summary": "V2EX create · 爆肝俩月，代码提交超 20w+ 行，终于把浏览器插件「Aether」给熬出来了。\r\n\r\n前 Github Trending 项目排行榜一作者，\r\n独立开发，经过数十位用户小范围内测。\r\n独立产品，无商",
+   "published": "2026-12-02 11:04",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "我又做了一个下载网页上的视频和音频的软件，甚至那种网站",
+   "url": "https://www.v2ex.com/t/1261505",
+   "summary": "V2EX create · 同样开源免费\r\n\r\nhttps://fetchly.um1ng.me/",
+   "published": "2026-12-02 11:03",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "session-tree：给 Claude 桌面端 Code 页加一棵会话树，四层分组、换账号不丢，开源免费",
+   "url": "https://www.v2ex.com/t/1261499",
+   "summary": "V2EX create · [![session-tree：左边是原生侧边栏的一条长列表，右边是会话树面板](https://a1024053774.github.io/claude-session-tree/shots/her",
+   "published": "2026-12-02 10:54",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "开发了摸鱼学习插件，考公强推",
+   "url": "https://www.v2ex.com/t/1261496",
+   "summary": "V2EX create · 不知道有没有考公，上班摸鱼想要学习的\r\n有的话，可以体验一下 vscode、IDEA 插件：fenbi tools,考公专用.\r\n\r\n### **目前主要功能：**\r\n\r\n* 科目：      支持行",
+   "published": "2026-12-02 10:50",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一个自部署的私人网盘 Keepbay：送永久专业版",
+   "url": "https://www.v2ex.com/t/1261495",
+   "summary": "V2EX create · 大家好，我做了一个自部署的私人网盘 Keepbay。简单来说，Keepbay 是一个注重隐私和 AI 集成的私人网盘程序。隐私方面，文件和数据只存在你自己的设备上，AI 默认用本机模型处理，程序也没有",
+   "published": "2026-12-02 10:50",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "CopyCraft 字帖工坊：24 种练字字帖的免费开源生成器，支持 Web / macOS / Windows / Linux",
+   "url": "https://www.v2ex.com/t/1261491",
+   "summary": "V2EX create · CopyCraft 字帖工坊是一个面向小朋友练字、学校教学和家庭练习的字帖生成器。选好模板、字体、字号和格子，直接导出 PDF 或 Word 打印；内置 24 种字帖，所有内容都在本地生成，不需要注册",
+   "published": "2026-12-02 10:41",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[送码] 最近常用 UU 远程连家里 Mac mini，感觉切窗口太难受，昨晚撸了个悬浮小药丸切换窗口",
+   "url": "https://www.v2ex.com/t/1261489",
+   "summary": "V2EX create · 自从开始用 AI vibe coding 之后，我现在出门在外经常用 UU 远程这类工具连回家里的 Mac mini，看看任务跑得怎么样、回一下消息或者切去终端和浏览器看一眼效果。\r\n\r\n但用了一段时",
+   "published": "2026-12-02 10:33",
    "author": "",
    "source": "a10",
    "tags": [

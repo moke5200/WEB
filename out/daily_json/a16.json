@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-11-30 23:24",
+ "fetched_at": "2026-12-02 12:18",
  "items": [
   {
-   "title": "Lenny 的播客：编码已经解决了——现在我们该怎么办？ ——西蒙·威利森",
-   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-   "summary": "技术博客：Lenny 的播客：编码已解决——现在我们做什么？ - Simon Willison 我今天早上第二次出现在 Lenny Rachitsky 的播客上（录制于 11 月 16 日），",
-   "published": "2026-11-30 07:58",
+   "title": "Datasette 中的大型 CSV 导入（Datasette Advent Day 1）",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "summary": "技术博客：Datasette 中的大型 CSV 导入（Datasette Advent Day 1） 我的开源项目 Datasette 今年积累了很多新功能，但我在 exp 方面还没有做得很好",
+   "published": "2026-12-02 07:59",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "sqlite-utils 4.2.2",
-   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-   "summary": "更新：发布：Sqlite-Utils 4.2.2 Sqlite-Utils 的一个相当大的错误修复版本，其中包括 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza 和 Pengyi Pen 的贡献",
-   "published": "2026-11-30 06:28",
+   "title": "数据集 1.0a46",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "summary": "技术博客：发布：datasette 1.0a46 这个 alpha 版本中的一大新功能是大型 CSV 导入，我在我计划推出的新降临节日历系列的第一个视频中演示了这一点",
+   "published": "2026-12-02 07:08",
    "author": "",
    "source": "a16",
    "tags": [
@@ -28,10 +28,58 @@
    "media": []
   },
   {
-   "title": "数据集图表 0.5a0",
-   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-   "summary": "技术博客：发布：datasette-charts 0.5a0 经过一些广泛的原型设计后，我向 Datasette Charts 添加了三种新的图表类型： 日历热图 ，其中一年内的日期密度为",
-   "published": "2026-11-28 10:50",
+   "title": "泰1.0",
+   "url": "https://simonwillison.net/2026/Dec/1/ty/",
+   "summary": "技术博客：ty 1.0 Astral 的 Python 快速类型检查器已经达到 1.0，他们现在“推荐它用于生产”。 ty 现在是 OpenAI 默认且部署最广泛的类型检查器",
+   "published": "2026-12-02 05:53",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "AT Protocol：Spaces 公共测试版现已上线",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+   "summary": "技术博客：AT 协议：Spaces Public Beta 现已上线 AT 协议的重大新功能，AT 协议是 Bluesky 使用的开放协议标准和网络。到目前为止您发布的所有内容",
+   "published": "2026-12-02 04:48",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "引用乔什·邓斯特维尔的话",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+   "summary": "技术博客：Grok Build（以前的 Cursor，不要与以前的 Grok Build 混淆，现在的 Grok Build 终端）由 SpaceXSI（以前的 SpaceXAI，以前的 xAI，又名 XAI Corp，ow",
+   "published": "2026-12-02 00:10",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "数据集 1.0a45",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+   "summary": "技术博客：发布：datasette 1.0a45 该alpha版本引入了一个主要的新功能：跨表和行页面的多对多关系显示和编辑。文档有详细信息",
+   "published": "2026-12-01 08:04",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "周进度",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "summary": "技术博客：工具：Week Progress 另一个非常具体的工具：我的 Anthropic 订阅限制每周三上午 11 点重置，但 Claude Code 以百分比形式报告配额。我'",
+   "published": "2026-12-01 03:57",
    "author": "",
    "source": "a16",
    "tags": [

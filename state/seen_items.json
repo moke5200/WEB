@@ -378,6 +378,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/add-unit-tests-to-a-forgotten-node-js-backend"
   },
+  "auc:https://agentusecases.ai/use-case/analyze-rental-deals-with-live-market-data": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/analyze-rental-deals-with-live-market-data"
+  },
   "auc:https://agentusecases.ai/use-case/answer-canadian-statistics-questions-from-official-data-sour": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -406,6 +413,20 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/automate-browser-tasks-with-a-local-llm-agent"
   },
+  "auc:https://agentusecases.ai/use-case/automate-enterprise-prospecting-and-outreach": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/automate-enterprise-prospecting-and-outreach"
+  },
+  "auc:https://agentusecases.ai/use-case/automate-lead-generation-and-qualification": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/automate-lead-generation-and-qualification"
+  },
   "auc:https://agentusecases.ai/use-case/automate-pr-reviews-and-changelogs-with-github-actions": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -420,6 +441,20 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/automate-repetitive-web-research-into-tables"
   },
+  "auc:https://agentusecases.ai/use-case/automate-stock-research-into-markdown-reports": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/automate-stock-research-into-markdown-reports"
+  },
+  "auc:https://agentusecases.ai/use-case/automate-the-full-seo-workflow-from-crawl-to-cms-publish": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/automate-the-full-seo-workflow-from-crawl-to-cms-publish"
+  },
   "auc:https://agentusecases.ai/use-case/book-a-united-flight-through-an-agent-with-step-approval": {
    "first_seen": "2026-11-30",
    "platform": "auc",
@@ -433,6 +468,34 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/book-an-appointment-using-chatgpt-agent-mode"
+  },
+  "auc:https://agentusecases.ai/use-case/book-business-flights-hotels-and-cars-from-claude-or-chatgpt": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/book-business-flights-hotels-and-cars-from-claude-or-chatgpt"
+  },
+  "auc:https://agentusecases.ai/use-case/book-hotels-through-conversation-in-google-ai-mode": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/book-hotels-through-conversation-in-google-ai-mode"
+  },
+  "auc:https://agentusecases.ai/use-case/browse-and-book-hotels-flights-and-tours-with-chatgpt-agent": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/browse-and-book-hotels-flights-and-tours-with-chatgpt-agent"
+  },
+  "auc:https://agentusecases.ai/use-case/build-a-bot-to-snag-hard-to-get-restaurant-reservations": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-bot-to-snag-hard-to-get-restaurant-reservations"
   },
   "auc:https://agentusecases.ai/use-case/build-a-company-booth-builder-web-app-in-a-day": {
    "first_seen": "2026-11-29",
@@ -454,6 +517,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-a-film-industry-networking-platform-with-codex"
+  },
+  "auc:https://agentusecases.ai/use-case/build-a-gpu-gantt-chart-component-with-ai-agents": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-gpu-gantt-chart-component-with-ai-agents"
   },
   "auc:https://agentusecases.ai/use-case/build-a-menu-bar-app-showing-codex-and-claude-code-resets": {
    "first_seen": "2026-11-29",
@@ -539,6 +609,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/complete-the-annual-bookkeeping-checklist-for-the-accountant"
   },
+  "auc:https://agentusecases.ai/use-case/extract-invoice-data-for-accounting-with-an-agent": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/extract-invoice-data-for-accounting-with-an-agent"
+  },
   "auc:https://agentusecases.ai/use-case/file-voice-notes-to-an-obsidian-kanban-board": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -560,6 +637,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/find-and-book-cheaper-flights-and-hotels-for-a-family-trip"
   },
+  "auc:https://agentusecases.ai/use-case/find-buyers-and-draft-outreach-emails-for-founders": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/find-buyers-and-draft-outreach-emails-for-founders"
+  },
   "auc:https://agentusecases.ai/use-case/find-enrich-and-push-sales-prospects-into-hubspot": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -573,6 +657,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/find-hotel-rooms-and-fill-a-tcgplayer-cart"
+  },
+  "auc:https://agentusecases.ai/use-case/generate-a-project-explainer-website-with-an-agent": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/generate-a-project-explainer-website-with-an-agent"
   },
   "auc:https://agentusecases.ai/use-case/get-a-morning-phone-call-briefing-and-email-follow-up-remind": {
    "first_seen": "2026-11-28",
@@ -602,12 +693,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/have-an-autonomous-agent-try-to-earn-its-first-dollar"
   },
+  "auc:https://agentusecases.ai/use-case/hunt-for-an-apartment-across-rental-platforms-and-message-li": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/hunt-for-an-apartment-across-rental-platforms-and-message-li"
+  },
   "auc:https://agentusecases.ai/use-case/keep-an-assistant-s-long-term-memory-in-obsidian": {
    "first_seen": "2026-11-29",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/keep-an-assistant-s-long-term-memory-in-obsidian"
+  },
+  "auc:https://agentusecases.ai/use-case/let-ai-agents-explore-dating-compatibility-for-you": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/let-ai-agents-explore-dating-compatibility-for-you"
   },
   "auc:https://agentusecases.ai/use-case/let-an-agent-build-and-verify-a-project-on-its-own-linux-ser": {
    "first_seen": "2026-11-30",
@@ -693,6 +798,20 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent"
   },
+  "auc:https://agentusecases.ai/use-case/plan-execute-and-review-coding-agent-work-as-files": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/plan-execute-and-review-coding-agent-work-as-files"
+  },
+  "auc:https://agentusecases.ai/use-case/prepare-and-schedule-approved-social-media-posts-with-an-age": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/prepare-and-schedule-approved-social-media-posts-with-an-age"
+  },
   "auc:https://agentusecases.ai/use-case/prepare-bulk-social-posts-for-buffer-or-metricool": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -749,12 +868,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/request-congressional-help-with-uscis-case-using-chatgpt"
   },
+  "auc:https://agentusecases.ai/use-case/research-stocks-with-claude-copying-broker-data-by-hand": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/research-stocks-with-claude-copying-broker-data-by-hand"
+  },
   "auc:https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization": {
    "first_seen": "2026-11-30",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/rewrite-legacy-scientific-software-with-a-code-modernization"
+  },
+  "auc:https://agentusecases.ai/use-case/run-a-munger-style-investing-agent-on-a-tracker-portfolio": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-a-munger-style-investing-agent-on-a-tracker-portfolio"
   },
   "auc:https://agentusecases.ai/use-case/run-a-personal-agent-for-email-calendar-expenses-and-appoint": {
    "first_seen": "2026-11-30",
@@ -839,6 +972,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/score-and-route-inbound-sales-leads-automatically"
+  },
+  "auc:https://agentusecases.ai/use-case/screen-stocks-with-an-ai-agent-in-a-paper-trading-account": {
+   "first_seen": "2026-12-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/screen-stocks-with-an-ai-agent-in-a-paper-trading-account"
   },
   "auc:https://agentusecases.ai/use-case/search-public-filings-with-an-agent": {
    "first_seen": "2026-11-30",
@@ -1644,6 +1784,230 @@
    "post_id": "50699217",
    "source": "a15",
    "url": "https://weights-as-code.pages.dev/"
+  },
+  "hn:50711540": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50711540",
+   "source": "a15",
+   "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html"
+  },
+  "hn:50712143": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50712143",
+   "source": "a15",
+   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast"
+  },
+  "hn:50712373": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50712373",
+   "source": "a15",
+   "url": "https://lucumr.pocoo.org/2026/11/28/bob"
+  },
+  "hn:50712416": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50712416",
+   "source": "a15",
+   "url": "https://www.hetzner.com/ai/inference-api"
+  },
+  "hn:50713342": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50713342",
+   "source": "a15",
+   "url": "https://adam.ci/train/goals-do-not-work"
+  },
+  "hn:50713581": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50713581",
+   "source": "a15",
+   "url": "https://draftmux.raine.dev/"
+  },
+  "hn:50713737": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50713737",
+   "source": "a15",
+   "url": "https://www.bagginsend.net/"
+  },
+  "hn:50713966": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50713966",
+   "source": "a15",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
+  },
+  "hn:50714812": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50714812",
+   "source": "a15",
+   "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads"
+  },
+  "hn:50714945": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50714945",
+   "source": "a15",
+   "url": "https://adventofcode.com/2026"
+  },
+  "hn:50715275": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50715275",
+   "source": "a15",
+   "url": "https://hugo0.com/micromorts"
+  },
+  "hn:50716305": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50716305",
+   "source": "a15",
+   "url": "https://www.argmin.net/p/cryptopocalypse"
+  },
+  "hn:50716345": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50716345",
+   "source": "a15",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year"
+  },
+  "hn:50717029": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50717029",
+   "source": "a15",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+  },
+  "hn:50717444": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50717444",
+   "source": "a15",
+   "url": "https://astral.sh/blog/ty-1.0"
+  },
+  "hn:50717614": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50717614",
+   "source": "a15",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+  },
+  "hn:50717648": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50717648",
+   "source": "a15",
+   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066"
+  },
+  "hn:50717723": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50717723",
+   "source": "a15",
+   "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b"
+  },
+  "hn:50718402": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50718402",
+   "source": "a15",
+   "url": "https://www.aboutamazon.com/amazon-ergo"
+  },
+  "hn:50718410": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50718410",
+   "source": "a15",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust"
+  },
+  "hn:50718454": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50718454",
+   "source": "a15",
+   "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo"
+  },
+  "hn:50718464": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50718464",
+   "source": "a15",
+   "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html"
+  },
+  "hn:50718594": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50718594",
+   "source": "a15",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130"
+  },
+  "hn:50719485": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50719485",
+   "source": "a15",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+  },
+  "hn:50720630": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50720630",
+   "source": "a15",
+   "url": "https://spectrum.ieee.org/sram-memory-z2ram"
+  },
+  "hn:50720734": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50720734",
+   "source": "a15",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers"
+  },
+  "hn:50720975": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50720975",
+   "source": "a15",
+   "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright"
+  },
+  "hn:50721097": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50721097",
+   "source": "a15",
+   "url": "https://www.sltrib.com/annual-report-2026"
+  },
+  "hn:50721160": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50721160",
+   "source": "a15",
+   "url": "https://caveman.so/news/introducing-caveling-2-mini"
+  },
+  "hn:50722317": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50722317",
+   "source": "a15",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+  },
+  "hn:50722372": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50722372",
+   "source": "a15",
+   "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676"
+  },
+  "hn:50723511": {
+   "first_seen": "2026-12-02",
+   "platform": "hn",
+   "post_id": "50723511",
+   "source": "a15",
+   "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please"
   },
   "iplaysoft:https://www.iplaysoft.com/1111.html": {
    "first_seen": "2026-11-27",
@@ -6013,6 +6377,160 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1097090-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1099733-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099733-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099734-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099734-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099735-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099735-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099736-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099736-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099737-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099737-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099738-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099738-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099739-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099739-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099740-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099740-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099742-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099742-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099744-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099744-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099745-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099745-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099746-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099746-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099748-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099748-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099751-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099751-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099752-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099752-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1099753-1": {
+   "first_seen": "2026-12-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1099753-1"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
+   "first_seen": "2026-12-02",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/1/datasette": {
+   "first_seen": "2026-12-02",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/1/datasette-2": {
+   "first_seen": "2026-12-02",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/1/datasette-2"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/1/josh-dunsterville": {
+   "first_seen": "2026-12-02",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1": {
+   "first_seen": "2026-12-02",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/1/ty": {
+   "first_seen": "2026-12-02",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/1/ty"
+  },
   "simonw:https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
    "first_seen": "2026-11-28",
    "platform": "simonw",
@@ -6236,6 +6754,13 @@
    "post_id": "",
    "source": "a16",
    "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils"
+  },
+  "simonw:https://simonwillison.net/2026/Nov/30/week-progress": {
+   "first_seen": "2026-12-02",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress"
   },
   "smzdm:186732501": {
    "first_seen": "2026-11-27",
@@ -8400,6 +8925,27 @@
    "source": "a04",
    "url": "https://sspai.com/post/119840"
   },
+  "sspai:119848": {
+   "first_seen": "2026-12-02",
+   "platform": "sspai",
+   "post_id": "119848",
+   "source": "a04",
+   "url": "https://sspai.com/post/119848"
+  },
+  "sspai:119862": {
+   "first_seen": "2026-12-02",
+   "platform": "sspai",
+   "post_id": "119862",
+   "source": "a04",
+   "url": "https://sspai.com/post/119862"
+  },
+  "sspai:119902": {
+   "first_seen": "2026-12-02",
+   "platform": "sspai",
+   "post_id": "119902",
+   "source": "a04",
+   "url": "https://sspai.com/post/119902"
+  },
   "sspai:https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days": {
    "first_seen": "2026-11-30",
    "platform": "sspai",
@@ -8694,6 +9240,118 @@
    "source": "a10",
    "url": "https://www.v2ex.com/t/1261093"
   },
+  "v2ex:1261489": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261489",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261489"
+  },
+  "v2ex:1261491": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261491",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261491"
+  },
+  "v2ex:1261495": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261495",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261495"
+  },
+  "v2ex:1261496": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261496",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261496"
+  },
+  "v2ex:1261499": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261499",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261499"
+  },
+  "v2ex:1261505": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261505",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261505"
+  },
+  "v2ex:1261506": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261506",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261506"
+  },
+  "v2ex:1261508": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261508",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261508"
+  },
+  "v2ex:1261513": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261513",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261513"
+  },
+  "v2ex:1261514": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261514",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261514"
+  },
+  "v2ex:1261517": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261517",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261517"
+  },
+  "v2ex:1261518": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261518",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261518"
+  },
+  "v2ex:1261520": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261520",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261520"
+  },
+  "v2ex:1261521": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261521",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261521"
+  },
+  "v2ex:1261533": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261533",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261533"
+  },
+  "v2ex:1261536": {
+   "first_seen": "2026-12-02",
+   "platform": "v2ex",
+   "post_id": "1261536",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1261536"
+  },
   "xiaozhong:https://www.appinn.com/123pan-free-upload-download-restrictions": {
    "first_seen": "2026-12-01",
    "platform": "xiaozhong",
@@ -8884,6 +9542,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-01 14:53",
+ "updated": "2026-12-02 12:18",
  "version": 1
 }

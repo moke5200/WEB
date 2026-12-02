@@ -1,13 +1,13 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-12-01 14:53",
+ "fetched_at": "2026-12-02 12:17",
  "items": [
   {
-   "title": "管理沙盒编码代理（如票证）",
-   "url": "https://agentusecases.ai/use-case/manage-sandboxed-coding-agents-like-tickets",
-   "summary": "代理案例：Symphony 允许开发人员将工作分配给沙盒编码代理，并像票证一样跟踪它们。",
-   "published": "Mon, 30 Nov 2026",
+   "title": "让 AI 代理为您探索约会兼容性",
+   "url": "https://agentusecases.ai/use-case/let-ai-agents-explore-dating-compatibility-for-you",
+   "summary": "代理案例：发布者构建了一个实验性约会应用程序，用户的代理代表他们进行互动，并提出早期约会对话中可能不会出现的话题。",
+   "published": "Tue, 01 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "使用本地 LLM 代理自动执行浏览器任务",
-   "url": "https://agentusecases.ai/use-case/automate-browser-tasks-with-a-local-llm-agent",
-   "summary": "代理案例：WebBrain是一个开源浏览器代理，运行在本地模型（Ollama，llama.cpp）上以在浏览器中执行任务。",
-   "published": "Mon, 30 Nov 2026",
+   "title": "自动化企业勘探和推广",
+   "url": "https://agentusecases.ai/use-case/automate-enterprise-prospecting-and-outreach",
+   "summary": "代理案例：n8n 完成，Claude。销售团队使用 n8n、Lemlist、CRM 和 Claude 构建了一个自动勘探引擎，用于筛选潜在客户并撰写电子邮件、监控目标公司",
+   "published": "Tue, 01 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "自动对入站销售线索进行评分和路由",
-   "url": "https://agentusecases.ai/use-case/score-and-route-inbound-sales-leads-automatically",
-   "summary": "代理案例：n8n 完成，Claude。一位 n8n 代理为客户的销售团队对网络表单的潜在客户评分为 0-100，将 70+ 的潜在客户发送给销售人员和其他人员进行培养，并同步到 Google Sheets 和 Slack；",
-   "published": "Mon, 30 Nov 2026",
+   "title": "自动化潜在客户生成和资格认证",
+   "url": "https://agentusecases.ai/use-case/automate-lead-generation-and-qualification",
+   "summary": "代理案例：工作流程会抓取 LinkedIn 和公司数据库、筛选潜在客户并丰富联系人数据，每周提供数百个合格的潜在客户以节省销售时间。",
+   "published": "Tue, 01 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "使用 Claude Code 将 Dune 2000 重建为开源游戏",
-   "url": "https://agentusecases.ai/use-case/rebuild-dune-2000-as-an-open-source-game-with-claude-code",
-   "summary": "代理案例：用 Claude Code 完成。作者在 OpenD2K 开源 Dune 2000 重建中使用 Claude Code 进行编程，并使用 Blender 脚本构建 3D 模型。",
-   "published": "Mon, 30 Nov 2026",
+   "title": "使用 AI 代理构建 GPU 甘特图组件",
+   "url": "https://agentusecases.ai/use-case/build-a-gpu-gantt-chart-component-with-ai-agents",
+   "summary": "代理案例：作者构建了 Tachlon，一个 Rust/WASM 甘特图组件，完全在 AI 辅助下使用他们自己的代理平台和速度工具来捕获回归。",
+   "published": "Tue, 01 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -52,10 +52,10 @@
    "media": []
   },
   {
-   "title": "使用 Zapier Agents 运行 DevOps 事件响应和监控",
-   "url": "https://agentusecases.ai/use-case/run-devops-incident-response-and-monitoring-with-zapier-agen",
-   "summary": "代理案例：与 Zapier Agents 合作完成。 DevOps 团队在生产中使用 Zapier Agent 进行事件响应、主动监控以及每日上午 8 点检查，将摘要发布到团队中",
-   "published": "Mon, 30 Nov 2026",
+   "title": "寻找买家并为创始人起草外展电子邮件",
+   "url": "https://agentusecases.ai/use-case/find-buyers-and-draft-outreach-emails-for-founders",
+   "summary": "代理案例：凯斯是一位人工智能联合创始人，他在一份简报中运行数十个并行浏览器代理来寻找买家，并在发送前起草创始人批准的电子邮件。",
+   "published": "Tue, 01 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -64,10 +64,10 @@
    "media": []
   },
   {
-   "title": "使用 ChatGPT 填写 USCIS I-751 表格",
-   "url": "https://agentusecases.ai/use-case/fill-out-a-uscis-i-751-form-with-chatgpt",
-   "summary": "代理案例：用ChatGPT完成。发帖者向 ChatGPT 提供了一份空白的 I-751 表格，该表格提出了正确的问题并免费正确填写，从而取代了付费服务。",
-   "published": "Mon, 30 Nov 2026",
+   "title": "与代理一起生成项目解释网站",
+   "url": "https://agentusecases.ai/use-case/generate-a-project-explainer-website-with-an-agent",
+   "summary": "代理案例：提示：让编码代理生成一个面向人的网站，解释一个不平凡的代码库，比 Markdown 的文件夹更容易推理。",
+   "published": "Tue, 01 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -76,10 +76,166 @@
    "media": []
   },
   {
-   "title": "使用 ChatGPT 请求国会帮助处理 USCIS 案件",
-   "url": "https://agentusecases.ai/use-case/request-congressional-help-with-uscis-case-using-chatgpt",
-   "summary": "代理案例：用ChatGPT完成。一名用户请求 ChatGPT 帮助他们向国会议员请求帮助，然后填写隐私表格并向 USCIS 提交证明。",
-   "published": "Mon, 30 Nov 2026",
+   "title": "通过 Google AI 模式对话预订酒店",
+   "url": "https://agentusecases.ai/use-case/book-hotels-through-conversation-in-google-ai-mode",
+   "summary": "代理案例：谷歌的人工智能模式让美国用户可以通过对话方式找到酒店、选择房间、查看取消政策，并使用 Google Pay 完成预订。",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "从 Claude 或 ChatGPT 预订商务航班、酒店和汽车",
+   "url": "https://agentusecases.ai/use-case/book-business-flights-hotels-and-cars-from-claude-or-chatgpt",
+   "summary": "代理案例：与 Claude 合作完成，ChatGPT。奥托是一家商务旅行社，在用户确认后搜索并预订航班、酒店和租车，并持续为行程提供服务；供应商d",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "使用 ChatGPT Agent 浏览和预订酒店、航班和旅游",
+   "url": "https://agentusecases.ai/use-case/browse-and-book-hotels-flights-and-tours-with-chatgpt-agent",
+   "summary": "代理案例：使用ChatGPT代理完成。 ChatGPT的代理模式可以登录预订网站、比较价格、制定行程并进行预订；这篇文章是一篇发布文章，而不是具体说明",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "自动化从抓取到 CMS 发布的完整 SEO 工作流程",
+   "url": "https://agentusecases.ai/use-case/automate-the-full-seo-workflow-from-crawl-to-cms-publish",
+   "summary": "代理案例：发帖者称他们的系统会抓取网站、进行关键字和竞争对手差距研究、撰写链接文章、生成图像并发布到 CMS。",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "与代理一起准备和安排批准的社交媒体帖子",
+   "url": "https://agentusecases.ai/use-case/prepare-and-schedule-approved-social-media-posts-with-an-age",
+   "summary": "代理案例：回复称代理可以跨平台准备内容并安排批准的帖子，包括轮播。",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "以文件形式规划、执行和审查编码代理工作",
+   "url": "https://agentusecases.ai/use-case/plan-execute-and-review-coding-agent-work-as-files",
+   "summary": "代理案例：用Codex、Claude Code、Cursor完成。 Nightshift 有一个编码人员集思广益，制定一份未完成任务清单，在停车决策时对其进行处理，并将每个项目的收据保留在磁盘上",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "构建一个机器人来抢夺难以预订的餐厅",
+   "url": "https://agentusecases.ai/use-case/build-a-bot-to-snag-hard-to-get-restaurant-reservations",
+   "summary": "代理案例：用OpenClaw完成。 George Xing 在 Resy 的逆向工程 API 上构建了一个机器人来预订 Carbone；测试预订成功了，但卡本的位置消失了，他被禁止了。",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "提取发票数据以便与代理进行会计处理",
+   "url": "https://agentusecases.ai/use-case/extract-invoice-data-for-accounting-with-an-agent",
+   "summary": "代理案例：由 Codex 完成。 Codex 代理读取发票并提取供应商、日期、金额、发票号码和类型，忽略不确定的工资单和税款。",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "利用实时市场数据分析租赁交易",
+   "url": "https://agentusecases.ai/use-case/analyze-rental-deals-with-live-market-data",
+   "summary": "代理案例：由 Claude 完成。发布者构建了一个免费工具，以便 Claude 可以使用实时市场数据运行 BRRRR 分析、翻转分析、敏感性测试和并排交易比较",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "跨租赁平台和消息列表寻找公寓",
+   "url": "https://agentusecases.ai/use-case/hunt-for-an-apartment-across-rental-platforms-and-message-li",
+   "summary": "代理案例：用困惑彗星完成。发布者使用 Perplexity 的计算机来监控洛杉矶的租赁平台和消息列表，尽管一些外展活动去了已经租好的地方",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "将股票研究自动化到降价报告中",
+   "url": "https://agentusecases.ai/use-case/automate-stock-research-into-markdown-reports",
+   "summary": "代理案例：作者构建了一个代理，可以从多个财务来源提取数据，进行交叉检查并编写包含指标、催化剂、风险和技术的报告，从而减少应有的审查",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "在模拟交易账户中使用人工智能代理筛选股票",
+   "url": "https://agentusecases.ai/use-case/screen-stocks-with-an-ai-agent-in-a-paper-trading-account",
+   "summary": "代理案例：与Gemini合作完成。作者使用 GPT 和 Gemini API 以及 Financial Modeling Prep 数据构建了一个筛选器，以显示具有上下文的股票，跟踪 Trading 212 中的信号",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "在跟踪投资组合上运行芒格式投资代理",
+   "url": "https://agentusecases.ai/use-case/run-a-munger-style-investing-agent-on-a-tracker-portfolio",
+   "summary": "代理案例：发布者围绕查理·芒格的原则建立了一个代理，并以实时经济数据为基础，运行一个包含 19 种股票的建模投资组合，发布时收益约为 8%。",
+   "published": "Tue, 01 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "与 Claude 一起研究股票，手动复制经纪人数据",
+   "url": "https://agentusecases.ai/use-case/research-stocks-with-claude-copying-broker-data-by-hand",
+   "summary": "代理案例：由 Claude 完成。发布者使用 Claude 阅读收益报告、比较估值并快速获取宏观观点，但发现粘贴经纪人数据并单独操作 cl",
+   "published": "Tue, 01 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [

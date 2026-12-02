@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-11-30 23:24",
+ "fetched_at": "2026-12-02 12:18",
  "items": [
   {
-   "title": "我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
-   "url": "https://weights-as-code.pages.dev/",
-   "summary": "HN 热帖：198 分 · 我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）",
+   "title": "我们可以停止脆弱的恐惧、不确定性和怀疑吗？",
+   "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "summary": "HN 热帖：106 分 · 我们可以停止脆弱的恐惧、不确定性和怀疑吗？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -17,9 +17,9 @@
    "media": []
   },
   {
-   "title": "Nvdriver 是一个用于 Nvidia GPU 的洁净室、开源 Rust Linux 内核驱动程序",
-   "url": "https://github.com/QuixiAI/nvdriver",
-   "summary": "HN 热帖：215 分 · Nvdriver 是一个用于 Nvidia GPU 的洁净室、开源 Rust Linux 内核驱动程序",
+   "title": "沃伦·巴菲特去世",
+   "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+   "summary": "HN 热帖：257 分 · 沃伦·巴菲特去世",
    "published": "",
    "author": "",
    "source": "a15",
@@ -30,9 +30,9 @@
    "media": []
   },
   {
-   "title": "Roc 版本 0.1.0，历时八年制作",
-   "url": "https://rtfeldman.com/roc-0.1.0",
-   "summary": "HN 热帖：176 分 · Roc 版本 0.1.0，历时八年制作",
+   "title": "沃伦·巴菲特去世",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "summary": "HN 热帖：1346 分 · 沃伦·巴菲特去世",
    "published": "",
    "author": "",
    "source": "a15",
@@ -43,9 +43,9 @@
    "media": []
   },
   {
-   "title": "人们报告 Claude 破坏任何与 ML 相关的项目/任务",
-   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-   "summary": "HN 热帖：495 分 · 人们报告 Claude 破坏任何与 ML 相关的项目/任务",
+   "title": "Caveling-2-Mini（经过训练/微调的 Inkling-2-Mini）",
+   "url": "https://caveman.so/news/introducing-caveling-2-mini",
+   "summary": "HN 热帖：97 分 · Caveling-2-Mini（经过训练/微调的 Inkling-2-Mini）",
    "published": "",
    "author": "",
    "source": "a15",
@@ -56,9 +56,9 @@
    "media": []
   },
   {
-   "title": "问 HN：苹果 69 天前暂停了我的开发帐户，没有人会回应",
-   "url": "https://news.ycombinator.com/item?id=50697631",
-   "summary": "HN 热帖：582 分 · 问 HN：苹果 69 天前暂停了我的开发帐户，没有人会回应",
+   "title": "一个故事的成本，以及自从我们取消付费墙以来它的变化情况",
+   "url": "https://www.sltrib.com/annual-report-2026/",
+   "summary": "HN 热帖：87 分 · 一个故事的成本，以及自从我们取消付费墙以来它的变化情况",
    "published": "",
    "author": "",
    "source": "a15",
@@ -69,9 +69,9 @@
    "media": []
   },
   {
-   "title": "数独的隐藏规则",
-   "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-   "summary": "HN 热帖：360 分 · 数独的隐藏规则",
+   "title": "GTA 6 和版权的武器化",
+   "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+   "summary": "HN 热帖：255 分 · GTA 6 和版权的武器化",
    "published": "",
    "author": "",
    "source": "a15",
@@ -82,9 +82,9 @@
    "media": []
   },
   {
-   "title": "查理·芒格哈佛毕业典礼演讲的教训",
-   "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
-   "summary": "HN 热帖：112 分 · 查理·芒格哈佛毕业典礼演讲的教训",
+   "title": "在游戏玩家的帮助下发现了与炎症性肠病相关的细菌",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "summary": "HN 热帖：184 分 · 在游戏玩家的帮助下发现了与炎症性肠病相关的细菌",
    "published": "",
    "author": "",
    "source": "a15",
@@ -95,9 +95,9 @@
    "media": []
   },
   {
-   "title": "循环模型是快速的多标记预测器",
-   "url": "https://arxiv.org/abs/2611.33896",
-   "summary": "HN 热帖：116 分 · 循环模型是快速的多标记预测器",
+   "title": "Z2RAM 声称 SRAM 内存速度更高且密度更大",
+   "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+   "summary": "HN 热帖：92 分 · Z2RAM 声称 SRAM 内存速度更高且密度更大",
    "published": "",
    "author": "",
    "source": "a15",
@@ -108,9 +108,9 @@
    "media": []
   },
   {
-   "title": "据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
-   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-   "summary": "HN 热帖：245 分 · 据报道 Nvidia 第四季度游戏 GPU 供应量再削减 20-30%",
+   "title": "ATProto 的私有数据协议现已处于测试阶段",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "summary": "HN 热帖：264 分 · ATProto 的私有数据协议现已处于测试阶段",
    "published": "",
    "author": "",
    "source": "a15",
@@ -121,9 +121,9 @@
    "media": []
   },
   {
-   "title": "美国的网络锁定：让我们来谈谈加密",
-   "url": "https://ache.one/notes/the-us-lock-of-the-web",
-   "summary": "HN 热帖：85 分 · 美国的网络锁定：让我们来谈谈加密",
+   "title": "迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "summary": "HN 热帖：129 分 · 迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为",
    "published": "",
    "author": "",
    "source": "a15",
@@ -134,9 +134,9 @@
    "media": []
   },
   {
-   "title": "Ozempic 间接提高生育能力，导致意外怀孕",
-   "url": "https://health.clevelandclinic.org/ozempic-babies",
-   "summary": "HN 热帖：350 分 · Ozempic 间接提高生育能力，导致意外怀孕",
+   "title": "迈克尔·凯恩去世",
+   "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+   "summary": "HN 热帖：289 分 · 迈克尔·凯恩去世",
    "published": "",
    "author": "",
    "source": "a15",
@@ -147,9 +147,9 @@
    "media": []
   },
   {
-   "title": "克劳德和我找到了一颗矮行星候选者",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "summary": "HN 热帖：450 分 · 克劳德和我找到了一颗矮行星候选者",
+   "title": "亚马逊尔格",
+   "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+   "summary": "HN 热帖：80 分 · 亚马逊尔格",
    "published": "",
    "author": "",
    "source": "a15",
@@ -160,9 +160,9 @@
    "media": []
   },
   {
-   "title": "蓝藻可以适应模拟的火星条件",
-   "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-   "summary": "HN 热帖：126 分 · 蓝藻可以适应模拟的火星条件",
+   "title": "亚马逊发布首款开放重量模型 Ergo",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "summary": "HN 热帖：175 分 · 亚马逊发布首款开放重量模型 Ergo",
    "published": "",
    "author": "",
    "source": "a15",
@@ -173,9 +173,9 @@
    "media": []
   },
   {
-   "title": "自托管软件开发工厂",
-   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-   "summary": "HN 热帖：265 分 · 自托管软件开发工厂",
+   "title": "Amazon Ergo：快速、经济高效的开放权重模型",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "summary": "HN 热帖：1150 分 · Amazon Ergo：快速、经济高效的开放权重模型",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +186,9 @@
    "media": []
   },
   {
-   "title": "后量子加密的采用",
-   "url": "https://radar.cloudflare.com/post-quantum",
-   "summary": "HN 热帖：367 分 · 后量子加密的采用",
+   "title": "Backblaze 再次将 B2 上的文件名发送到广告跟踪器",
+   "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+   "summary": "HN 热帖：306 分 · Backblaze 再次将 B2 上的文件名发送到广告跟踪器",
    "published": "",
    "author": "",
    "source": "a15",
@@ -199,9 +199,9 @@
    "media": []
   },
   {
-   "title": "大气中的二氧化碳水平是否会降低我们的智力并使我们感到焦虑？",
-   "url": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
-   "summary": "HN 热帖：134 分 · 大气中的二氧化碳水平是否会降低我们的智力并使我们感到焦虑？",
+   "title": "迈克尔·凯恩去世",
+   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+   "summary": "HN 热帖：623 分 · 迈克尔·凯恩去世",
    "published": "",
    "author": "",
    "source": "a15",
@@ -212,9 +212,9 @@
    "media": []
   },
   {
-   "title": "被谷歌禁止？",
-   "url": "https://bannedfromgoogle.com/",
-   "summary": "HN 热帖：784 分 · 被谷歌禁止？",
+   "title": "CellGemma：预测细胞反应以帮助加速癌症研究",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "summary": "HN 热帖：208 分 · CellGemma：预测细胞反应以帮助加速癌症研究",
    "published": "",
    "author": "",
    "source": "a15",
@@ -225,9 +225,9 @@
    "media": []
   },
   {
-   "title": "ICE 加大使用植绒摄像机来逮捕移民",
-   "url": "https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops",
-   "summary": "HN 热帖：139 分 · ICE 加大使用植绒摄像机来逮捕移民",
+   "title": "Ty 1.0：快速 Python 类型检查器和语言服务器",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "summary": "HN 热帖：497 分 · Ty 1.0：快速 Python 类型检查器和语言服务器",
    "published": "",
    "author": "",
    "source": "a15",
@@ -238,9 +238,9 @@
    "media": []
   },
   {
-   "title": "麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论",
-   "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-   "summary": "HN 热帖：291 分 · 麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组讨论",
+   "title": "Claude 5 分钟提示缓存与 GPT 30 分钟缓存：暂停的成本",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "summary": "HN 热帖：355 分 · Claude 5 分钟提示缓存与 GPT 30 分钟缓存：暂停的成本",
    "published": "",
    "author": "",
    "source": "a15",
@@ -251,9 +251,9 @@
    "media": []
   },
   {
-   "title": "我他妈的讨厌快照",
-   "url": "https://ifuckinghatesnaps.com/",
-   "summary": "HN 热帖：186 分 · 我他妈的讨厌快照",
+   "title": "Anthropic 让我们在一年中最繁忙的一周暂停",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "summary": "HN 热帖：454 分 · Anthropic 让我们在一年中最繁忙的一周暂停",
    "published": "",
    "author": "",
    "source": "a15",
@@ -264,9 +264,9 @@
    "media": []
   },
   {
-   "title": "美国经济如何运作——互动地图",
-   "url": "https://economy.fogpier.com/",
-   "summary": "HN 热帖：135 分 · 美国经济如何运作——互动地图",
+   "title": "密码末日",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "summary": "HN 热帖：529 分 · 密码末日",
    "published": "",
    "author": "",
    "source": "a15",
@@ -277,9 +277,9 @@
    "media": []
   },
   {
-   "title": "俄罗斯的战争将乌克兰转变为世界领先的军事生产国",
-   "url": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
-   "summary": "HN 热帖：103 分 · 俄罗斯的战争将乌克兰转变为世界领先的军事生产国",
+   "title": "Micromorts——想象你在日常活动中死亡的可能性",
+   "url": "https://hugo0.com/micromorts",
+   "summary": "HN 热帖：326 分 · Micromorts——想象你在日常活动中死亡的可能性",
    "published": "",
    "author": "",
    "source": "a15",
@@ -290,9 +290,9 @@
    "media": []
   },
   {
-   "title": "Anthropic在理论密码分析领域取得重大突破",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "summary": "HN 热帖：564 分 · Anthropic在理论密码分析领域取得重大突破",
+   "title": "代码 2026 的到来",
+   "url": "https://adventofcode.com/2026",
+   "summary": "HN 热帖：747 分 · 代码 2026 的到来",
    "published": "",
    "author": "",
    "source": "a15",
@@ -303,9 +303,9 @@
    "media": []
   },
   {
-   "title": "为什么我不能卖给你 1 欧元的电子邮件收件箱",
-   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-   "summary": "HN 热帖：928 分 · 为什么我不能卖给你 1 欧元的电子邮件收件箱",
+   "title": "假冒 Meta Ads Manager 应用程序通过了 App Store 审核；两个作为苹果的顶级广告",
+   "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+   "summary": "HN 热帖：405 分 · 假冒 Meta Ads Manager 应用程序通过了 App Store 审核；两个作为苹果的顶级广告",
    "published": "",
    "author": "",
    "source": "a15",
@@ -316,9 +316,9 @@
    "media": []
   },
   {
-   "title": "四起联邦案件追踪价值 9.74 亿美元的 Nvidia 芯片和服务器流向中国",
-   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-   "summary": "HN 热帖：305 分 · 四起联邦案件追踪价值 9.74 亿美元的 Nvidia 芯片和服务器流向中国",
+   "title": "Squashfs：修复大量 AI 问题和 AI 风格问题",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "summary": "HN 热帖：217 分 · Squashfs：修复大量 AI 问题和 AI 风格问题",
    "published": "",
    "author": "",
    "source": "a15",
@@ -329,9 +329,9 @@
    "media": []
   },
   {
-   "title": "被低估的感恩理由 VI",
-   "url": "https://dynomight.net/thanks-6/",
-   "summary": "HN 热帖：217 分 · 被低估的感恩理由 VI",
+   "title": "巴金斯恩德",
+   "url": "https://www.bagginsend.net/",
+   "summary": "HN 热帖：105 分 · 巴金斯恩德",
    "published": "",
    "author": "",
    "source": "a15",
@@ -342,9 +342,9 @@
    "media": []
   },
   {
-   "title": "家庭灰尘中的微塑料",
-   "url": "https://idw-online.de/en/news881452",
-   "summary": "HN 热帖：203 分 · 家庭灰尘中的微塑料",
+   "title": "Show HN：用于润色编码代理编写的文本的 GUI",
+   "url": "https://draftmux.raine.dev/",
+   "summary": "HN 热帖：200 分 · Show HN：用于润色编码代理编写的文本的 GUI",
    "published": "",
    "author": "",
    "source": "a15",
@@ -355,9 +355,9 @@
    "media": []
   },
   {
-   "title": "近 2B 凭证暴露在可公开访问的数据库中",
-   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-   "summary": "HN 热帖：282 分 · 近 2B 凭证暴露在可公开访问的数据库中",
+   "title": "目标不起作用。依靠你的价值观",
+   "url": "https://adam.ci/train/goals-do-not-work/",
+   "summary": "HN 热帖：446 分 · 目标不起作用。依靠你的价值观",
    "published": "",
    "author": "",
    "source": "a15",
@@ -368,9 +368,9 @@
    "media": []
   },
   {
-   "title": "TrojanMaxxing：具有权重空间编程的一次性 VLM 后门",
-   "url": "https://arxiv.org/abs/2611.27425",
-   "summary": "HN 热帖：244 分 · TrojanMaxxing：具有权重空间编程的一次性 VLM 后门",
+   "title": "Hetzner 推理 API",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "summary": "HN 热帖：536 分 · Hetzner 推理 API",
    "published": "",
    "author": "",
    "source": "a15",
@@ -381,9 +381,9 @@
    "media": []
   },
   {
-   "title": "如果您希望故障转移正常工作，请经常使用它",
-   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-   "summary": "HN 热帖：485 分 · 如果您希望故障转移正常工作，请经常使用它",
+   "title": "鲍勃的公司",
+   "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+   "summary": "HN 热帖：489 分 · 鲍勃的公司",
    "published": "",
    "author": "",
    "source": "a15",
@@ -394,9 +394,9 @@
    "media": []
   },
   {
-   "title": "作者称，Nvidia 播种盗版书籍并与 Adob​​e 共享",
-   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-   "summary": "HN 热帖：352 分 · 作者称，Nvidia 播种盗版书籍并与 Adob​​e 共享",
+   "title": "C++ 需要迎头赶上",
+   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+   "summary": "HN 热帖：322 分 · C++ 需要迎头赶上",
    "published": "",
    "author": "",
    "source": "a15",
@@ -407,9 +407,9 @@
    "media": []
   },
   {
-   "title": "Perplexity 和 Cloudflare 决策模型存在中国偏见",
-   "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-   "summary": "HN 热帖：111 分 · Perplexity 和 Cloudflare 决策模型存在中国偏见",
+   "title": "Pegasus 间谍软件制造商注册为加拿大游说团体",
+   "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
+   "summary": "HN 热帖：155 分 · Pegasus 间谍软件制造商注册为加拿大游说团体",
    "published": "",
    "author": "",
    "source": "a15",
