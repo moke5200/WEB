@@ -1,13 +1,39 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-02 12:17",
+ "fetched_at": "2026-12-03 13:00",
  "items": [
   {
-   "title": "[LinkAGI] GPT 0.08 倍率起，新用户领 5 元，消费抽奖最高 100 元（附使用日志和检测报告）",
-   "url": "https://www.v2ex.com/t/1261536",
-   "summary": "V2EX promotions · 各位 V 友好，来给自己的中转站 LinkAGI 打个广告。\r\n\r\n主营 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率：\r\n\r\n| ",
-   "published": "2026-12-02 12:15",
+   "title": "又一个漫画服务端：MangaAlpha（针对网络/本地的超大型库设计，离线数据库高速刮削）",
+   "url": "https://www.v2ex.com/t/1261868",
+   "summary": "V2EX create · 之前一直在用 Komga，但是 Komga 有这么几个痛点：\r\n\r\n一个是 java 内存占用太大，另一个是对于特大型库，由于每卷漫画都需要索引封面，所以特大型库扫库要等到地老天荒，再有就是不支持网络",
+   "published": "2026-12-03 12:32",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "玩了小丑牌之后我用 WebGPU 写了一个开卡开盲盒网站",
+   "url": "https://www.v2ex.com/t/1261858",
+   "summary": "V2EX create · 空闲时间做着玩的，可以玩玩看\r\ncards.zenojor.com",
+   "published": "2026-12-03 11:58",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "智友社补库存啦，Gemini Ultra 稳定正规渠道直充（质保订阅），欢迎您的试用反馈！",
+   "url": "https://www.v2ex.com/t/1261852",
+   "summary": "V2EX promotions · 智友社补库存啦：\r\n\r\nGemini Ultra 稳定正规渠道直充 1（质保订阅，封号不质保，不支持提前续费），欢迎您的试用反馈！\r\n\r\nGemini Ultra 5X 链接： https://wzy",
+   "published": "2026-12-03 11:43",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +43,10 @@
    "media": []
   },
   {
-   "title": "搓了个纯单文件桌面便笺，打开即用、支持自由拖拽/待办/本地直存",
-   "url": "https://www.v2ex.com/t/1261533",
-   "summary": "V2EX create · 平时想随手记点碎片东西，用重型笔记软件太慢，用系统自带便笺又不好整理和备份。\r\n\r\n干脆自己用 AI 搓了一个纯单文件 HTML 便笺(Pule)，整个程序加数据就是一个 .html 文件，发出来给大",
-   "published": "2026-12-02 11:59",
+   "title": "为了填一个「阅读原文」链接，我做了个小清新博客",
+   "url": "https://www.v2ex.com/t/1261847",
+   "summary": "V2EX create · 做公众号的时候，我被文末一个小小的选项卡住了。\r\n\r\n「阅读原文」这里，填什么？\r\n\r\n想着以后总要有个地方放自己的文章，要不就搞个博客吧。开源博客这么多，挑套主题，改改名字、换个颜色，应该挺快。\r\n",
+   "published": "2026-12-03 11:27",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,10 +56,10 @@
    "media": []
   },
   {
-   "title": "感谢 V 友支持我家脐橙! 来一波 抽奖🎁 热闹热闹🎉",
-   "url": "https://www.v2ex.com/t/1261521",
-   "summary": "V2EX promotions · 自家种的赣南脐橙, 来着江西赣州安远县, 现在正是吃脐橙的好季节, 下次就是明年了.\r\n - 随着成熟度提高，正是适合吃橙子的好时候。\r\n - 保留核心功能：自家果园、自然成熟、每天早上现摘现发、不催",
-   "published": "2026-12-02 11:34",
+   "title": "[推广] 独立 IPv4 + 100Mbps 共享带宽到底意味着什么？讲清楚美国家宽 KVM 的真实边界",
+   "url": "https://www.v2ex.com/t/1261843",
+   "summary": "V2EX promotions · > 这是 ResiUX 官方账号的分享。之前几篇讲了适用场景、落地页检查和开机初始化，评论区和私下咨询里经常有人问\"独立 IP 到底独立到什么程度\"\"100M 共享带宽能跑多少\"\"流量不限是不是真的随",
+   "published": "2026-12-03 11:23",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,10 +69,10 @@
    "media": []
   },
   {
-   "title": "从 macOS 换到 Kubuntu，给自己做了个划词翻译工具，叫韩梅梅",
-   "url": "https://www.v2ex.com/t/1261520",
-   "summary": "V2EX create · 以前在 macOS 上一直用 Bob。换到 Kubuntu 之后找过类似的工具，先找到 Pot，一看仓库已经归档了，顺着找过去才知道现在是 Manggo。\r\n\r\n后来干脆参考 Manggo，用 AI ",
-   "published": "2026-12-02 11:34",
+   "title": "LANrurugi：用 Rust 重写 LANraragi，一个自托管漫画库",
+   "url": "https://www.v2ex.com/t/1261841",
+   "summary": "V2EX create · 📚 自托管的漫画 / 同人志库管理器，Rust + React，从零重写 LANraragi。\r\n\r\n主页：https://lrrg.dev\r\n在线 demo：https://demo.lrrg.de",
+   "published": "2026-12-03 11:19",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +82,36 @@
    "media": []
   },
   {
-   "title": "独立做了一个免费免注册的二次元 Dere 类型性格测试：24 道日常题测 10 种属性",
-   "url": "https://www.v2ex.com/t/1261518",
-   "summary": "V2EX promotions · 最近利用业余时间独立做了一个小而美的二次元娱乐性格测试站 **Dere Type Quiz**，完全免费、免注册登录，想分享给同样喜欢二次元文化或独立小工具的朋友体验一下。\r\n\r\n市面上常见的测 Ts",
-   "published": "2026-12-02 11:22",
+   "title": "总是忘记喝水，写了个小工具提醒自己（安卓 / Windows）",
+   "url": "https://www.v2ex.com/t/1261836",
+   "summary": "V2EX create · 不是什么高大上的项目，就是一个解决自己总忘记喝水的小工具。\r\n## 主页\r\nhttps://github.com/yangwa-85/watertick\r\n## 为什么写\r\n\r\n大家都是电脑上班，有时",
+   "published": "2026-12-03 11:09",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "Linger：我们做了一个比 Grok Bot 还好用的本地个人 Agent，已开源（附早鸟福利）",
+   "url": "https://www.v2ex.com/t/1261834",
+   "summary": "V2EX create · 各位 V 友好，我们是 Linger 团队。上周我们把 Linger 开源了 🎉 目前突破了 5.8k ⭐\r\n\r\nLinger 是一个完全跑在本地的个人 Agent：记忆、工具和工作流都在你自己的电脑",
+   "published": "2026-12-03 11:09",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一个免注册的线上圣诞倒计时日历小工具 Friends Advent Calendar，群里发个链接就能一起填满 24 扇门",
+   "url": "https://www.v2ex.com/t/1261833",
+   "summary": "V2EX promotions · 每年 12 月群里总有人想玩倒计时日历，但市面上很多工具要么得自己填完 24 天内容，要么让朋友先注册登录、下 App，链接发出去基本没人愿意填。\r\n\r\n所以我做了一个轻量免费的小工具 Friends",
+   "published": "2026-12-03 11:07",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,49 +121,10 @@
    "media": []
   },
   {
-   "title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点",
-   "url": "https://www.v2ex.com/t/1261517",
-   "summary": "V2EX create · ## 前言\r\n\r\n支持的平台：macOS、Windows、Android / Android TV\r\n\r\n支持的媒体源：Emby、Jellyfin、Plex、WebDAV、SMB、NFS、FTP\r\n\r",
-   "published": "2026-12-02 11:20",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个无后端的网站可以将任意图片用手绘的风格画出来的",
-   "url": "https://www.v2ex.com/t/1261514",
-   "summary": "V2EX create · 灵感就是看见在街边摆摊的手绘抽象画，感觉这种看着线条画出来的感觉很舒服，就做了一个，可以看着画出来还可以上色，风格各异。\r\n\r\n目前还有不少瑕疵，浏览器可用的模型效果还不是很好，正在考虑对接 GPT ",
-   "published": "2026-12-02 11:12",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "大盘云图 dpyt.org 新增 etf/可转债 港美股",
-   "url": "https://www.v2ex.com/t/1261513",
-   "summary": "V2EX create · 主要更新：\r\n1. 新增 etf/可转债 港美股\r\n2. 悬浮板改为对应板块的涨跌 TOP10\r\n\r\n\r\n听劝，把域名切到 laojuelv.com/tu ，不过 dpyt.org jue.lv/tu",
-   "published": "2026-12-02 11:12",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "注册就送 10 元体验金的全模型平台你们还不知道吗？",
-   "url": "https://www.v2ex.com/t/1261508",
-   "summary": "V2EX promotions · 🎉 新站上线・三重惊喜来袭！\r\n\r\n🎁 惊喜①：注册即送 10 元体验金\r\n新用户注册直接到账，先试后用，零风险体验\r\n\r\n🎁 惊喜②：全模型覆盖・一站接入\r\nGPT / Claude / Gemin",
-   "published": "2026-12-02 11:05",
+   "title": "[极搜] 已正式关停！TG 找群、找频道、查资料平替入口合集",
+   "url": "https://www.v2ex.com/t/1261826",
+   "summary": "V2EX promotions · 以前常用的中文搜索老大「极搜」已经宣布关闭业务并进入清算阶段，没了搜索机器人电报基本等于半残。平时撸毛、找跨境金融群组和各类资源的，建议立刻把下面这三个主流替代引擎收藏备用 👇\r\n\r\n​1️⃣ 快搜（",
+   "published": "2026-12-03 10:56",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,10 +134,10 @@
    "media": []
   },
   {
-   "title": "[完全免费] 怒肝俩月，数轮内测，我把 Codex 做进 Chrome 侧边栏插件啦！AI 浏览器，启动启动启动！",
-   "url": "https://www.v2ex.com/t/1261506",
-   "summary": "V2EX create · 爆肝俩月，代码提交超 20w+ 行，终于把浏览器插件「Aether」给熬出来了。\r\n\r\n前 Github Trending 项目排行榜一作者，\r\n独立开发，经过数十位用户小范围内测。\r\n独立产品，无商",
-   "published": "2026-12-02 11:04",
+   "title": "做了个 7M\\支持多开\\所见即所得的 MD 编辑器，直连本机 CC/Codex/AGY，复刻 Claude Docs 式批注修改体验",
+   "url": "https://www.v2ex.com/t/1261824",
+   "summary": "V2EX create · RT，个人 26 年下半年基本不怎么看代码了，绝大多数时间都是在 review 和写 markdown\r\n现有的工具好像都每个我期望能用的，我的诉求是：\r\n1. 体积小、省内存多开：用 VS Code",
+   "published": "2026-12-03 10:53",
    "author": "",
    "source": "a10",
    "tags": [
@@ -134,10 +147,10 @@
    "media": []
   },
   {
-   "title": "我又做了一个下载网页上的视频和音频的软件，甚至那种网站",
-   "url": "https://www.v2ex.com/t/1261505",
-   "summary": "V2EX create · 同样开源免费\r\n\r\nhttps://fetchly.um1ng.me/",
-   "published": "2026-12-02 11:03",
+   "title": "indi.blog 支持认领自己的博客了",
+   "url": "https://www.v2ex.com/t/1261822",
+   "summary": "V2EX create · 关于 [indi.blog](https://indi.blog): https://www.v2ex.com/t/1246878#reply20\r\n\r\n## 认领之后\r\n• 博客文章收到点赞和评论时",
+   "published": "2026-12-03 10:52",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,62 +160,10 @@
    "media": []
   },
   {
-   "title": "session-tree：给 Claude 桌面端 Code 页加一棵会话树，四层分组、换账号不丢，开源免费",
-   "url": "https://www.v2ex.com/t/1261499",
-   "summary": "V2EX create · [![session-tree：左边是原生侧边栏的一条长列表，右边是会话树面板](https://a1024053774.github.io/claude-session-tree/shots/her",
-   "published": "2026-12-02 10:54",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "开发了摸鱼学习插件，考公强推",
-   "url": "https://www.v2ex.com/t/1261496",
-   "summary": "V2EX create · 不知道有没有考公，上班摸鱼想要学习的\r\n有的话，可以体验一下 vscode、IDEA 插件：fenbi tools,考公专用.\r\n\r\n### **目前主要功能：**\r\n\r\n* 科目：      支持行",
-   "published": "2026-12-02 10:50",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了一个自部署的私人网盘 Keepbay：送永久专业版",
-   "url": "https://www.v2ex.com/t/1261495",
-   "summary": "V2EX create · 大家好，我做了一个自部署的私人网盘 Keepbay。简单来说，Keepbay 是一个注重隐私和 AI 集成的私人网盘程序。隐私方面，文件和数据只存在你自己的设备上，AI 默认用本机模型处理，程序也没有",
-   "published": "2026-12-02 10:50",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "CopyCraft 字帖工坊：24 种练字字帖的免费开源生成器，支持 Web / macOS / Windows / Linux",
-   "url": "https://www.v2ex.com/t/1261491",
-   "summary": "V2EX create · CopyCraft 字帖工坊是一个面向小朋友练字、学校教学和家庭练习的字帖生成器。选好模板、字体、字号和格子，直接导出 PDF 或 Word 打印；内置 24 种字帖，所有内容都在本地生成，不需要注册",
-   "published": "2026-12-02 10:41",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[送码] 最近常用 UU 远程连家里 Mac mini，感觉切窗口太难受，昨晚撸了个悬浮小药丸切换窗口",
-   "url": "https://www.v2ex.com/t/1261489",
-   "summary": "V2EX create · 自从开始用 AI vibe coding 之后，我现在出门在外经常用 UU 远程这类工具连回家里的 Mac mini，看看任务跑得怎么样、回一下消息或者切去终端和浏览器看一眼效果。\r\n\r\n但用了一段时",
-   "published": "2026-12-02 10:33",
+   "title": "做人不能没有原则！iOS 锁屏小组件 & Mac 动态壁纸（送 50 枚永久码）",
+   "url": "https://www.v2ex.com/t/1261821",
+   "summary": "V2EX create · 楼主之前看 Ray Dalio 的[《原则》](https://book.douban.com/subject/27608239/)时就遇到过一个问题：\r\n\r\n> 每个人都需要一些始终要铭记的“原则”",
+   "published": "2026-12-03 10:50",
    "author": "",
    "source": "a10",
    "tags": [

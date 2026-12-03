@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-02 12:18",
+ "fetched_at": "2026-12-03 13:01",
  "items": [
   {
-   "title": "我们可以停止脆弱的恐惧、不确定性和怀疑吗？",
-   "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-   "summary": "HN 热帖：106 分 · 我们可以停止脆弱的恐惧、不确定性和怀疑吗？",
+   "title": "经过一年的修修补补，我的工厂终于顺利运转了",
+   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "summary": "HN 热帖：138 分 · 经过一年的修修补补，我的工厂终于顺利运转了",
    "published": "",
    "author": "",
    "source": "a15",
@@ -17,9 +17,9 @@
    "media": []
   },
   {
-   "title": "沃伦·巴菲特去世",
-   "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
-   "summary": "HN 热帖：257 分 · 沃伦·巴菲特去世",
+   "title": "后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等",
+   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "summary": "HN 热帖：581 分 · 后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等",
    "published": "",
    "author": "",
    "source": "a15",
@@ -30,9 +30,9 @@
    "media": []
   },
   {
-   "title": "沃伦·巴菲特去世",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "summary": "HN 热帖：1346 分 · 沃伦·巴菲特去世",
+   "title": "Show HN：带有柄提取和 NAM 装备的开源吉他练习工作室",
+   "url": "https://guitarist.tools",
+   "summary": "HN 热帖：101 分 · Show HN：带有柄提取和 NAM 装备的开源吉他练习工作室",
    "published": "",
    "author": "",
    "source": "a15",
@@ -43,9 +43,9 @@
    "media": []
   },
   {
-   "title": "Caveling-2-Mini（经过训练/微调的 Inkling-2-Mini）",
-   "url": "https://caveman.so/news/introducing-caveling-2-mini",
-   "summary": "HN 热帖：97 分 · Caveling-2-Mini（经过训练/微调的 Inkling-2-Mini）",
+   "title": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "summary": "HN 热帖：630 分 · Anthropic 和 OpenAI 应该公开他们的秘密内部模型",
    "published": "",
    "author": "",
    "source": "a15",
@@ -56,9 +56,9 @@
    "media": []
   },
   {
-   "title": "一个故事的成本，以及自从我们取消付费墙以来它的变化情况",
-   "url": "https://www.sltrib.com/annual-report-2026/",
-   "summary": "HN 热帖：87 分 · 一个故事的成本，以及自从我们取消付费墙以来它的变化情况",
+   "title": "OpenSSH 后量子密码学",
+   "url": "https://www.openssh.org/pq.html",
+   "summary": "HN 热帖：218 分 · OpenSSH 后量子密码学",
    "published": "",
    "author": "",
    "source": "a15",
@@ -69,9 +69,9 @@
    "media": []
   },
   {
-   "title": "GTA 6 和版权的武器化",
-   "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
-   "summary": "HN 热帖：255 分 · GTA 6 和版权的武器化",
+   "title": "如何看待美国国家安全局的建议",
+   "url": "https://words.filippo.io/nsa-advisory/",
+   "summary": "HN 热帖：683 分 · 如何看待美国国家安全局的建议",
    "published": "",
    "author": "",
    "source": "a15",
@@ -82,9 +82,9 @@
    "media": []
   },
   {
-   "title": "在游戏玩家的帮助下发现了与炎症性肠病相关的细菌",
-   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-   "summary": "HN 热帖：184 分 · 在游戏玩家的帮助下发现了与炎症性肠病相关的细菌",
+   "title": "Truss：一种针对代理编写的软件进行优化的编程语言",
+   "url": "https://github.com/finiteloop/truss",
+   "summary": "HN 热帖：112 分 · Truss：一种针对代理编写的软件进行优化的编程语言",
    "published": "",
    "author": "",
    "source": "a15",
@@ -95,9 +95,9 @@
    "media": []
   },
   {
-   "title": "Z2RAM 声称 SRAM 内存速度更高且密度更大",
-   "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-   "summary": "HN 热帖：92 分 · Z2RAM 声称 SRAM 内存速度更高且密度更大",
+   "title": "Zig 得到改进的浮点解析器/格式化程序",
+   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "summary": "HN 热帖：196 分 · Zig 得到改进的浮点解析器/格式化程序",
    "published": "",
    "author": "",
    "source": "a15",
@@ -108,9 +108,9 @@
    "media": []
   },
   {
-   "title": "ATProto 的私有数据协议现已处于测试阶段",
-   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-   "summary": "HN 热帖：264 分 · ATProto 的私有数据协议现已处于测试阶段",
+   "title": "琥珀眼：接近顶级游戏水平的杀戮尖塔引擎",
+   "url": "https://8e9f.github.io/amber_eye/",
+   "summary": "HN 热帖：206 分 · 琥珀眼：接近顶级游戏水平的杀戮尖塔引擎",
    "published": "",
    "author": "",
    "source": "a15",
@@ -121,9 +121,9 @@
    "media": []
   },
   {
-   "title": "迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为",
-   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-   "summary": "HN 热帖：129 分 · 迈克尔·莱文的“柏拉图空间假说”旨在解释涌现行为",
+   "title": "人工智能的采用是一个组织设计问题",
+   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "summary": "HN 热帖：143 分 · 人工智能的采用是一个组织设计问题",
    "published": "",
    "author": "",
    "source": "a15",
@@ -134,9 +134,9 @@
    "media": []
   },
   {
-   "title": "迈克尔·凯恩去世",
-   "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
-   "summary": "HN 热帖：289 分 · 迈克尔·凯恩去世",
+   "title": "Kagi Us-East4 中断",
+   "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+   "summary": "HN 热帖：102 分 · Kagi Us-East4 中断",
    "published": "",
    "author": "",
    "source": "a15",
@@ -147,9 +147,22 @@
    "media": []
   },
   {
-   "title": "亚马逊尔格",
-   "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
-   "summary": "HN 热帖：80 分 · 亚马逊尔格",
+   "title": "Laravel Go",
+   "url": "https://github.com/laravel/go",
+   "summary": "HN 热帖：188 分 · Laravel Go",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Meta 宣布推出 IRL 应用程序",
+   "url": "https://irl.meta.com/",
+   "summary": "HN 热帖：128 分 · Meta 宣布推出 IRL 应用程序",
    "published": "",
    "author": "",
    "source": "a15",
@@ -160,9 +173,9 @@
    "media": []
   },
   {
-   "title": "亚马逊发布首款开放重量模型 Ergo",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-   "summary": "HN 热帖：175 分 · 亚马逊发布首款开放重量模型 Ergo",
+   "title": "自由网络开发的终结",
+   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+   "summary": "HN 热帖：420 分 · 自由网络开发的终结",
    "published": "",
    "author": "",
    "source": "a15",
@@ -173,9 +186,9 @@
    "media": []
   },
   {
-   "title": "Amazon Ergo：快速、经济高效的开放权重模型",
-   "url": "https://www.aboutamazon.com/amazon-ergo",
-   "summary": "HN 热帖：1150 分 · Amazon Ergo：快速、经济高效的开放权重模型",
+   "title": "CI亚分钟",
+   "url": "https://engineering.moab.com/posts/subminute-ci/",
+   "summary": "HN 热帖：144 分 · CI亚分钟",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +199,9 @@
    "media": []
   },
   {
-   "title": "Backblaze 再次将 B2 上的文件名发送到广告跟踪器",
-   "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
-   "summary": "HN 热帖：306 分 · Backblaze 再次将 B2 上的文件名发送到广告跟踪器",
+   "title": "《堡垒之夜》现已通过 Proton 在 Linux 上提供",
+   "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+   "summary": "HN 热帖：196 分 · 《堡垒之夜》现已通过 Proton 在 Linux 上提供",
    "published": "",
    "author": "",
    "source": "a15",
@@ -199,9 +212,9 @@
    "media": []
   },
   {
-   "title": "迈克尔·凯恩去世",
-   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-   "summary": "HN 热帖：623 分 · 迈克尔·凯恩去世",
+   "title": "福特召回超过 70 万辆汽车，造成两人因一氧化碳中毒死亡",
+   "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
+   "summary": "HN 热帖：147 分 · 福特召回超过 70 万辆汽车，造成两人因一氧化碳中毒死亡",
    "published": "",
    "author": "",
    "source": "a15",
@@ -212,9 +225,9 @@
    "media": []
   },
   {
-   "title": "CellGemma：预测细胞反应以帮助加速癌症研究",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "summary": "HN 热帖：208 分 · CellGemma：预测细胞反应以帮助加速癌症研究",
+   "title": "苹果在主页上向沃伦·巴菲特致敬",
+   "url": "https://www.apple.com",
+   "summary": "HN 热帖：308 分 · 苹果在主页上向沃伦·巴菲特致敬",
    "published": "",
    "author": "",
    "source": "a15",
@@ -225,9 +238,9 @@
    "media": []
   },
   {
-   "title": "Ty 1.0：快速 Python 类型检查器和语言服务器",
-   "url": "https://astral.sh/blog/ty-1.0",
-   "summary": "HN 热帖：497 分 · Ty 1.0：快速 Python 类型检查器和语言服务器",
+   "title": "Gemini 4 Live 和 Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "summary": "HN 热帖：125 分 · Gemini 4 Live 和 Gemini 4 Live Translate",
    "published": "",
    "author": "",
    "source": "a15",
@@ -238,9 +251,9 @@
    "media": []
   },
   {
-   "title": "Claude 5 分钟提示缓存与 GPT 30 分钟缓存：暂停的成本",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "summary": "HN 热帖：355 分 · Claude 5 分钟提示缓存与 GPT 30 分钟缓存：暂停的成本",
+   "title": "立法者称英伟达黄仁勋对国家安全“故意视而不见”",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "summary": "HN 热帖：140 分 · 立法者称英伟达黄仁勋对国家安全“故意视而不见”",
    "published": "",
    "author": "",
    "source": "a15",
@@ -251,9 +264,9 @@
    "media": []
   },
   {
-   "title": "Anthropic 让我们在一年中最繁忙的一周暂停",
-   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-   "summary": "HN 热帖：454 分 · Anthropic 让我们在一年中最繁忙的一周暂停",
+   "title": "公元前加拿大皇家骑警突击搜查涉嫌安置朝鲜“笔记本电脑农场”的住宅",
+   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+   "summary": "HN 热帖：175 分 · 公元前加拿大皇家骑警突击搜查涉嫌安置朝鲜“笔记本电脑农场”的住宅",
    "published": "",
    "author": "",
    "source": "a15",
@@ -264,9 +277,9 @@
    "media": []
   },
   {
-   "title": "密码末日",
-   "url": "https://www.argmin.net/p/cryptopocalypse",
-   "summary": "HN 热帖：529 分 · 密码末日",
+   "title": "通过代理和形式验证寻找更快的量子算法",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "summary": "HN 热帖：119 分 · 通过代理和形式验证寻找更快的量子算法",
    "published": "",
    "author": "",
    "source": "a15",
@@ -277,9 +290,9 @@
    "media": []
   },
   {
-   "title": "Micromorts——想象你在日常活动中死亡的可能性",
-   "url": "https://hugo0.com/micromorts",
-   "summary": "HN 热帖：326 分 · Micromorts——想象你在日常活动中死亡的可能性",
+   "title": "人工智能为中期“做准备”",
+   "url": "https://anil.recoil.org/notes/ai-prepping",
+   "summary": "HN 热帖：153 分 · 人工智能为中期“做准备”",
    "published": "",
    "author": "",
    "source": "a15",
@@ -290,9 +303,9 @@
    "media": []
   },
   {
-   "title": "代码 2026 的到来",
-   "url": "https://adventofcode.com/2026",
-   "summary": "HN 热帖：747 分 · 代码 2026 的到来",
+   "title": "美国国家安全局建议立即过渡到后量子密码学",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "summary": "HN 热帖：1817 分 · 美国国家安全局建议立即过渡到后量子密码学",
    "published": "",
    "author": "",
    "source": "a15",
@@ -303,9 +316,9 @@
    "media": []
   },
   {
-   "title": "假冒 Meta Ads Manager 应用程序通过了 App Store 审核；两个作为苹果的顶级广告",
-   "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-   "summary": "HN 热帖：405 分 · 假冒 Meta Ads Manager 应用程序通过了 App Store 审核；两个作为苹果的顶级广告",
+   "title": "显示 HN：Warpspec – 在 GPU 上进行 TLA+ 模型检查，比 TLC 快 4,600 倍",
+   "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+   "summary": "HN 热帖：92 分 · 显示 HN：Warpspec – 在 GPU 上进行 TLA+ 模型检查，比 TLC 快 4,600 倍",
    "published": "",
    "author": "",
    "source": "a15",
@@ -316,9 +329,9 @@
    "media": []
   },
   {
-   "title": "Squashfs：修复大量 AI 问题和 AI 风格问题",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "summary": "HN 热帖：217 分 · Squashfs：修复大量 AI 问题和 AI 风格问题",
+   "title": "Nvidia 与 SpaceX 合作将数据中心发射到太空",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+   "summary": "HN 热帖：375 分 · Nvidia 与 SpaceX 合作将数据中心发射到太空",
    "published": "",
    "author": "",
    "source": "a15",
@@ -329,9 +342,9 @@
    "media": []
   },
   {
-   "title": "巴金斯恩德",
-   "url": "https://www.bagginsend.net/",
-   "summary": "HN 热帖：105 分 · 巴金斯恩德",
+   "title": "Show HN：Pryzmera – 在 GPU 上完全渲染的快速 PDF 查看器",
+   "url": "https://pryzmera.com/",
+   "summary": "HN 热帖：132 分 · Show HN：Pryzmera – 在 GPU 上完全渲染的快速 PDF 查看器",
    "published": "",
    "author": "",
    "source": "a15",
@@ -342,9 +355,9 @@
    "media": []
   },
   {
-   "title": "Show HN：用于润色编码代理编写的文本的 GUI",
-   "url": "https://draftmux.raine.dev/",
-   "summary": "HN 热帖：200 分 · Show HN：用于润色编码代理编写的文本的 GUI",
+   "title": "GameMaker采用Godot的AI策略，希望建立一致性",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "summary": "HN 热帖：217 分 · GameMaker采用Godot的AI策略，希望建立一致性",
    "published": "",
    "author": "",
    "source": "a15",
@@ -355,9 +368,9 @@
    "media": []
   },
   {
-   "title": "目标不起作用。依靠你的价值观",
-   "url": "https://adam.ci/train/goals-do-not-work/",
-   "summary": "HN 热帖：446 分 · 目标不起作用。依靠你的价值观",
+   "title": "对“AI”的反对",
+   "url": "https://eugenrochko.com/robots",
+   "summary": "HN 热帖：473 分 · 对“AI”的反对",
    "published": "",
    "author": "",
    "source": "a15",
@@ -368,9 +381,9 @@
    "media": []
   },
   {
-   "title": "Hetzner 推理 API",
-   "url": "https://www.hetzner.com/ai/inference-api/",
-   "summary": "HN 热帖：536 分 · Hetzner 推理 API",
+   "title": "经济学家发现锁住学生的手机每年可以增加 1-2 周的学习时间",
+   "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+   "summary": "HN 热帖：158 分 · 经济学家发现锁住学生的手机每年可以增加 1-2 周的学习时间",
    "published": "",
    "author": "",
    "source": "a15",
@@ -381,9 +394,9 @@
    "media": []
   },
   {
-   "title": "鲍勃的公司",
-   "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-   "summary": "HN 热帖：489 分 · 鲍勃的公司",
+   "title": "不要相信这样说话的人",
+   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+   "summary": "HN 热帖：967 分 · 不要相信这样说话的人",
    "published": "",
    "author": "",
    "source": "a15",
@@ -394,9 +407,9 @@
    "media": []
   },
   {
-   "title": "C++ 需要迎头赶上",
-   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
-   "summary": "HN 热帖：322 分 · C++ 需要迎头赶上",
+   "title": "惨痛的教训吃掉了你的AI工厂",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "summary": "HN 热帖：356 分 · 惨痛的教训吃掉了你的AI工厂",
    "published": "",
    "author": "",
    "source": "a15",
@@ -407,9 +420,9 @@
    "media": []
   },
   {
-   "title": "Pegasus 间谍软件制造商注册为加拿大游说团体",
-   "url": "https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html",
-   "summary": "HN 热帖：155 分 · Pegasus 间谍软件制造商注册为加拿大游说团体",
+   "title": "CellGemma – 旨在帮助加速新癌症疗法发现的模型",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "summary": "HN 热帖：569 分 · CellGemma – 旨在帮助加速新癌症疗法发现的模型",
    "published": "",
    "author": "",
    "source": "a15",

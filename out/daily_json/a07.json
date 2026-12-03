@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-01 14:53",
+ "fetched_at": "2026-12-03 13:00",
  "items": [
   {
-   "title": "123 云盘免费用户已无法上传、下载文件，取回自己的文件也要付费",
-   "url": "https://www.appinn.com/123pan-free-upload-download-restrictions/",
-   "summary": "截止2026年12月1日，123云盘已经彻底取消免费服务：免费用户无法上传文件、无法下载文件，也无法下载自己的文件。@Appinn 来自青小蛙的123云盘免费账号显示：您的账号当前无可用上传流量额度，",
-   "published": "2026-12-01 11:10",
+   "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+   "url": "https://www.appinn.com/jiaotuai-61258/",
+   "summary": "兄弟们，最近我发现了个能白嫖顶级生图模型的渠道，不仅效果逆天，而且功能贼多，轻度使用几乎不需要花钱图片。 网站叫「椒图AI」，它是国内头一批上线的 AI 生图平台，记得在谷歌第一代香蕉模型上线前，这个",
+   "published": "2026-12-02 18:03",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "CloudCone 2026 黑五加场：洛杉矶 VPS 年付 11.99 美元起，续费同价",
-   "url": "https://www.appinn.com/cloudcone-cyber-monday-2026/",
-   "summary": "CloudCone 又发来邮件，黑五之后的网络星期一（Cyber Monday）优惠上线了。这次有三款洛杉矶 VPS，最低 11.99 美元/年。邮件发出时，最低档只剩 204 台，先到先得。 三款",
-   "published": "2026-11-30 19:43",
+   "title": "赛博领鸡蛋：POK – 支持 PS2、3DS、Wii 等 22 种游戏系统的 iPhone 模拟器",
+   "url": "https://www.appinn.com/pok-emulator/",
+   "summary": "又到了赛博领鸡蛋的时间。POK 是一款 iPhone、iPad 游戏模拟器，能玩 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台的游戏。12 月 2 日查看时，国区和美区 A",
+   "published": "2026-12-02 17:55",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "互联网档案馆都没存的网页，被 Archive95 从旧光盘里翻出来了",
-   "url": "https://www.appinn.com/archive95/",
-   "summary": "在大模型时代之前，想要了解古代互联网是什么样子的，只有互联网档案馆的互联网时光机（Wayback Machine）可以实现。它目前保存了超过1万亿个网页的历史快照。 小众软件也有14000多个快照被保",
-   "published": "2026-11-30 17:02",
+   "title": "小雅 2.0 AI 版？巡影让这一切又回来了：想看什么告诉 AI，自动搜片、转存网盘、追剧",
+   "url": "https://www.appinn.com/mediaryscout/",
+   "summary": "还记得小雅吗？ 这一切还要回到2022年，诞生了一款叫做 AList 的工具，它可以聚合阿里云盘、百度网盘、PikPak、WebDav 等 18 款网盘，可以实现文件预览、上传/下载，以及直接播放视频",
+   "published": "2026-12-02 17:22",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,58 @@
    "media": []
   },
   {
-   "title": "SRTQuickLook – 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！",
-   "url": "https://www.appinn.com/srtquicklook/",
-   "summary": "青小蛙今天遇到的问题是下载了字幕，想空格看一下效果，但 macOS 自带的预览并不支持字幕文件，于是按了个寂寞： 但是，在 AI 编程如此发达的今天，我已经不想去再找一款合适的工具了，直接写一个新的就",
-   "published": "2026-11-30 13:59",
+   "title": "satmux – 为飞机上的 Wi-Fi 加速，最高提速5.2倍",
+   "url": "https://www.appinn.com/satmux/",
+   "summary": "首先声明，青小蛙还没用过机上 Wi-Fi 😭 不过，有开发者嫌飞机上的 Wi-Fi 太慢，专门写了一个加速器工具。 satmux 是一款专门针对高延迟卫星网络设计的开源网络加速工具，通过在地面部署一台",
+   "published": "2026-12-02 14:11",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "又降价了！Mac 经典系统监控工具 iStat Menus 7，终身授权仅需 35 元",
+   "url": "https://www.appinn.com/bundlehunt-26bf-istat-menus-7/",
+   "summary": "iStat Menus 7 是一款老牌的 macOS 高级系统监控工具，以设计美观、实用著称，它可以在菜单栏中实时显示 CPU、GPU、内存、网络、磁盘、电池、温度、天气、星空等系统信息。@Appin",
+   "published": "2026-12-02 11:46",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "插上U盘就获得 root 权限，Linux 曝出只在电影里才能见到的安全漏洞 usb2shell（CVE-2026-98232）",
+   "url": "https://www.appinn.com/linux-usb2shell/",
+   "summary": "电影里经常有这样的情节：黑客来到一台电脑前，插入一个神秘的 USB 设备，屏幕开始滚动代码，几秒钟之后，就获得了整台电脑的控制权。 现在，这个场景真的在 Linux 上实现了。 安全研究人员近日公开了",
+   "published": "2026-12-01 17:19",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "15 岁开发，3.58 万 Star，开源文件管理器 File Browser 的告别与新生：File Browser Quantum",
+   "url": "https://www.appinn.com/file-browser-quantum/",
+   "summary": "拥有 3.58 万 GitHub Star 的经典开源文件管理器 File Browser，已于 2026 年 9 月 1 日正式归档，停止了所有功能更新、Bug 修复和安全更新。 有意思的是，这是原",
+   "published": "2026-12-01 16:58",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "下载工具不必装一堆！FluxDown 一站式搞定多平台、多协议下载，限时 69 元",
+   "url": "https://www.appinn.com/fluxdown/",
+   "summary": "今天介绍的，是一款让我惊叹了好几天的下载工具：FluxDown。 动笔之前，我想过好几个宣传噱头：加强版 IDM、全协议下载神器、下载工具的究极进化…… 但想来想去，还是觉得有一句话最能表达我的真实感",
+   "published": "2026-12-01 15:55",
    "author": "",
    "source": "a07",
    "tags": [
