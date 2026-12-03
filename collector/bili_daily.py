@@ -228,6 +228,13 @@ def append_wl_records(filepath, new_records, header=None):
 
 def main():
     dry = '--dry-run' in sys.argv
+    # 启动自检：关键文件在不在
+    try:
+        from core import preflight
+        _ok, _probs = preflight.check_all()
+        preflight.report(_probs)
+    except Exception as _e:
+        print('[自检] 跳过（%s）' % str(_e)[:60], flush=True)
     full_scan = '--full-scan' in sys.argv   # 新UP回填：翻页直到 2026-06-01
     import datetime as _dt
     CUTOFF_TS = int(_dt.datetime(2026, 6, 1, tzinfo=_dt.timezone.utc).timestamp())
