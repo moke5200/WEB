@@ -42,28 +42,27 @@ def token():
 WATERMARK = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                          'state', 'sync_watermark.json')
 
-# 文件夹名别名：源 ID -> 实际文件夹名（与野哥整理后的 E:\Google Drive\Agent 收集\ 下的名字对齐）
-FOLDER_ALIAS = {
-    'a01': 'a01 linux.do 云资源版',
-    'a02': 'a02 linux.do 福利版',
-    'a03': 'a03 什么值得买',
-    'a04': 'a04 少数派',
-    'a05': 'a05 反斗软件',
-    'a06': 'a06 GitHub Trending',
-    'a07': 'a07 小众软件',
-    'a08': 'a08 异次元',
-    'a09': 'a09 NodeSeek',
-    'a10': 'a10 V2EX 推广',
-    'a11': 'a11 aihot.news',
-    'a12': 'a12 AgentUseCases',
-    'a15': 'a15 HackerNews',
-    'a16': 'a16 Simon Willison',
-    'a18': 'a18 Epic 喜加一',
-    'a20': 'a20 B站',
-    'a21': 'a21 知乎热榜',
-    'a24': 'a24 AI 平台免费额度（长期）',
-    'a26': 'a26 YouTube 精选博主 RSS',
-}
+# 文件夹名别名：改用 config/doc_sources.py 的文档驱动方案（野哥 2026-12-03 定）
+# 文档里改编号 → 文件夹名和落盘路径自动跟着改，旧夹自动迁移
+try:
+    from config.doc_sources import load_sources as _load_doc_sources, resolve_folder as _resolve_folder
+    _DOC_SOURCES = None
+except Exception:
+    _load_doc_sources = None
+    _resolve_folder = None
+    _DOC_SOURCES = None
+
+
+def doc_sources():
+    """惰性加载文档源清单（失败则返回空，不影响同步其他源）。"""
+    global _DOC_SOURCES
+    if _DOC_SOURCES is None and _load_doc_sources:
+        try:
+            _DOC_SOURCES = {s['id']: s for s in _load_doc_sources()}
+        except Exception as e:
+            print('  [警告] 读源清单文档失败：%s' % str(e)[:100])
+            _DOC_SOURCES = {}
+    return _DOC_SOURCES or {}
 
 
 def fetch_remote_file(path, repo=REPO):
@@ -257,14 +256,22 @@ def pull_sources():
         except Exception:
             continue
         items = j.get('items') or []
-        # 一源一文件夹：用别名（与野哥整理后的 E:\Google Drive\Agent 收集\ 对齐），无别名则用 ID + 名称
-        folder_name = FOLDER_ALIAS.get(sid)
-        if not folder_name:
-            src_name = j.get('name') or sid
-            folder_name = re.sub(r'[\\/:*?"<>|]', '-', ('%s %s' % (sid, src_name)))[:60]
         src_name = j.get('name') or sid
-        outdir = os.path.join(COLLECT_ROOT, folder_name)
+
+        # 文件夹名：优先用文档里的编号+源名（改编号自动跟着变），并自动迁移旧夹
+        doc = doc_sources().get(sid)
+        if doc and _resolve_folder:
+            outdir = _resolve_folder(sid, doc['name'], COLLECT_ROOT)
+        elif doc:
+            outdir = os.path.join(COLLECT_ROOT,
+                                  re.sub(r'[\\/:*?"<>|]', '-', ('%s %s' % (sid, doc['name'])))[:60])
+        else:
+            # 文档里没这个源（可能已被删）→ 跳过，不落盘
+            print('  %-4s %-24s 文档里已无此源，跳过落盘' % (sid, src_name))
+            continue
+
         os.makedirs(outdir, exist_ok=True)
+        folder_name = os.path.basename(outdir)
         outfile = os.path.join(outdir, '%s_%s.md' % (sid, today))
         head = ('# %s · %s\n\n> 源：%s ｜ 抓取：%s ｜ 条数：%d\n\n---\n\n'
                 % (src_name, today, sid, j.get('fetched_at', ''), len(items)))
@@ -359,6 +366,13 @@ def save_watermark(wm):
 
 def main():
     print('=== 同步云端 → 本地 ===')
+    # 启动自检：关键文件在不在
+    try:
+        from core import preflight
+        _ok, _probs = preflight.check_all()
+        preflight.report(_probs)
+    except Exception as _e:
+        print('[自检] 跳过（%s）' % str(_e)[:60])
     prev = load_watermark()
     print('上次同步：%s' % prev.get('last_sync', '（首次）'))
 
