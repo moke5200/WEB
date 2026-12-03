@@ -120,12 +120,37 @@ SOURCES = [
 
     dict(id="b35", file="b35_x_useful.py", name="X 主号（有用组）",
          category="X", freq="12h", runs_on="local", needs_login=True,
+         cross_source_dedup=False, raw_lang="zh", output="json", enabled=False,
+         note="2026-12-03 野哥停用，改用 b38 X创意工坊榜单（更全）。代码留着，随时可开"),
+
+    dict(id="b38", file="b38_xworkmind.py", name="X 创意工坊榜单",
+         category="X", freq="1d", runs_on="local", needs_login=True,
          cross_source_dedup=False, raw_lang="zh", output="json", enabled=True,
-         note="本机跑，复用现有 _x_to_md_v3.py"),
+         note="xworkmind.com 榜单，一天一次，长文全要+推文曝光/飙升，输出到 b35-b36 X 目录"),
 
     dict(id="b37", file="b37_xhs_douyin.py", name="小红书/抖音热榜",
          category="热榜", freq="1d", runs_on="local", needs_login=True,
          cross_source_dedup=False, raw_lang="zh", output="json", enabled=True),
+
+    # ---------- 待做（源级开关已就位，代码还没写） ----------
+    # 野哥 2026-12-03：先留着，以后需要再写。要停用就把 enabled 改 False。
+    dict(id="a30", file="a30_game_mining.py", name="游戏挖掘（Epic 喜加一 + byrut + gamer520）",
+         category="游戏", freq="72h", runs_on="local", needs_login=False,
+         cross_source_dedup=False, raw_lang="zh", output="json", enabled=False,
+         note="待写代码；独立源，不影响其他源"),
+
+    dict(id="a31", file="a31_daily_digest.py", name="每日整理（按性质分类 S-G 分级）",
+         category="整理", freq="1d", runs_on="local", needs_login=False,
+         cross_source_dedup=False, raw_lang="zh", output="json", enabled=False,
+         note="待写代码；野哥说暂时不做，代码先留着"),
+
+    # ---------- B站源级开关 ----------
+    # 要暂停某个 UP：把他那一行注释掉（或在 bili_daily.py 的 UP 名单里删）。
+    # B站整体暂停：把下面这条 enabled 改 False。
+    dict(id="b40", file="b40_bili_daily.py", name="B站 29 UP 视频发现",
+         category="视频", freq="1d", runs_on="local", needs_login=True,
+         cross_source_dedup=False, raw_lang="zh", output="json", enabled=True,
+         note="源级开关：enabled=False 暂停整个 B站发现；单个 UP 在文档名单里删"),
 ]
 
 
