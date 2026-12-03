@@ -24,7 +24,7 @@ import traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-from core import translate, output, ledger as ledger_mod, schedule   # noqa: E402
+from core import translate, output, ledger as ledger_mod, schedule, preflight   # noqa: E402
 from core.http import JINA_CALLS               # noqa: E402
 from config import registry, settings          # noqa: E402
 
@@ -140,6 +140,11 @@ def main():
                 s["id"], s["name"], s.get("category", ""), s.get("freq", ""),
                 s.get("runs_on", "cloud"), "开" if s.get("enabled") else "关"))
         return
+
+    # 启动自检：关键文件在不在（缺了明确报，不静默跑空）
+    _ok, _probs = preflight.check_all()
+    preflight.report(_probs)
+    preflight.gate(_probs, raise_on_fatal=False)   # 不阻止，让能跑的源照跑
 
     targets = []
     if a.source:
