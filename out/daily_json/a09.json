@@ -1,11 +1,107 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-12-04 14:03",
+ "fetched_at": "2026-12-04 22:40",
  "items": [
   {
-   "title": "【出】甲骨文东京原邮免费号-158元/个",
-   "url": "https://www.nodeseek.com/post-1105644-1",
+   "title": "【收】美西家宽服务器",
+   "url": "https://www.nodeseek.com/post-1106898-1",
+   "summary": "有没有老哥推荐个美西家宽服务器，想给服务器做个落地",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "Codex的回复，参阅Openai的官方说明",
+   "url": "https://www.nodeseek.com/post-1106897-1",
+   "summary": "6.2系列模型或者OpenAI发布的每一代模型官方都有使用手册，内容详尽涵盖了前端、后端、日常对话、写作等种种场景：OpenAI使用指南提示词的效果很明显，我自己的手头项目Codex全部回复的正常对话，几乎没什么龙语。遇到被卡住的情况也会自己想办法推进，不是抽一鞭子动一下的样子。Dot的出现可以说远比Work和Ch",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "你们的codex 还在用吗 codex和gemini 对比感觉有点不行了",
+   "url": "https://www.nodeseek.com/post-1106893-1",
+   "summary": "下午用Codexastra和geminineon分别写了个调研报告gemini完胜",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "730元出一个DC4六位TG",
+   "url": "https://www.nodeseek.com/post-1106892-1",
+   "summary": "ID6881202014年DC4联系TG:@Norte_bot",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "付费gemini学生认证",
+   "url": "https://www.nodeseek.com/post-1106891-1",
+   "summary": "我要开学生认证私信我注意不是我能开",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "workbuddy国内版是不让反代了吗",
+   "url": "https://www.nodeseek.com/post-1106890-1",
+   "summary": "他是真好用啊，有没有大佬解决",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "标题:breadcloud 疑似跑路,VPS 失联,大家有什么应对经验吗?",
+   "url": "https://www.nodeseek.com/post-1106889-1",
+   "summary": "两天前我在breadcloud的VPS突然断连,发工单和其他联系方式都没有回复,现在无法登录控制面板,也无法操作服务器。想请教各位:有没有其他breadcloud用户遇到同样情况?这种情况下数据还有可能找回吗?我正在找新的VPS,有什么靠谱的推荐或避坑建议?谢谢大家。",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "求性价比高的台湾落地机厂商推荐",
+   "url": "https://www.nodeseek.com/post-1106888-1",
+   "summary": "rt，请问有哪些便宜好用的台湾落地机，家不家宽无所谓，要支持本地流媒体解锁，像动画疯之类的",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【收】NoBrand SHAIX-JP-IND-YEARLY-5-CM",
+   "url": "https://www.nodeseek.com/post-1106887-1",
    "summary": "",
    "published": "Fri, 04 Dec 2026",
    "author": "",
@@ -16,9 +112,9 @@
    "media": []
   },
   {
-   "title": "日区学生 740日元 pro 那个 啥时候结束？",
-   "url": "https://www.nodeseek.com/post-1105642-1",
-   "summary": "俩号大号买了～小号还没下手。。。。纠结中～～要两个号都买了防止一个失效吗？？毕竟一个月30还在犹豫中。只是做视频做自媒体还没有多少收入呢不知道抖音伙伴计划起来后一万播放量会不会有收入？都没怎么用到反重力～～还怎么最大利用这个pro呢？求大佬解惑",
+   "title": "用哈基米Neon破解英伟达闭源驱动，v100性能再提升26%,附github开源地址",
+   "url": "https://www.nodeseek.com/post-1106886-1",
+   "summary": "https://github.com/nvdriver/nvdriver/tree/master其余的主要提升如下：显存带宽提升26.6%：单卡从821.85GB/s提至1,040.75GB/s（八卡实测合计约8.33TB/s）。FP16矩阵计算性能提升9.3%：从97.69TFLOPS提至106.82TFLOPS",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -28,9 +124,9 @@
    "media": []
   },
   {
-   "title": "想找便宜的杜甫或者vps，玩PT，有推荐的吗？",
-   "url": "https://www.nodeseek.com/post-1105641-1",
-   "summary": "最好机械盘1T-2T带宽1G",
+   "title": "谷歌账号风控求助",
+   "url": "https://www.nodeseek.com/post-1106885-1",
+   "summary": "因为之前用过接码平台接码,账号被风控要求用接码的号码对应的手机扫码,开了两步和辅助邮箱验证,现在账号是显示停用,申请过辅助邮箱验证恢复账号,现在不管走什么步骤都会回到扫码,自己手机扫码只会无法验证,有佬知道怎么解决吗,可以有偿",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -40,9 +136,9 @@
    "media": []
   },
   {
-   "title": "币安/欧意收200U",
-   "url": "https://www.nodeseek.com/post-1105640-1",
-   "summary": "带价格PM",
+   "title": "【交易中】18r出 shandun UK 9929 ISP $3/月",
+   "url": "https://www.nodeseek.com/post-1106884-1",
+   "summary": "摸了下，不适合我，刚买的，NS",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -52,9 +148,9 @@
    "media": []
   },
   {
-   "title": "有没有malibu换corona的",
-   "url": "https://www.nodeseek.com/post-1105639-1",
-   "summary": "最近9929卡到爆炸，想换malibu了",
+   "title": "（出）PPF Glide S1 月付4.75",
+   "url": "https://www.nodeseek.com/post-1106882-1",
+   "summary": "我不知道价格，带价来，合适就出了，先来后到",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -64,8 +160,8 @@
    "media": []
   },
   {
-   "title": "拼团购买并合用DMIT.LAX的Pro和EB是否是当下性价比最高的选择？",
-   "url": "https://www.nodeseek.com/post-1105638-1",
+   "title": "收 vps.taxi jp 10刀",
+   "url": "https://www.nodeseek.com/post-1106881-1",
    "summary": "",
    "published": "Fri, 04 Dec 2026",
    "author": "",
@@ -76,9 +172,9 @@
    "media": []
   },
   {
-   "title": "GPT重置完又慢又傻",
-   "url": "https://www.nodeseek.com/post-1105637-1",
-   "summary": "连着两天重置，现在GPT根本没法用，又慢又傻，重置前用着还行，重置完干活我还得盯着，中途指不定干哪去了",
+   "title": "推送了 推送了V14.3.8",
+   "url": "https://www.nodeseek.com/post-1106880-1",
+   "summary": "不错比上一个版本强V14.3.8小道敢自己走了，有倒车功能。不过好像还没有自动换挡。",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -88,153 +184,9 @@
    "media": []
   },
   {
-   "title": "【第九弹抽奖】5 台 NAT HK 机器，通过 Nidora 面板开通。顺便测一下面板的实际使用情况，看看还有没有 BUG。",
-   "url": "https://www.nodeseek.com/post-1105636-1",
-   "summary": "",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "刚注册的账号 Gemini 打不开",
-   "url": "https://www.nodeseek.com/post-1105635-1",
-   "summary": "rt应该不是网络原因，同一网络下老号可以直接打开使用，是哪里资料还没有修改吗手机号已绑定gg卡唯一的区别是网络与注册时的网络不同",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "谷歌工程师拿脚做的Geminiapp吗？",
-   "url": "https://www.nodeseek.com/post-1105634-1",
-   "summary": "一个chat模式深度搜索3小时了还没有结果而且非常慢经常报错出问题这方面chatgpt还是太领先了",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "【出】 GreenCloud BudgetKVMSJC-2",
-   "url": "https://www.nodeseek.com/post-1105633-1",
-   "summary": "110原油出",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "Google验证，看到今天很多帖子说，同设备google账号登出问题。",
-   "url": "https://www.nodeseek.com/post-1105632-1",
-   "summary": "我大概是3天前，遇到的，windows电脑，chrome5个个人资料，5个账号，遇到了全部暂停，应该是风控，然后全部要重新登录，但是是正常风控，只需要手机gmail验证就行，然后agy只登录了一个账号，没有遇到验证问题。今天很多人情况也是被登出，需要验证，但是很多人我看是需要扫码？这是风控升级的表现？还有就是agy",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "在卡网看了下，ultra 20x家庭组席位1个160",
-   "url": "https://www.nodeseek.com/post-1105631-1",
-   "summary": "能拼车20x的肯定都是重度用户，反重力一刷新就往死里蹬基本1-2天就没了平均每个人只有3.33倍pro额度，你蹬慢了就是血亏网页端pro都很难用完，ultra5x就是无限网页学生日区大概30r一个pro额度6人车ultra20x大概50r一个pro额度(蹬的快就赚慢就血亏)，这是逼着大家一起猛蹬",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "100 出剩余价值 120 的 ZOUTER DE",
-   "url": "https://www.nodeseek.com/post-1105630-1",
-   "summary": "",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "租ks-6，有向出租的大佬么",
-   "url": "https://www.nodeseek.com/post-1105629-1",
-   "summary": "rt,想租ovhks-6一个月",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "溢价40收ppf lift m2",
-   "url": "https://www.nodeseek.com/post-1105628-1",
-   "summary": "如题",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "出一套gemini土区20X成品号",
-   "url": "https://www.nodeseek.com/post-1105626-1",
-   "summary": "土区appleID+google账号，已开好20x，反重力可用，号里还有270里拉，480r出",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "电信跨9929和联通跨gia体验如何呢",
-   "url": "https://www.nodeseek.com/post-1105625-1",
-   "summary": "已知移动跨gia和9929貌似体验都不太好，电信跨9929和联通跨gia有没有佬实际体验过如何",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "为啥都说台湾hinet ip已经烂完了",
-   "url": "https://www.nodeseek.com/post-1105624-1",
-   "summary": "",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "[NQ] 刚买的HKT Gamer 777M",
-   "url": "https://www.nodeseek.com/post-1105623-1",
-   "summary": "但我的v6啊🎬IP质量########################################################################[1mIP质量体检报告：[36m218.103.*.*[0m[4mhttps://github.com/xykt/IPQuality[0mbash&",
+   "title": "# 🌹通拓发卡🌹抽奖一个GV注册的TG美国号🌹",
+   "url": "https://www.nodeseek.com/post-1106879-1",
+   "summary": "🌹通拓发卡🌹销售Gmail;GV永久号;TG:美国手机号｜🌹通拓发卡网链接🌹🌹通拓发卡🌹抽奖一个GV注册的TG美国号🌹回复即可参与🌹开奖链接🌹🌹🌹通拓发卡🌹销售Gmail;GV永久号;TG:美国手机号｜🌹通拓发卡网链接https://fk.369088.xyz",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",

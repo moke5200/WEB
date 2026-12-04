@@ -1,19 +1,6 @@
 {
  "id": "a08",
  "name": "异次元",
- "fetched_at": "2026-12-04 14:03",
- "items": [
-  {
-   "title": "Glance SSH 终端管理器 - iPhone 连接服务器 (支持 SFTP / S3 文件传输)",
-   "url": "https://www.iplaysoft.com/p/glance-ssh",
-   "summary": "出门没带电脑，有时需要 SSH 登录服务器去看一眼日志、做简单的操作，或者还得上传下载文件。这时候，如果你使用 iPhone (iOS) 可能就需要下载多款不同的 APP 才能搞定了。 Glance SSH 把 SSH 终端、SFTP 文件管理和 Amazon S3 放进了同一个 App。 平时要管理 VPS 服务器、维护家里的 NAS 或者 PVE 主机等",
-   "published": "2026-12-03 18:08",
-   "author": "",
-   "source": "a08",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  }
- ]
+ "fetched_at": "2026-12-04 22:40",
+ "items": []
 }
