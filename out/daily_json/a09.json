@@ -1,12 +1,12 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-12-04 22:40",
+ "fetched_at": "2026-12-05 06:27",
  "items": [
   {
-   "title": "【收】美西家宽服务器",
-   "url": "https://www.nodeseek.com/post-1106898-1",
-   "summary": "有没有老哥推荐个美西家宽服务器，想给服务器做个落地",
+   "title": "请教大神，论坛用户名是改不了吗？",
+   "url": "https://www.nodeseek.com/post-1107366-1",
+   "summary": "如题，我找了半天找不到更改的地方，所以NS论坛的用户是改不了吗？",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -16,9 +16,9 @@
    "media": []
   },
   {
-   "title": "Codex的回复，参阅Openai的官方说明",
-   "url": "https://www.nodeseek.com/post-1106897-1",
-   "summary": "6.2系列模型或者OpenAI发布的每一代模型官方都有使用手册，内容详尽涵盖了前端、后端、日常对话、写作等种种场景：OpenAI使用指南提示词的效果很明显，我自己的手头项目Codex全部回复的正常对话，几乎没什么龙语。遇到被卡住的情况也会自己想办法推进，不是抽一鞭子动一下的样子。Dot的出现可以说远比Work和Ch",
+   "title": "无线键盘坏了，之前一直用罗技的，但是感觉质量不行，有没有代码大佬，敲击猛烈的给推荐一个，使用频率很高",
+   "url": "https://www.nodeseek.com/post-1107365-1",
+   "summary": "要抗造的，现在用这个罗技MX，不得行",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -28,9 +28,9 @@
    "media": []
   },
   {
-   "title": "你们的codex 还在用吗 codex和gemini 对比感觉有点不行了",
-   "url": "https://www.nodeseek.com/post-1106893-1",
-   "summary": "下午用Codexastra和geminineon分别写了个调研报告gemini完胜",
+   "title": "sub-store统一订阅，大家如何生成的",
+   "url": "https://www.nodeseek.com/post-1107364-1",
+   "summary": "所有平台，客户端都使用同一个订阅。",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -40,9 +40,9 @@
    "media": []
   },
   {
-   "title": "730元出一个DC4六位TG",
-   "url": "https://www.nodeseek.com/post-1106892-1",
-   "summary": "ID6881202014年DC4联系TG:@Norte_bot",
+   "title": "3张 V100 32G (无NVLink) 跑 DeepSeek-V4.1-Flash IQ1_M 实测，512K 上下文 30~62 tok/s，求教还能怎么压榨",
+   "url": "https://www.nodeseek.com/post-1107363-1",
+   "summary": "前阵子折腾完2×V100跑Qwen3.8后，最近上了3张V100-SXM232G，直接把552B的DeepSeek-V4.1-Flash拉起来了，发下实测数据顺便问问大佬们还有没有优化空间。配置：GPU：3×TeslaV100-SXM2-32GB（96G显存，PCIe互联，无NVLink）宿主机：8vCPU+62G",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -52,9 +52,9 @@
    "media": []
   },
   {
-   "title": "付费gemini学生认证",
-   "url": "https://www.nodeseek.com/post-1106891-1",
-   "summary": "我要开学生认证私信我注意不是我能开",
+   "title": "【打折出】土区apple ID+7812里拉余额，今晚10点过风控",
+   "url": "https://www.nodeseek.com/post-1107362-1",
+   "summary": "7812里拉=1019人民币，今晚10点10分过72h900改邮箱出",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -64,44 +64,8 @@
    "media": []
   },
   {
-   "title": "workbuddy国内版是不让反代了吗",
-   "url": "https://www.nodeseek.com/post-1106890-1",
-   "summary": "他是真好用啊，有没有大佬解决",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "标题:breadcloud 疑似跑路,VPS 失联,大家有什么应对经验吗?",
-   "url": "https://www.nodeseek.com/post-1106889-1",
-   "summary": "两天前我在breadcloud的VPS突然断连,发工单和其他联系方式都没有回复,现在无法登录控制面板,也无法操作服务器。想请教各位:有没有其他breadcloud用户遇到同样情况?这种情况下数据还有可能找回吗?我正在找新的VPS,有什么靠谱的推荐或避坑建议?谢谢大家。",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "求性价比高的台湾落地机厂商推荐",
-   "url": "https://www.nodeseek.com/post-1106888-1",
-   "summary": "rt，请问有哪些便宜好用的台湾落地机，家不家宽无所谓，要支持本地流媒体解锁，像动画疯之类的",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "【收】NoBrand SHAIX-JP-IND-YEARLY-5-CM",
-   "url": "https://www.nodeseek.com/post-1106887-1",
+   "title": "溢价收Hosthatch 1T, 60刀3年款地区不限",
+   "url": "https://www.nodeseek.com/post-1107361-1",
    "summary": "",
    "published": "Fri, 04 Dec 2026",
    "author": "",
@@ -112,9 +76,9 @@
    "media": []
   },
   {
-   "title": "用哈基米Neon破解英伟达闭源驱动，v100性能再提升26%,附github开源地址",
-   "url": "https://www.nodeseek.com/post-1106886-1",
-   "summary": "https://github.com/nvdriver/nvdriver/tree/master其余的主要提升如下：显存带宽提升26.6%：单卡从821.85GB/s提至1,040.75GB/s（八卡实测合计约8.33TB/s）。FP16矩阵计算性能提升9.3%：从97.69TFLOPS提至106.82TFLOPS",
+   "title": "hermes跑的mt5自动化炒币",
+   "url": "https://www.nodeseek.com/post-1107360-1",
+   "summary": "基于新闻情绪因子开发的。",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -124,9 +88,9 @@
    "media": []
   },
   {
-   "title": "谷歌账号风控求助",
-   "url": "https://www.nodeseek.com/post-1106885-1",
-   "summary": "因为之前用过接码平台接码,账号被风控要求用接码的号码对应的手机扫码,开了两步和辅助邮箱验证,现在账号是显示停用,申请过辅助邮箱验证恢复账号,现在不管走什么步骤都会回到扫码,自己手机扫码只会无法验证,有佬知道怎么解决吗,可以有偿",
+   "title": "【收】溢价450收绿云gen2 25刀",
+   "url": "https://www.nodeseek.com/post-1107359-1",
+   "summary": "坐等有意联系啊",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -136,9 +100,9 @@
    "media": []
   },
   {
-   "title": "【交易中】18r出 shandun UK 9929 ISP $3/月",
-   "url": "https://www.nodeseek.com/post-1106884-1",
-   "summary": "摸了下，不适合我，刚买的，NS",
+   "title": "【nq】rise-s 9700x",
+   "url": "https://www.nodeseek.com/post-1107357-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m46.105.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -148,9 +112,9 @@
    "media": []
   },
   {
-   "title": "（出）PPF Glide S1 月付4.75",
-   "url": "https://www.nodeseek.com/post-1106882-1",
-   "summary": "我不知道价格，带价来，合适就出了，先来后到",
+   "title": "有没有做空比特币的大佬",
+   "url": "https://www.nodeseek.com/post-1107355-1",
+   "summary": "有没有做空比特币的大佬这行情杀疯了吧",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -160,9 +124,9 @@
    "media": []
   },
   {
-   "title": "收 vps.taxi jp 10刀",
-   "url": "https://www.nodeseek.com/post-1106881-1",
-   "summary": "",
+   "title": "【EUK 抽奖】鲁贝 Ryzen 7 9700X 高性能版上线：CPU 低超售、上下行 1G、流量不限，回帖抽 2 台",
+   "url": "https://www.nodeseek.com/post-1107354-1",
+   "summary": "【EUKVPS】鲁贝Ryzen79700X高性能版上线：CPU低超售、上下行1G、流量不限，回帖抽2台EUK在法国OVH鲁贝机房新上了一条「高性能版」，适合建站、编译、跑容器这类吃单核的用途。官网：https://eukvps.com配置项目说明CPUAMDRyzen79700X（Zen5），全核4.66GHz，C",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -172,9 +136,9 @@
    "media": []
   },
   {
-   "title": "推送了 推送了V14.3.8",
-   "url": "https://www.nodeseek.com/post-1106880-1",
-   "summary": "不错比上一个版本强V14.3.8小道敢自己走了，有倒车功能。不过好像还没有自动换挡。",
+   "title": "发现一个okx低于1u2u小金额不让提币的小技巧：",
+   "url": "https://www.nodeseek.com/post-1107353-1",
+   "summary": "先闪兑成bnb，然后提bnb(走bep20链)基本没有最低限额，提到钱包再换回u(留小数点最后一位零头当gas费就足够了)",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",
@@ -184,9 +148,69 @@
    "media": []
   },
   {
-   "title": "# 🌹通拓发卡🌹抽奖一个GV注册的TG美国号🌹",
-   "url": "https://www.nodeseek.com/post-1106879-1",
-   "summary": "🌹通拓发卡🌹销售Gmail;GV永久号;TG:美国手机号｜🌹通拓发卡网链接🌹🌹通拓发卡🌹抽奖一个GV注册的TG美国号🌹回复即可参与🌹开奖链接🌹🌹🌹通拓发卡🌹销售Gmail;GV永久号;TG:美国手机号｜🌹通拓发卡网链接https://fk.369088.xyz",
+   "title": "【国际互联测试】海创 HytronVPS WPC-10-Server-1",
+   "url": "https://www.nodeseek.com/post-1107352-1",
+   "summary": "测试脚本：yabs.sh之前测的NQ+TQ链接：https://www.nodeseek.com/post-1103215-1地区测速服务商↑上传(Mbps)↓下载(Mbps)延迟(ms)🇭🇰香港Leaseweb4,8203,8700.586🇸🇬新加坡Leaseweb4,5402,44033.392🇯🇵",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "看来比特币归零真的指日可待了？",
+   "url": "https://www.nodeseek.com/post-1107350-1",
+   "summary": "?",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "有点U 想买BTC 咋买,U在钱包里。热钱包。",
+   "url": "https://www.nodeseek.com/post-1107349-1",
+   "summary": "有点U想买BTC咋买,U在钱包里。热钱包。",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "chatgpt 真的不是一般的难用了现在，怪不得被曝收入下降不及预期",
+   "url": "https://www.nodeseek.com/post-1107348-1",
+   "summary": "一个简单的需求，排查一下我代理插件的DNS配置，二者一模一样的提示词，codex6.2solhigh，根本提供不了任何有真正价值的信息，不说人话；GEMINI用的反重力neonhigh，很快就开始对比，查错，出方案，不是一个级别的输出。GPT不是好不好用，是能不能用的问题了；GPT（上）和gemini（下）查错GP",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "HK 有哪家做性能鸡国际互联好一些的，求推荐",
+   "url": "https://www.nodeseek.com/post-1107347-1",
+   "summary": "想拿来干点重体力活，现在这些线路鸡，落地鸡，都不抗操，两下就操翻了。又是重启又是趴窝的。求大佬指点。海创有个EPYC但是切了几百份卖性能CPU也切成计算器了。不需要任何大陆优化",
+   "published": "Fri, 04 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "看完黄仁勋 11 小时听证会的唯一感受",
+   "url": "https://www.nodeseek.com/post-1107346-1",
+   "summary": "我想问，黄乐真的是间谍吗？大家怎么看👀",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a09",

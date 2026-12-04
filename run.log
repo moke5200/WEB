@@ -35,22 +35,20 @@
     影响：创意工坊（b38）
   → 可能是挪位置了。请提供新路径，我改代码。
 ============================================================
-本轮跑 7 个源：a01, a02, a03, a04, a08, a09, a21
+本轮跑 9 个源：a01, a02, a03, a04, a08, a09, a11, a12, a21
 ============================================================
-台账 seen_items.json：已有 1618 条（更新于 2026-12-04 14:04）
+台账 seen_items.json：已有 1636 条（更新于 2026-12-04 22:40）
 [a01] linux.do 云资源版 开始
-    [a01] 列表页 1 失败: HTTP Error 401: Unauthorized
-    [a01] 列表页 2 失败: HTTP Error 401: Unauthorized
 [a01] 写入 001.md 0 条 → /home/runner/work/WEB/WEB/out/001.md
 [a01] 完成：抓 0 / 新 0 / 台账重复 0
 [a02] linux.do 福利版 开始
-    [a02] 列表 page1 失败 http=-1 via=jina
+    [a02] 列表 page1 失败 http=200 via=jina
 [a02] 完成：抓 0 / 新 0 / 台账重复 0
 [a03] 什么值得买 开始
     [a03] 精选好价 p1 商品 0
     [a03] 精选好价 p2 商品 20
-    [a03] 发现频道 p1 商品 19
-    [a03] 发现频道 p2 商品 17
+    [a03] 发现频道 p1 商品 20
+    [a03] 发现频道 p2 商品 18
 [a03] 异常：Item.__init__() missing 1 required positional argument: 'url'
 Traceback (most recent call last):
   File "/home/runner/work/WEB/WEB/collector/run.py", line 70, in run_one
@@ -65,16 +63,24 @@ Traceback (most recent call last):
 TypeError: Item.__init__() missing 1 required positional argument: 'url'
 [a04] 少数派 开始
     [a04] RSS 取 10 条（via direct）
-    [a04] 收 2 条（过滤 0）
-[a04] 完成：抓 2 / 新 2 / 台账重复 0
+    [a04] 收 0 条（过滤 0）
+[a04] 完成：抓 0 / 新 0 / 台账重复 0
 [a08] 异次元 开始
     [a08] RSS 取 30 条（via direct）
     [a08] 收 0 条（过滤 0）
 [a08] 完成：抓 0 / 新 0 / 台账重复 0
 [a09] NodeSeek 开始
     [a09] RSS 取 20 条（via direct）
-    [a09] 收 16 条（过滤 4）
-[a09] 完成：抓 16 / 新 16 / 台账重复 0
+    [a09] 收 18 条（过滤 2）
+[a09] 完成：抓 18 / 新 18 / 台账重复 0
+[a11] aihot.news 开始
+    [a11] RSS 取 0 条（via jina）
+    [a11] 收 0 条（过滤 0）
+[a11] 完成：抓 0 / 新 0 / 台账重复 0
+[a12] AgentUseCases 开始
+    [a12] RSS 取 60 条（via direct）
+    [a12] 收 9 条（过滤 0）
+[a12] 完成：抓 9 / 新 9 / 台账重复 0
 [a21] 知乎热榜 开始
 [a21] 异常：[Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
 Traceback (most recent call last):
@@ -87,7 +93,7 @@ Traceback (most recent call last):
     with open(filename) as f:
          ^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
-    [台账] 写入 seen_items.json：1636 条
+    [台账] 写入 seen_items.json：1663 条
 
 ============================================================
 汇总
@@ -95,14 +101,16 @@ FileNotFoundError: [Errno 2] No such file or directory: 'F:\\Program Files\\DS H
 OK  a01   linux.do 云资源版            抓   0 新   0 重复   0
         ! 列表页无内容
 OK  a02   linux.do 福利版             抓   0 新   0 重复   0
-        ! 列表 page1 http=-1
+        ! 列表 page1 http=200
 FAIL a03   什么值得买                    抓   0 新   0 重复   0
         ! TypeError: Item.__init__() missing 1 required positional argument: 'url'
-OK  a04   少数派                      抓   2 新   2 重复   0
+OK  a04   少数派                      抓   0 新   0 重复   0
 OK  a08   异次元                      抓   0 新   0 重复   0
-OK  a09   NodeSeek                 抓  16 新  16 重复   0
+OK  a09   NodeSeek                 抓  18 新  18 重复   0
+OK  a11   aihot.news               抓   0 新   0 重复   0
+OK  a12   AgentUseCases            抓   9 新   9 重复   0
 FAIL a21   知乎热榜                     抓   0 新   0 重复   0
         ! FileNotFoundError: [Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
 
 Jina 请求数：2
-台账：1636 条 → /home/runner/work/WEB/WEB/state/seen_items.json
+台账：1663 条 → /home/runner/work/WEB/WEB/state/seen_items.json
