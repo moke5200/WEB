@@ -378,6 +378,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/add-unit-tests-to-a-forgotten-node-js-backend"
   },
+  "auc:https://agentusecases.ai/use-case/analyze-large-data-files-and-clean-up-spreadsheets": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/analyze-large-data-files-and-clean-up-spreadsheets"
+  },
   "auc:https://agentusecases.ai/use-case/analyze-rental-deals-with-live-market-data": {
    "first_seen": "2026-12-02",
    "platform": "auc",
@@ -461,6 +468,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/automate-the-full-seo-workflow-from-crawl-to-cms-publish"
+  },
+  "auc:https://agentusecases.ai/use-case/automate-web-page-tasks-in-the-browser": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/automate-web-page-tasks-in-the-browser"
   },
   "auc:https://agentusecases.ai/use-case/book-a-united-flight-through-an-agent-with-step-approval": {
    "first_seen": "2026-11-30",
@@ -553,6 +567,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-a-remote-web-ide-for-codex-with-codex"
   },
+  "auc:https://agentusecases.ai/use-case/build-a-streamlining-app-with-ui-from-simple-prompts": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-streamlining-app-with-ui-from-simple-prompts"
+  },
   "auc:https://agentusecases.ai/use-case/build-an-android-app-to-a-working-apk-in-two-prompts": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -616,12 +637,40 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/buy-groceries-through-a-walmart-account"
   },
+  "auc:https://agentusecases.ai/use-case/cancel-a-meal-subscription-and-get-a-refund-via-support-agen": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/cancel-a-meal-subscription-and-get-a-refund-via-support-agen"
+  },
+  "auc:https://agentusecases.ai/use-case/check-unused-credit-card-benefits-monthly": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/check-unused-credit-card-benefits-monthly"
+  },
   "auc:https://agentusecases.ai/use-case/clean-up-a-facebook-timeline-ended-in-suspension": {
    "first_seen": "2026-11-28",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/clean-up-a-facebook-timeline-ended-in-suspension"
+  },
+  "auc:https://agentusecases.ai/use-case/code-and-orchestrate-servers-from-gemini-s-remote-computer": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/code-and-orchestrate-servers-from-gemini-s-remote-computer"
+  },
+  "auc:https://agentusecases.ai/use-case/collect-valid-local-coupons-from-a-coupon-site": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/collect-valid-local-coupons-from-a-coupon-site"
   },
   "auc:https://agentusecases.ai/use-case/complete-the-annual-bookkeeping-checklist-for-the-accountant": {
    "first_seen": "2026-11-30",
@@ -636,6 +685,20 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/configure-a-raspberry-pi-syslog-server-and-cloudflared"
+  },
+  "auc:https://agentusecases.ai/use-case/create-blender-animations": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/create-blender-animations"
+  },
+  "auc:https://agentusecases.ai/use-case/edit-launch-videos-by-directing-an-agent": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/edit-launch-videos-by-directing-an-agent"
   },
   "auc:https://agentusecases.ai/use-case/extract-client-data-from-thousands-of-invoice-files": {
    "first_seen": "2026-12-03",
@@ -679,6 +742,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/find-buyers-and-draft-outreach-emails-for-founders"
   },
+  "auc:https://agentusecases.ai/use-case/find-contact-information-online": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/find-contact-information-online"
+  },
   "auc:https://agentusecases.ai/use-case/find-enrich-and-push-sales-prospects-into-hubspot": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -713,6 +783,20 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/get-a-morning-phone-call-briefing-and-email-follow-up-remind"
+  },
+  "auc:https://agentusecases.ai/use-case/group-open-tabs-and-add-amazon-items-to-cart": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/group-open-tabs-and-add-amazon-items-to-cart"
+  },
+  "auc:https://agentusecases.ai/use-case/handle-family-admin-and-email-populate-tasks-from-voice": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/handle-family-admin-and-email-populate-tasks-from-voice"
   },
   "auc:https://agentusecases.ai/use-case/handle-linkedin-backlog-and-life-admin-tasks-with-a-bot": {
    "first_seen": "2026-11-28",
@@ -819,6 +903,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/manage-sandboxed-coding-agents-like-tickets"
   },
+  "auc:https://agentusecases.ai/use-case/negotiate-out-the-door-car-prices-with-dealers-anonymously": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/negotiate-out-the-door-car-prices-with-dealers-anonymously"
+  },
   "auc:https://agentusecases.ai/use-case/offload-daily-news-and-growing-chunks-of-work-to-an-agent": {
    "first_seen": "2026-12-03",
    "platform": "auc",
@@ -839,6 +930,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows"
+  },
+  "auc:https://agentusecases.ai/use-case/order-items-through-alexa-via-another-bot": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/order-items-through-alexa-via-another-bot"
   },
   "auc:https://agentusecases.ai/use-case/organize-browser-bookmarks-into-categories": {
    "first_seen": "2026-11-29",
@@ -882,12 +980,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/prepare-bulk-social-posts-for-buffer-or-metricool"
   },
+  "auc:https://agentusecases.ai/use-case/price-shop-a-camera-lens-across-10-retailers": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/price-shop-a-camera-lens-across-10-retailers"
+  },
   "auc:https://agentusecases.ai/use-case/process-github-issues-into-pull-requests-overnight": {
    "first_seen": "2026-11-28",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/process-github-issues-into-pull-requests-overnight"
+  },
+  "auc:https://agentusecases.ai/use-case/produce-videos-through-an-ai-driven-video-production-pipelin": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/produce-videos-through-an-ai-driven-video-production-pipelin"
   },
   "auc:https://agentusecases.ai/use-case/pull-nutrition-and-fitness-data-into-one-dashboard": {
    "first_seen": "2026-11-28",
@@ -937,6 +1049,20 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/research-stocks-with-claude-copying-broker-data-by-hand"
+  },
+  "auc:https://agentusecases.ai/use-case/research-whether-to-buy-a-product": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/research-whether-to-buy-a-product"
+  },
+  "auc:https://agentusecases.ai/use-case/resolve-an-it-ticket-start-to-finish-in-the-browser": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/resolve-an-it-ticket-start-to-finish-in-the-browser"
   },
   "auc:https://agentusecases.ai/use-case/reverse-engineer-claude-desktop-s-cowork-architecture-from-m": {
    "first_seen": "2026-12-03",
@@ -1022,6 +1148,27 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-devops-incident-response-and-monitoring-with-zapier-agen"
   },
+  "auc:https://agentusecases.ai/use-case/run-image-generation-and-multi-turn-projects-with-an-agent": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-image-generation-and-multi-turn-projects-with-an-agent"
+  },
+  "auc:https://agentusecases.ai/use-case/run-most-of-business-payroll-before-work-starts": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-most-of-business-payroll-before-work-starts"
+  },
+  "auc:https://agentusecases.ai/use-case/run-planned-coding-work-overnight-with-a-software-factory-ha": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-planned-coding-work-overnight-with-a-software-factory-ha"
+  },
   "auc:https://agentusecases.ai/use-case/run-slow-background-reports-and-research-on-a-mac-mini": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -1099,6 +1246,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/set-up-transactional-email-for-an-app"
   },
+  "auc:https://agentusecases.ai/use-case/solve-a-stuck-python-script-project-with-an-agent": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/solve-a-stuck-python-script-project-with-an-agent"
+  },
   "auc:https://agentusecases.ai/use-case/sort-receipt-photos-for-tax-season-prep": {
    "first_seen": "2026-11-30",
    "platform": "auc",
@@ -1134,6 +1288,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/test-a-conversational-sdr-agent-in-n8n"
   },
+  "auc:https://agentusecases.ai/use-case/track-grocery-sales-and-manage-messages-and-calendar": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/track-grocery-sales-and-manage-messages-and-calendar"
+  },
   "auc:https://agentusecases.ai/use-case/transcribe-meeting-recordings-in-a-group-chat-bot": {
    "first_seen": "2026-11-30",
    "platform": "auc",
@@ -1155,12 +1316,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/triage-email-into-an-urgency-ranked-morning-summary"
   },
+  "auc:https://agentusecases.ai/use-case/triage-work-email-and-start-fixes-while-away": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/triage-work-email-and-start-fixes-while-away"
+  },
   "auc:https://agentusecases.ai/use-case/turn-a-dream-into-a-playable-web-game": {
    "first_seen": "2026-11-29",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/turn-a-dream-into-a-playable-web-game"
+  },
+  "auc:https://agentusecases.ai/use-case/turn-client-emails-into-asana-tasks-on-a-schedule": {
+   "first_seen": "2026-12-04",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/turn-client-emails-into-asana-tasks-on-a-schedule"
   },
   "auc:https://agentusecases.ai/use-case/turn-plain-english-ideas-into-working-n8n-workflows": {
    "first_seen": "2026-11-30",
@@ -1210,6 +1385,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/write-a-full-romance-novel-from-a-bible-and-blueprint"
+  },
+  "epic:72bd05148adb4e2cacb8b2efaa4c0297": {
+   "first_seen": "2026-12-04",
+   "platform": "epic",
+   "post_id": "72bd05148adb4e2cacb8b2efaa4c0297",
+   "source": "a18",
+   "url": "https://store.epicgames.com/zh-CN/free-games"
   },
   "github:https://github.com/HKUDS/CLI-Anything": {
    "first_seen": "2026-11-28",
@@ -2352,6 +2534,244 @@
    "source": "a15",
    "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923"
   },
+  "hn:50742379": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50742379",
+   "source": "a15",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+  },
+  "hn:50742477": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50742477",
+   "source": "a15",
+   "url": "https://ai-killchain.airwars.org/"
+  },
+  "hn:50744609": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50744609",
+   "source": "a15",
+   "url": "https://blog.cloudflare.com/project-quantum-leap"
+  },
+  "hn:50744619": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50744619",
+   "source": "a15",
+   "url": "https://github.com/hyscaler/HyScribe"
+  },
+  "hn:50744748": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50744748",
+   "source": "a15",
+   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
+  },
+  "hn:50745141": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50745141",
+   "source": "a15",
+   "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet"
+  },
+  "hn:50745164": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50745164",
+   "source": "a15",
+   "url": "https://harmful.cat-v.org/software"
+  },
+  "hn:50745210": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50745210",
+   "source": "a15",
+   "url": "https://ruxytrace.com/research/thought-transfer"
+  },
+  "hn:50745275": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50745275",
+   "source": "a15",
+   "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236"
+  },
+  "hn:50745806": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50745806",
+   "source": "a15",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics"
+  },
+  "hn:50746009": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50746009",
+   "source": "a15",
+   "url": "https://github.com/giovantenne/nixorium"
+  },
+  "hn:50746447": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50746447",
+   "source": "a15",
+   "url": "https://www.grilled.media/feed-a-bee"
+  },
+  "hn:50746592": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50746592",
+   "source": "a15",
+   "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a"
+  },
+  "hn:50747415": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50747415",
+   "source": "a15",
+   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778"
+  },
+  "hn:50747426": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50747426",
+   "source": "a15",
+   "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings"
+  },
+  "hn:50747624": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50747624",
+   "source": "a15",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+  },
+  "hn:50748168": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50748168",
+   "source": "a15",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+  },
+  "hn:50748433": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50748433",
+   "source": "a15",
+   "url": "https://github.com/pihedy/laravel-cobol"
+  },
+  "hn:50749139": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50749139",
+   "source": "a15",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+  },
+  "hn:50749376": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50749376",
+   "source": "a15",
+   "url": "https://openeurollm.eu/blog/prelude-announcement"
+  },
+  "hn:50749819": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50749819",
+   "source": "a15",
+   "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html"
+  },
+  "hn:50750276": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50750276",
+   "source": "a15",
+   "url": "https://tailscale.com/blog/pqc-key-exchange"
+  },
+  "hn:50750293": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50750293",
+   "source": "a15",
+   "url": "https://bfl.ai/blog/flux-3-1"
+  },
+  "hn:50750642": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50750642",
+   "source": "a15",
+   "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html"
+  },
+  "hn:50751083": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50751083",
+   "source": "a15",
+   "url": "https://nixos.org/blog/announcements/2026/nixos-2611"
+  },
+  "hn:50751730": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50751730",
+   "source": "a15",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules"
+  },
+  "hn:50751763": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50751763",
+   "source": "a15",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
+  },
+  "hn:50751970": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50751970",
+   "source": "a15",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+  },
+  "hn:50752383": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50752383",
+   "source": "a15",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance"
+  },
+  "hn:50752861": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50752861",
+   "source": "a15",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous"
+  },
+  "hn:50753804": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50753804",
+   "source": "a15",
+   "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
+  },
+  "hn:50754549": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50754549",
+   "source": "a15",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+  },
+  "hn:50754860": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50754860",
+   "source": "a15",
+   "url": "https://drawsolve.com/blog/building-with-ai"
+  },
+  "hn:50755448": {
+   "first_seen": "2026-12-04",
+   "platform": "hn",
+   "post_id": "50755448",
+   "source": "a15",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
   "iplaysoft:https://www.iplaysoft.com/1111.html": {
    "first_seen": "2026-11-27",
    "platform": "iplaysoft",
@@ -2463,6 +2883,13 @@
    "post_id": "",
    "source": "a08",
    "url": "https://www.iplaysoft.com/p/dedirock"
+  },
+  "iplaysoft:https://www.iplaysoft.com/p/glance-ssh": {
+   "first_seen": "2026-12-04",
+   "platform": "iplaysoft",
+   "post_id": "",
+   "source": "a08",
+   "url": "https://www.iplaysoft.com/p/glance-ssh"
   },
   "iplaysoft:https://www.iplaysoft.com/p/icloud": {
    "first_seen": "2026-11-27",
@@ -5495,6 +5922,188 @@
    "source": "a02",
    "url": "https://linux.do/t/topic/3292317"
   },
+  "linux.do:3297357": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297357",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297357"
+  },
+  "linux.do:3297362": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297362",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297362"
+  },
+  "linux.do:3297432": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297432",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297432"
+  },
+  "linux.do:3297456": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297456",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297456"
+  },
+  "linux.do:3297486": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297486",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297486"
+  },
+  "linux.do:3297489": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297489",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297489"
+  },
+  "linux.do:3297743": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297743",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297743"
+  },
+  "linux.do:3297918": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297918",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297918"
+  },
+  "linux.do:3297973": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3297973",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3297973"
+  },
+  "linux.do:3298139": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298139",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298139"
+  },
+  "linux.do:3298250": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298250",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298250"
+  },
+  "linux.do:3298467": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298467",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298467"
+  },
+  "linux.do:3298542": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298542",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298542"
+  },
+  "linux.do:3298622": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298622",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298622"
+  },
+  "linux.do:3298656": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298656",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298656"
+  },
+  "linux.do:3298759": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298759",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298759"
+  },
+  "linux.do:3298778": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298778",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298778"
+  },
+  "linux.do:3298797": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298797",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298797"
+  },
+  "linux.do:3298799": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298799",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298799"
+  },
+  "linux.do:3298925": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298925",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298925"
+  },
+  "linux.do:3298994": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3298994",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3298994"
+  },
+  "linux.do:3299141": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3299141",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3299141"
+  },
+  "linux.do:3299315": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3299315",
+   "source": "a01",
+   "url": "https://pan.quark.cn/s/10d404549425"
+  },
+  "linux.do:3299647": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3299647",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3299647"
+  },
+  "linux.do:3299732": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3299732",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3299732"
+  },
+  "linux.do:3299763": {
+   "first_seen": "2026-12-04",
+   "platform": "linux.do",
+   "post_id": "3299763",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3299763"
+  },
   "nodeseek:https://www.nodeseek.com/post-1086417-1": {
    "first_seen": "2026-11-27",
    "platform": "nodeseek",
@@ -7140,6 +7749,146 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1102674-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1105623-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105623-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105624-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105624-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105625-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105625-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105626-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105626-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105628-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105628-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105629-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105629-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105630-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105630-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105631-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105631-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105632-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105632-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105633-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105633-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105634-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105634-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105635-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105635-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105636-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105636-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105637-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105637-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105638-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105638-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105639-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105639-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105640-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105640-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105641-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105641-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105642-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105642-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1105644-1": {
+   "first_seen": "2026-12-04",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1105644-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -7195,6 +7944,27 @@
    "post_id": "",
    "source": "a16",
    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry": {
+   "first_seen": "2026-12-04",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/3/datasette-graphql": {
+   "first_seen": "2026-12-04",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/3/matthew-prince": {
+   "first_seen": "2026-12-04",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince"
   },
   "simonw:https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
    "first_seen": "2026-11-28",
@@ -9632,6 +10402,41 @@
    "source": "a04",
    "url": "https://sspai.com/post/119930"
   },
+  "sspai:119956": {
+   "first_seen": "2026-12-04",
+   "platform": "sspai",
+   "post_id": "119956",
+   "source": "a04",
+   "url": "https://sspai.com/post/119956"
+  },
+  "sspai:119957": {
+   "first_seen": "2026-12-04",
+   "platform": "sspai",
+   "post_id": "119957",
+   "source": "a04",
+   "url": "https://sspai.com/post/119957"
+  },
+  "sspai:119984": {
+   "first_seen": "2026-12-04",
+   "platform": "sspai",
+   "post_id": "119984",
+   "source": "a04",
+   "url": "https://sspai.com/post/119984"
+  },
+  "sspai:119988": {
+   "first_seen": "2026-12-04",
+   "platform": "sspai",
+   "post_id": "119988",
+   "source": "a04",
+   "url": "https://sspai.com/post/119988"
+  },
+  "sspai:119998": {
+   "first_seen": "2026-12-04",
+   "platform": "sspai",
+   "post_id": "119998",
+   "source": "a04",
+   "url": "https://sspai.com/post/119998"
+  },
   "sspai:84574": {
    "first_seen": "2026-12-03",
    "platform": "sspai",
@@ -10136,6 +10941,132 @@
    "source": "a10",
    "url": "https://www.v2ex.com/t/1261868"
   },
+  "v2ex:1262100": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262100",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262100"
+  },
+  "v2ex:1262103": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262103",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262103"
+  },
+  "v2ex:1262104": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262104",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262104"
+  },
+  "v2ex:1262108": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262108",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262108"
+  },
+  "v2ex:1262110": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262110",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262110"
+  },
+  "v2ex:1262113": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262113",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262113"
+  },
+  "v2ex:1262114": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262114",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262114"
+  },
+  "v2ex:1262115": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262115",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262115"
+  },
+  "v2ex:1262116": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262116",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262116"
+  },
+  "v2ex:1262124": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262124",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262124"
+  },
+  "v2ex:1262128": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262128",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262128"
+  },
+  "v2ex:1262130": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262130",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262130"
+  },
+  "v2ex:1262132": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262132",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262132"
+  },
+  "v2ex:1262137": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262137",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262137"
+  },
+  "v2ex:1262139": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262139",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262139"
+  },
+  "v2ex:1262142": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262142",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262142"
+  },
+  "v2ex:1262147": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262147",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262147"
+  },
+  "v2ex:1262148": {
+   "first_seen": "2026-12-04",
+   "platform": "v2ex",
+   "post_id": "1262148",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262148"
+  },
   "xiaozhong:https://www.appinn.com/123pan-free-upload-download-restrictions": {
    "first_seen": "2026-12-01",
    "platform": "xiaozhong",
@@ -10149,6 +11080,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/1password-security-breach-2026"
+  },
+  "xiaozhong:https://www.appinn.com/ai-post-quantum-cryptography": {
+   "first_seen": "2026-12-04",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/ai-post-quantum-cryptography"
   },
   "xiaozhong:https://www.appinn.com/archive95": {
    "first_seen": "2026-12-01",
@@ -10226,6 +11164,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/linux-usb2shell"
+  },
+  "xiaozhong:https://www.appinn.com/macos-ssh-post-quantum-cryptography": {
+   "first_seen": "2026-12-04",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/macos-ssh-post-quantum-cryptography"
   },
   "xiaozhong:https://www.appinn.com/mediaryscout": {
    "first_seen": "2026-12-03",
@@ -10382,6 +11327,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-03 13:02",
+ "updated": "2026-12-04 14:04",
  "version": 1
 }

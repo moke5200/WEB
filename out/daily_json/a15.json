@@ -1,155 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-03 13:01",
+ "fetched_at": "2026-12-04 14:04",
  "items": [
   {
-   "title": "经过一年的修修补补，我的工厂终于顺利运转了",
-   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-   "summary": "HN 热帖：138 分 · 经过一年的修修补补，我的工厂终于顺利运转了",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-   "summary": "HN 热帖：581 分 · 后量子 WireGuard、WireGuard v2、正在进行的 AI 发现等等",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Show HN：带有柄提取和 NAM 装备的开源吉他练习工作室",
-   "url": "https://guitarist.tools",
-   "summary": "HN 热帖：101 分 · Show HN：带有柄提取和 NAM 装备的开源吉他练习工作室",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Anthropic 和 OpenAI 应该公开他们的秘密内部模型",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "summary": "HN 热帖：630 分 · Anthropic 和 OpenAI 应该公开他们的秘密内部模型",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "OpenSSH 后量子密码学",
-   "url": "https://www.openssh.org/pq.html",
-   "summary": "HN 热帖：218 分 · OpenSSH 后量子密码学",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "如何看待美国国家安全局的建议",
-   "url": "https://words.filippo.io/nsa-advisory/",
-   "summary": "HN 热帖：683 分 · 如何看待美国国家安全局的建议",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Truss：一种针对代理编写的软件进行优化的编程语言",
-   "url": "https://github.com/finiteloop/truss",
-   "summary": "HN 热帖：112 分 · Truss：一种针对代理编写的软件进行优化的编程语言",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Zig 得到改进的浮点解析器/格式化程序",
-   "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-   "summary": "HN 热帖：196 分 · Zig 得到改进的浮点解析器/格式化程序",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "琥珀眼：接近顶级游戏水平的杀戮尖塔引擎",
-   "url": "https://8e9f.github.io/amber_eye/",
-   "summary": "HN 热帖：206 分 · 琥珀眼：接近顶级游戏水平的杀戮尖塔引擎",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "人工智能的采用是一个组织设计问题",
-   "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-   "summary": "HN 热帖：143 分 · 人工智能的采用是一个组织设计问题",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Kagi Us-East4 中断",
-   "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
-   "summary": "HN 热帖：102 分 · Kagi Us-East4 中断",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Laravel Go",
-   "url": "https://github.com/laravel/go",
-   "summary": "HN 热帖：188 分 · Laravel Go",
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "summary": "HN 热帖：435 分 · Qwen4-35B-A3B",
    "published": "",
    "author": "",
    "source": "a15",
@@ -160,9 +17,9 @@
    "media": []
   },
   {
-   "title": "Meta 宣布推出 IRL 应用程序",
-   "url": "https://irl.meta.com/",
-   "summary": "HN 热帖：128 分 · Meta 宣布推出 IRL 应用程序",
+   "title": "我放弃了大型科技，转而使用人工智能进行构建",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "summary": "HN 热帖：344 分 · 我放弃了大型科技，转而使用人工智能进行构建",
    "published": "",
    "author": "",
    "source": "a15",
@@ -173,9 +30,9 @@
    "media": []
   },
   {
-   "title": "自由网络开发的终结",
-   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "summary": "HN 热帖：420 分 · 自由网络开发的终结",
+   "title": "克劳德的个人理财",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "summary": "HN 热帖：125 分 · 克劳德的个人理财",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +43,9 @@
    "media": []
   },
   {
-   "title": "CI亚分钟",
-   "url": "https://engineering.moab.com/posts/subminute-ci/",
-   "summary": "HN 热帖：144 分 · CI亚分钟",
+   "title": "黄仁勋在参议院委员会出席会议时的挑衅态度",
+   "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "summary": "HN 热帖：168 分 · 黄仁勋在参议院委员会出席会议时的挑衅态度",
    "published": "",
    "author": "",
    "source": "a15",
@@ -199,9 +56,9 @@
    "media": []
   },
   {
-   "title": "《堡垒之夜》现已通过 Proton 在 Linux 上提供",
-   "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-   "summary": "HN 热帖：196 分 · 《堡垒之夜》现已通过 Proton 在 Linux 上提供",
+   "title": "macOS 27.3：新的“辅助功能”权限警告",
+   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+   "summary": "HN 热帖：260 分 · macOS 27.3：新的“辅助功能”权限警告",
    "published": "",
    "author": "",
    "source": "a15",
@@ -212,9 +69,9 @@
    "media": []
   },
   {
-   "title": "福特召回超过 70 万辆汽车，造成两人因一氧化碳中毒死亡",
-   "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8",
-   "summary": "HN 热帖：147 分 · 福特召回超过 70 万辆汽车，造成两人因一氧化碳中毒死亡",
+   "title": "华盛顿州雷德蒙德警方秘密实施人工智能大规模监控",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "summary": "HN 热帖：241 分 · 华盛顿州雷德蒙德警方秘密实施人工智能大规模监控",
    "published": "",
    "author": "",
    "source": "a15",
@@ -225,9 +82,9 @@
    "media": []
   },
   {
-   "title": "苹果在主页上向沃伦·巴菲特致敬",
-   "url": "https://www.apple.com",
-   "summary": "HN 热帖：308 分 · 苹果在主页上向沃伦·巴菲特致敬",
+   "title": "一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "summary": "HN 热帖：279 分 · 一台 RTX 4090 上未经修改的 748B DeepSeek-v4.1-Flash",
    "published": "",
    "author": "",
    "source": "a15",
@@ -238,9 +95,9 @@
    "media": []
   },
   {
-   "title": "Gemini 4 Live 和 Gemini 4 Live Translate",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "summary": "HN 热帖：125 分 · Gemini 4 Live 和 Gemini 4 Live Translate",
+   "title": "如何在量子紧急情况下进行硬分叉以节省大部分资金（2024）",
+   "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "summary": "HN 热帖：147 分 · 如何在量子紧急情况下进行硬分叉以节省大部分资金（2024）",
    "published": "",
    "author": "",
    "source": "a15",
@@ -251,9 +108,9 @@
    "media": []
   },
   {
-   "title": "立法者称英伟达黄仁勋对国家安全“故意视而不见”",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "summary": "HN 热帖：140 分 · 立法者称英伟达黄仁勋对国家安全“故意视而不见”",
+   "title": "Linux 长达 21 年的严重漏洞可让黑客绕过防火墙规则",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "summary": "HN 热帖：104 分 · Linux 长达 21 年的严重漏洞可让黑客绕过防火墙规则",
    "published": "",
    "author": "",
    "source": "a15",
@@ -264,9 +121,9 @@
    "media": []
   },
   {
-   "title": "公元前加拿大皇家骑警突击搜查涉嫌安置朝鲜“笔记本电脑农场”的住宅",
-   "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-   "summary": "HN 热帖：175 分 · 公元前加拿大皇家骑警突击搜查涉嫌安置朝鲜“笔记本电脑农场”的住宅",
+   "title": "尼克斯操作系统 26.11",
+   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "summary": "HN 热帖：437 分 · 尼克斯操作系统 26.11",
    "published": "",
    "author": "",
    "source": "a15",
@@ -277,9 +134,9 @@
    "media": []
   },
   {
-   "title": "通过代理和形式验证寻找更快的量子算法",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "summary": "HN 热帖：119 分 · 通过代理和形式验证寻找更快的量子算法",
+   "title": "黄说他有安全许可，但没有报告他的外遇",
+   "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+   "summary": "HN 热帖：89 分 · 黄说他有安全许可，但没有报告他的外遇",
    "published": "",
    "author": "",
    "source": "a15",
@@ -290,9 +147,9 @@
    "media": []
   },
   {
-   "title": "人工智能为中期“做准备”",
-   "url": "https://anil.recoil.org/notes/ai-prepping",
-   "summary": "HN 热帖：153 分 · 人工智能为中期“做准备”",
+   "title": "通量 3.1 图像",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "summary": "HN 热帖：130 分 · 通量 3.1 图像",
    "published": "",
    "author": "",
    "source": "a15",
@@ -303,9 +160,9 @@
    "media": []
   },
   {
-   "title": "美国国家安全局建议立即过渡到后量子密码学",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-   "summary": "HN 热帖：1817 分 · 美国国家安全局建议立即过渡到后量子密码学",
+   "title": "Tailscale v1.106 中的后量子密钥交换",
+   "url": "https://tailscale.com/blog/pqc-key-exchange",
+   "summary": "HN 热帖：379 分 · Tailscale v1.106 中的后量子密钥交换",
    "published": "",
    "author": "",
    "source": "a15",
@@ -316,9 +173,9 @@
    "media": []
   },
   {
-   "title": "显示 HN：Warpspec – 在 GPU 上进行 TLA+ 模型检查，比 TLC 快 4,600 倍",
-   "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-   "summary": "HN 热帖：92 分 · 显示 HN：Warpspec – 在 GPU 上进行 TLA+ 模型检查，比 TLC 快 4,600 倍",
+   "title": "高盛看到人工智能抢走美国就业岗位的初步迹象",
+   "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+   "summary": "HN 热帖：110 分 · 高盛看到人工智能抢走美国就业岗位的初步迹象",
    "published": "",
    "author": "",
    "source": "a15",
@@ -329,9 +186,9 @@
    "media": []
   },
   {
-   "title": "Nvidia 与 SpaceX 合作将数据中心发射到太空",
-   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-   "summary": "HN 热帖：375 分 · Nvidia 与 SpaceX 合作将数据中心发射到太空",
+   "title": "Prelude 9B 开放欧款",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "summary": "HN 热帖：850 分 · Prelude 9B 开放欧款",
    "published": "",
    "author": "",
    "source": "a15",
@@ -342,9 +199,9 @@
    "media": []
   },
   {
-   "title": "Show HN：Pryzmera – 在 GPU 上完全渲染的快速 PDF 查看器",
-   "url": "https://pryzmera.com/",
-   "summary": "HN 热帖：132 分 · Show HN：Pryzmera – 在 GPU 上完全渲染的快速 PDF 查看器",
+   "title": "雷克斯现在可供所有人使用",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "summary": "HN 热帖：774 分 · 雷克斯现在可供所有人使用",
    "published": "",
    "author": "",
    "source": "a15",
@@ -355,9 +212,9 @@
    "media": []
   },
   {
-   "title": "GameMaker采用Godot的AI策略，希望建立一致性",
-   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "summary": "HN 热帖：217 分 · GameMaker采用Godot的AI策略，希望建立一致性",
+   "title": "Laravel 的 COBOL",
+   "url": "https://github.com/pihedy/laravel-cobol",
+   "summary": "HN 热帖：415 分 · Laravel 的 COBOL",
    "published": "",
    "author": "",
    "source": "a15",
@@ -368,9 +225,9 @@
    "media": []
   },
   {
-   "title": "对“AI”的反对",
-   "url": "https://eugenrochko.com/robots",
-   "summary": "HN 热帖：473 分 · 对“AI”的反对",
+   "title": "开放重量模型落后了多少？",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "summary": "HN 热帖：599 分 · 开放重量模型落后了多少？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -381,9 +238,9 @@
    "media": []
   },
   {
-   "title": "经济学家发现锁住学生的手机每年可以增加 1-2 周的学习时间",
-   "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
-   "summary": "HN 热帖：158 分 · 经济学家发现锁住学生的手机每年可以增加 1-2 周的学习时间",
+   "title": "MiniMax-M4，一种开放权重、原生多模态专家混合模型",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "summary": "HN 热帖：461 分 · MiniMax-M4，一种开放权重、原生多模态专家混合模型",
    "published": "",
    "author": "",
    "source": "a15",
@@ -394,9 +251,9 @@
    "media": []
   },
   {
-   "title": "不要相信这样说话的人",
-   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-   "summary": "HN 热帖：967 分 · 不要相信这样说话的人",
+   "title": "通过国际象棋棋手的走棋时间来识别他们的指纹",
+   "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+   "summary": "HN 热帖：115 分 · 通过国际象棋棋手的走棋时间来识别他们的指纹",
    "published": "",
    "author": "",
    "source": "a15",
@@ -407,9 +264,9 @@
    "media": []
   },
   {
-   "title": "惨痛的教训吃掉了你的AI工厂",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "summary": "HN 热帖：356 分 · 惨痛的教训吃掉了你的AI工厂",
+   "title": "不再支持 Adob​​e Acrobat Pro 2020 永久许可证",
+   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "summary": "HN 热帖：309 分 · 不再支持 Adob​​e Acrobat Pro 2020 永久许可证",
    "published": "",
    "author": "",
    "source": "a15",
@@ -420,9 +277,165 @@
    "media": []
   },
   {
-   "title": "CellGemma – 旨在帮助加速新癌症疗法发现的模型",
-   "url": "https://deepmind.google/models/gemma/cellgemma/",
-   "summary": "HN 热帖：569 分 · CellGemma – 旨在帮助加速新癌症疗法发现的模型",
+   "title": "盖洛普民意调查显示，近几个月来，三分之一的美国人因费用问题而放弃医疗服务",
+   "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+   "summary": "HN 热帖：132 分 · 盖洛普民意调查显示，近几个月来，三分之一的美国人因费用问题而放弃医疗服务",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "拜耳的“喂养蜜蜂”活动被用来对抗蜜蜂保护",
+   "url": "https://www.grilled.media/feed-a-bee/",
+   "summary": "HN 热帖：514 分 · 拜耳的“喂养蜜蜂”活动被用来对抗蜜蜂保护",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Show HN：Nixorium – NixOS 车队管理，在我学校实验室的日常使用中",
+   "url": "https://github.com/giovantenne/nixorium",
+   "summary": "HN 热帖：135 分 · Show HN：Nixorium – NixOS 车队管理，在我学校实验室的日常使用中",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "米斯特拉尔碰撞动力学，又名 Crashtral",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "summary": "HN 热帖：154 分 · 米斯特拉尔碰撞动力学，又名 Crashtral",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "工人在经济蛋糕中所占份额已下滑至不足50%",
+   "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+   "summary": "HN 热帖：374 分 · 工人在经济蛋糕中所占份额已下滑至不足50%",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "将人类思想转移到Qwen中",
+   "url": "https://ruxytrace.com/research/thought-transfer/",
+   "summary": "HN 热帖：222 分 · 将人类思想转移到Qwen中",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "所有软件都很糟糕 (2007)",
+   "url": "https://harmful.cat-v.org/software/",
+   "summary": "HN 热帖：195 分 · 所有软件都很糟糕 (2007)",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "为什么“耶稣基督会再来”是Polymarket 的赌注？",
+   "url": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
+   "summary": "HN 热帖：120 分 · 为什么“耶稣基督会再来”是Polymarket 的赌注？",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "我希望我们不要再谈论如何治愈癌症",
+   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "summary": "HN 热帖：1257 分 · 我希望我们不要再谈论如何治愈癌症",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Show HN：HyScribe – WordPress 的直接替代品，用 Rust 编写",
+   "url": "https://github.com/hyscaler/HyScribe",
+   "summary": "HN 热帖：91 分 · Show HN：HyScribe – WordPress 的直接替代品，用 Rust 编写",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Cloudflare 将在 2027 年完全后量子",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "summary": "HN 热帖：800 分 · Cloudflare 将在 2027 年完全后量子",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "对人工智能攻击的虚构且简化的描述",
+   "url": "https://ai-killchain.airwars.org",
+   "summary": "HN 热帖：538 分 · 对人工智能攻击的虚构且简化的描述",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好",
+   "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "summary": "HN 热帖：265 分 · 显示 HN：misa77 – 解压速度比 zstd 快 3 倍，比率更好",
    "published": "",
    "author": "",
    "source": "a15",

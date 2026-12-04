@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-03 13:00",
+ "fetched_at": "2026-12-04 14:03",
  "items": [
   {
-   "title": "又一个漫画服务端：MangaAlpha（针对网络/本地的超大型库设计，离线数据库高速刮削）",
-   "url": "https://www.v2ex.com/t/1261868",
-   "summary": "V2EX create · 之前一直在用 Komga，但是 Komga 有这么几个痛点：\r\n\r\n一个是 java 内存占用太大，另一个是对于特大型库，由于每卷漫画都需要索引封面，所以特大型库扫库要等到地老天荒，再有就是不支持网络",
-   "published": "2026-12-03 12:32",
+   "title": "开源了一个 Rust + QuickJS/V8 的 Node.js 单文件打包器 Thinpack.js：Hello World 4 MiB，tsc 6.5–9 MiB（对比 Bun 110 / Node SEA 150 MiB）",
+   "url": "https://www.v2ex.com/t/1262148",
+   "summary": "V2EX create · 做 Node.js CLI 分发一直有个痛点：`vercel/pkg` 归档之后，不管是官方 Node SEA 还是 `bun build --compile`，打包一个很小的脚本起步就是 100~1",
+   "published": "2026-12-04 13:58",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "玩了小丑牌之后我用 WebGPU 写了一个开卡开盲盒网站",
-   "url": "https://www.v2ex.com/t/1261858",
-   "summary": "V2EX create · 空闲时间做着玩的，可以玩玩看\r\ncards.zenojor.com",
-   "published": "2026-12-03 11:58",
+   "title": "sqlx-orm 0.9：给 sqlx 补一层 CRUD，放弃鸡肋的编译期检查。",
+   "url": "https://www.v2ex.com/t/1262147",
+   "summary": "V2EX create · `sqlx-orm` 0.9 发布了。它不是完整的 ORM，只是给 sqlx 加一层链式 CRUD。\r\n\r\n## 一、为什么做？\r\n\r\n我很喜欢 sqlx, 它直接小巧，直接，但是用 sqlx 写单表",
+   "published": "2026-12-04 13:57",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,10 +30,88 @@
    "media": []
   },
   {
-   "title": "智友社补库存啦，Gemini Ultra 稳定正规渠道直充（质保订阅），欢迎您的试用反馈！",
-   "url": "https://www.v2ex.com/t/1261852",
-   "summary": "V2EX promotions · 智友社补库存啦：\r\n\r\nGemini Ultra 稳定正规渠道直充 1（质保订阅，封号不质保，不支持提前续费），欢迎您的试用反馈！\r\n\r\nGemini Ultra 5X 链接： https://wzy",
-   "published": "2026-12-03 11:43",
+   "title": "开源 CodeAny：本地优先的多 Agent 工作台",
+   "url": "https://www.v2ex.com/t/1262142",
+   "summary": "V2EX create · CodeAny 发布了，定位是本地优先的多 Agent 工作台\r\n\r\n核心功能：\r\n\r\n- 项目、对话、Bot 多种使用模式\r\n- 多设备同步，导入各类设备（本地电脑、云服务器）上的各类 Agent（",
+   "published": "2026-12-04 13:40",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个纯原生 Swift 写的 macOS 刘海桌宠 Moo",
+   "url": "https://www.v2ex.com/t/1262139",
+   "summary": "V2EX create · 做了个纯原生 Swift 写的 macOS 刘海桌宠 Moo（陌）：零权限、不占 Dock、开会秒隐，欢迎试用\r\n\r\n最近用纯原生 **SwiftUI + AppKit** 写了款轻量 macOS 桌",
+   "published": "2026-12-04 13:30",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了两个互相打通的 AI 开发者工具：全网大模型/渠道比价站（aiplans.dev）+ 支持表格/双栏/OCR 的文档转 Markdown MCP 服务（toolkit.fun）",
+   "url": "https://www.v2ex.com/t/1262137",
+   "summary": "V2EX create · 最近半年自己在做 Agent 和 RAG 开发，遇到三个特别烦的日常痛点：\r\n\r\n1. **比价太分裂**：同一个模型（比如 DeepSeek / Claude / Gemini / GLM / Qw",
+   "published": "2026-12-04 13:19",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "两个免费的圣诞小工具: 朋友倒数日历、交换礼物抽签",
+   "url": "https://www.v2ex.com/t/1262132",
+   "summary": "V2EX create · 最近做了两个免费的圣诞小工具，一个是请朋友一起填的倒数日历，一个是交换礼物用的抽签。都能在浏览器里直接用，不用注册。\r\n\r\n### 1. [Advent Calendar for Friends](h",
+   "published": "2026-12-04 12:38",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一款主打“少点几下”的 iOS 纯支出记账 App「即刻记账」，刚发 1.7.0，送 V2EX 1 个月 Pro 免费体验码",
+   "url": "https://www.v2ex.com/t/1262130",
+   "summary": "V2EX create · 平时记账最容易放弃的原因，往往不是功能不够多，而是每花一笔钱都要「解锁 → 找 App → 点加号 → 选分类 → 输金额 → 填备注」，坚持不了两周就断了。\r\n\r\n所以我做了一款只专注**纯支出记账",
+   "published": "2026-12-04 12:34",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "花了一个月时间，做了款 Rogue 类小游戏，欢迎拍砖",
+   "url": "https://www.v2ex.com/t/1262128",
+   "summary": "V2EX create · 最初也是看到站内有人做了个奶龙的肉鸽游戏，试玩了下感觉挺有意思，手痒就通过中转站买了 200 块钱的 token，让 Opus 帮我开发了这款《守灯人长夜幸存》（中间也试过让 Astra 写，只能说惨",
+   "published": "2026-12-04 12:32",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "朋友搞了 100 台 mac mini 到越南，远程稳定跑 Claude Code",
+   "url": "https://www.v2ex.com/t/1262124",
+   "summary": "V2EX promotions · 先说身份，这个服务是我一加拿大留子朋友做的，我在帮他推广，我自己目前也稳定用上了 Claude，也分享一下自己几个月来各种\r\n\r\n首先不得不说，我是一个对 Claude code 的绝对依赖的忠实用户",
+   "published": "2026-12-04 12:12",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,10 +121,10 @@
    "media": []
   },
   {
-   "title": "为了填一个「阅读原文」链接，我做了个小清新博客",
-   "url": "https://www.v2ex.com/t/1261847",
-   "summary": "V2EX create · 做公众号的时候，我被文末一个小小的选项卡住了。\r\n\r\n「阅读原文」这里，填什么？\r\n\r\n想着以后总要有个地方放自己的文章，要不就搞个博客吧。开源博客这么多，挑套主题，改改名字、换个颜色，应该挺快。\r\n",
-   "published": "2026-12-03 11:27",
+   "title": "成都这两天的雾霾让人太难受了！我做了一个 ios 的天气应用来吐槽它",
+   "url": "https://www.v2ex.com/t/1262116",
+   "summary": "V2EX create · ---\r\n\r\n我之前对空气质量确实没有关注。\r\n\r\n但是这两天成都的雾霾太严重了，甚至于我这两天都有点咳嗽了。\r\n\r\n我是一个不吸烟的人，平时也不咳嗽，前两天刚开始咳嗽的时候，我还以为是天气冷，穿少了",
+   "published": "2026-12-04 11:55",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +134,10 @@
    "media": []
   },
   {
-   "title": "[推广] 独立 IPv4 + 100Mbps 共享带宽到底意味着什么？讲清楚美国家宽 KVM 的真实边界",
-   "url": "https://www.v2ex.com/t/1261843",
-   "summary": "V2EX promotions · > 这是 ResiUX 官方账号的分享。之前几篇讲了适用场景、落地页检查和开机初始化，评论区和私下咨询里经常有人问\"独立 IP 到底独立到什么程度\"\"100M 共享带宽能跑多少\"\"流量不限是不是真的随",
-   "published": "2026-12-03 11:23",
+   "title": "把 AI 接口站的 24h 可用率和 P50 首字都公开出来了，送 20 份 ¥10 请 V 友实测提建议",
+   "url": "https://www.v2ex.com/t/1262115",
+   "summary": "V2EX promotions · 平时写代码用第三方接口，最闹心的往往是写到一半卡死、延迟飘忽，或者上游稳不稳全靠猜。自己维护的接口站（https://gogoapi.dev）一直把重心放在透明度和可用率监控上，这次发帖主要想请真写代",
+   "published": "2026-12-04 11:53",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,10 +147,10 @@
    "media": []
   },
   {
-   "title": "LANrurugi：用 Rust 重写 LANraragi，一个自托管漫画库",
-   "url": "https://www.v2ex.com/t/1261841",
-   "summary": "V2EX create · 📚 自托管的漫画 / 同人志库管理器，Rust + React，从零重写 LANraragi。\r\n\r\n主页：https://lrrg.dev\r\n在线 demo：https://demo.lrrg.de",
-   "published": "2026-12-03 11:19",
+   "title": "两个月前在 V 站发了 Mac 鼠标手势工具 Glide，按 90+ 楼反馈爆改 30 个版本到 v1.1.31，来交作业顺便再送一波 Pro 码",
+   "url": "https://www.v2ex.com/t/1262114",
+   "summary": "V2EX create · 两个月前在 V 站发了第一个版本（原帖： https://www.v2ex.com/t/1244175 ），本来只是想给自己找个 WGestures 的原生替代品，结果收到了 90 多楼 V 友非常硬",
+   "published": "2026-12-04 11:46",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,10 +160,10 @@
    "media": []
   },
   {
-   "title": "总是忘记喝水，写了个小工具提醒自己（安卓 / Windows）",
-   "url": "https://www.v2ex.com/t/1261836",
-   "summary": "V2EX create · 不是什么高大上的项目，就是一个解决自己总忘记喝水的小工具。\r\n## 主页\r\nhttps://github.com/yangwa-85/watertick\r\n## 为什么写\r\n\r\n大家都是电脑上班，有时",
-   "published": "2026-12-03 11:09",
+   "title": "In memory of Warren Buffett: an interactive month-by-month life simulator from 1930 to 2025 (buffett.life)",
+   "url": "https://www.v2ex.com/t/1262113",
+   "summary": "V2EX create · Inspired by 1in8b.life, I built an interactive tribute to Warren Buffett’s century-long journey: htt",
+   "published": "2026-12-04 11:46",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,10 +173,10 @@
    "media": []
   },
   {
-   "title": "Linger：我们做了一个比 Grok Bot 还好用的本地个人 Agent，已开源（附早鸟福利）",
-   "url": "https://www.v2ex.com/t/1261834",
-   "summary": "V2EX create · 各位 V 友好，我们是 Linger 团队。上周我们把 Linger 开源了 🎉 目前突破了 5.8k ⭐\r\n\r\nLinger 是一个完全跑在本地的个人 Agent：记忆、工具和工作流都在你自己的电脑",
-   "published": "2026-12-03 11:09",
+   "title": "做了个没广告、每一局都保证能解完的麻将连连看（ iPhone / iPad / Mac）",
+   "url": "https://www.v2ex.com/t/1262110",
+   "summary": "V2EX create · 一个人做的小游戏，叫「四季麻将」，就是麻将连连看（Mahjong Solitaire），不是四人麻将。\r\n\r\n起因是给家里长辈找这类游戏：基本每款都是满屏广告，消到最后还常常是死局。所以自己做了一个：",
+   "published": "2026-12-04 11:38",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,10 +186,10 @@
    "media": []
   },
   {
-   "title": "做了一个免注册的线上圣诞倒计时日历小工具 Friends Advent Calendar，群里发个链接就能一起填满 24 扇门",
-   "url": "https://www.v2ex.com/t/1261833",
-   "summary": "V2EX promotions · 每年 12 月群里总有人想玩倒计时日历，但市面上很多工具要么得自己填完 24 天内容，要么让朋友先注册登录、下 App，链接发出去基本没人愿意填。\r\n\r\n所以我做了一个轻量免费的小工具 Friends",
-   "published": "2026-12-03 11:07",
+   "title": "🎉 新平台上线，注册即送 10 元体验金！",
+   "url": "https://www.v2ex.com/t/1262108",
+   "summary": "V2EX promotions · 66API — 全模型聚合中转站，主流模型一站接入，海量商家自由比价\r\n\r\n🔗 官网：www.66api.ai\r\n🎟️ 邀请码：666\r\n\r\n📌 领取体验金步骤：\r\n注册成功后 → 进入「我的钱包」→",
+   "published": "2026-12-04 11:32",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,10 +199,10 @@
    "media": []
   },
   {
-   "title": "[极搜] 已正式关停！TG 找群、找频道、查资料平替入口合集",
-   "url": "https://www.v2ex.com/t/1261826",
-   "summary": "V2EX promotions · 以前常用的中文搜索老大「极搜」已经宣布关闭业务并进入清算阶段，没了搜索机器人电报基本等于半残。平时撸毛、找跨境金融群组和各类资源的，建议立刻把下面这三个主流替代引擎收藏备用 👇\r\n\r\n​1️⃣ 快搜（",
-   "published": "2026-12-03 10:56",
+   "title": "Token 滞销，领福利啦！",
+   "url": "https://www.v2ex.com/t/1262104",
+   "summary": "V2EX promotions · ✨ 站点亮点\r\n\r\n- ✅ Grok 倍率低至 0.02x\r\n- ✅ GPT 倍率低至 0.04x\r\n- ✅ Claude 倍率低至 0.06x\r\n- ✅ DeepSeek 倍率低至 0.05x\r\n-",
+   "published": "2026-12-04 11:27",
    "author": "",
    "source": "a10",
    "tags": [
@@ -134,10 +212,10 @@
    "media": []
   },
   {
-   "title": "做了个 7M\\支持多开\\所见即所得的 MD 编辑器，直连本机 CC/Codex/AGY，复刻 Claude Docs 式批注修改体验",
-   "url": "https://www.v2ex.com/t/1261824",
-   "summary": "V2EX create · RT，个人 26 年下半年基本不怎么看代码了，绝大多数时间都是在 review 和写 markdown\r\n现有的工具好像都每个我期望能用的，我的诉求是：\r\n1. 体积小、省内存多开：用 VS Code",
-   "published": "2026-12-03 10:53",
+   "title": "各位独立开发者大佬请看过来，我做了个工具 Storaide，用 AI 简化 App Store 多语言文案、产品截图和地区定价等重复性工作",
+   "url": "https://www.v2ex.com/t/1262103",
+   "summary": "V2EX create · 独立开发者都面临的痛点：开发 App 除了写代码，其实还有很多事情需要反复处理：管理版本、准备多语言文案、制作商店介绍图、配置订阅和内购、调整不同国家和地区的价格。\r\n\r\n我最近打磨了一款面向 App",
+   "published": "2026-12-04 11:23",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,23 +225,10 @@
    "media": []
   },
   {
-   "title": "indi.blog 支持认领自己的博客了",
-   "url": "https://www.v2ex.com/t/1261822",
-   "summary": "V2EX create · 关于 [indi.blog](https://indi.blog): https://www.v2ex.com/t/1246878#reply20\r\n\r\n## 认领之后\r\n• 博客文章收到点赞和评论时",
-   "published": "2026-12-03 10:52",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做人不能没有原则！iOS 锁屏小组件 & Mac 动态壁纸（送 50 枚永久码）",
-   "url": "https://www.v2ex.com/t/1261821",
-   "summary": "V2EX create · 楼主之前看 Ray Dalio 的[《原则》](https://book.douban.com/subject/27608239/)时就遇到过一个问题：\r\n\r\n> 每个人都需要一些始终要铭记的“原则”",
-   "published": "2026-12-03 10:50",
+   "title": "[开源] 用 gemini neon 搓了个苹果电脑的风扇温控曲线工具 MacFanCurve（纯原生 SwiftUI）",
+   "url": "https://www.v2ex.com/t/1262100",
+   "summary": "V2EX create · ## 前情提要\r\n\r\n之前一直用 macsfancontrol 和 istatsmenus@6 管风扇，前者要存多套预设得付费（穷～），也没法画多点曲线；istatsmenus 切策略又时灵时不灵的，",
+   "published": "2026-12-04 11:17",
    "author": "",
    "source": "a10",
    "tags": [

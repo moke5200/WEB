@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-03 13:01",
+ "fetched_at": "2026-12-04 14:04",
  "items": [
   {
-   "title": "数据集图表：数据集出现第 2 天",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-   "summary": "技术博客：Datasette Charts：Datasette Advent Day 2 Datasette Charts 是 Datasette 的一个全新插件，它可以根据数据的形状自动建议图表。我记录了",
-   "published": "2026-12-03 07:59",
+   "title": "在 Datasette 中创建表和数据输入（Datasette Advent Day 3）",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "summary": "技术博客：在 Datasette 中创建表和数据输入（Datasette Advent Day 3） 今天的视频介绍了在 Datasette 中创建表、插入和更新数据、更改表和设置",
+   "published": "2026-12-04 07:59",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,10 +16,22 @@
    "media": []
   },
   {
-   "title": "数据集 1.0a47",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-   "summary": "技术博客：发布：datasette 1.0a47 今天的 Datasette alpha 中的几个简洁的新功能：传入的多对一行现在以与多对多相同的方式在表页上表示",
-   "published": "2026-12-03 04:09",
+   "title": "数据集-graphql 3.1a0",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "summary": "技术博客：发布：datasette-graphql 3.1a0 此版本中 Datasette GraphQL API 端点插件最显着的功能：GraphQL 查询现在作为登录参与者运行，因此",
+   "published": "2026-12-04 03:04",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "引用马修·普林斯的话",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "summary": "技术博客：不要忽视这一点。不要低估它。是的，我们被告知了一些事情。是的，这是一件大事。不，我们还不能向您提供所有详细信息。但转移加密刻不容缓",
+   "published": "2026-12-03 13:06",
    "author": "",
    "source": "a16",
    "tags": [

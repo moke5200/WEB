@@ -1,13 +1,13 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-03 13:00",
+ "fetched_at": "2026-12-04 14:03",
  "items": [
   {
-   "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-   "url": "https://sspai.com/post/119930",
-   "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文",
-   "published": "2026-12-03 07:35",
+   "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+   "url": "https://sspai.com/post/119956",
+   "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ... 查看全文",
+   "published": "2026-12-04 11:06",
    "author": "",
    "source": "a04",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-   "url": "https://sspai.com/post/119918",
-   "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
-   "published": "2026-12-02 17:31",
+   "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+   "url": "https://sspai.com/post/119998",
+   "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。 查看全文",
+   "published": "2026-12-04 08:30",
    "author": "",
    "source": "a04",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "入门到精通：从今天开始成为感冒专家",
-   "url": "https://sspai.com/post/84574",
-   "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
-   "published": "2026-12-02 14:55",
+   "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+   "url": "https://sspai.com/post/119984",
+   "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文",
+   "published": "2026-12-03 22:05",
    "author": "",
    "source": "a04",
    "tags": [
@@ -40,10 +40,22 @@
    "media": []
   },
   {
-   "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-   "url": "https://sspai.com/post/119867",
-   "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
-   "published": "2026-12-02 11:37",
+   "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+   "url": "https://sspai.com/post/119988",
+   "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
+   "published": "2026-12-03 20:14",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+   "url": "https://sspai.com/post/119957",
+   "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文",
+   "published": "2026-12-03 12:01",
    "author": "",
    "source": "a04",
    "tags": [

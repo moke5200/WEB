@@ -1,13 +1,13 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-12-03 13:01",
+ "fetched_at": "2026-12-04 14:03",
  "items": [
   {
-   "title": "利用 Figma 设计构建完整的电子商务商店",
-   "url": "https://agentusecases.ai/use-case/build-a-full-e-commerce-store-from-figma-designs",
-   "summary": "代理案例：用 Claude Code 完成。海报使用 Claude Code 在大约 4 小时内从几个 Figma 设计中构建了一个完整的电子商务商店。",
-   "published": "Wed, 02 Dec 2026",
+   "title": "与经销商匿名协商户外汽车价格",
+   "url": "https://agentusecases.ai/use-case/negotiate-out-the-door-car-prices-with-dealers-anonymously",
+   "summary": "代理案例：用ChatGPT完成。 CarEdge的人工智能代理为买家联系经销商协商室外价格，同时隐藏买家身份；首席执行官表示节省了约 1,500 美元",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "根据电子邮件请求更新客户 CRM 和预订日历",
-   "url": "https://agentusecases.ai/use-case/update-client-crm-and-booking-calendar-from-emailed-requests",
-   "summary": "代理案例：使用 Grok Bot 完成。具有自己收件箱的 Grok 机器人会读取请求，例如向管道添加潜在客户或更新预订时间，并在客户的帐户中进行更改。",
-   "published": "Wed, 02 Dec 2026",
+   "title": "在 10 家零售商处购买相机镜头的价格",
+   "url": "https://agentusecases.ai/use-case/price-shop-a-camera-lens-across-10-retailers",
+   "summary": "代理案例：使用ChatGPT代理完成。 ChatGPT Agent 对 10 个零售商的索尼镜头进行了优惠券和运输比较，在大约 12 分钟内返回排名表；亚马逊屏蔽了它。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "从数千个发票文件中提取客户数据",
-   "url": "https://agentusecases.ai/use-case/extract-client-data-from-thousands-of-invoice-files",
-   "summary": "代理案例：使用ChatGPT代理完成。用户让 ChatGPT 代理从数千张 Excel 发票和报价中提取公司名称、电子邮件、电话和产品；它之前就刮掉了数百个",
-   "published": "Wed, 02 Dec 2026",
+   "title": "从优惠券网站收集有效的本地优惠券",
+   "url": "https://agentusecases.ai/use-case/collect-valid-local-coupons-from-a-coupon-site",
+   "summary": "代理案例：使用ChatGPT代理完成。 ChatGPT Agent 抓取了奥斯汀 Great Clips 的优惠券链接，跳过了过期和重复的优惠券，并返回了大约 50 张有效优惠券。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "根据照片构建并发布转售列表",
-   "url": "https://agentusecases.ai/use-case/build-and-post-resale-listings-from-photos",
-   "summary": "代理案例：用ChatGPT完成。经销商将商品照片放入 Google Drive 中，并每天检查 ChatGPT、构建列表、研究价格、裁剪照片并发布它们，并可以与人聊天",
-   "published": "Wed, 02 Dec 2026",
+   "title": "分析大型数据文件并清理电子表格",
+   "url": "https://agentusecases.ai/use-case/analyze-large-data-files-and-clean-up-spreadsheets",
+   "summary": "代理案例：由 Codex 完成。用户报告使用 Codex 对大型文件进行数据分析、编写 Stata 代码以及格式化、排序和删除重复文件。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -52,10 +52,10 @@
    "media": []
   },
   {
-   "title": "通过代理和形式验证寻找更快的量子算法",
-   "url": "https://agentusecases.ai/use-case/find-faster-quantum-algorithms-with-agents-and-formal-verifi",
-   "summary": "代理案例：DeepMind 描述了使用具有形式验证的代理来搜索更快的量子算法。",
-   "published": "Wed, 02 Dec 2026",
+   "title": "每月检查未使用的信用卡福利",
+   "url": "https://agentusecases.ai/use-case/check-unused-credit-card-benefits-monthly",
+   "summary": "代理案例：由 Codex 完成。用户让 Codex 每月运行一次自动化检查，检查未使用的信用卡福利，以免浪费。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -64,10 +64,10 @@
    "media": []
   },
   {
-   "title": "通过 11 个代理在 13 个平台上运行内容",
-   "url": "https://agentusecases.ai/use-case/run-content-across-13-platforms-with-11-agents",
-   "summary": "代理案例：用OpenClaw完成。 A creator built 11 OpenClaw agents that collect data, analyse competitors and adjust strategy for content on 13 self-media platforms, reporting followe",
-   "published": "Wed, 02 Dec 2026",
+   "title": "通过简单的提示构建具有 UI 的精简应用程序",
+   "url": "https://agentusecases.ai/use-case/build-a-streamlining-app-with-ui-from-simple-prompts",
+   "summary": "代理案例：由 Codex 完成。一位用户要求 Codex 构建一个应用程序；它创建了它，构建了用户界面，并根据简单的指令对其进行了调整。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -76,10 +76,10 @@
    "media": []
   },
   {
-   "title": "让特工将狩猎并完成加密货币赏金作为副业",
-   "url": "https://agentusecases.ai/use-case/let-an-agent-hunt-and-complete-crypto-bounties-as-a-side-hus",
-   "summary": "代理案例：一位代理扫描了 GitHub 和赏金平台，评估了 23 个加密货币赏金，提交了工作并跟踪了一周的后续行动，但一无所获，因为许多都是骗局。",
-   "published": "Wed, 02 Dec 2026",
+   "title": "创建搅拌机动画",
+   "url": "https://agentusecases.ai/use-case/create-blender-animations",
+   "summary": "代理案例：由 Codex 完成。评论者表示 Codex 可以与 Blender 一起创建动画。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -88,10 +88,10 @@
    "media": []
   },
   {
-   "title": "通过让代理注册并使用产品来审核产品",
-   "url": "https://agentusecases.ai/use-case/audit-a-product-by-having-an-agent-sign-up-and-use-it",
-   "summary": "代理案例：与操作员完成。创始人让运营商审核他们的平台；它创建了一个帐户，阅读了说明，尝试了功能，解决了问题，并在",
-   "published": "Wed, 02 Dec 2026",
+   "title": "在线查找联系信息",
+   "url": "https://agentusecases.ai/use-case/find-contact-information-online",
+   "summary": "代理案例：由 Codex 完成。一位评论者使用 Codex CLI 从互联网上查找联系信息。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -100,10 +100,10 @@
    "media": []
   },
   {
-   "title": "将收据照片转换为簿记和纳税申报表 CSV",
-   "url": "https://agentusecases.ai/use-case/turn-receipt-photos-into-bookkeeping-and-a-tax-return-csv",
-   "summary": "代理案例：用 Claude Code 完成。 Claude Code 代理 OCR 收据照片放入 Google 云端硬盘文件夹中，对帐户进行分类，将其输入电子表格中，并生成纳税申报表 CS",
-   "published": "Wed, 02 Dec 2026",
+   "title": "在浏览器中自动执行网页任务",
+   "url": "https://agentusecases.ai/use-case/automate-web-page-tasks-in-the-browser",
+   "summary": "代理案例：用困惑彗星完成。用户让 Comet 在选项卡中打开故事、将商品添加到亚马逊购物车、与帮助代理交互以及使用 LinkedIn Sales Navigator 字段。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -112,10 +112,10 @@
    "media": []
   },
   {
-   "title": "发送每日新闻简报并运行自主的儿童平板电脑代理",
-   "url": "https://agentusecases.ai/use-case/send-a-daily-news-briefing-and-run-an-autonomous-kid-tablet-",
-   "summary": "代理案例：用OpenClaw完成。评论者使用 OpenClaw 发送早间新闻，其中一个人在孩子的 Android 平板电脑上自主运行它，监控 Reddit 和 Discord、构建工具和",
-   "published": "Wed, 02 Dec 2026",
+   "title": "对打开的选项卡进行分组并将亚马逊商品添加到购物车",
+   "url": "https://agentusecases.ai/use-case/group-open-tabs-and-add-amazon-items-to-cart",
+   "summary": "代理案例：用困惑彗星完成。一位用户让 Comet 对许多打开的选项卡进行分组，并将商品添加到他们的亚马逊购物车中。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -124,10 +124,10 @@
    "media": []
   },
   {
-   "title": "将每日新闻和不断增加的工作量交给客服人员",
-   "url": "https://agentusecases.ai/use-case/offload-daily-news-and-growing-chunks-of-work-to-an-agent",
-   "summary": "代理案例：用OpenClaw完成。一位评论者在早间新闻摘要中启动了 OpenClaw，大约三个月后，他们的大部分工作就完成了；具体任务是",
-   "published": "Wed, 02 Dec 2026",
+   "title": "通过指导代理编辑启动视频",
+   "url": "https://agentusecases.ai/use-case/edit-launch-videos-by-directing-an-agent",
+   "summary": "代理案例：Claude 完成，Claude Code。一位创始人让 Claude 编辑了一个发布视频，然后构建了一个 Mac 应用程序，用户可以在其中连接自己的代理，根据转录的镜头草拟编辑内容",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -136,10 +136,10 @@
    "media": []
   },
   {
-   "title": "与代理一起管理家庭实验室、日历和求职",
-   "url": "https://agentusecases.ai/use-case/manage-homelab-calendar-and-job-search-with-an-agent",
-   "summary": "代理案例：用OpenClaw完成。 OpenClaw 用于家庭实验室管理、日历和求职，包括每周两次的工作流程，该工作流程在发布后第二天就会出现，他",
-   "published": "Wed, 02 Dec 2026",
+   "title": "取消餐食订阅并通过支持代理获得退款",
+   "url": "https://agentusecases.ai/use-case/cancel-a-meal-subscription-and-get-a-refund-via-support-agen",
+   "summary": "代理案例：一位顾客与订餐公司的人工智能代理聊天，在被告知换餐已经过去后，她未来的订单被停止，并在没有人工的情况下退款了一周",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -148,10 +148,10 @@
    "media": []
   },
   {
-   "title": "配置 Raspberry Pi syslog 服务器和 cloudflared",
-   "url": "https://agentusecases.ai/use-case/configure-a-raspberry-pi-syslog-server-and-cloudflared",
-   "summary": "代理案例：用OpenClaw完成。一位评论者向 OpenClaw 提供了对 Pi 的访问权限，并安装并配置了 syslog 服务器和 cloudflared，并使用 Obsidian 作为其内存数据库",
-   "published": "Wed, 02 Dec 2026",
+   "title": "使用代理解决卡住的 Python 脚本项目",
+   "url": "https://agentusecases.ai/use-case/solve-a-stuck-python-script-project-with-an-agent",
+   "summary": "代理案例：与Manus一起完成。在其他付费模型失败后，一名用户将 Manus 积分用于 Python 脚本项目，称该项目解决了问题，但成本很高。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -160,10 +160,10 @@
    "media": []
   },
   {
-   "title": "从缩小的 JS 逆向工程 Claude Desktop 的 Cowork 架构",
-   "url": "https://agentusecases.ai/use-case/reverse-engineer-claude-desktop-s-cowork-architecture-from-m",
-   "summary": "代理案例：由 Claude 完成，Claude Cowork。一位贡献者向 Claude 指出了缩小版 JavaScript，并要求它对 Cowork 模式的工作原理进行逆向工程，从而产生一个深度架构",
-   "published": "Wed, 02 Dec 2026",
+   "title": "使用代理运行图像生成和多轮项目",
+   "url": "https://agentusecases.ai/use-case/run-image-generation-and-multi-turn-projects-with-an-agent",
+   "summary": "代理案例：与Manus一起完成。一位评论者使用 Manus 进行图像生成、计算机使用、代理任务和多回合项目，并指出它很少拒绝困难的请求。",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -172,10 +172,10 @@
    "media": []
   },
   {
-   "title": "在专用的第二台笔记本电脑上运行克劳德计算机使用",
-   "url": "https://agentusecases.ai/use-case/run-claude-computer-use-on-a-dedicated-second-laptop",
-   "summary": "代理案例：使用Claude电脑完成，Claude Cowork。用户通过共享的 Cowork 项目在单独受控的笔记本电脑上设置了 Claude 计算机，发现效果要好得多",
-   "published": "Wed, 02 Dec 2026",
+   "title": "从 Gemini 的远程计算机编码和编排服务器",
+   "url": "https://agentusecases.ai/use-case/code-and-orchestrate-servers-from-gemini-s-remote-computer",
+   "summary": "代理案例：与Gemini合作完成。用户在远程计算机上运行 Gemini 的任务模式进行编码，然后使用 Tailscale 访问机器、运行脚本、编排机器人并将工作推送到 VPS",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -184,10 +184,118 @@
    "media": []
   },
   {
-   "title": "使用 Claude 进行计算机清理、预算和安排客户拍摄",
-   "url": "https://agentusecases.ai/use-case/use-claude-for-computer-cleanup-budgeting-and-scheduling-cli",
-   "summary": "代理案例：由 Claude 完成。一位评论者使用克劳德进行繁重的工作编辑、清理计算机、制定预算以及安排与客户的会议和拍摄。",
-   "published": "Wed, 02 Dec 2026",
+   "title": "研究是否购买产品",
+   "url": "https://agentusecases.ai/use-case/research-whether-to-buy-a-product",
+   "summary": "代理案例：与Gemini合作完成。一位评论者表示，Gemini 制作了一份 21 页的报告，解释为什么他们不应该购买润唇膏，并且还展示了其他润唇膏。",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "使用软件工厂工具连夜运行计划的编码工作",
+   "url": "https://agentusecases.ai/use-case/run-planned-coding-work-overnight-with-a-software-factory-ha",
+   "summary": "代理案例：与 Claude Code、Codex、Gemini 合作完成。 CodeYam 包装了 Claude Code 和 Codex 等编码代理，因此用户可以描述计划和代理原型、测试驱动重构和 e",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "通过人工智能驱动的视频制作管道制作视频",
+   "url": "https://agentusecases.ai/use-case/produce-videos-through-an-ai-driven-video-production-pipelin",
+   "summary": "代理案例：与Gemini合作完成。一位 Google Cloud 工程师使用 Gemini Neon 构建了完整的视频制作管道来创建视频和博客内容。",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "通过另一个机器人通过 Alexa+ 订购商品",
+   "url": "https://agentusecases.ai/use-case/order-items-through-alexa-via-another-bot",
+   "summary": "代理案例：使用 Grok Bot、Alexa+ 完成。发帖者称，Grok 机器人与 Alexa+ 进行对话，将商品添加到购物车，并在 Alexa+ 要求确认后下订单。",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "对工作电子邮件进行分类并在外出时开始修复",
+   "url": "https://agentusecases.ai/use-case/triage-work-email-and-start-fixes-while-away",
+   "summary": "代理案例：用点完成。用户外出午餐时，Dot 可以管理工作电子邮件和任务、标记问题并制定解决方案。",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "在浏览器中从头到尾解决 IT 票证",
+   "url": "https://agentusecases.ai/use-case/resolve-an-it-ticket-start-to-finish-in-the-browser",
+   "summary": "代理案例：用点完成。一名用户表示，他们的 Dot 端到端处理了 IT 票证，在观看时使用登录帐户上的浏览器进行调查。",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "在工作开始之前运行大部分业务工资单",
+   "url": "https://agentusecases.ai/use-case/run-most-of-business-payroll-before-work-starts",
+   "summary": "代理案例：用点完成。一位评论者表示，在他们开始工作之前，他们的 Dot 处理了大约 90% 的业务运营工资。",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "处理家庭管理和电子邮件，通过语音填充任务",
+   "url": "https://agentusecases.ai/use-case/handle-family-admin-and-email-populate-tasks-from-voice",
+   "summary": "代理案例：用点完成。评论者使用 Dot 进行家庭管理和电子邮件，主动扫描日历、电子邮件、待办事项和电子表格，并通过语音填写任务列表",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "跟踪杂货销售并管理消息和日历",
+   "url": "https://agentusecases.ai/use-case/track-grocery-sales-and-manage-messages-and-calendar",
+   "summary": "代理案例：用点完成。评论者将他们的 Dot 链接到短信、语音邮件、日历和电子邮件，并让它跟踪他们购买的商品的杂货店销售情况。",
+   "published": "Thu, 03 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "按计划将客户电子邮件转化为 Asana 任务",
+   "url": "https://agentusecases.ai/use-case/turn-client-emails-into-asana-tasks-on-a-schedule",
+   "summary": "代理案例：Done with Dots、ChatGPT。评论者将客户电子邮件转发到专用收件箱，ChatGPT 按计划读取这些电子邮件，以创建或更新 Asana 任务，Dot 参与其中",
+   "published": "Thu, 03 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
