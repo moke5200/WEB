@@ -2856,6 +2856,13 @@
    "source": "a08",
    "url": "https://www.iplaysoft.com/bageshuo.html"
   },
+  "iplaysoft:https://www.iplaysoft.com/crossdesk.html": {
+   "first_seen": "2026-12-05",
+   "platform": "iplaysoft",
+   "post_id": "",
+   "source": "a08",
+   "url": "https://www.iplaysoft.com/crossdesk.html"
+  },
   "iplaysoft:https://www.iplaysoft.com/gta6-pc.html": {
    "first_seen": "2026-11-29",
    "platform": "iplaysoft",
@@ -8190,6 +8197,125 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1107366-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1107775-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107775-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107776-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107776-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107777-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107777-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107778-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107778-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107780-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107780-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107781-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107781-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107782-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107782-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107784-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107784-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107785-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107785-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107787-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107787-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107788-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107788-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107789-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107789-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107790-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107790-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107792-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107792-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107794-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107794-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107795-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107795-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1107796-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1107796-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -11642,6 +11768,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-05 06:28",
+ "updated": "2026-12-05 12:12",
  "version": 1
 }
