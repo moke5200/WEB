@@ -903,6 +903,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/let-an-agent-run-a-business-autonomously-from-zero"
   },
+  "auc:https://agentusecases.ai/use-case/let-claude-ai-edit-a-local-codebase-via-mcp-bridge": {
+   "first_seen": "2026-12-05",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/let-claude-ai-edit-a-local-codebase-via-mcp-bridge"
+  },
   "auc:https://agentusecases.ai/use-case/let-claude-code-browse-in-your-signed-in-chrome": {
    "first_seen": "2026-11-28",
    "platform": "auc",
@@ -1162,6 +1169,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-a-voice-assistant-in-a-discord-voice-channel"
   },
+  "auc:https://agentusecases.ai/use-case/run-business-finances-and-renewals-through-claude-via-mcp": {
+   "first_seen": "2026-12-05",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-business-finances-and-renewals-through-claude-via-mcp"
+  },
   "auc:https://agentusecases.ai/use-case/run-claude-computer-use-on-a-dedicated-second-laptop": {
    "first_seen": "2026-12-03",
    "platform": "auc",
@@ -1224,6 +1238,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-planned-coding-work-overnight-with-a-software-factory-ha"
+  },
+  "auc:https://agentusecases.ai/use-case/run-project-work-through-hermes-agent-with-mcp-connectors": {
+   "first_seen": "2026-12-05",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-project-work-through-hermes-agent-with-mcp-connectors"
   },
   "auc:https://agentusecases.ai/use-case/run-slow-background-reports-and-research-on-a-mac-mini": {
    "first_seen": "2026-11-28",
@@ -2834,6 +2855,258 @@
    "post_id": "50755448",
    "source": "a15",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  "hn:50761388": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50761388",
+   "source": "a15",
+   "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j"
+  },
+  "hn:50761885": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50761885",
+   "source": "a15",
+   "url": "https://tarides.com/blog/2026-11-26-wax"
+  },
+  "hn:50762368": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50762368",
+   "source": "a15",
+   "url": "https://cleanyour.tv/"
+  },
+  "hn:50762554": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50762554",
+   "source": "a15",
+   "url": "https://hnjobs.mathieularose.com/"
+  },
+  "hn:50762585": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50762585",
+   "source": "a15",
+   "url": "https://an.dywa.ng/ecc.html"
+  },
+  "hn:50762625": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50762625",
+   "source": "a15",
+   "url": "https://github.com/weavon/weavon"
+  },
+  "hn:50763084": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50763084",
+   "source": "a15",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+  },
+  "hn:50763308": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50763308",
+   "source": "a15",
+   "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve"
+  },
+  "hn:50763626": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50763626",
+   "source": "a15",
+   "url": "https://www.filfre.net/2026/12/icewind-dale"
+  },
+  "hn:50763966": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50763966",
+   "source": "a15",
+   "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html"
+  },
+  "hn:50764235": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50764235",
+   "source": "a15",
+   "url": "https://blesswrong.com/"
+  },
+  "hn:50764364": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50764364",
+   "source": "a15",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum"
+  },
+  "hn:50764457": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50764457",
+   "source": "a15",
+   "url": "https://ritmps.github.io/chumps"
+  },
+  "hn:50764475": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50764475",
+   "source": "a15",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+  },
+  "hn:50764602": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50764602",
+   "source": "a15",
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation"
+  },
+  "hn:50764816": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50764816",
+   "source": "a15",
+   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9"
+  },
+  "hn:50765213": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50765213",
+   "source": "a15",
+   "url": "https://rust.facepunch.com/news/skin-deep"
+  },
+  "hn:50765700": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50765700",
+   "source": "a15",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  "hn:50765708": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50765708",
+   "source": "a15",
+   "url": "https://github.com/needlestack/lest-c64"
+  },
+  "hn:50767100": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50767100",
+   "source": "a15",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+  },
+  "hn:50767519": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50767519",
+   "source": "a15",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice"
+  },
+  "hn:50767641": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50767641",
+   "source": "a15",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645"
+  },
+  "hn:50767789": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50767789",
+   "source": "a15",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+  },
+  "hn:50768834": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50768834",
+   "source": "a15",
+   "url": "https://echo.ls/dots-cwc"
+  },
+  "hn:50769052": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50769052",
+   "source": "a15",
+   "url": "https://andonlabs.com/evals/mmm-bench"
+  },
+  "hn:50769076": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50769076",
+   "source": "a15",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+  },
+  "hn:50769304": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50769304",
+   "source": "a15",
+   "url": "https://tinybrowser.ericc.ch/"
+  },
+  "hn:50769342": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50769342",
+   "source": "a15",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+  },
+  "hn:50770294": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50770294",
+   "source": "a15",
+   "url": "https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f"
+  },
+  "hn:50770393": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50770393",
+   "source": "a15",
+   "url": "https://bspicesim.com/"
+  },
+  "hn:50770612": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50770612",
+   "source": "a15",
+   "url": "https://microsoft.github.io/FreeHand"
+  },
+  "hn:50770896": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50770896",
+   "source": "a15",
+   "url": "https://blog.cr.yp.to/20220805-nsa.html"
+  },
+  "hn:50770970": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50770970",
+   "source": "a15",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+  },
+  "hn:50771319": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50771319",
+   "source": "a15",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+  },
+  "hn:50772169": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50772169",
+   "source": "a15",
+   "url": "https://tornikeo.com/your-attention-costs-100k"
+  },
+  "hn:50772179": {
+   "first_seen": "2026-12-05",
+   "platform": "hn",
+   "post_id": "50772179",
+   "source": "a15",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor"
   },
   "iplaysoft:https://www.iplaysoft.com/1111.html": {
    "first_seen": "2026-11-27",
@@ -8316,6 +8589,139 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1107796-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1109068-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109068-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109069-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109069-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109070-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109070-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109071-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109071-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109072-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109072-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109073-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109073-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109074-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109074-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109075-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109075-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109076-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109076-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109077-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109077-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109078-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109078-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109079-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109079-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109082-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109082-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109083-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109083-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109084-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109084-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109085-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109085-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109086-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109086-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109087-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109087-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109088-1": {
+   "first_seen": "2026-12-05",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109088-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -8392,6 +8798,34 @@
    "post_id": "",
    "source": "a16",
    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/4/datasette-lite": {
+   "first_seen": "2026-12-05",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/4/november": {
+   "first_seen": "2026-12-05",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/4/november"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/4/talk-python": {
+   "first_seen": "2026-12-05",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
+   "first_seen": "2026-12-05",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig"
   },
   "simonw:https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
    "first_seen": "2026-11-28",
@@ -10878,12 +11312,26 @@
    "source": "a04",
    "url": "https://sspai.com/post/120038"
   },
+  "sspai:120053": {
+   "first_seen": "2026-12-05",
+   "platform": "sspai",
+   "post_id": "120053",
+   "source": "a04",
+   "url": "https://sspai.com/post/120053"
+  },
   "sspai:84574": {
    "first_seen": "2026-12-03",
    "platform": "sspai",
    "post_id": "84574",
    "source": "a04",
    "url": "https://sspai.com/post/84574"
+  },
+  "sspai:https://sspai.com/prime/story/inside-release-notes-261205": {
+   "first_seen": "2026-12-05",
+   "platform": "sspai",
+   "post_id": "",
+   "source": "a04",
+   "url": "https://sspai.com/prime/story/inside-release-notes-261205"
   },
   "sspai:https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days": {
    "first_seen": "2026-11-30",
@@ -11508,6 +11956,76 @@
    "source": "a10",
    "url": "https://www.v2ex.com/t/1262148"
   },
+  "v2ex:1262405": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262405",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262405"
+  },
+  "v2ex:1262420": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262420",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262420"
+  },
+  "v2ex:1262425": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262425",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262425"
+  },
+  "v2ex:1262426": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262426",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262426"
+  },
+  "v2ex:1262428": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262428",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262428"
+  },
+  "v2ex:1262429": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262429",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262429"
+  },
+  "v2ex:1262430": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262430",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262430"
+  },
+  "v2ex:1262433": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262433",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262433"
+  },
+  "v2ex:1262435": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262435",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262435"
+  },
+  "v2ex:1262451": {
+   "first_seen": "2026-12-05",
+   "platform": "v2ex",
+   "post_id": "1262451",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262451"
+  },
   "xiaozhong:https://www.appinn.com/123pan-free-upload-download-restrictions": {
    "first_seen": "2026-12-01",
    "platform": "xiaozhong",
@@ -11543,6 +12061,13 @@
    "source": "a07",
    "url": "https://www.appinn.com/bundlehunt-26bf-istat-menus-7"
   },
+  "xiaozhong:https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates": {
+   "first_seen": "2026-12-05",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates"
+  },
   "xiaozhong:https://www.appinn.com/cloudcone-cyber-monday-2026": {
    "first_seen": "2026-12-01",
    "platform": "xiaozhong",
@@ -11556,6 +12081,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/eggs-261127"
+  },
+  "xiaozhong:https://www.appinn.com/eggs-261204": {
+   "first_seen": "2026-12-05",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/eggs-261204"
   },
   "xiaozhong:https://www.appinn.com/faxian-top10-2648": {
    "first_seen": "2026-11-30",
@@ -11704,6 +12236,20 @@
    "source": "a07",
    "url": "https://www.appinn.com/vera20k"
   },
+  "xiaozhong:https://www.appinn.com/windows-ssh-post-quantum-cryptography": {
+   "first_seen": "2026-12-05",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/windows-ssh-post-quantum-cryptography"
+  },
+  "xiaozhong:https://www.appinn.com/wsm-macos-apps-on-windows": {
+   "first_seen": "2026-12-05",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/wsm-macos-apps-on-windows"
+  },
   "xiaozhong:https://www.appinn.com/xnulinux": {
    "first_seen": "2026-11-27",
    "platform": "xiaozhong",
@@ -11768,6 +12314,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-05 12:12",
+ "updated": "2026-12-05 22:12",
  "version": 1
 }

@@ -1,19 +1,6 @@
 {
  "id": "a08",
  "name": "异次元",
- "fetched_at": "2026-12-05 12:12",
- "items": [
-  {
-   "title": "CrossDesk 开源免费远程控制软件！UU 平替 (局域网直连/4K低延迟/自托管/AI)",
-   "url": "https://www.iplaysoft.com/crossdesk.html",
-   "summary": "最近 网易 UU 远程 正式宣布收费，和 向日葵 、 AnyViewer 、 ToDesk 等走了一样的老路。虽然 UU 基础远程控制功能免费 (1080P/30帧免排队)，但很多人还是希望找个免费开源的平替。 除了早前的 RustDesk ，最近还有一款新生代的免费 开源 远程工具 CrossDesk ，同样主打性能！跨平台支持手机和电脑，且特色还不少：支",
-   "published": "2026-12-05 10:36",
-   "author": "",
-   "source": "a08",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  }
- ]
+ "fetched_at": "2026-12-05 22:11",
+ "items": []
 }

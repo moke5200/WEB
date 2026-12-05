@@ -1,6 +1,31 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-05 12:12",
- "items": []
+ "fetched_at": "2026-12-05 22:11",
+ "items": [
+  {
+   "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+   "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+   "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+   "published": "2026-12-05 17:01",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+   "url": "https://sspai.com/post/120053",
+   "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文",
+   "published": "2026-12-05 15:57",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  }
+ ]
 }

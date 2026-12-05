@@ -1,13 +1,13 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-12-05 06:28",
+ "fetched_at": "2026-12-05 22:11",
  "items": [
   {
-   "title": "将电子邮件中的 PDF 数据提取到 CRM 并起草回复",
-   "url": "https://agentusecases.ai/use-case/extract-pdf-data-from-emails-into-a-crm-and-draft-replies",
-   "summary": "代理案例：用n8n完成。 n8n 工作流程对传入的 PDF 电子邮件进行分类，将结构化数据提取到 Google Sheets CRM 中，并起草准备发送的回复。",
-   "published": "Fri, 04 Dec 2026",
+   "title": "通过带有 MCP 连接器的 Hermes 代理运行项目工作",
+   "url": "https://agentusecases.ai/use-case/run-project-work-through-hermes-agent-with-mcp-connectors",
+   "summary": "代理案例：与爱马仕代理完成。用户在专用盒子上运行带有 MCP 连接器的 Hermes 进行项目工作，包括在 Blender 中对裁缝剂进行装配和重量绘制，机智",
+   "published": "Sat, 05 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "对六个帐户的电子邮件进行分类和处理",
-   "url": "https://agentusecases.ai/use-case/classify-and-handle-email-across-six-accounts",
-   "summary": "代理案例：用n8n完成。 n8n 电子邮件管理代理对传入消息进行分类，并使用跨六个电子邮件帐户的工具调用。",
-   "published": "Fri, 04 Dec 2026",
+   "title": "通过 Claude 通过 MCP 管理企业财​​务和续订",
+   "url": "https://agentusecases.ai/use-case/run-business-finances-and-renewals-through-claude-via-mcp",
+   "summary": "代理案例：由 Claude 完成。一位企业主让 Claude 通过 MCP 连接处理财务业务，包括消费上限卡的续订，并发现簿记是一项重要的工作",
+   "published": "Sat, 05 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
@@ -28,81 +28,9 @@
    "media": []
   },
   {
-   "title": "将电子邮件发送给四个专业代理",
-   "url": "https://agentusecases.ai/use-case/route-emails-to-four-specialized-agents",
-   "summary": "代理案例：用n8n完成。发帖人将电子邮件自动化分为四个专门的 n8n 代理，并路由到专用子流程和回复起草。",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "自动回复项目状态电子邮件",
-   "url": "https://agentusecases.ai/use-case/reply-to-project-status-emails-automatically",
-   "summary": "代理案例：用n8n完成。连接到 Pinecone 的 n8n AI 代理对项目状态电子邮件进行分类并回复正确的状态。",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "从公司知识库回复客户电子邮件",
-   "url": "https://agentusecases.ai/use-case/answer-customer-emails-from-a-company-knowledge-base",
-   "summary": "代理案例：用n8n完成。 n8n 代理从向量数据库中提取公司信息，以生成对客户电子邮件的回复。",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "自动将营销内容上传到 ClickUp 和 Dropbox",
-   "url": "https://agentusecases.ai/use-case/automate-marketing-content-uploads-to-clickup-and-dropbox",
-   "summary": "代理案例：Make 完成。团队使用 Make.com 处理将营销内容上传到 ClickUp 和 Dropbox，而不是手动传输文件。",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "寻找 LinkedIn 潜在客户进行候补名单推广",
-   "url": "https://agentusecases.ai/use-case/find-linkedin-prospects-for-waitlist-outreach",
-   "summary": "代理案例：用Make完成，n8n。发帖者使用 Make.com 和 n8n 按关键字识别相关的 LinkedIn 潜在客户，然后向数百人发送消息以获取反馈和等待注册。",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "在 Make 中构建分支内容自动化",
-   "url": "https://agentusecases.ai/use-case/build-branching-content-automation-in-make",
-   "summary": "代理案例：Make 完成。一位评论者在 Make.com 中构建了一个复杂的内容自动化，它可以监听较低级别的人工智能和不同方向的分支，并有两个链接的时间表，",
-   "published": "Fri, 04 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "与 Lindy 一起总结日历并运行重复任务",
-   "url": "https://agentusecases.ai/use-case/summarize-calendars-and-run-recurring-tasks-with-lindy",
-   "summary": "代理案例：与 Lindy 完成。一位评论者表示，Lindy 通过自动重试可靠地处理了日历摘要，并连续两个月运行了 30 天的重复任务。",
+   "title": "让 Claude.ai 通过 MCP 桥编辑本地代码库",
+   "url": "https://agentusecases.ai/use-case/let-claude-ai-edit-a-local-codebase-via-mcp-bridge",
+   "summary": "代理案例：由 Claude 完成。开发人员构建了一个零知识 MCP 桥，以便浏览器中的 Claude.ai 可以安全地编辑其本地代码库，避免复制粘贴工作流程开销。",
    "published": "Fri, 04 Dec 2026",
    "author": "",
    "source": "a12",

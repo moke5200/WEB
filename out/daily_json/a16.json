@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-04 14:04",
+ "fetched_at": "2026-12-05 22:11",
  "items": [
   {
-   "title": "在 Datasette 中创建表和数据输入（Datasette Advent Day 3）",
-   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-   "summary": "技术博客：在 Datasette 中创建表和数据输入（Datasette Advent Day 3） 今天的视频介绍了在 Datasette 中创建表、插入和更新数据、更改表和设置",
-   "published": "2026-12-04 07:59",
+   "title": "引用劳伦斯·莱斯格的话",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "summary": "技术博客：关键是，我们生活在一个社会，各种重要人物不断地利用别人来写作、演讲以及为演讲做准备。我们所有人都有",
+   "published": "2026-12-05 14:14",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "数据集-graphql 3.1a0",
-   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-   "summary": "技术博客：发布：datasette-graphql 3.1a0 此版本中 Datasette GraphQL API 端点插件最显着的功能：GraphQL 查询现在作为登录参与者运行，因此",
-   "published": "2026-12-04 03:04",
+   "title": "谈论 Python：Hello Python 3.15，现在我们可以使用 3.11",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "summary": "技术博客：Talk Python：Hello Python 3.15，现在我们可以使用 3.11 我是 Michael Kennedy 最新一集 Talk Python 播客的嘉宾。我们讨论了很多不同的问题",
+   "published": "2026-12-05 07:54",
    "author": "",
    "source": "a16",
    "tags": [
@@ -28,10 +28,22 @@
    "media": []
   },
   {
-   "title": "引用马修·普林斯的话",
-   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-   "summary": "技术博客：不要忽视这一点。不要低估它。是的，我们被告知了一些事情。是的，这是一件大事。不，我们还不能向您提供所有详细信息。但转移加密刻不容缓",
-   "published": "2026-12-03 13:06",
+   "title": "使用 Datasette Lite 的 WebAssembly 中的数据集（Datasette Advent Day 4）",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "summary": "技术博客：WebAssembly 中的 Datasette 使用 Datasette Lite（Datasette Advent Day 4） 位于 lite.datasette.io 的 Datasette Lite 完全运行服务器端 Datasette Python Web 应用程序",
+   "published": "2026-12-05 07:34",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "十一月仅限赞助商的时事通讯",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "summary": "技术博客：我刚刚发送了 11 月版的仅限赞助商的每月通讯。如果您是赞助商（或立即开始赞助），您可以在此处访问它。本月：LLM 变化",
+   "published": "2026-12-05 02:48",
    "author": "",
    "source": "a16",
    "tags": [
