@@ -20,6 +20,7 @@ import os
 import re
 import time
 import urllib.request
+from urllib.parse import quote
 
 from sources.base import Source
 
@@ -193,8 +194,16 @@ class Smzdm(Source):
             media = []
             if r.get("img"):
                 media.append(("photo", r["img"]))
+            # Item 要求 url 必填；没有详情页就用 pid 拼，再没有就用搜索页兜底
+            if url:
+                item_url = url
+            elif pid:
+                item_url = "https://www.smzdm.com/p/%s/" % pid
+            else:
+                item_url = "https://search.smzdm.com/?c=home&s=%s" % quote(r["name"])
             items.append(self.item(
-                title="[%s](%s)" % (r["name"], url or ("https://www.smzdm.com/p/%s/" % pid if pid else r["name"])),
+                url=item_url,
+                title="[%s](%s)" % (r["name"], item_url),
                 author="", published="",
                 summary="[%s] ¥%s · %s · %s" % (tier, r["price"], r["mall"] or "-", why or "普通好价"),
                 tags=[tier, r["cat"] or "好价"], media=media,
