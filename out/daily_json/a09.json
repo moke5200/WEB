@@ -1,11 +1,35 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-12-06 11:49",
+ "fetched_at": "2026-12-06 21:12",
  "items": [
   {
-   "title": "溢价750收 LAX.EB.WEE 39.9",
-   "url": "https://www.nodeseek.com/post-1110011-1",
+   "title": "专业写esim实体卡，15块钱一张，邮费自理！",
+   "url": "https://www.nodeseek.com/post-1111093-1",
+   "summary": "只需要一张卡的可以来找我！想自己写的，我可以提供教程，10元！写卡工具+esim实体卡=20元！大佬们别喷我！我就想赚点小钱！",
+   "published": "Sun, 06 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "DNSHE永久域名互助",
+   "url": "https://www.nodeseek.com/post-1111092-1",
+   "summary": "我在DNSHE注册了一个免费域名，还差你一次助力就能升级为永久有效(免续期)了！助力码：KE3BYTEQ86",
+   "published": "Sun, 06 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "慢讯：比特币触底大反弹 10.55% 至 47000",
+   "url": "https://www.nodeseek.com/post-1111091-1",
    "summary": "",
    "published": "Sun, 06 Dec 2026",
    "author": "",
@@ -16,9 +40,9 @@
    "media": []
   },
   {
-   "title": "gemini家的几个模型，哪一个在文学上或者日常问答上情感更细腻更懂人？",
-   "url": "https://www.nodeseek.com/post-1110010-1",
-   "summary": "如题，求推荐个模型",
+   "title": "Gemini进家庭组的新号也得扫二维码验证吗",
+   "url": "https://www.nodeseek.com/post-1111090-1",
+   "summary": "好像agy都得二维码验证,但是设备有次数限制,如果新号进家庭组,也会弹二维码吗",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -28,9 +52,9 @@
    "media": []
   },
   {
-   "title": "智友社回馈NS社区新老客户，抽送第 8 波 5 个智友社的GPTPlus 新日区成品号10（稳定度99%）",
-   "url": "https://www.nodeseek.com/post-1110009-1",
-   "summary": "各位NS社区的朋友好，感谢大家一直以来对我们智友社的支持和关注。​我们智友社的初衷是帮大家寻找市面上稳定的主流AI特价渠道，鉴于目前国外主流AI的正价订购价格昂贵，我们发现市面上有不少的价格实惠的特殊渠道AI产品，可惜质量参差不齐，为了节省大家的时间跟金钱，我们花了不少精力对各个渠道商的特价AI进行了购买评测，再从",
+   "title": "大饼反弹还可以",
+   "url": "https://www.nodeseek.com/post-1111089-1",
+   "summary": "涨了8%了。估计反弹到5万，不到55000就还会下跌。",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -40,9 +64,9 @@
    "media": []
   },
   {
-   "title": "出哈基米学生认证",
-   "url": "https://www.nodeseek.com/post-1110008-1",
-   "summary": "50R一次，自有资料，审核快，一般10分钟内就完成审核非烂大街的P图料、非学信网、非机器人用过的都说好老规矩和“我一样等级的”、“比我高等级”的先做在付款",
+   "title": "dartnode 4c8g的溢价都这么高了？",
+   "url": "https://www.nodeseek.com/post-1111088-1",
+   "summary": "我看vps-5的这配置都溢价一百多了，我记得这cpu不是挺拉的？4核还不如ryzen99501核的性能，真魔幻",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -52,9 +76,9 @@
    "media": []
   },
   {
-   "title": "【日常收】 100R收阿里国际站账号，已开CDT香港抢占式",
-   "url": "https://www.nodeseek.com/post-1110007-1",
-   "summary": "rt",
+   "title": "🤖多源论坛交易RSS关键词监控 + AI 行情分析工具",
+   "url": "https://www.nodeseek.com/post-1111087-1",
+   "summary": "多源RSS关键词监控+AI行情分析工具蹲二手VPS最烦的不是没钱，是刷不到。所以我用AI写了个东西，是不是有点重复造轮子，结合了我自己想要实现的功能。项目地址：https://github.com/ZWQMQ/VPS-Sale-Keywords-Rss它能做什么能力说明多源聚合NodeSeek/SB.SB/V2EX",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -64,9 +88,9 @@
    "media": []
   },
   {
-   "title": "关于各模型联动的角色分配，大伙给个建议",
-   "url": "https://www.nodeseek.com/post-1110006-1",
-   "summary": "总共四个模型，模型智力等级分四级，第四级最强第一个模型智力最强要负责方案输出，规则制定，文档整理更新统筹全局意见做出决策，指挥下面的几个模型第二个模型智力在第三级负责方案验证，做一个小型demo把这个方案的编码建议和风险都列出来，交接给下一个开发主力模型第三个模型智力等级在第一级主要根据第二个模型的给的建议和风险进",
+   "title": "42000抄底的发财了",
+   "url": "https://www.nodeseek.com/post-1111086-1",
+   "summary": "这波估计上50000",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -76,9 +100,9 @@
    "media": []
   },
   {
-   "title": "AGY又重置了",
-   "url": "https://www.nodeseek.com/post-1110005-1",
-   "summary": "AGY又重置了",
+   "title": "发错",
+   "url": "https://www.nodeseek.com/post-1111085-1",
+   "summary": "发错",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -88,8 +112,56 @@
    "media": []
   },
   {
-   "title": "看看你们的大机机们",
-   "url": "https://www.nodeseek.com/post-1110004-1",
+   "title": "老一辈有老一辈的鸡蛋，我们有我们的鸡蛋",
+   "url": "https://www.nodeseek.com/post-1111084-1",
+   "summary": "天天换着网页签到无敌了，还要盯着有哪些送免费的额度",
+   "published": "Sun, 06 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "欧易出u 27u 6.67",
+   "url": "https://www.nodeseek.com/post-1111083-1",
+   "summary": "私信或者留言tg。。",
+   "published": "Sun, 06 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "有没有看chatgpt及其它ai的全球价格的网站",
+   "url": "https://www.nodeseek.com/post-1111082-1",
+   "summary": "求分享",
+   "published": "Sun, 06 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "终于搞定carplay歌词显示了",
+   "url": "https://www.nodeseek.com/post-1111081-1",
+   "summary": "RT一直觉得ioscarplay上的歌词显示过于鸡肋，磁带占用太大空间，歌词太少。这下好了，用了灵动歌词，加上Spotify联动，终于完美解决问题",
+   "published": "Sun, 06 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "v6 被q的风险高吗",
+   "url": "https://www.nodeseek.com/post-1111080-1",
    "summary": "",
    "published": "Sun, 06 Dec 2026",
    "author": "",
@@ -100,9 +172,9 @@
    "media": []
   },
   {
-   "title": "NS connect有个小bug",
-   "url": "https://www.nodeseek.com/post-1110002-1",
-   "summary": "@缭雾大佬，我昨晚买了NSconnect后就发现了一个小bug设备：iPhone16pro系统：ios27bug复现操作：打开任意帖子找到任意评论，点击回复在回复输入框内打开系统原生九键输入法，输入任意文字在不关闭九键输入法的情况下，点击恢复输入框上方菜单栏中的表情包按钮九键输入法的键盘高度正好会卡住发送按钮，导致",
+   "title": "看到大家都没说 GPT 我就放心了",
+   "url": "https://www.nodeseek.com/post-1111079-1",
+   "summary": "现在真的是路边一条。。不能说它不好，只是说模型不适合我。不能说它不好，只能说它不是我兄弟。",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -112,9 +184,9 @@
    "media": []
   },
   {
-   "title": "G÷真的有点逆天了",
-   "url": "https://www.nodeseek.com/post-1110001-1",
-   "summary": "每次重置都暗砍额度，pro和5x基本干不了重活，逼着你充20x",
+   "title": "GPT原来也一直知道我在哪里。",
+   "url": "https://www.nodeseek.com/post-1111078-1",
+   "summary": "在写百度网盘的自动签到脚本。chatgpt回了一句:ChatGPT回答。",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -124,9 +196,9 @@
    "media": []
   },
   {
-   "title": "关于安装komari中NetForecast（网络流量预测）插件后，被利用漏洞植入后门",
-   "url": "https://www.nodeseek.com/post-1110000-1",
-   "summary": "开启了邮箱登录提醒，发现模式IP登录成功事情起因是在插件市场里面安装了NetForecast（网络流量预测）NetForecast（网络流量预测）livingfree2023/Komari-Plugin-NetForecast后面正常使用一段时间后，在邮件登录提醒中发现了陌生IP，查询得到后是中国/浙江/温州/电信",
+   "title": "[换鸡]megabox lift创始 cox老款家宽",
+   "url": "https://www.nodeseek.com/post-1111076-1",
+   "summary": "感觉美西线路没啥意思了，实在是太无聊了，想玩玩建站或者亚太了各位有什么鸡尽管拿出来pm来换，没人换下周统一出了或者在这里https://www.nodeseek.com/post-1110930-1",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -136,9 +208,9 @@
    "media": []
   },
   {
-   "title": "OVH CA区新面板push需要使用用户名id",
-   "url": "https://www.nodeseek.com/post-1109999-1",
-   "summary": "OVH会跳出窗口让用户用新版控制面板https://console.ca.ovhcloud.com/#/customer/account/contacts/services新控制面板push时，需要使用id，这时候可以回到旧控制面板点击右上角头像看到id。旧版控制面板https://manager.ca.ovhcl",
+   "title": "还剩下一些中转额度，可以用neon hydrogen opus astra sol，有没有收的大佬？",
+   "url": "https://www.nodeseek.com/post-1111075-1",
+   "summary": "gemini4折，claude3折，gpt1折还剩下一些余额，正价余额，就是实际可用余额，有没有大佬收？可以6折出，需要的可以私信",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
@@ -148,81 +220,9 @@
    "media": []
   },
   {
-   "title": "出租搬瓦工megabox-pro和大妈corona",
-   "url": "https://www.nodeseek.com/post-1109998-1",
-   "summary": "整租，给root，禁黑产、灰产、扫段等马上清退，若IP被墙/TCP阻断，需要自行支付更换IP的费用，中途跳车不退，600/年，megabox-pro和corona同价，承诺中途不涨价，确定好需求在来价格参考：https://www.nodeseek.com/post-1088504-1不清楚配置的参考：https:",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "[人找车]拼一个gemini ultra，网页版或者反重力独享都行。",
-   "url": "https://www.nodeseek.com/post-1109997-1",
-   "summary": "如果反重力独享的话需要登你的号，因为我目前没有可用的反重力账号了。网页版的话可以美区或者日区。5x就够",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "推荐一个国内新的AI agent，类似muse和grok bot还能自由切换模型",
-   "url": "https://www.nodeseek.com/post-1109996-1",
-   "summary": "新的AIagent，名字叫today，重点是可以切换模型，国内基础版注册就送3亿Token和3个月Pro，调用的都是国内模型，比如DeepSeekV4.1flash，千问，GLM等；注册国际版还能直接调用Opus5.5，相当于免费用上了Claude的旗舰模型，另外也可以调用GPT！用美区账号就能下载国际版，邀请别人",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "大佬们，现在龟壳亚太翘哪里比较合适？",
-   "url": "https://www.nodeseek.com/post-1109995-1",
-   "summary": "RT，想翘一只亚太龟，望各位大佬指点！",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "严肃等大妈圣诞放货",
-   "url": "https://www.nodeseek.com/post-1109994-1",
-   "summary": "听说去年无限量放货那么今年能不能也搞一次啊佬们你们有没有什么渠道知道今年放多少货啊",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "【收】dmit 荃湾九折+4500",
-   "url": "https://www.nodeseek.com/post-1109993-1",
-   "summary": "参考https://www.nodeseek.com/post-1090486-1",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "smarthost 官网域名换了吗？",
-   "url": "https://www.nodeseek.com/post-1109992-1",
-   "summary": "smarthost官网域名换了吗？现在打开是出售域名的页面https://www.smarthost.net/",
+   "title": "刚刚用我手搓的问真八字排盘给人算了一卦，居然全中了！！！",
+   "url": "https://www.nodeseek.com/post-1111074-1",
+   "summary": "我把网站发给了她她说她看不懂，要我帮她看，她就把八字发给了我我去网站一输她八字，然后就照着网站上面排盘出来的内容问她，居然全中！当然，也可能是巧合，只能说这个东西玩玩就行，各位mjj不必当真。问真八字排盘，良心免费，各位mjj的娱乐算命必备工具：https://www.wzbzpp.com/",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a09",
