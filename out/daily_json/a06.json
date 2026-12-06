@@ -1,6 +1,139 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-05 22:11",
- "items": []
+ "fetched_at": "2026-12-07 05:45",
+ "items": [
+  {
+   "title": "Niko1221/地层",
+   "url": "https://github.com/Niko1221/Strata",
+   "summary": "开源项目：任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。运行强力A",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "比特币/比特币",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "summary": "开源项目：Bitcoin Core 集成/staging 树 https://bitcoincore.org/en/download Bitcoin Core 集成/staging 树 https://bitcoincore.org 立即可用的二进制版本",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "安德鲁温/开放工人",
+   "url": "https://github.com/andrewyng/openworker",
+   "summary": "开源项目：http://openworker.com OpenWorker 一款用于日常工作的桌面应用程序。 Harness SDK 为您的 AI 创意提供支持。 openworker.com · 桌面应用程序 · Harness SDK · 使用 OpenWorker 时遇到的问题",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "summary": "开源项目：LLM 推理服务器，具有连续批处理和适用于 Apple Silicon 的 SSD 缓存 — 从 macOS 菜单栏管理 https://omlx.ai oMLX LLM 推理，针对您的 Mac 进行了优化（续）",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "内部/内部",
+   "url": "https://github.com/Infisical/infisical",
+   "summary": "开源项目：Infisical 是一个用于保护机密、证书、访问和 AI 代理的开源平台。 https://infisical.com 开源安全基础设施平台：Manag",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "summary": "开源项目：用于编码代理的 Chrome DevTools https://developer.chrome.com/docs/devtools/agents 用于代理的 Chrome DevTools 用于代理的 Chrome DevTools ( chrome-devtools-mcp ) 让您的编码",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "summary": "开源项目：VoiceStudio 是开源、完全本地化的 ElevenLabs 替代品 — 语音克隆、语音设计、视频配音、听写、转录和 646 种语言的有声读物创作",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "RinDig/icm 建筑师",
+   "url": "https://github.com/RinDig/icm-architect",
+   "summary": "开源项目：Agent技能：将任何流程、想法或问题设计到ICM工作区（文件夹结构作为Agent架构），或将现有文件夹重组为一个icm-architect",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "安斯洛泰",
+   "url": "https://github.com/unslothai/unsloth",
+   "summary": "开源项目：用于运行和培训法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。 https://unsloth.ai Unsloth 是第一张桌子",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "summary": "开源项目：The Open Standard for Generative UI https://www.openui.com OpenUI - The Open Standard for Generative UI OpenUI 是一个全栈、与框架无关的生成式 UI 框架构建",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "阿纳斯唐/warm",
+   "url": "https://github.com/ArnasDon/wacrm",
+   "summary": "开源项目：适用于 WhatsApp 的自托管 CRM 模板 — 共享收件箱、联系人、销售渠道、广播和无代码自动化。分叉它、品牌化、托管它。 https://wacrm.tech wacrm —",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  }
+ ]
 }

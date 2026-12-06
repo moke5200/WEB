@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-05 22:11",
+ "fetched_at": "2026-12-07 05:46",
  "items": [
   {
-   "title": "我的二手 5G 路由器带有以我命名的 Tailscale 后门",
-   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-   "summary": "HN 热帖：136 分 · 我的二手 5G 路由器带有以我命名的 Tailscale 后门",
+   "title": "StudyBolt – 每个人工智能学习工具都整合到一个平台中",
+   "url": "https://studybolt.ai/",
+   "summary": "HN 热帖：98 分 · StudyBolt – 每个人工智能学习工具都整合到一个平台中",
    "published": "",
    "author": "",
    "source": "a15",
@@ -17,9 +17,9 @@
    "media": []
   },
   {
-   "title": "注意力成本 10 万美元",
-   "url": "https://tornikeo.com/your-attention-costs-100k/",
-   "summary": "HN 热帖：406 分 · 注意力成本 10 万美元",
+   "title": "卢特尼克过多地干预 Nvidia 的调查，以至于他的副手去了联邦调查局 (FBI)",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "summary": "HN 热帖：138 分 · 卢特尼克过多地干预 Nvidia 的调查，以至于他的副手去了联邦调查局 (FBI)",
    "published": "",
    "author": "",
    "source": "a15",
@@ -30,9 +30,9 @@
    "media": []
   },
   {
-   "title": "加州要求企业为客户提供人力支持",
-   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-   "summary": "HN 热帖：223 分 · 加州要求企业为客户提供人力支持",
+   "title": "你能多快打破椭圆曲线？",
+   "url": "https://ecdlp.live/",
+   "summary": "HN 热帖：159 分 · 你能多快打破椭圆曲线？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -43,9 +43,9 @@
    "media": []
   },
   {
-   "title": "Google Play Integrity 禁止替代操作系统",
-   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "summary": "HN 热帖：417 分 · Google Play Integrity 禁止替代操作系统",
+   "title": "破坏者将书页变成链接农场后，古腾堡计划陷入离线状态",
+   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+   "summary": "HN 热帖：102 分 · 破坏者将书页变成链接农场后，古腾堡计划陷入离线状态",
    "published": "",
    "author": "",
    "source": "a15",
@@ -56,9 +56,9 @@
    "media": []
   },
   {
-   "title": "NSA、NIST 和后量子密码学",
-   "url": "https://blog.cr.yp.to/20220805-nsa.html",
-   "summary": "HN 热帖：149 分 · NSA、NIST 和后量子密码学",
+   "title": "破解苏黎世一家律师事务所窗口的密码",
+   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+   "summary": "HN 热帖：316 分 · 破解苏黎世一家律师事务所窗口的密码",
    "published": "",
    "author": "",
    "source": "a15",
@@ -69,9 +69,9 @@
    "media": []
   },
   {
-   "title": "徒手",
-   "url": "https://microsoft.github.io/FreeHand/",
-   "summary": "HN 热帖：142 分 · 徒手",
+   "title": "使开源模型成为数学家可靠的研究助手",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "summary": "HN 热帖：652 分 · 使开源模型成为数学家可靠的研究助手",
    "published": "",
    "author": "",
    "source": "a15",
@@ -82,9 +82,9 @@
    "media": []
   },
   {
-   "title": "BetterSPICE 是一款免费的开源 SPICE 电路模拟器",
-   "url": "https://bspicesim.com/",
-   "summary": "HN 热帖：170 分 · BetterSPICE 是一款免费的开源 SPICE 电路模拟器",
+   "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "summary": "HN 热帖：322 分 · OpenAI 首席财务官透露“30 亿美元的广告运行率”有一天被年化",
    "published": "",
    "author": "",
    "source": "a15",
@@ -95,9 +95,9 @@
    "media": []
   },
   {
-   "title": "当我为 Git 和 SSH 启用 PQC 时出现了什么问题",
-   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-   "summary": "HN 热帖：157 分 · 当我为 Git 和 SSH 启用 PQC 时出现了什么问题",
+   "title": "12 年后，Mt. Gox 仍未偿还债权人",
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "summary": "HN 热帖：200 分 · 12 年后，Mt. Gox 仍未偿还债权人",
    "published": "",
    "author": "",
    "source": "a15",
@@ -108,9 +108,9 @@
    "media": []
   },
   {
-   "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-   "summary": "HN 热帖：221 分 · OpenAI：光滑的四维庞加莱猜想被推翻 [pdf]",
+   "title": "LLM UI 气味以及如何避免它们",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "summary": "HN 热帖：516 分 · LLM UI 气味以及如何避免它们",
    "published": "",
    "author": "",
    "source": "a15",
@@ -121,9 +121,9 @@
    "media": []
   },
   {
-   "title": "Tinybrowser：直接在浏览器中运行的浏览器",
-   "url": "https://tinybrowser.ericc.ch/",
-   "summary": "HN 热帖：145 分 · Tinybrowser：直接在浏览器中运行的浏览器",
+   "title": "本地模型现在已经足够好了",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "summary": "HN 热帖：445 分 · 本地模型现在已经足够好了",
    "published": "",
    "author": "",
    "source": "a15",
@@ -134,9 +134,9 @@
    "media": []
   },
   {
-   "title": "OpenAI 数学论文：奇异的四球体、光滑的庞加莱猜想为假",
-   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-   "summary": "HN 热帖：97 分 · OpenAI 数学论文：奇异的四球体、光滑的庞加莱猜想为假",
+   "title": "英特尔确认多款 CPU 存在超线程缺陷",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+   "summary": "HN 热帖：282 分 · 英特尔确认多款 CPU 存在超线程缺陷",
    "published": "",
    "author": "",
    "source": "a15",
@@ -147,9 +147,9 @@
    "media": []
   },
   {
-   "title": "让我成为百万法官：人工智能在现实世界中建立公司的基准",
-   "url": "https://andonlabs.com/evals/mmm-bench",
-   "summary": "HN 热帖：188 分 · 让我成为百万法官：人工智能在现实世界中建立公司的基准",
+   "title": "Minisign 2 来了",
+   "url": "https://00f.net/2026/12/04/minisign2/",
+   "summary": "HN 热帖：195 分 · Minisign 2 来了",
    "published": "",
    "author": "",
    "source": "a15",
@@ -160,9 +160,9 @@
    "media": []
   },
   {
-   "title": "无需我询问，我的 OpenAI Dot 就有了发现",
-   "url": "https://echo.ls/dots-cwc/",
-   "summary": "HN 热帖：696 分 · 无需我询问，我的 OpenAI Dot 就有了发现",
+   "title": "OpenSSH 增加了对复合 ML-DSA 87 / ECDSA p384 的支持",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "summary": "HN 热帖：391 分 · OpenSSH 增加了对复合 ML-DSA 87 / ECDSA p384 的支持",
    "published": "",
    "author": "",
    "source": "a15",
@@ -173,9 +173,9 @@
    "media": []
   },
   {
-   "title": "如何使用 P-256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
-   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-   "summary": "HN 热帖：308 分 · 如何使用 P-256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
+   "title": "MAI Transcribe 2.5：语音识别的新领域",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "summary": "HN 热帖：397 分 · MAI Transcribe 2.5：语音识别的新领域",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +186,9 @@
    "media": []
   },
   {
-   "title": "由于内部控制存在重大缺陷，英伟达推迟发布季度报告",
-   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-   "summary": "HN 热帖：203 分 · 由于内部控制存在重大缺陷，英伟达推迟发布季度报告",
+   "title": "柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+   "summary": "HN 热帖：107 分 · 柏拉图的关键——旋转和全局尺度让法学硕士可以使用其他人的表示",
    "published": "",
    "author": "",
    "source": "a15",
@@ -199,9 +199,9 @@
    "media": []
   },
   {
-   "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题",
-   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-   "summary": "HN 热帖：217 分 · OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题",
+   "title": "盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+   "summary": "HN 热帖：320 分 · 盖亚公布了我们银河系及更远地区的二十亿颗恒星地图",
    "published": "",
    "author": "",
    "source": "a15",
@@ -212,9 +212,9 @@
    "media": []
   },
   {
-   "title": "我刚刚从可靠消息来源听说 ECC P-256 已损坏",
-   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-   "summary": "HN 热帖：476 分 · 我刚刚从可靠消息来源听说 ECC P-256 已损坏",
+   "title": "开放音乐理论",
+   "url": "https://viva.pressbooks.pub/openmusictheory/",
+   "summary": "HN 热帖：243 分 · 开放音乐理论",
    "published": "",
    "author": "",
    "source": "a15",
@@ -225,9 +225,9 @@
    "media": []
   },
   {
-   "title": "由法学硕士用汇编语言编写的 C64 3D 第一人称游戏",
-   "url": "https://github.com/needlestack/lest-c64",
-   "summary": "HN 热帖：124 分 · 由法学硕士用汇编语言编写的 C64 3D 第一人称游戏",
+   "title": "库存 4 MB Macintosh Plus 上的 Linux 7.3",
+   "url": "https://github.com/ActionRetro/nugget-linux",
+   "summary": "HN 热帖：181 分 · 库存 4 MB Macintosh Plus 上的 Linux 7.3",
    "published": "",
    "author": "",
    "source": "a15",
@@ -238,9 +238,9 @@
    "media": []
   },
   {
-   "title": "衡量模型能力以适应前沿发展",
-   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-   "summary": "HN 热帖：172 分 · 衡量模型能力以适应前沿发展",
+   "title": "特工记忆的惨痛教训",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "summary": "HN 热帖：513 分 · 特工记忆的惨痛教训",
    "published": "",
    "author": "",
    "source": "a15",
@@ -251,9 +251,9 @@
    "media": []
   },
   {
-   "title": "Rust（游戏）正在用 C# 重写",
-   "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-   "summary": "HN 热帖：133 分 · Rust（游戏）正在用 C# 重写",
+   "title": "克劳德·可乐：阿尔特工会从暗网上购买可卡因吗？",
+   "url": "https://ghollbeck.github.io/claude-coke-blog/",
+   "summary": "HN 热帖：124 分 · 克劳德·可乐：阿尔特工会从暗网上购买可卡因吗？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -264,204 +264,9 @@
    "media": []
   },
   {
-   "title": "亲爱的：Steam、WebKit 和通往 Mac OS 9 之路",
-   "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-   "summary": "HN 热帖：147 分 · 亲爱的：Steam、WebKit 和通往 Mac OS 9 之路",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "我们的下一章：雷鸟技术公司",
-   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-   "summary": "HN 热帖：232 分 · 我们的下一章：雷鸟技术公司",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "克劳德仍然沉迷于旧的越狱漏洞",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "summary": "HN 热帖：378 分 · 克劳德仍然沉迷于旧的越狱漏洞",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "开源体积捕获",
-   "url": "https://ritmps.github.io/chumps/",
-   "summary": "HN 热帖：164 分 · 开源体积捕获",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "珍本书籍在卡车事故中被毁，颠覆了奥克兰人的未来",
-   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-   "summary": "HN 热帖：261 分 · 珍本书籍在卡车事故中被毁，颠覆了奥克兰人的未来",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "你们陷入了哪种三位一体异端？",
-   "url": "https://blesswrong.com",
-   "summary": "HN 热帖：532 分 · 你们陷入了哪种三位一体异端？",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "禁食对认知表现的急性影响：系统评价",
-   "url": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
-   "summary": "HN 热帖：94 分 · 禁食对认知表现的急性影响：系统评价",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "冰风谷",
-   "url": "https://www.filfre.net/2026/12/icewind-dale/",
-   "summary": "HN 热帖：198 分 · 冰风谷",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "我用钢笔绘制了 secp256k1 （比特币的椭圆曲线）",
-   "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-   "summary": "HN 热帖：209 分 · 我用钢笔绘制了 secp256k1 （比特币的椭圆曲线）",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "编码和振动编码之间的范围",
-   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-   "summary": "HN 热帖：221 分 · 编码和振动编码之间的范围",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "显示 HN：Weavon，9.3 MB Rust 中的 99.93% Pandoc，速度提高 15-50 倍，无需 TeX 的 PDF",
-   "url": "https://github.com/weavon/weavon",
-   "summary": "HN 热帖：331 分 · 显示 HN：Weavon，9.3 MB Rust 中的 99.93% Pandoc，速度提高 15-50 倍，无需 TeX 的 PDF",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
-   "url": "https://an.dywa.ng/ecc.html",
-   "summary": "HN 热帖：941 分 · AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "HN 就业趋势",
-   "url": "https://hnjobs.mathieularose.com/",
-   "summary": "HN 热帖：338 分 · HN 就业趋势",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "CleanYourTV：删除 Android TV 和 Google TV 中的广告和臃肿内容",
-   "url": "https://cleanyour.tv",
-   "summary": "HN 热帖：559 分 · CleanYourTV：删除 Android TV 和 Google TV 中的广告和臃肿内容",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Wax：WebAssembly 的用户友好语法",
-   "url": "https://tarides.com/blog/2026-11-26-wax/",
-   "summary": "HN 热帖：205 分 · Wax：WebAssembly 的用户友好语法",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "最富有的 0.01% 的美国人现在拥有的财富比 1929 年还要多",
-   "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
-   "summary": "HN 热帖：577 分 · 最富有的 0.01% 的美国人现在拥有的财富比 1929 年还要多",
+   "title": "我给了克劳德一架 100 美元的无人机和一些说明",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "summary": "HN 热帖：314 分 · 我给了克劳德一架 100 美元的无人机和一些说明",
    "published": "",
    "author": "",
    "source": "a15",

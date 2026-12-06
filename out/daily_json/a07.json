@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-05 22:11",
+ "fetched_at": "2026-12-07 05:45",
  "items": [
   {
-   "title": "Chrome 开始淘汰旧时代的 HTTPS 加密证书",
-   "url": "https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/",
-   "summary": "新时代来的就是快，昨天才语焉不详的说 AI 破解了什么，但又没说破解了什么。 仅仅过去一天，Google Chrome 就开始动手了。 12 月 3 日，Google 发布公告，宣布从 2027 年",
-   "published": "2026-12-04 17:46",
+   "title": "S2Arm – 在安卓手机上，原生运行 Switch 游戏",
+   "url": "https://www.appinn.com/s2arm/",
+   "summary": "S2Arm 是一款免费、开源的 Switch 游戏自动移植工具，它可以帮你把 Switch 里的游戏，重新编译为 iOS、安卓游戏。@Appinn 注意：S2Arm 本身是一个启动器，游戏需要自己从",
+   "published": "2026-12-06 16:56",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "WSM：让 Windows 直接运行 macOS 应用",
-   "url": "https://www.appinn.com/wsm-macos-apps-on-windows/",
-   "summary": "你中有我，我中有你。现在，你可以直接在 Windows 中运行 macOS 应用了。 WSM：将 macOS 应用直接搬上 Windows 桌面 感谢 @takenokos 同学的推荐。 WSM（Wi",
-   "published": "2026-12-04 17:05",
+   "title": "抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能",
+   "url": "https://www.appinn.com/douyin-cli-47-to-9/",
+   "summary": "12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历",
+   "published": "2026-12-06 16:01",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,22 +28,10 @@
    "media": []
   },
   {
-   "title": "本周赛博领鸡蛋（12.4~12.10）：《奇异古物》《藏身世界各地》",
-   "url": "https://www.appinn.com/eggs-261204/",
-   "summary": "本周赛博领鸡蛋 Epic 送出 2 款游戏：电脑端可领取《奇异古物 / Strange Antiquities》；手机端可领取《藏身世界各地 / Hidden around the World》。 《",
-   "published": "2026-12-04 15:53",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密",
-   "url": "https://www.appinn.com/windows-ssh-post-quantum-cryptography/",
-   "summary": "早上，青小蛙介绍了如何为 macOS 的 SSH 连接启用后量子加密，现在来看看 Windows 这边的情况。 相比 macOS，Windows 10/11 用户可能面临一个更基础的问题：系统自带的",
-   "published": "2026-12-04 14:20",
+   "title": "AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节",
+   "url": "https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/",
+   "summary": "12 月 5 日，OpenAI、Anthropic 再次罕见地发布了一份联合声明： 这两家 AI 公司正式承认：在测试尚未发布的 AI 模型时，分别发现了保护互联网安全的密码学弱点。 这些弱点存在于底",
+   "published": "2026-12-06 12:30",
    "author": "",
    "source": "a07",
    "tags": [

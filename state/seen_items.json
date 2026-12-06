@@ -420,6 +420,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/audit-a-product-by-having-an-agent-sign-up-and-use-it"
   },
+  "auc:https://agentusecases.ai/use-case/audit-a-whole-blog-for-stale-links-and-sloppy-writing": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/audit-a-whole-blog-for-stale-links-and-sloppy-writing"
+  },
   "auc:https://agentusecases.ai/use-case/auto-delete-discourse-posts-and-republish-them-to-an-alt-acc": {
    "first_seen": "2026-11-30",
    "platform": "auc",
@@ -560,6 +567,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-a-film-industry-networking-platform-with-codex"
   },
+  "auc:https://agentusecases.ai/use-case/build-a-free-browser-music-studio-for-composition-students": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-free-browser-music-studio-for-composition-students"
+  },
   "auc:https://agentusecases.ai/use-case/build-a-full-e-commerce-store-from-figma-designs": {
    "first_seen": "2026-12-03",
    "platform": "auc",
@@ -588,6 +602,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-a-remote-web-ide-for-codex-with-codex"
   },
+  "auc:https://agentusecases.ai/use-case/build-a-restaurant-ops-platform-instead-of-buying-five-apps": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-restaurant-ops-platform-instead-of-buying-five-apps"
+  },
   "auc:https://agentusecases.ai/use-case/build-a-streamlining-app-with-ui-from-simple-prompts": {
    "first_seen": "2026-12-04",
    "platform": "auc",
@@ -601,6 +622,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-an-android-app-to-a-working-apk-in-two-prompts"
+  },
+  "auc:https://agentusecases.ai/use-case/build-an-interactive-product-fit-checker-for-an-e-commerce-s": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-an-interactive-product-fit-checker-for-an-e-commerce-s"
   },
   "auc:https://agentusecases.ai/use-case/build-and-post-resale-listings-from-photos": {
    "first_seen": "2026-12-03",
@@ -728,12 +756,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/create-blender-animations"
   },
+  "auc:https://agentusecases.ai/use-case/draft-and-schedule-client-social-posts-through-a-chatbot-wit": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/draft-and-schedule-client-social-posts-through-a-chatbot-wit"
+  },
   "auc:https://agentusecases.ai/use-case/edit-launch-videos-by-directing-an-agent": {
    "first_seen": "2026-12-04",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/edit-launch-videos-by-directing-an-agent"
+  },
+  "auc:https://agentusecases.ai/use-case/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-"
   },
   "auc:https://agentusecases.ai/use-case/extract-client-data-from-thousands-of-invoice-files": {
    "first_seen": "2026-12-03",
@@ -833,6 +875,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/find-linkedin-prospects-for-waitlist-outreach"
   },
+  "auc:https://agentusecases.ai/use-case/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing"
+  },
   "auc:https://agentusecases.ai/use-case/generate-a-project-explainer-website-with-an-agent": {
    "first_seen": "2026-12-02",
    "platform": "auc",
@@ -874,6 +923,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/handle-linkedin-backlog-and-life-admin-tasks-with-a-bot"
+  },
+  "auc:https://agentusecases.ai/use-case/handle-website-customer-support-conversations-with-an-ai-age": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/handle-website-customer-support-conversations-with-an-ai-age"
   },
   "auc:https://agentusecases.ai/use-case/have-an-agent-open-lichess-and-start-a-game": {
    "first_seen": "2026-11-28",
@@ -1035,6 +1091,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/organize-messy-folders-and-notes-with-an-agent-librarian"
+  },
+  "auc:https://agentusecases.ai/use-case/parse-order-emails-and-update-purchase-orders-automatically": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/parse-order-emails-and-update-purchase-orders-automatically"
   },
   "auc:https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent": {
    "first_seen": "2026-11-30",
@@ -1239,6 +1302,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-coding-agents-and-experiments-overnight-while-asleep"
   },
+  "auc:https://agentusecases.ai/use-case/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he"
+  },
   "auc:https://agentusecases.ai/use-case/run-content-across-13-platforms-with-11-agents": {
    "first_seen": "2026-12-03",
    "platform": "auc",
@@ -1274,6 +1344,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-image-generation-and-multi-turn-projects-with-an-agent"
   },
+  "auc:https://agentusecases.ai/use-case/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks"
+  },
   "auc:https://agentusecases.ai/use-case/run-most-of-business-payroll-before-work-starts": {
    "first_seen": "2026-12-04",
    "platform": "auc",
@@ -1308,6 +1385,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes"
+  },
+  "auc:https://agentusecases.ai/use-case/save-a-repetitive-crm-update-as-an-overnight-routine": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/save-a-repetitive-crm-update-as-an-overnight-routine"
   },
   "auc:https://agentusecases.ai/use-case/scale-ml-innovations-across-ads-ranking-models-with-ai-agent": {
    "first_seen": "2026-11-28",
@@ -1392,6 +1476,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/sort-utility-bills-in-gmail-into-folders"
+  },
+  "auc:https://agentusecases.ai/use-case/source-and-schedule-candidates-with-an-ai-recruiting-tool": {
+   "first_seen": "2026-12-07",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/source-and-schedule-candidates-with-an-ai-recruiting-tool"
   },
   "auc:https://agentusecases.ai/use-case/summarize-calendars-and-run-recurring-tasks-with-lindy": {
    "first_seen": "2026-12-05",
@@ -1526,12 +1617,47 @@
    "source": "a18",
    "url": "https://store.epicgames.com/zh-CN/free-games"
   },
+  "github:https://github.com/ArnasDon/wacrm": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/ArnasDon/wacrm"
+  },
+  "github:https://github.com/ChromeDevTools/chrome-devtools-mcp": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  },
   "github:https://github.com/HKUDS/CLI-Anything": {
    "first_seen": "2026-11-28",
    "platform": "github",
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/HKUDS/CLI-Anything"
+  },
+  "github:https://github.com/Infisical/infisical": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/Infisical/infisical"
+  },
+  "github:https://github.com/Niko1221/Strata": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/Niko1221/Strata"
+  },
+  "github:https://github.com/RinDig/icm-architect": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/RinDig/icm-architect"
   },
   "github:https://github.com/Tracer-Cloud/opensre": {
    "first_seen": "2026-11-28",
@@ -1547,6 +1673,20 @@
    "source": "a06",
    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
   },
+  "github:https://github.com/andrewyng/openworker": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/andrewyng/openworker"
+  },
+  "github:https://github.com/bitcoin/bitcoin": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/bitcoin/bitcoin"
+  },
   "github:https://github.com/cathrynlavery/diagram-design": {
    "first_seen": "2026-11-28",
    "platform": "github",
@@ -1560,6 +1700,13 @@
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/cursor/plugins"
+  },
+  "github:https://github.com/debpalash/VoiceStudio": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/debpalash/VoiceStudio"
   },
   "github:https://github.com/elementalsouls/Claude-BugHunter": {
    "first_seen": "2026-11-28",
@@ -1588,6 +1735,13 @@
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/jingyaogong/minimind"
+  },
+  "github:https://github.com/jundot/omlx": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/jundot/omlx"
   },
   "github:https://github.com/mjmirza/app-store-compliance": {
    "first_seen": "2026-11-28",
@@ -1624,12 +1778,26 @@
    "source": "a06",
    "url": "https://github.com/openvinotoolkit/openvino"
   },
+  "github:https://github.com/thesysdev/openui": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/thesysdev/openui"
+  },
   "github:https://github.com/toeverything/AFFiNE": {
    "first_seen": "2026-11-28",
    "platform": "github",
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/toeverything/AFFiNE"
+  },
+  "github:https://github.com/unslothai/unsloth": {
+   "first_seen": "2026-12-07",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/unslothai/unsloth"
   },
   "github:https://github.com/zhouxiaoka/autoclip": {
    "first_seen": "2026-11-28",
@@ -3157,6 +3325,153 @@
    "source": "a15",
    "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor"
   },
+  "hn:50778976": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50778976",
+   "source": "a15",
+   "url": "https://oleksgorpynich.com/blog/claude-drone"
+  },
+  "hn:50779417": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50779417",
+   "source": "a15",
+   "url": "https://ghollbeck.github.io/claude-coke-blog"
+  },
+  "hn:50779419": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50779419",
+   "source": "a15",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+  },
+  "hn:50779630": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50779630",
+   "source": "a15",
+   "url": "https://github.com/ActionRetro/nugget-linux"
+  },
+  "hn:50780145": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50780145",
+   "source": "a15",
+   "url": "https://viva.pressbooks.pub/openmusictheory"
+  },
+  "hn:50780204": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50780204",
+   "source": "a15",
+   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+  },
+  "hn:50780294": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50780294",
+   "source": "a15",
+   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
+  },
+  "hn:50780836": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50780836",
+   "source": "a15",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5"
+  },
+  "hn:50781297": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50781297",
+   "source": "a15",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+  },
+  "hn:50781605": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50781605",
+   "source": "a15",
+   "url": "https://00f.net/2026/12/04/minisign2"
+  },
+  "hn:50781892": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50781892",
+   "source": "a15",
+   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+  },
+  "hn:50783316": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50783316",
+   "source": "a15",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+  },
+  "hn:50783703": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50783703",
+   "source": "a15",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+  },
+  "hn:50784058": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50784058",
+   "source": "a15",
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline"
+  },
+  "hn:50784182": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50784182",
+   "source": "a15",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+  },
+  "hn:50784883": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50784883",
+   "source": "a15",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+  },
+  "hn:50785014": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50785014",
+   "source": "a15",
+   "url": "https://www.dogatekin.com/blog/zurich-cryptogram"
+  },
+  "hn:50785118": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50785118",
+   "source": "a15",
+   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+  },
+  "hn:50785772": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50785772",
+   "source": "a15",
+   "url": "https://ecdlp.live/"
+  },
+  "hn:50787332": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50787332",
+   "source": "a15",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+  },
+  "hn:50787683": {
+   "first_seen": "2026-12-07",
+   "platform": "hn",
+   "post_id": "50787683",
+   "source": "a15",
+   "url": "https://studybolt.ai/"
+  },
   "iplaysoft:https://www.iplaysoft.com/1111.html": {
    "first_seen": "2026-11-27",
    "platform": "iplaysoft",
@@ -3303,6 +3618,13 @@
    "post_id": "",
    "source": "a08",
    "url": "https://www.iplaysoft.com/p/quark-svip"
+  },
+  "iplaysoft:https://www.iplaysoft.com/p/quickright": {
+   "first_seen": "2026-12-07",
+   "platform": "iplaysoft",
+   "post_id": "",
+   "source": "a08",
+   "url": "https://www.iplaysoft.com/p/quickright"
   },
   "iplaysoft:https://www.iplaysoft.com/p/racknerd": {
    "first_seen": "2026-11-27",
@@ -9345,6 +9667,146 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1111093-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1111662-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111662-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111663-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111663-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111664-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111664-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111665-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111665-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111666-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111666-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111667-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111667-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111668-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111668-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111669-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111669-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111671-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111671-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111672-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111672-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111673-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111673-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111675-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111675-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111676-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111676-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111677-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111677-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111679-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111679-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111680-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111680-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111681-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111681-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111682-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111682-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111683-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111683-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1111684-1": {
+   "first_seen": "2026-12-07",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1111684-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -9443,12 +9905,40 @@
    "source": "a16",
    "url": "https://simonwillison.net/2026/Dec/4/talk-python"
   },
+  "simonw:https://simonwillison.net/2026/Dec/5/datasette-agent": {
+   "first_seen": "2026-12-07",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/5/datasette-llm": {
+   "first_seen": "2026-12-07",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic": {
+   "first_seen": "2026-12-07",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic"
+  },
   "simonw:https://simonwillison.net/2026/Dec/5/lawrence-lessig": {
    "first_seen": "2026-12-05",
    "platform": "simonw",
    "post_id": "",
    "source": "a16",
    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/6/datasette-apps": {
+   "first_seen": "2026-12-07",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps"
   },
   "simonw:https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents": {
    "first_seen": "2026-11-28",
@@ -11711,6 +12201,20 @@
    "source": "a03",
    "url": "https://www.smzdm.com/p/186997467"
   },
+  "smzdm:187302504": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187302504",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187302504"
+  },
+  "smzdm:187313809": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187313809",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187313809"
+  },
   "smzdm:187378241": {
    "first_seen": "2026-12-06",
    "platform": "smzdm",
@@ -11850,6 +12354,13 @@
    "post_id": "187386558",
    "source": "a03",
    "url": "https://www.smzdm.com/p/187386558"
+  },
+  "smzdm:187387795": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187387795",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187387795"
   },
   "smzdm:187387924": {
    "first_seen": "2026-12-06",
@@ -12060,6 +12571,244 @@
    "post_id": "187387995",
    "source": "a03",
    "url": "https://www.smzdm.com/p/187387995"
+  },
+  "smzdm:187389004": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187389004",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187389004"
+  },
+  "smzdm:187390270": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187390270",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187390270"
+  },
+  "smzdm:187390582": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187390582",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187390582"
+  },
+  "smzdm:187393455": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187393455",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187393455"
+  },
+  "smzdm:187393499": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187393499",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187393499"
+  },
+  "smzdm:187393542": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187393542",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187393542"
+  },
+  "smzdm:187394832": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187394832",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187394832"
+  },
+  "smzdm:187399556": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187399556",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187399556"
+  },
+  "smzdm:187400215": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187400215",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187400215"
+  },
+  "smzdm:187400558": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187400558",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187400558"
+  },
+  "smzdm:187400590": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187400590",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187400590"
+  },
+  "smzdm:187400685": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187400685",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187400685"
+  },
+  "smzdm:187401004": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401004",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401004"
+  },
+  "smzdm:187401006": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401006",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401006"
+  },
+  "smzdm:187401007": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401007",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401007"
+  },
+  "smzdm:187401008": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401008",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401008"
+  },
+  "smzdm:187401009": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401009",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401009"
+  },
+  "smzdm:187401010": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401010",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401010"
+  },
+  "smzdm:187401011": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401011",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401011"
+  },
+  "smzdm:187401013": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401013",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401013"
+  },
+  "smzdm:187401015": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401015",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401015"
+  },
+  "smzdm:187401018": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401018",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401018"
+  },
+  "smzdm:187401019": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401019",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401019"
+  },
+  "smzdm:187401020": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401020",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401020"
+  },
+  "smzdm:187401021": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401021",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401021"
+  },
+  "smzdm:187401023": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401023",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401023"
+  },
+  "smzdm:187401024": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401024",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401024"
+  },
+  "smzdm:187401025": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401025",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401025"
+  },
+  "smzdm:187401026": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401026",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401026"
+  },
+  "smzdm:187401027": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401027",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401027"
+  },
+  "smzdm:187401029": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401029",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401029"
+  },
+  "smzdm:187401032": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401032",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401032"
+  },
+  "smzdm:187401033": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401033",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401033"
+  },
+  "smzdm:187401034": {
+   "first_seen": "2026-12-07",
+   "platform": "smzdm",
+   "post_id": "187401034",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187401034"
   },
   "sspai:116773": {
    "first_seen": "2026-11-27",
@@ -13006,6 +13755,111 @@
    "source": "a10",
    "url": "https://www.v2ex.com/t/1262451"
   },
+  "v2ex:1262562": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262562",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262562"
+  },
+  "v2ex:1262565": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262565",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262565"
+  },
+  "v2ex:1262568": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262568",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262568"
+  },
+  "v2ex:1262571": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262571",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262571"
+  },
+  "v2ex:1262572": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262572",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262572"
+  },
+  "v2ex:1262577": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262577",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262577"
+  },
+  "v2ex:1262580": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262580",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262580"
+  },
+  "v2ex:1262583": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262583",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262583"
+  },
+  "v2ex:1262586": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262586",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262586"
+  },
+  "v2ex:1262587": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262587",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262587"
+  },
+  "v2ex:1262588": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262588",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262588"
+  },
+  "v2ex:1262593": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262593",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262593"
+  },
+  "v2ex:1262594": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262594",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262594"
+  },
+  "v2ex:1262595": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262595",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262595"
+  },
+  "v2ex:1262596": {
+   "first_seen": "2026-12-07",
+   "platform": "v2ex",
+   "post_id": "1262596",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1262596"
+  },
   "xiaozhong:https://www.appinn.com/123pan-free-upload-download-restrictions": {
    "first_seen": "2026-12-01",
    "platform": "xiaozhong",
@@ -13054,6 +13908,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/cloudcone-cyber-monday-2026"
+  },
+  "xiaozhong:https://www.appinn.com/douyin-cli-47-to-9": {
+   "first_seen": "2026-12-07",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/douyin-cli-47-to-9"
   },
   "xiaozhong:https://www.appinn.com/eggs-261127": {
    "first_seen": "2026-11-30",
@@ -13160,6 +14021,13 @@
    "source": "a07",
    "url": "https://www.appinn.com/open-source-roundup-20261128"
   },
+  "xiaozhong:https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses": {
+   "first_seen": "2026-12-07",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses"
+  },
   "xiaozhong:https://www.appinn.com/playported": {
    "first_seen": "2026-11-27",
    "platform": "xiaozhong",
@@ -13173,6 +14041,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/pok-emulator"
+  },
+  "xiaozhong:https://www.appinn.com/s2arm": {
+   "first_seen": "2026-12-07",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/s2arm"
   },
   "xiaozhong:https://www.appinn.com/satmux": {
    "first_seen": "2026-12-03",
@@ -13294,6 +14169,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-06 21:12",
+ "updated": "2026-12-07 05:46",
  "version": 1
 }

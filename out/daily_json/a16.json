@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-05 22:11",
+ "fetched_at": "2026-12-07 05:46",
  "items": [
   {
-   "title": "引用劳伦斯·莱斯格的话",
-   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-   "summary": "技术博客：关键是，我们生活在一个社会，各种重要人物不断地利用别人来写作、演讲以及为演讲做准备。我们所有人都有",
-   "published": "2026-12-05 14:14",
+   "title": "Datasette 应用程序 - 根据 Datasette 中的数据构建自定义 HTML+JS 应用程序（Datasette Advent Day 6）",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "summary": "技术博客：Datasette Apps - 根据 Datasette 中的数据构建自定义 HTML+JS 应用程序（Datasette Advent Day 6） Datasette Apps 是位于 Datasette 内部的 HTML+JavaScript 应用程序，",
+   "published": "2026-12-07 05:40",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "谈论 Python：Hello Python 3.15，现在我们可以使用 3.11",
-   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-   "summary": "技术博客：Talk Python：Hello Python 3.15，现在我们可以使用 3.11 我是 Michael Kennedy 最新一集 Talk Python 播客的嘉宾。我们讨论了很多不同的问题",
-   "published": "2026-12-05 07:54",
+   "title": "Datasette Agent - 用于在 SQLite 中分析数据的 AI 助手（Datasette Advent Day 5）",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "summary": "技术博客：Datasette Agent - 用于在 SQLite 中分析数据的 AI 助手（Datasette Advent Day 5）Datasette Agent 的视频介绍，Datasette 的 AI 助手可以提供帮助",
+   "published": "2026-12-06 07:57",
    "author": "",
    "source": "a16",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "使用 Datasette Lite 的 WebAssembly 中的数据集（Datasette Advent Day 4）",
-   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-   "summary": "技术博客：WebAssembly 中的 Datasette 使用 Datasette Lite（Datasette Advent Day 4） 位于 lite.datasette.io 的 Datasette Lite 完全运行服务器端 Datasette Python Web 应用程序",
-   "published": "2026-12-05 07:34",
+   "title": "数据集-llm 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "summary": "技术博客：发布：datasette-llm 0.2a0 安装 Datasette Agent 始终会引入 datasette-llm 依赖项，该依赖项本身也会引入 LLM 。 datasette-llm 现在添加了 datasette llm 子公司",
+   "published": "2026-12-06 07:12",
    "author": "",
    "source": "a16",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "十一月仅限赞助商的时事通讯",
-   "url": "https://simonwillison.net/2026/Dec/4/november/",
-   "summary": "技术博客：我刚刚发送了 11 月版的仅限赞助商的每月通讯。如果您是赞助商（或立即开始赞助），您可以在此处访问它。本月：LLM 变化",
-   "published": "2026-12-05 02:48",
+   "title": "引用 OpenAI 和 Anthropic 的联合声明",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "summary": "技术博客：近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。这",
+   "published": "2026-12-06 02:13",
    "author": "",
    "source": "a16",
    "tags": [
