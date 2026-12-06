@@ -378,6 +378,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/add-unit-tests-to-a-forgotten-node-js-backend"
   },
+  "auc:https://agentusecases.ai/use-case/analyze-de-identified-patient-data-to-find-care-gaps": {
+   "first_seen": "2026-12-06",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/analyze-de-identified-patient-data-to-find-care-gaps"
+  },
   "auc:https://agentusecases.ai/use-case/analyze-large-data-files-and-clean-up-spreadsheets": {
    "first_seen": "2026-12-04",
    "platform": "auc",
@@ -749,6 +756,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/extract-pdf-data-from-emails-into-a-crm-and-draft-replies"
   },
+  "auc:https://agentusecases.ai/use-case/file-a-small-claims-lawsuit-with-an-ai-agent": {
+   "first_seen": "2026-12-06",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/file-a-small-claims-lawsuit-with-an-ai-agent"
+  },
   "auc:https://agentusecases.ai/use-case/file-voice-notes-to-an-obsidian-kanban-board": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -769,6 +783,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/find-and-book-cheaper-flights-and-hotels-for-a-family-trip"
+  },
+  "auc:https://agentusecases.ai/use-case/find-best-real-time-and-open-box-prices-while-shopping": {
+   "first_seen": "2026-12-06",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/find-best-real-time-and-open-box-prices-while-shopping"
   },
   "auc:https://agentusecases.ai/use-case/find-buyers-and-draft-outreach-emails-for-founders": {
    "first_seen": "2026-12-02",
@@ -839,6 +860,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/handle-family-admin-and-email-populate-tasks-from-voice"
+  },
+  "auc:https://agentusecases.ai/use-case/handle-inbox-and-calendar-work-through-one-mcp": {
+   "first_seen": "2026-12-06",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/handle-inbox-and-calendar-work-through-one-mcp"
   },
   "auc:https://agentusecases.ai/use-case/handle-linkedin-backlog-and-life-admin-tasks-with-a-bot": {
    "first_seen": "2026-11-28",
@@ -952,6 +980,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/manage-sandboxed-coding-agents-like-tickets"
   },
+  "auc:https://agentusecases.ai/use-case/migrate-team-chat-channels-from-matrix-to-zulip": {
+   "first_seen": "2026-12-06",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/migrate-team-chat-channels-from-matrix-to-zulip"
+  },
   "auc:https://agentusecases.ai/use-case/negotiate-out-the-door-car-prices-with-dealers-anonymously": {
    "first_seen": "2026-12-04",
    "platform": "auc",
@@ -1029,6 +1064,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/prepare-bulk-social-posts-for-buffer-or-metricool"
   },
+  "auc:https://agentusecases.ai/use-case/prepare-green-card-forms-with-an-ai-service-instead-of-a-law": {
+   "first_seen": "2026-12-06",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/prepare-green-card-forms-with-an-ai-service-instead-of-a-law"
+  },
   "auc:https://agentusecases.ai/use-case/price-shop-a-camera-lens-across-10-retailers": {
    "first_seen": "2026-12-04",
    "platform": "auc",
@@ -1098,6 +1140,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/request-congressional-help-with-uscis-case-using-chatgpt"
+  },
+  "auc:https://agentusecases.ai/use-case/research-stocks-and-rebalance-portfolios-with-agents": {
+   "first_seen": "2026-12-06",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/research-stocks-and-rebalance-portfolios-with-agents"
   },
   "auc:https://agentusecases.ai/use-case/research-stocks-with-claude-copying-broker-data-by-hand": {
    "first_seen": "2026-12-02",
@@ -8855,6 +8904,139 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1109614-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1109992-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109992-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109993-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109993-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109994-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109994-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109995-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109995-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109996-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109996-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109997-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109997-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109998-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109998-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1109999-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1109999-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110000-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110000-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110001-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110001-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110002-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110002-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110004-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110004-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110005-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110005-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110006-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110006-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110007-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110007-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110008-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110008-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110009-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110009-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110010-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110010-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1110011-1": {
+   "first_seen": "2026-12-06",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1110011-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -12447,6 +12629,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-06 06:15",
+ "updated": "2026-12-06 11:49",
  "version": 1
 }

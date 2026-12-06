@@ -1,12 +1,12 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-12-05 22:11",
+ "fetched_at": "2026-12-06 11:49",
  "items": [
   {
-   "title": "通过带有 MCP 连接器的 Hermes 代理运行项目工作",
-   "url": "https://agentusecases.ai/use-case/run-project-work-through-hermes-agent-with-mcp-connectors",
-   "summary": "代理案例：与爱马仕代理完成。用户在专用盒子上运行带有 MCP 连接器的 Hermes 进行项目工作，包括在 Blender 中对裁缝剂进行装配和重量绘制，机智",
+   "title": "将团队聊天频道从 Matrix 迁移到 Zulip",
+   "url": "https://agentusecases.ai/use-case/migrate-team-chat-channels-from-matrix-to-zulip",
+   "summary": "代理案例：作者让人工智能访问他们的 Matrix 键，并将大部分频道移至 Zulip，按主题对消息进行分组。",
    "published": "Sat, 05 Dec 2026",
    "author": "",
    "source": "a12",
@@ -16,9 +16,9 @@
    "media": []
   },
   {
-   "title": "通过 Claude 通过 MCP 管理企业财​​务和续订",
-   "url": "https://agentusecases.ai/use-case/run-business-finances-and-renewals-through-claude-via-mcp",
-   "summary": "代理案例：由 Claude 完成。一位企业主让 Claude 通过 MCP 连接处理财务业务，包括消费上限卡的续订，并发现簿记是一项重要的工作",
+   "title": "向人工智能代理提起小额索赔诉讼",
+   "url": "https://agentusecases.ai/use-case/file-a-small-claims-lawsuit-with-an-ai-agent",
+   "summary": "代理案例：与 Meta Muse 合作完成。一名用户要求 Muse 代理人提起小额索赔诉讼，两天后棕榈滩县书记员发出传票；该报告未经证实。",
    "published": "Sat, 05 Dec 2026",
    "author": "",
    "source": "a12",
@@ -28,10 +28,58 @@
    "media": []
   },
   {
-   "title": "让 Claude.ai 通过 MCP 桥编辑本地代码库",
-   "url": "https://agentusecases.ai/use-case/let-claude-ai-edit-a-local-codebase-via-mcp-bridge",
-   "summary": "代理案例：由 Claude 完成。开发人员构建了一个零知识 MCP 桥，以便浏览器中的 Claude.ai 可以安全地编辑其本地代码库，避免复制粘贴工作流程开销。",
-   "published": "Fri, 04 Dec 2026",
+   "title": "购物时查找最佳实时开箱价格",
+   "url": "https://agentusecases.ai/use-case/find-best-real-time-and-open-box-prices-while-shopping",
+   "summary": "代理案例：用Perplexity Comet、Gemini、ChatGPT代理完成。海报在价格查找提示上比较了 Gemini 2.5 Pro、ChatGPT 代理模式和 Comet；据报道彗星发现了真实的",
+   "published": "Sat, 05 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "使用人工智能服务代替律师准备绿卡表格",
+   "url": "https://agentusecases.ai/use-case/prepare-green-card-forms-with-an-ai-service-instead-of-a-law",
+   "summary": "代理案例：评论者表示，基于人工智能的服务可以清楚地填写婚姻绿卡表格，并逐步指导用户收集证据，成本比律师低。",
+   "published": "Sat, 05 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "研究股票并与代理商重新平衡投资组合",
+   "url": "https://agentusecases.ai/use-case/research-stocks-and-rebalance-portfolios-with-agents",
+   "summary": "代理案例：作者使用 Perplexity Pro 和 FinChat 进行股票研究，以及当科技 ETF 超过 40% 时每周重新平衡并在观察列表上观察 RSI 的代理。",
+   "published": "Sat, 05 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "通过一个 MCP 处理收件箱和日历工作",
+   "url": "https://agentusecases.ai/use-case/handle-inbox-and-calendar-work-through-one-mcp",
+   "summary": "代理案例：用 Claude Code 完成。 Poster 通过单个 MCP 服务器将 Claude Code 连接到他们的收件箱和日历，因此它可以完成工作而不仅仅是起草。",
+   "published": "Sat, 05 Dec 2026",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "分析去识别化的患者数据以发现护理差距",
+   "url": "https://agentusecases.ai/use-case/analyze-de-identified-patient-data-to-find-care-gaps",
+   "summary": "代理案例：由 Claude 完成。一名医生将剔除 PHI 的人口健康电子表格上传给 Claude，以查找质量改进成果以及 A1c 超过 9 的患者需要预约",
+   "published": "Sat, 05 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
