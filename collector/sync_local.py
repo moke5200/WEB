@@ -287,13 +287,33 @@ def pull_sources():
 
 
 def smzdm_table(items, per_row=4):
-    """smzdm 商品表格：每行 per_row 个，每个格子：标题(可点) / 图片 / 价格标签。"""
-    cells = []
-    for it in items:
-        title = (it.get('title') or '').strip()
+    """smzdm 商品表格（HTML 版，野哥 2026-12-06 定稿）。
+
+    格式要求：
+      · <table style="width:100%; table-layout:fixed;"> 一排 4 个商品
+      · td 固定：<td style="width:25%; vertical-align:top;">…</td>
+      · 格子内顺序：图 → 标题(加粗+链原帖) → 价格 → 标签，用 <br> 隔开
+      · 没图就不放 <img>，不编图不留空位
+      · 最后一行不满 4 个补空 td 凑满
+      · 特殊字符 HTML 转义
+    """
+    import html as _html
+
+    def esc(s):
+        return _html.escape(str(s or ''), quote=True)
+
+    def cell_of(it):
+        # 标题：云端格式 "[标题文字](url)"，剥出文字和链接
+        raw_title = (it.get('title') or '').strip()
+        title_text, link = raw_title, (it.get('url') or '')
+        tm = re.match(r'^\[(.+)\]\((.+)\)$', raw_title)
+        if tm:
+            title_text, link = tm.group(1), (tm.group(2) or link)
+
         summary = (it.get('summary') or '').strip()
         tags = it.get('tags') or []
-        tag_str = '、'.join(tags[:2]) if tags else ''
+        tag_str = '、'.join(str(t) for t in tags[:2]) if tags else ''
+
         img = ''
         for m in (it.get('media') or []):
             if isinstance(m, (list, tuple)) and len(m) >= 2:
@@ -304,18 +324,31 @@ def smzdm_table(items, per_row=4):
                 if str(m.get('type') or m.get('kind') or '') == 'photo':
                     img = m.get('url', '')
                     break
-        cell = '## %s\n\n![商品图](%s)\n\n%s\n\n%s' % (title, img, summary, tag_str)
-        cells.append(cell)
-    rows = []
+
+        parts = []
+        if img:
+            parts.append('<img src="%s" style="width:100%%;">' % esc(img))
+        parts.append('<b><a href="%s">%s</a></b>' % (esc(link), esc(title_text)))
+        if summary:
+            parts.append(esc(summary))
+        if tag_str:
+            parts.append('标签：%s' % esc(tag_str))
+        return ('<td style="width:25%%; vertical-align:top;">%s</td>'
+                % '<br>'.join(parts))
+
+    cells = [cell_of(it) for it in items]
+    empty_td = '<td style="width:25%; vertical-align:top;"></td>'
+
+    lines = ['<table style="width:100%; table-layout:fixed;">']
     for i in range(0, len(cells), per_row):
         row_cells = cells[i:i + per_row]
-        # 补齐空单元格
         while len(row_cells) < per_row:
-            row_cells.append('')
-        rows.append('| %s |' % ' | '.join(row_cells))
-    header = '| %s |' % ' | '.join(['商品 %d' % (i + 1) for i in range(per_row)])
-    sep = '| %s |' % ' | '.join(['---'] * per_row)
-    return '\n'.join([header, sep] + rows) + '\n'
+            row_cells.append(empty_td)
+        lines.append('<tr>')
+        lines.extend(row_cells)
+        lines.append('</tr>')
+    lines.append('</table>')
+    return '\n'.join(lines) + '\n'
 
 
 def parse_entries(text):
@@ -329,6 +362,62 @@ def parse_entries(text):
     return out
 
 
+def _to_local_format(block):
+    """把云端【标题】旧格式块转成本地新格式行。
+
+    云端格式：
+        【标题】标题文字
+        链接：https://linux.do/t/topic/123
+        发帖人：xxx
+        发帖时间：xxx
+        收集时间：xxx
+
+    本地新格式（08 细则第九节）：
+        - [标题](原帖链接)（[夸克](网盘链接)）
+      网盘链接优先从「链接：」里取；如果没有网盘链接，只写标题链原帖。
+    """
+    import re as _re
+    m = _re.search(r'【标题】(.+)', block)
+    if not m:
+        return ''
+    title = m.group(1).strip()
+    lm = _re.search(r'链接：(\S+)', block)
+    link = lm.group(1).strip() if lm else ''
+
+    # 标题里如果已经是 markdown 链接，先剥出纯文字 + 记下里面的链接
+    topic_from_title = ''
+    tm = _re.match(r'\[(.+)\]\((.+)\)$', title)
+    if tm:
+        title = tm.group(1)
+        inner = tm.group(2)
+        if 'linux.do/t/topic/' in inner:
+            topic_from_title = inner
+        elif not link:
+            link = inner
+    PAN = _re.compile(r'https?://pan\.(?:quark\.cn|baidu\.com|aliyundrive|alipan|'
+                      r'123pan|123684|ctfile|weiyun|lanzou|115|189)')
+    DISK = [('quark', '夸克'), ('baidu', '百度'), ('aliyundrive', '阿里'),
+            ('alipan', '阿里'), ('123pan', '123'), ('123684', '123'),
+            ('ctfile', '城通'), ('weiyun', '微云'), ('lanzou', '蓝奏'),
+            ('115', '115'), ('189', '天翼')]
+
+    def label(u):
+        for k, lab in DISK:
+            if k in u:
+                return lab
+        return '网盘'
+
+    pan = link if PAN.match(link) else ''
+
+    # 没有网盘链接 → 按野哥 2026-12-06 定的口径，不落盘
+    if not pan:
+        return ''
+
+    # 标题链网盘，括号里只写网盘名（文本标记，不做链接）
+    head = '- [%s](%s)' % (title, pan) if pan else '- %s' % title
+    return head + '（%s）' % label(pan)
+
+
 def pull_001():
     remote = fetch_remote_file('out/001.md')
     if not remote:
@@ -336,18 +425,87 @@ def pull_001():
     r_entries = parse_entries(remote)
     local = io.open(LOCAL_001, encoding='utf-8').read() if os.path.exists(LOCAL_001) else ''
     l_links = {ln for ln, _ in parse_entries(local)}
+    # 本地新格式的帖子 ID 也要算进去重
+    for tid in re.findall(r'linux\.do/t/topic/(\d+)', local):
+        l_links.add('https://linux.do/t/topic/' + tid)
     new = [(ln, b) for ln, b in r_entries if ln not in l_links]
     if not new:
         print('  001.md 无新条目')
         return 0
+
+    # 本地已有的条目行（含网盘链接的整行），用于二次去重
+    existing_lines = set()
+    existing_pans = set()
+    for l in local.splitlines():
+        if l.startswith('- '):
+            existing_lines.add(l.strip())
+            for u in re.findall(r'https?://pan\.[^)\s]+', l):
+                existing_pans.add(u.rstrip('）)'))
+
+    # 转换 + 二次去重（同一条目或同一个网盘链接不重复加）
+    conv = []
+    skipped = 0
+    dup = 0
+    for ln, b in new:
+        line = _to_local_format(b)
+        if not line:
+            skipped += 1
+            continue
+        pans = [u.rstrip('）)') for u in re.findall(r'https?://pan\.[^)\s]+', line)]
+        if line.strip() in existing_lines or (pans and pans[0] in existing_pans):
+            dup += 1
+            continue
+        conv.append(line)
+        existing_lines.add(line.strip())
+        if pans:
+            existing_pans.add(pans[0])
+
+    if skipped:
+        print('  001.md 跳过 %d 条（帖子里没有网盘链接）' % skipped)
+    if dup:
+        print('  001.md 跳过 %d 条（本地已有）' % dup)
+    if not conv:
+        print('  001.md 无可用新条目')
+        return 0
+
+    # 插入位置：说明块（> 开头）之后、正文之前
     lines = local.split('\n')
-    body = '\n'.join(lines[1:]).lstrip('\n') if lines and lines[0].startswith('水位线：') else local
+    wm_line = lines[0] if lines and lines[0].startswith('水位线：') else ''
+    rest = lines[1:] if wm_line else lines
+
+    # 找到说明块结束的位置（连续的 > 行）
+    insert_at = 0
+    for i, l in enumerate(rest):
+        if l.startswith('>'):
+            insert_at = i + 1
+    # 跳过说明块后的空行
+    while insert_at < len(rest) and not rest[insert_at].strip():
+        insert_at += 1
+
+    head_part = rest[:insert_at]
+    tail_part = rest[insert_at:]
+    # 去掉尾部残留的空行，避免堆积
+    while head_part and not head_part[-1].strip():
+        head_part.pop()
+
     wm = '水位线：最后收集时间 %s，本次同步 %d 条' % (
-        datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), len(new))
-    out = wm + '\n\n' + '\n\n'.join(b for _, b in new) + ('\n\n' + body if body.strip() else '')
-    io.open(LOCAL_001, 'w', encoding='utf-8').write(out.rstrip('\n') + '\n')
-    print('  001.md 新增 %d 条' % len(new))
-    return len(new)
+        datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), len(conv))
+
+    out_lines = []
+    if wm:
+        out_lines.append(wm)
+        out_lines.append('')
+    out_lines.extend(head_part)
+    out_lines.append('')
+    out_lines.extend(conv)
+    if tail_part:
+        out_lines.append('')
+        out_lines.extend(tail_part)
+
+    io.open(LOCAL_001, 'w', encoding='utf-8').write(
+        '\n'.join(out_lines).rstrip('\n') + '\n')
+    print('  001.md 新增 %d 条（已转本地新格式）' % len(conv))
+    return len(conv)
 
 
 def load_watermark():
