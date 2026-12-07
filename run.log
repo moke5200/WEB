@@ -35,31 +35,44 @@
     影响：创意工坊（b38）
   → 可能是挪位置了。请提供新路径，我改代码。
 ============================================================
-本轮跑 6 个源：a02, a03, a04, a08, a09, a21
+本轮跑 9 个源：a01, a02, a03, a04, a08, a09, a11, a12, a21
 ============================================================
-台账 seen_items.json：已有 2024 条（更新于 2026-12-07 05:46）
+台账 seen_items.json：已有 2082 条（更新于 2026-12-07 11:16）
+[a01] linux.do 云资源版 开始
+    [a01] 有效资源 1 条
+[a01] 写入 001.md 1 条 → /home/runner/work/WEB/WEB/out/001.md
+[a01] 完成：抓 1 / 新 1 / 台账重复 0
 [a02] linux.do 福利版 开始
-    [a02] 列表 page1 失败 http=-1 via=jina
-[a02] 完成：抓 0 / 新 0 / 台账重复 0
+    [a02] page1 取 25 条，新增 25（via jina）
+    [a02] 收 25 条（强相关 13 / 普通 12）
+[a02] 完成：抓 25 / 新 25 / 台账重复 0
 [a03] 什么值得买 开始
     [a03] 精选好价 p1 商品 0
     [a03] 精选好价 p2 商品 20
-    [a03] 发现频道 p1 商品 20
-    [a03] 发现频道 p2 商品 17
-    [a03] 抓 55 → 收 38（强相关 1 / 普通 37，整类排除 17）
-[a03] 完成：抓 38 / 新 38 / 台账重复 0
+    [a03] 发现频道 p1 商品 17
+    [a03] 发现频道 p2 商品 19
+    [a03] 抓 54 → 收 44（强相关 0 / 普通 44，整类排除 10）
+[a03] 完成：抓 44 / 新 44 / 台账重复 0
 [a04] 少数派 开始
     [a04] RSS 取 10 条（via direct）
-    [a04] 收 1 条（过滤 0）
-[a04] 完成：抓 1 / 新 1 / 台账重复 0
+    [a04] 收 3 条（过滤 0）
+[a04] 完成：抓 3 / 新 3 / 台账重复 0
 [a08] 异次元 开始
     [a08] RSS 取 30 条（via direct）
     [a08] 收 0 条（过滤 0）
 [a08] 完成：抓 0 / 新 0 / 台账重复 0
 [a09] NodeSeek 开始
     [a09] RSS 取 20 条（via direct）
-    [a09] 收 19 条（过滤 1）
-[a09] 完成：抓 19 / 新 19 / 台账重复 0
+    [a09] 收 20 条（过滤 0）
+[a09] 完成：抓 20 / 新 20 / 台账重复 0
+[a11] aihot.news 开始
+    [a11] RSS 取 0 条（via jina）
+    [a11] 收 0 条（过滤 0）
+[a11] 完成：抓 0 / 新 0 / 台账重复 0
+[a12] AgentUseCases 开始
+    [a12] RSS 取 60 条（via direct）
+    [a12] 收 13 条（过滤 0）
+[a12] 完成：抓 13 / 新 13 / 台账重复 0
 [a21] 知乎热榜 开始
 [a21] 异常：[Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
 Traceback (most recent call last):
@@ -72,19 +85,21 @@ Traceback (most recent call last):
     with open(filename) as f:
          ^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
-    [台账] 写入 seen_items.json：2082 条
+    [台账] 写入 seen_items.json：2188 条
 
 ============================================================
 汇总
 ============================================================
-OK  a02   linux.do 福利版             抓   0 新   0 重复   0
-        ! 列表 page1 http=-1
-OK  a03   什么值得买                    抓  38 新  38 重复   0
-OK  a04   少数派                      抓   1 新   1 重复   0
+OK  a01   linux.do 云资源版            抓   1 新   1 重复   0
+OK  a02   linux.do 福利版             抓  25 新  25 重复   0
+OK  a03   什么值得买                    抓  44 新  44 重复   0
+OK  a04   少数派                      抓   3 新   3 重复   0
 OK  a08   异次元                      抓   0 新   0 重复   0
-OK  a09   NodeSeek                 抓  19 新  19 重复   0
+OK  a09   NodeSeek                 抓  20 新  20 重复   0
+OK  a11   aihot.news               抓   0 新   0 重复   0
+OK  a12   AgentUseCases            抓  13 新  13 重复   0
 FAIL a21   知乎热榜                     抓   0 新   0 重复   0
         ! FileNotFoundError: [Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
 
 Jina 请求数：2
-台账：2082 条 → /home/runner/work/WEB/WEB/state/seen_items.json
+台账：2188 条 → /home/runner/work/WEB/WEB/state/seen_items.json

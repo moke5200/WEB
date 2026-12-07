@@ -1,161 +1,174 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-12-07 05:46",
+ "fetched_at": "2026-12-07 23:11",
  "items": [
   {
-   "title": "评估使用工具的代理在工具漂移下的退款和 ITSM 票据",
-   "url": "https://agentusecases.ai/use-case/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-",
-   "summary": "代理案例：Faultline 是一个评估环境，代理通过 MCP 工具处理退款单和 ITSM 记录，这些工具会漂移或失败，并根据最终数据库状态进行评分。",
-   "published": "Sun, 06 Dec 2026",
+   "title": "Generate weekly Obsidian vault reports from clips and git diffs",
+   "url": "https://agentusecases.ai/use-case/generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
+   "summary": "Agent 案例：Done with OpenClaw. A home-run OpenClaw agent with DeepSeek reads an Obsidian vault, categorizes and summarizes clips, and analyzes git diffs; script-only cron jobs failed",
+   "published": "Mon, 07 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "与 AI 代理处理网站客户支持对话",
-   "url": "https://agentusecases.ai/use-case/handle-website-customer-support-conversations-with-an-ai-age",
-   "summary": "代理案例：一家代理机构在 SaaS 客户的网站上设置了人工智能代理来处理客户对话，而不是雇用支持人员，并且在该案例中它发挥了作用。",
-   "published": "Sun, 06 Dec 2026",
+   "title": "Run a personal ops assistant for servers, email and notes",
+   "url": "https://agentusecases.ai/use-case/run-a-personal-ops-assistant-for-servers-email-and-notes",
+   "summary": "Agent 案例：Done with OpenClaw. An OpenClaw agent checks servers every 6 hours, summarizes overnight email, logs daily, runs dev-branch tests and SSL checks via Telegram, and consolid",
+   "published": "Mon, 07 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "通过 MCP 的聊天机器人起草和安排客户社交帖子",
-   "url": "https://agentusecases.ai/use-case/draft-and-schedule-client-social-posts-through-a-chatbot-wit",
-   "summary": "代理案例：与 ChatGPT 合作完成，Claude。一位评论者表示，通过 API 和 MCP 连接，ChatGPT 或 Claude 可以将提示转化为客户社交内容日历中的真实草稿",
-   "published": "Sun, 06 Dec 2026",
+   "title": "Run QA tests, LinkedIn replies and documentation with an agent",
+   "url": "https://agentusecases.ai/use-case/run-qa-tests-linkedin-replies-and-documentation-with-an-agen",
+   "summary": "Agent 案例：Done with ChatGPT Agent. A Plus user used ChatGPT Agent to sanity-test product deployments, summarize LinkedIn messages with suggested replies, and write documentation wit",
+   "published": "Mon, 07 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "为电子商务网站构建交互式产品合身检查器",
-   "url": "https://agentusecases.ai/use-case/build-an-interactive-product-fit-checker-for-an-e-commerce-s",
-   "summary": "代理案例：与 ChatGPT 合作完成，Claude。品牌所有者让 ChatGPT 编制了双筒望远镜及其尺寸的列表，然后 Claude 为 Shopif 构建了交互式安全带合身检查器",
-   "published": "Sun, 06 Dec 2026",
+   "title": "Find nearby hiking trails with an agent",
+   "url": "https://agentusecases.ai/use-case/find-nearby-hiking-trails-with-an-agent",
+   "summary": "Agent 案例：Done with ChatGPT Agent. A commenter used ChatGPT Agent to find nearby hiking trails and said it did great, working for about fifteen minutes on its own.",
+   "published": "Mon, 07 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "为作曲学生建立一个免费的浏览器音乐工作室",
-   "url": "https://agentusecases.ai/use-case/build-a-free-browser-music-studio-for-composition-students",
-   "summary": "代理案例：由 Claude 完成。一位没有编码背景的音乐老师与 Claude 一起为学生构建了一个基于浏览器的音乐工作室，其中包含鼓音序器、乐谱和导出功能",
+   "title": "Run a local OpenClaw agent on a homelab server",
+   "url": "https://agentusecases.ai/use-case/run-a-local-openclaw-agent-on-a-homelab-server",
+   "summary": "Agent 案例：Done with Codex, OpenClaw. A user had Codex help set up an OpenClaw environment with the gateway on a homelab server and local Qwen inference on their GPU for personal pro",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "审核整个博客是否有陈旧的链接和草率的写作",
-   "url": "https://agentusecases.ai/use-case/audit-a-whole-blog-for-stale-links-and-sloppy-writing",
-   "summary": "代理案例：使用 Grok Bot、Cursor 完成。一位博主在每一篇文章中都指出 Grok Bot 来查找陈旧的链接和薄弱的写作，然后让它编写每个文件的光标代理提示来修补重新",
+   "title": "Spin up a fleet of agents on remote machines from a chat bot",
+   "url": "https://agentusecases.ai/use-case/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot",
+   "summary": "Agent 案例：Done with Grok Bot, Claude, ChatGPT. The author built Stampede so a lead agent, driven from Grok Bot, can launch subagents in terminal multiplexers on their home and rente",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "将重复的 CRM 更新保存为夜间例行公事",
-   "url": "https://agentusecases.ai/use-case/save-a-repetitive-crm-update-as-an-overnight-routine",
-   "summary": "代理案例：使用 Grok Bot 完成。审核者演示了一次 CRM 更新，让 Grok Bot 将其保存为例行程序，并在夜间重复更新，并在发送批准检查点",
+   "title": "Run a local coding agent on Qwen 4 for real projects",
+   "url": "https://agentusecases.ai/use-case/run-a-local-coding-agent-on-qwen-4-for-real-projects",
+   "summary": "Agent 案例：A user runs Qwen 4 as a local coding agent on a few-thousand-dollar computer and says it handles real projects of some complexity.",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "运行多步骤任务的主要代理和子机器人设置",
-   "url": "https://agentusecases.ai/use-case/run-lead-agent-and-sub-bot-setups-for-multi-step-tasks",
-   "summary": "代理案例：使用 Grok Bot 完成。一名技术用户在 Grok Bot 上运行了首席代理和子机器人设置数周，批准操作和登录，但该机器人有时会错误地将任务报告为",
+   "title": "Submit a web page to SEO directories automatically",
+   "url": "https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically",
+   "summary": "Agent 案例：Done with ChatGPT Agent. Testers had ChatGPT Agent find quality directories, get past captchas, fill out submission forms and submit a page, taking about an hour and produ",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "使用人工智能招聘工具寻找和安排候选人",
-   "url": "https://agentusecases.ai/use-case/source-and-schedule-candidates-with-an-ai-recruiting-tool",
-   "summary": "代理案例：招聘经理使用AI招聘工具代替代理招聘人员；它在大约一周内找到了一条管道，并自动安排了面试。",
+   "title": "Sweep a large Reddit dataset with parallel research agents",
+   "url": "https://agentusecases.ai/use-case/sweep-a-large-reddit-dataset-with-parallel-research-agents",
+   "summary": "Agent 案例：The poster ran 11 research agents in parallel, each with its own brief and output file, to sweep a large pile of Reddit data, and noted two did nothing.",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "建立一个餐厅运营平台，而不是购买五个应用程序",
-   "url": "https://agentusecases.ai/use-case/build-a-restaurant-ops-platform-instead-of-buying-five-apps",
-   "summary": "代理案例：用 Claude Code 完成。一家餐馆老板使用 Claude Code 构建了员工软件，涵盖库存、供应商交货、现金交接、付款、休假、加班、",
+   "title": "Feed live app context to agents for research and posting",
+   "url": "https://agentusecases.ai/use-case/feed-live-app-context-to-agents-for-research-and-posting",
+   "summary": "Agent 案例：A commenter uses browser sessions logged into live apps to give agents context for research, drafting, SEO checks and scheduling posts across channels.",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "自动解析订单电子邮件并更新采购订单",
-   "url": "https://agentusecases.ai/use-case/parse-order-emails-and-update-purchase-orders-automatically",
-   "summary": "代理案例：一家小型零件供应商建立了代理，每五分钟阅读一次电子邮件，用运输信息更新采购订单并解析客户订单，同时还配备一个 iPad 自助服务终端，用于或",
+   "title": "Run a Shopify store autonomously from design to fulfillment",
+   "url": "https://agentusecases.ai/use-case/run-a-shopify-store-autonomously-from-design-to-fulfillment",
+   "summary": "Agent 案例：The poster wired an AI agent to an API that runs their live Shopify store, handling design generation and fulfillment.",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "查找供应商发票并要求批发商降低价格",
-   "url": "https://agentusecases.ai/use-case/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing",
-   "summary": "代理案例：评论者的人工智能设置在公司电子邮件中查找供应商发票，构建批发定价报告，向其他批发商发送电子邮件询问更优惠的价格，并检查 POS 发明人",
+   "title": "Import and enrich ecommerce product listings with agents",
+   "url": "https://agentusecases.ai/use-case/import-and-enrich-ecommerce-product-listings-with-agents",
+   "summary": "Agent 案例：A commenter uses productlasso to spawn many agents that import new products, write descriptions and images, and fill in attributes for a low per-product cost.",
    "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "通过 VPS 托管的 Codex 和 Hermes 桥从手机运行编码代理",
-   "url": "https://agentusecases.ai/use-case/run-coding-agents-from-a-phone-via-a-vps-hosted-codex-and-he",
-   "summary": "代理案例：用Codex、Hermes Agent、ChatGPT、Claude Code完成。一位开发人员描述了在 VPS 上运行 Codex headless，通过语音从 ChatGPT Android 应用程序驱动，并通过一个桥接",
-   "published": "Sat, 05 Dec 2026",
+   "title": "Turn repo change requests into branches and pull requests",
+   "url": "https://agentusecases.ai/use-case/turn-repo-change-requests-into-branches-and-pull-requests",
+   "summary": "Agent 案例：Done with Grok Bot. Grok Bot sends repo changes to a Cloud Agent session that creates a branch, opens a PR, and runs browser tests before returning a View PR card.",
+   "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   }
