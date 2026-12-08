@@ -1,53 +1,57 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-07 05:46",
+ "fetched_at": "2026-12-08 12:27",
  "items": [
   {
-   "title": "Datasette 应用程序 - 根据 Datasette 中的数据构建自定义 HTML+JS 应用程序（Datasette Advent Day 6）",
-   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-   "summary": "技术博客：Datasette Apps - 根据 Datasette 中的数据构建自定义 HTML+JS 应用程序（Datasette Advent Day 6） Datasette Apps 是位于 Datasette 内部的 HTML+JavaScript 应用程序，",
-   "published": "2026-12-07 05:40",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "summary": "技术博客：The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include othe",
+   "published": "2026-12-08 07:57",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Datasette Agent - 用于在 SQLite 中分析数据的 AI 助手（Datasette Advent Day 5）",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "summary": "技术博客：Datasette Agent - 用于在 SQLite 中分析数据的 AI 助手（Datasette Advent Day 5）Datasette Agent 的视频介绍，Datasette 的 AI 助手可以提供帮助",
-   "published": "2026-12-06 07:57",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "summary": "技术博客：Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I h",
+   "published": "2026-12-08 05:46",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "数据集-llm 0.2a0",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "summary": "技术博客：发布：datasette-llm 0.2a0 安装 Datasette Agent 始终会引入 datasette-llm 依赖项，该依赖项本身也会引入 LLM 。 datasette-llm 现在添加了 datasette llm 子公司",
-   "published": "2026-12-06 07:12",
+   "title": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "summary": "技术博客：Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm ",
+   "published": "2026-12-07 15:03",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "引用 OpenAI 和 Anthropic 的联合声明",
-   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-   "summary": "技术博客：近几个月来，在测试未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了一些保护互联网的密码学的弱点。这",
-   "published": "2026-12-06 02:13",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "summary": "技术博客：LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean in",
+   "published": "2026-12-07 13:33",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   }

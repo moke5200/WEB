@@ -1,12 +1,12 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2026-12-07 23:11",
+ "fetched_at": "2026-12-08 12:27",
  "items": [
   {
-   "title": "Generate weekly Obsidian vault reports from clips and git diffs",
-   "url": "https://agentusecases.ai/use-case/generate-weekly-obsidian-vault-reports-from-clips-and-git-di",
-   "summary": "Agent 案例：Done with OpenClaw. A home-run OpenClaw agent with DeepSeek reads an Obsidian vault, categorizes and summarizes clips, and analyzes git diffs; script-only cron jobs failed",
+   "title": "Uninstall Creative Cloud apps with an agent's help",
+   "url": "https://agentusecases.ai/use-case/uninstall-creative-cloud-apps-with-an-agent-s-help",
+   "summary": "Agent 案例：The author had an agent help remove several Adobe Creative Cloud apps from their machine, which Adobe makes hard to unwind.",
    "published": "Mon, 07 Dec 2026",
    "author": "",
    "source": "a12",
@@ -17,9 +17,9 @@
    "media": []
   },
   {
-   "title": "Run a personal ops assistant for servers, email and notes",
-   "url": "https://agentusecases.ai/use-case/run-a-personal-ops-assistant-for-servers-email-and-notes",
-   "summary": "Agent 案例：Done with OpenClaw. An OpenClaw agent checks servers every 6 hours, summarizes overnight email, logs daily, runs dev-branch tests and SSL checks via Telegram, and consolid",
+   "title": "Watch JD and Taobao for a discounted iPhone price",
+   "url": "https://agentusecases.ai/use-case/watch-jd-and-taobao-for-a-discounted-iphone-price",
+   "summary": "Agent 案例：A reviewer had the Lingguang agent monitor JD and Taobao for an iPhone 17 Pro below 7500 yuan; it recalculated a price of about 7259 versus JD's 7999.",
    "published": "Mon, 07 Dec 2026",
    "author": "",
    "source": "a12",
@@ -30,140 +30,10 @@
    "media": []
   },
   {
-   "title": "Run QA tests, LinkedIn replies and documentation with an agent",
-   "url": "https://agentusecases.ai/use-case/run-qa-tests-linkedin-replies-and-documentation-with-an-agen",
-   "summary": "Agent 案例：Done with ChatGPT Agent. A Plus user used ChatGPT Agent to sanity-test product deployments, summarize LinkedIn messages with suggested replies, and write documentation wit",
+   "title": "Run two businesses' workflows from Telegram",
+   "url": "https://agentusecases.ai/use-case/run-two-businesses-workflows-from-telegram",
+   "summary": "Agent 案例：Done with OpenClaw, Hermes Agent, Claude. The poster ran eight workflows for two businesses via OpenClaw in Telegram, then rebuilt on Hermes after Anthropic's repricing ra",
    "published": "Mon, 07 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Find nearby hiking trails with an agent",
-   "url": "https://agentusecases.ai/use-case/find-nearby-hiking-trails-with-an-agent",
-   "summary": "Agent 案例：Done with ChatGPT Agent. A commenter used ChatGPT Agent to find nearby hiking trails and said it did great, working for about fifteen minutes on its own.",
-   "published": "Mon, 07 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Run a local OpenClaw agent on a homelab server",
-   "url": "https://agentusecases.ai/use-case/run-a-local-openclaw-agent-on-a-homelab-server",
-   "summary": "Agent 案例：Done with Codex, OpenClaw. A user had Codex help set up an OpenClaw environment with the gateway on a homelab server and local Qwen inference on their GPU for personal pro",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Spin up a fleet of agents on remote machines from a chat bot",
-   "url": "https://agentusecases.ai/use-case/spin-up-a-fleet-of-agents-on-remote-machines-from-a-chat-bot",
-   "summary": "Agent 案例：Done with Grok Bot, Claude, ChatGPT. The author built Stampede so a lead agent, driven from Grok Bot, can launch subagents in terminal multiplexers on their home and rente",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Run a local coding agent on Qwen 4 for real projects",
-   "url": "https://agentusecases.ai/use-case/run-a-local-coding-agent-on-qwen-4-for-real-projects",
-   "summary": "Agent 案例：A user runs Qwen 4 as a local coding agent on a few-thousand-dollar computer and says it handles real projects of some complexity.",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Submit a web page to SEO directories automatically",
-   "url": "https://agentusecases.ai/use-case/submit-a-web-page-to-seo-directories-automatically",
-   "summary": "Agent 案例：Done with ChatGPT Agent. Testers had ChatGPT Agent find quality directories, get past captchas, fill out submission forms and submit a page, taking about an hour and produ",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Sweep a large Reddit dataset with parallel research agents",
-   "url": "https://agentusecases.ai/use-case/sweep-a-large-reddit-dataset-with-parallel-research-agents",
-   "summary": "Agent 案例：The poster ran 11 research agents in parallel, each with its own brief and output file, to sweep a large pile of Reddit data, and noted two did nothing.",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Feed live app context to agents for research and posting",
-   "url": "https://agentusecases.ai/use-case/feed-live-app-context-to-agents-for-research-and-posting",
-   "summary": "Agent 案例：A commenter uses browser sessions logged into live apps to give agents context for research, drafting, SEO checks and scheduling posts across channels.",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Run a Shopify store autonomously from design to fulfillment",
-   "url": "https://agentusecases.ai/use-case/run-a-shopify-store-autonomously-from-design-to-fulfillment",
-   "summary": "Agent 案例：The poster wired an AI agent to an API that runs their live Shopify store, handling design generation and fulfillment.",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Import and enrich ecommerce product listings with agents",
-   "url": "https://agentusecases.ai/use-case/import-and-enrich-ecommerce-product-listings-with-agents",
-   "summary": "Agent 案例：A commenter uses productlasso to spawn many agents that import new products, write descriptions and images, and fill in attributes for a low per-product cost.",
-   "published": "Sun, 06 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Turn repo change requests into branches and pull requests",
-   "url": "https://agentusecases.ai/use-case/turn-repo-change-requests-into-branches-and-pull-requests",
-   "summary": "Agent 案例：Done with Grok Bot. Grok Bot sends repo changes to a Cloud Agent session that creates a branch, opens a PR, and runs browser tests before returning a View PR card.",
-   "published": "Sun, 06 Dec 2026",
    "author": "",
    "source": "a12",
    "tags": [

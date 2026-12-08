@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-07 05:45",
+ "fetched_at": "2026-12-08 12:26",
  "items": [
   {
-   "title": "S2Arm – 在安卓手机上，原生运行 Switch 游戏",
-   "url": "https://www.appinn.com/s2arm/",
-   "summary": "S2Arm 是一款免费、开源的 Switch 游戏自动移植工具，它可以帮你把 Switch 里的游戏，重新编译为 iOS、安卓游戏。@Appinn 注意：S2Arm 本身是一个启动器，游戏需要自己从",
-   "published": "2026-12-06 16:56",
+   "title": "除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office",
+   "url": "https://www.appinn.com/ulet-office/",
+   "summary": "一款办公软件，文档、表格、PPT、PDF 和 Markdown 都能处理，支持 Windows 和 Mac，终身版只要 19.9 元，而且没有广告，你会愿意试试吗？ 这款软件叫 Ulet Office",
+   "published": "2026-12-08 11:10",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能",
-   "url": "https://www.appinn.com/douyin-cli-47-to-9/",
-   "summary": "12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历",
-   "published": "2026-12-06 16:01",
+   "title": "TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7",
+   "url": "https://www.appinn.com/teamviewer-cve-2026-125690/",
+   "summary": "电脑上装了 TeamViewer 的同学，先看看版本。12 月 7 日，TeamViewer 公布了一条可导致远程代码执行的漏洞链，编号 CVE-2026-125690，CVSS 3.1 评分 10.",
+   "published": "2026-12-07 21:50",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,58 @@
    "media": []
   },
   {
-   "title": "AI 到底破解了什么？OpenAI、Anthropic 正式承认：发现了加密算法的弱点，但不公开细节",
-   "url": "https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/",
-   "summary": "12 月 5 日，OpenAI、Anthropic 再次罕见地发布了一份联合声明： 这两家 AI 公司正式承认：在测试尚未发布的 AI 模型时，分别发现了保护互联网安全的密码学弱点。 这些弱点存在于底",
-   "published": "2026-12-06 12:30",
+   "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
+   "url": "https://www.appinn.com/dew-browser/",
+   "summary": "2026 年 12 月 22 日，Arc 浏览器将正式关闭。 这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。 感谢 @yfzhe 的推荐。 Dew 浏览器 由前 S",
+   "published": "2026-12-07 17:23",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停",
+   "url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+   "summary": "近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。",
+   "published": "2026-12-07 16:31",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "Peanuts Native – 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏",
+   "url": "https://www.appinn.com/peanuts-native/",
+   "summary": "在 S2Arm – 在安卓手机上，原生运行 Switch 游戏的评论中，L 同学推荐了另外一个项目：Peanuts Native，最大区别就是无需电脑，直接在手机上将 Switch 游戏转换成 And",
+   "published": "2026-12-07 15:50",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了",
+   "url": "https://www.appinn.com/openssh-post-quantum-mldsa87/",
+   "summary": "后量子算法的普及，终于动起来了。 12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的",
+   "published": "2026-12-07 13:00",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "发现频道：10款大家发现的好评软件[2026年第49期]",
+   "url": "https://www.appinn.com/faxian-top10-2649/",
+   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ nekodrop 链接：https://meta.appinn.net/t/97558 适用平台：Window",
+   "published": "2026-12-07 09:00",
    "author": "",
    "source": "a07",
    "tags": [

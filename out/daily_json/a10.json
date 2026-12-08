@@ -1,13 +1,117 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-07 05:45",
+ "fetched_at": "2026-12-08 12:26",
  "items": [
   {
-   "title": "[godsagent-ace 公益站] 全面开放免码自助注册 [拒绝抠门]+ 互助扩容",
-   "url": "https://www.v2ex.com/t/1262596",
-   "summary": "V2EX promotions · 这俩天 很多 v 友在等 `godsagent-ace` 的公益邀请码，现在不用蹲了——**免码自助开通 + 老带新自动扩容 + 15 秒一键安装台** 刚刚全部上线！\r\n\r\n在其他地方看到说我发邀请",
-   "published": "2026-12-07 03:46",
+   "title": "做了个桌面 Web 应用工作台 Tabzone：一键打开整套网页、分屏同屏、沙盒多账号、内置 MCP",
+   "url": "https://www.v2ex.com/t/1263014",
+   "summary": "V2EX create · 平时工作要同时开十几个网页：看板、文档、后台、监控……每天重开一遍，再在挤满小图标的标签栏里来回找，实在受不了，就自己做了个桌面应用：Tabzone。\r\n\r\n主要功能：\r\n\r\n- **Zone**：按",
+   "published": "2026-12-08 12:19",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个不用注册的 Headcanon 生成器",
+   "url": "https://www.v2ex.com/t/1263013",
+   "summary": "V2EX create · 最近做了一个小工具 Headcanon Wizard（https://headcanonwizard.com/ ）。做它是因为写 fanfic、角色扮演或 OC 设定时，我常常不是没有人物，而是卡在“",
+   "published": "2026-12-08 12:09",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一个「百年前的今天」网站：每天自动同步百年前的《申报》《大公报》，还配了可交互民国舆图",
+   "url": "https://www.v2ex.com/t/1263012",
+   "summary": "V2EX create · 最近做了一个个人项目：**百年前的今天**（[https://bainian.today](https://bainian.today)）。\r\n\r\n想法很简单：如果把时间拨回整整 100 年前的今天，",
+   "published": "2026-12-08 12:09",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "升级 macOS 27 卸了 Bartender 后，我写了个不用常驻后台的菜单栏工具 ClearBar，2MB 大小，免费开源",
+   "url": "https://www.v2ex.com/t/1263005",
+   "summary": "V2EX create · 升级到 macOS 27 之后，我把 Bartender 给卸了，开始直接用系统自带的菜单栏管理。\r\n\r\n大部分应用根本没必要一直挂在菜单栏上，平时关闭隐藏起来就好。以前老版本 macOS 只要软件在",
+   "published": "2026-12-08 11:42",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "按次用的 AI 无限画布 Lumovart（GPT Image 2.6 / Nano Banana / Veo 3.1）[送 20 个积分码]",
+   "url": "https://www.v2ex.com/t/1263001",
+   "summary": "V2EX create · 平时做产品图、海报和短演示视频，总被 $20/月、月底清零的订阅制劝退，也懒得在几个网站间来回抠图放大，推荐个无限画布工作台 Lumovart：https://lumovart.com/zh\r\n\r\n画",
+   "published": "2026-12-08 11:34",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "让 AI 文本图片检测更简单",
+   "url": "https://www.v2ex.com/t/1262999",
+   "summary": "V2EX create · 检测是否 AI 生成与人工特征占比 https://sbnew.top",
+   "published": "2026-12-08 11:32",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个纯离线免登录的 iOS 咖啡手帐「风味志」：拍袋识豆、刻度绑磨豆机、算单杯成本（抽 10 个终身买断码）",
+   "url": "https://www.v2ex.com/t/1262998",
+   "summary": "V2EX create · 大家好，我是「风味志（CupNote）」的独立开发者，是个入坑没多久的咖啡佬。\r\n\r\n有时候同时买几包豆，每包豆都有最合适的调磨格数，一多就容易忘，顺手买的一堆磨豆机和滤杯、喝了多少杯、一杯成本几块钱",
+   "published": "2026-12-08 11:31",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "开源了一个让 AI 直接调用网页功能的小框架：不截图、不模拟点击，写操作要你点头才执行",
+   "url": "https://www.v2ex.com/t/1262995",
+   "summary": "V2EX create · 大家好，分享一个在公司内部试点、现在开源出来的东西：**MindWire**。\r\n\r\n**在线 Demo（不用 Key）**：https://kinka.github.io/mindwire/demo",
+   "published": "2026-12-08 11:10",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "YiFile 网盘免会员高速自助下载",
+   "url": "https://www.v2ex.com/t/1262994",
+   "summary": "V2EX promotions · 用过 `yifile.com` 网盘的朋友应该都体会过：\r\n- **官方体验差**：游客默认下载只有 10 多 KB/s；开会员最低也要 40 元/月，不仅限制 1TB 流量，最高还限速 7MB/s ",
+   "published": "2026-12-08 11:08",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,62 +121,10 @@
    "media": []
   },
   {
-   "title": "Blackview XPLORE 1 Walkie Talkie 实机演示",
-   "url": "https://www.v2ex.com/t/1262595",
-   "summary": "V2EX create · https://www.youtube.com/watch?v=IDkWcWFcLZA\r\n\r\nBlackview XPLORE 1 Walkie Talkie 实机演示\r\n普通电话短信+SIP 加密电",
-   "published": "2026-12-07 03:14",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "给反重力弄了个零依赖本地记忆插件 Hakimem，改善开新对话都要做前戏的痛点💕",
-   "url": "https://www.v2ex.com/t/1262594",
-   "summary": "V2EX create · 反重力似乎没有自己的记忆系统，开个新对话，哈基米就又傻又笨。项目的目录结构、之前敲定的技术方案、踩过的坑，还有我自己的开发习惯，每次都得从头喂一遍。肯定有人会说直接写 `AGENTS.md` 不就完了",
-   "published": "2026-12-07 02:36",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个 GTA 6 PC 移植进度追踪站，宣泄我没有 PS5 的痛",
-   "url": "https://www.v2ex.com/t/1262593",
-   "summary": "V2EX create · 现在做 GTA 6 PC 移植追踪的站不少，但进度条各家不一样，同一个项目在不同站上是 1 FPS 和 25 FPS。所以做了一个不显示百分比、只列证据的版本：\r\n\r\n- 每条记录标明来源和最后核查日",
-   "published": "2026-12-07 02:12",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[开源] CFDeck：Cloudflare 管理控制台",
-   "url": "https://www.v2ex.com/t/1262588",
-   "summary": "V2EX create · # [开源] CFDeck：桌面端 & Android Cloudflare 管理控制台\r\n\r\nCFDeck 是一款在本机运行的 Cloudflare 管理工具。连接账户后，可以管理域名和 DNS 记",
-   "published": "2026-12-07 00:11",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了一个在线 AI 音乐分轨工具 ToneStave，可以把歌曲拆分成人声、鼓、贝斯和钢琴，每天免费体验一次",
-   "url": "https://www.v2ex.com/t/1262587",
-   "summary": "V2EX promotions · 大家好，最近做了一个和音乐处理有关的在线工具，叫 ToneStave，主要解决音乐分轨（Stem Separation）的问题，来 V 站分享一下，也想听听大家的意见。\r\n\r\n### 为什么做这个工具",
-   "published": "2026-12-07 00:10",
+   "title": "ccmax 0.6, gemini ultra 0.5, 自营号池, 0 注入非反代, 满智力, 人越多价格越便宜",
+   "url": "https://www.v2ex.com/t/1262992",
+   "summary": "V2EX promotions · 自建了一个中转站, 都是自己养的号池, claude 都是 max, gemini 也都是 ultra\r\n每个账号都内置有 5 元的体验金, 有兴趣的兄弟可以来体验一下, 支持国内直连\r\n自带 har",
+   "published": "2026-12-08 11:04",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,10 +134,10 @@
    "media": []
   },
   {
-   "title": "在 X 上增长，别让语言把你挡在门外",
-   "url": "https://www.v2ex.com/t/1262586",
-   "summary": "V2EX create · X 上热闹的空间、活跃的圈子，很多都不说你的语言。一场日语圆桌、一场西语讨论，里面可能正是你想认识的人。你点进去，听不懂，只能退出去。语言成了你和这些人之间的墙。\r\n\r\n本文介绍的是我自己的产品 Fo",
-   "published": "2026-12-07 00:08",
+   "title": "Vibe Coding 了一个 Lucky Cli，方便 Agent 管理 Lucky DDNS 配置",
+   "url": "https://www.v2ex.com/t/1262990",
+   "summary": "V2EX create · 欢迎随意使用 fork/pr 魔改\r\n* Repo：https://github.com/lrvy/lucky-cli",
+   "published": "2026-12-08 11:01",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,10 +147,10 @@
    "media": []
   },
   {
-   "title": "vibe coding 了一个新 blog，顺手 vibe videoing",
-   "url": "https://www.v2ex.com/t/1262583",
-   "summary": "V2EX create · 只是分享一下这个比较奇妙的感受，大家自己实现 blog 都很常见，我最近也按照自己的想法设计了一个喜欢元素比较多的 blog，最后突发奇想，是否可以做一个新旧 blog 交替的视频，来纪念用了八年的 ",
-   "published": "2026-12-06 23:30",
+   "title": "给 AI 助手做了个 MCP：描述你的产品，它从 46 位独立开发者的 468 个生意里找最像的，看它们怎么获客、怎么定价",
+   "url": "https://www.v2ex.com/t/1262988",
+   "summary": "V2EX create · 11 月底在这里发过 BizGut（研究独立开发者产品线的站，每个收入数字都标来源、日期和证据等级），谢谢当时的意见。这 10 天加到了 46 位创始人、468 个生意、3,089 个来源，也做了一个",
+   "published": "2026-12-08 10:57",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,10 +160,10 @@
    "media": []
   },
   {
-   "title": "一个日历小工具。",
-   "url": "https://www.v2ex.com/t/1262580",
-   "summary": "V2EX create · Make the countdown to 2027 more meaningful! 🎉\r\n\r\nCreate a shared calendar, invite your friends to le",
-   "published": "2026-12-06 23:03",
+   "title": "写了个把 Gemini 接进 Claude Code 的本地 MCP：多会话隔离、跨天续聊、发前预览",
+   "url": "https://www.v2ex.com/t/1262987",
+   "summary": "V2EX create · GitHub 地址：https://github.com/ummmme/acp-session-bridge （当前已发布 v0.5.0）\r\n\r\n自从最近咕噜噜又站起来了之后， 日常用 GPT 写方案",
+   "published": "2026-12-08 10:56",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,10 +173,10 @@
    "media": []
   },
   {
-   "title": "投海外岗老遇到 HireVue / Arctic Shores 游戏测评，顺手做了个在线模拟刷题站",
-   "url": "https://www.v2ex.com/t/1262577",
-   "summary": "V2EX create · 最近刚上线了一个小站，专门给准备海外校招、投行、咨询或者科技厂 **Game-Based Assessment（游戏化认知测评）** 的朋友练手用的：\r\n\r\n传送门：https://gameasses",
-   "published": "2026-12-06 22:36",
+   "title": "做了个 mac 桌宠，欢迎大家试玩",
+   "url": "https://www.v2ex.com/t/1262984",
+   "summary": "V2EX create · [![moo-cover-3x4-xiaohongshu.png](https://i.postimg.cc/mkMLXGGt/moo-cover-3x4-xiaohongshu.png)](http",
+   "published": "2026-12-08 10:50",
    "author": "",
    "source": "a10",
    "tags": [
@@ -134,10 +186,49 @@
    "media": []
   },
   {
-   "title": "微调了一个检测“中文小说 AI”的模型，试了试与主流系统检测效果差不多",
-   "url": "https://www.v2ex.com/t/1262572",
-   "summary": "V2EX create · 前段时间我自己训了一个专门针对中文小说的文本特征模型，为了搞清楚不同小说检测机制。最后发现与朱雀的检测效果差不多。欢迎试用：[观文](https://gwtrial.dynv6.net)\r\n\r\n自己试",
-   "published": "2026-12-06 22:00",
+   "title": "坦诚说：哪些情况别用 Claude 中转，送 10 美元",
+   "url": "https://www.v2ex.com/t/1262981",
+   "summary": "V2EX promotions · 直接说结论：aicoding.inc 不是所有人和所有场景都该用。\r\n\r\n一个月就几十次请求的量，注册加群这套流程对你是负担，用官方订阅省事；公司有硬性合规要求、必须走官方采购链路，那更轮不到中转来顶",
+   "published": "2026-12-08 10:35",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "高价收 Claude、GPT、Gemini、AWS、Azure 官方 API Key",
+   "url": "https://www.v2ex.com/t/1262980",
+   "summary": "V2EX promotions · 长期收 OpenAI、Claude、Gemini 等平台的 API Key 和额度，按实际用量结算。有稳定货源请私聊我，附平台、模型和可供额度。\r\n\r\nLooking for long-term su",
+   "published": "2026-12-08 10:34",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "自己创建了一个中转, claude 0.6x, gemini 0.5x, gpt 0.09x, 内置 5 元体验金, 想要向大家推荐一下",
+   "url": "https://www.v2ex.com/t/1262978",
+   "summary": "V2EX promotions · 自建了一个中转站, 都是自己养的号池, claude 都是 max, gemini 也都是 ultra\r\n每个账号都内置有 5 元的体验金, 有兴趣的兄弟可以来体验一下, 支持国内直连\r\n官网: ht",
+   "published": "2026-12-08 10:32",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "[开源] Rofactory：把 Roblox Wiki 站从数据抓取到部署串成一条流水线",
+   "url": "https://www.v2ex.com/t/1262977",
+   "summary": "V2EX create · 本人的小小 side project，现在开源：https://github.com/invzhi/rofactory\r\n从抓取 Roblox 游戏数据，到一键 AI 上 wiki 站都囊括了。\r\n\r",
+   "published": "2026-12-08 10:29",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,49 +238,10 @@
    "media": []
   },
   {
-   "title": "分享一个很久之前做的一个 iOS 小项目：性同意协议 App",
-   "url": "https://www.v2ex.com/t/1262571",
-   "summary": "V2EX create · 仓库：https://github.com/sushushu/sexual\r\n\r\n**它解决什么问题**\r\n\r\n亲密关系里的同意应当是自愿、明确、且随时可以撤回的。现实中很多边界只是口头约定，事后容易",
-   "published": "2026-12-06 21:56",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "〖开发者自荐〗聊记｜微信聊天记录 · 远程归档、搜索与导出",
-   "url": "https://www.v2ex.com/t/1262568",
-   "summary": "V2EX create · ## 软件名称\r\n聊记\r\n\r\n## 一句简介\r\n在电脑上归档、搜索微信聊天记录，也可以把指定会话和日期范围导出成离线网页包。\r\n\r\n## 应用平台\r\nWindows x64。Mac 测试版支持 mac",
-   "published": "2026-12-06 21:28",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "项目落地 25 天后：Super Agent 做了什么、推翻了什么",
-   "url": "https://www.v2ex.com/t/1262565",
-   "summary": "V2EX create · 11 月 11 日我在这里发过一篇[《我用 10 天，把 Super-agent 架构做成了一个 7×24 小时在线的产品》](https://edge.v2ex.com/t/1256266)。那篇讲",
-   "published": "2026-12-06 20:54",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "用多余 token 做的摸鱼用 V2EX 终端",
-   "url": "https://www.v2ex.com/t/1262562",
-   "summary": "V2EX create · 项目网址：https://github.com/enriquephl/v2exe\r\n\r\n因为怀念大学上课时用 ssh 偷看 bss 摸鱼的时光，之前 token 没用完的时候顺手设计了 V2EX 用的",
-   "published": "2026-12-06 20:15",
+   "title": "现在出海 saas 太卷，我准备做小众细分领域了",
+   "url": "https://www.v2ex.com/t/1262968",
+   "summary": "V2EX create · https://guitarcanvas.net/  自己是 guitar 爱好者，有没有人愿意付费还不知道，搞着玩吧，不要指望太多。",
+   "published": "2026-12-08 10:13",
    "author": "",
    "source": "a10",
    "tags": [
