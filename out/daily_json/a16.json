@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-08 12:27",
+ "fetched_at": "2026-12-10 00:34",
  "items": [
   {
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "url": "https://simonwillison.net/2026/Dec/7/llm/",
-   "summary": "技术博客：The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include othe",
-   "published": "2026-12-08 07:57",
+   "title": "datasette 1.0a48",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "summary": "技术博客：Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign k",
+   "published": "2026-12-09 13:52",
    "author": "",
    "source": "a16",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "summary": "技术博客：Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I h",
-   "published": "2026-12-08 05:46",
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "summary": "技术博客：dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for soci",
+   "published": "2026-12-09 12:01",
    "author": "",
    "source": "a16",
    "tags": [
@@ -30,10 +30,10 @@
    "media": []
   },
   {
-   "title": "datasette-llm 0.3a0",
-   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-   "summary": "技术博客：Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm ",
-   "published": "2026-12-07 15:03",
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "summary": "技术博客：The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API ",
+   "published": "2026-12-09 07:58",
    "author": "",
    "source": "a16",
    "tags": [
@@ -43,10 +43,49 @@
    "media": []
   },
   {
-   "title": "LLM UI Smells & How to Avoid Them",
-   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "summary": "技术博客：LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean in",
-   "published": "2026-12-07 13:33",
+   "title": "Earshot: speech to text that stays on your device",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "summary": "技术博客：Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac.",
+   "published": "2026-12-09 06:38",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "summary": "技术博客：Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its s",
+   "published": "2026-12-09 03:17",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "datasette 0.65.7",
+   "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+   "summary": "技术博客：Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
+   "published": "2026-12-08 11:34",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Datasette release notes to Markdown",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+   "summary": "技术博客：Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes",
+   "published": "2026-12-07 10:22",
    "author": "",
    "source": "a16",
    "tags": [

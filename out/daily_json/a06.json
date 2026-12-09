@@ -1,12 +1,12 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-08 12:26",
+ "fetched_at": "2026-12-10 00:33",
  "items": [
   {
-   "title": "jesdga95/basalt",
-   "url": "https://github.com/jesdga95/basalt",
-   "summary": "开源项目：Local inference engine optimized for NVIDIA Blackwell https://basalt.jgulfo.com Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next , DeepSeek-V4.",
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "summary": "开源项目：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "published": "",
    "author": "",
    "source": "a06",
@@ -17,9 +17,113 @@
    "media": []
   },
   {
-   "title": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "summary": "开源项目：Autonomous Hacking Agent for Red Team https://decepticon.red Decepticon — Autonomous Red Team Agent Project status: Decepticon is being fully ported to Rust. A desktop app for",
+   "title": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "summary": "开源项目：Hindsight: Agent Memory That Learns https://hindsight.ai/oss Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "ruvnet/ruflo",
+   "url": "https://github.com/ruvnet/ruflo",
+   "summary": "开源项目：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-lear",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "summary": "开源项目：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex,",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "summary": "开源项目：The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, n",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "summary": "开源项目：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 ",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "ethanplusai/sellbird",
+   "url": "https://github.com/ethanplusai/sellbird",
+   "summary": "开源项目：Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal c",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "rancher/rancher",
+   "url": "https://github.com/rancher/rancher",
+   "summary": "开源项目：Complete container management platform http://rancher.com Rancher Rancher is an open source container management platform built for organizations that deploy containers in pro",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "XiaomingX/ai-money-maker-handbook",
+   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+   "summary": "开源项目：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "elastic/elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "summary": "开源项目：Free and Open Source, Distributed, RESTful Search Engine https://www.elastic.co/products/elasticsearch Elasticsearch Elasticsearch is a distributed search and analytics engine",
    "published": "",
    "author": "",
    "source": "a06",

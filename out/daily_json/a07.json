@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-08 12:26",
+ "fetched_at": "2026-12-10 00:33",
  "items": [
   {
-   "title": "除了 WPS，又发现一款能处理多种文件的办公软件 Ulet Office",
-   "url": "https://www.appinn.com/ulet-office/",
-   "summary": "一款办公软件，文档、表格、PPT、PDF 和 Markdown 都能处理，支持 Windows 和 Mac，终身版只要 19.9 元，而且没有广告，你会愿意试试吗？ 这款软件叫 Ulet Office",
-   "published": "2026-12-08 11:10",
+   "title": "密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法",
+   "url": "https://www.appinn.com/chrome-post-quantum-signature-update/",
+   "summary": "2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司联合发表声明，呼吁加速向后量子密码学迁移。 而最近，开发者们发现了一件有意思的事情： 早在这份安",
+   "published": "2026-12-09 20:51",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7",
-   "url": "https://www.appinn.com/teamviewer-cve-2026-125690/",
-   "summary": "电脑上装了 TeamViewer 的同学，先看看版本。12 月 7 日，TeamViewer 公布了一条可导致远程代码执行的漏洞链，编号 CVE-2026-125690，CVSS 3.1 评分 10.",
-   "published": "2026-12-07 21:50",
+   "title": "撑起互联网的人",
+   "url": "https://www.appinn.com/holding-up-the-internet/",
+   "summary": "40 亿部手机，如何读取时区？ 现如今40 亿部手机都使用同一份文件规范读取时区。 那么，谁在维护这份文件？ 以下内容来自 Data Drop，青小蛙制作了一份中文版本： 原文：https://she",
+   "published": "2026-12-09 15:35",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
-   "url": "https://www.appinn.com/dew-browser/",
-   "summary": "2026 年 12 月 22 日，Arc 浏览器将正式关闭。 这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。 感谢 @yfzhe 的推荐。 Dew 浏览器 由前 S",
-   "published": "2026-12-07 17:23",
+   "title": "2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566",
+   "url": "https://www.appinn.com/windows-11-update-kb5135566/",
+   "summary": "2026 年 12 月 8 日，微软发布了今年最后一次 Windows 11 常规月度更新（KB5135566）。 微软终于开始修复 + 优化 Windows 11用户每天都在使用的基础功能了。 其中",
+   "published": "2026-12-09 11:59",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停",
-   "url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
-   "summary": "近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。",
-   "published": "2026-12-07 16:31",
+   "title": "Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型",
+   "url": "https://www.appinn.com/strata-0-2-29/",
+   "summary": "青小蛙一直在追踪的可以在普通电脑上运行，跑本地大模型的工具 Strata 更新了。@Appinn 前几天，Strata 0.2.26 加入了 Qwen4-35B-A3B，按开发者给出的配置，6 GB",
+   "published": "2026-12-08 22:07",
    "author": "",
    "source": "a07",
    "tags": [
@@ -52,34 +52,10 @@
    "media": []
   },
   {
-   "title": "Peanuts Native – 将 Switch 游戏转换成 Android 应用，无需电脑，已适配 153 款游戏",
-   "url": "https://www.appinn.com/peanuts-native/",
-   "summary": "在 S2Arm – 在安卓手机上，原生运行 Switch 游戏的评论中，L 同学推荐了另外一个项目：Peanuts Native，最大区别就是无需电脑，直接在手机上将 Switch 游戏转换成 And",
-   "published": "2026-12-07 15:50",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "OpenSSH 新增更强的后量子算法，这次轮到 SSH 密钥了",
-   "url": "https://www.appinn.com/openssh-post-quantum-mldsa87/",
-   "summary": "后量子算法的普及，终于动起来了。 12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的",
-   "published": "2026-12-07 13:00",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "发现频道：10款大家发现的好评软件[2026年第49期]",
-   "url": "https://www.appinn.com/faxian-top10-2649/",
-   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ nekodrop 链接：https://meta.appinn.net/t/97558 适用平台：Window",
-   "published": "2026-12-07 09:00",
+   "title": "FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复",
+   "url": "https://www.appinn.com/ffmpeg-rce-2612/",
+   "summary": "在 Telegram 里点了一下播放音频，Mac 的计算器运行了。 这是安全研究人员 Kirill Firsov 在 12 月 7 日放出的一段演示： 视频里，他打开 Telegram 的「已保存的消",
+   "published": "2026-12-08 16:47",
    "author": "",
    "source": "a07",
    "tags": [
