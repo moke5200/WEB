@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-10 00:33",
+ "fetched_at": "2026-12-11 08:08",
  "items": [
   {
-   "title": "密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法",
-   "url": "https://www.appinn.com/chrome-post-quantum-signature-update/",
-   "summary": "2026 年 12 月 2 日，OpenAI、Anthropic、Google、微软、苹果等八家科技公司联合发表声明，呼吁加速向后量子密码学迁移。 而最近，开发者们发现了一件有意思的事情： 早在这份安",
-   "published": "2026-12-09 20:51",
+   "title": "中国城市制霸：点亮你去过的中国城市",
+   "url": "https://www.appinn.com/china-ex-city/",
+   "summary": "还记得中国制霸么？ 这是一个开源的在线小游戏，你可以在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，然后生成一张图片。 风格是这样的： 前几天，开发者 @IdealistYu 同学在发现频道推",
+   "published": "2026-12-10 19:59",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,46 +16,10 @@
    "media": []
   },
   {
-   "title": "撑起互联网的人",
-   "url": "https://www.appinn.com/holding-up-the-internet/",
-   "summary": "40 亿部手机，如何读取时区？ 现如今40 亿部手机都使用同一份文件规范读取时区。 那么，谁在维护这份文件？ 以下内容来自 Data Drop，青小蛙制作了一份中文版本： 原文：https://she",
-   "published": "2026-12-09 15:35",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "2026 年 Windows 11 的最后一次月度更新：9 项新功能值得一试｜KB5135566",
-   "url": "https://www.appinn.com/windows-11-update-kb5135566/",
-   "summary": "2026 年 12 月 8 日，微软发布了今年最后一次 Windows 11 常规月度更新（KB5135566）。 微软终于开始修复 + 优化 Windows 11用户每天都在使用的基础功能了。 其中",
-   "published": "2026-12-09 11:59",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型",
-   "url": "https://www.appinn.com/strata-0-2-29/",
-   "summary": "青小蛙一直在追踪的可以在普通电脑上运行，跑本地大模型的工具 Strata 更新了。@Appinn 前几天，Strata 0.2.26 加入了 Qwen4-35B-A3B，按开发者给出的配置，6 GB",
-   "published": "2026-12-08 22:07",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复",
-   "url": "https://www.appinn.com/ffmpeg-rce-2612/",
-   "summary": "在 Telegram 里点了一下播放音频，Mac 的计算器运行了。 这是安全研究人员 Kirill Firsov 在 12 月 7 日放出的一段演示： 视频里，他打开 Telegram 的「已保存的消",
-   "published": "2026-12-08 16:47",
+   "title": "Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速",
+   "url": "https://www.appinn.com/reims-vgpu/",
+   "summary": "在普通电脑上，也能体验使用显卡加速的流畅 macOS 系统了。 Reims vGPU 是一款开源工具，可以在 Windows、Linux 以及搭载 M 系列芯片的苹果电脑上运行 macOS 虚拟机，并",
+   "published": "2026-12-10 17:30",
    "author": "",
    "source": "a07",
    "tags": [

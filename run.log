@@ -35,36 +35,51 @@
     影响：创意工坊（b38）
   → 可能是挪位置了。请提供新路径，我改代码。
 ============================================================
-本轮跑 9 个源：a01, a02, a03, a04, a08, a09, a11, a12, a21
+本轮跑 19 个源：a01, a02, a03, a04, a05, a06, a07, a08, a09, a10, a11, a12, a15, a16, a18, a20, a21, a24, a26
 ============================================================
-台账 seen_items.json：已有 2677 条（更新于 2026-12-10 00:34）
+台账 seen_items.json：已有 2740 条（更新于 2026-12-10 14:56）
 [a01] linux.do 云资源版 开始
-    [a01] 有效资源 0 条
-[a01] 写入 001.md 0 条 → /home/runner/work/WEB/WEB/out/001.md
-[a01] 完成：抓 0 / 新 0 / 台账重复 0
+    [a01] 有效资源 2 条
+[a01] 写入 001.md 2 条 → /home/runner/work/WEB/WEB/out/001.md
+[a01] 完成：抓 2 / 新 2 / 台账重复 0
 [a02] linux.do 福利版 开始
     [a02] page1 取 25 条，新增 25（via jina）
-    [a02] 收 25 条（强相关 16 / 普通 9）
+    [a02] 收 25 条（强相关 17 / 普通 8）
 [a02] 完成：抓 25 / 新 25 / 台账重复 0
 [a03] 什么值得买 开始
     [a03] 精选好价 p1 商品 0
     [a03] 精选好价 p2 商品 20
-    [a03] 发现频道 p1 商品 20
-    [a03] 发现频道 p2 商品 20
-    [a03] 抓 42 → 收 19（强相关 1 / 普通 18，整类排除 23）
-[a03] 完成：抓 19 / 新 19 / 台账重复 0
+    [a03] 发现频道 p1 商品 2
+    [a03] 发现频道 p2 商品 2
+    [a03] 抓 24 → 收 14（强相关 0 / 普通 14，整类排除 10）
+[a03] 完成：抓 14 / 新 14 / 台账重复 0
 [a04] 少数派 开始
     [a04] RSS 取 10 条（via direct）
-    [a04] 收 2 条（过滤 0）
-[a04] 完成：抓 2 / 新 2 / 台账重复 0
+    [a04] 收 1 条（过滤 0）
+[a04] 完成：抓 1 / 新 1 / 台账重复 0
+[a05] 反斗软件 开始
+    [a05] RSS 取 3 条（via direct）
+    [a05] 收 0 条（过滤 0）
+[a05] 完成：抓 0 / 新 0 / 台账重复 0
+[a06] GitHub Trending 开始
+    [a06] RSS 取 12 条（via direct）
+    [a06] 收 5 条（过滤 0）
+[a06] 完成：抓 5 / 新 5 / 台账重复 0
+[a07] 小众软件 开始
+    [a07] RSS 取 10 条（via direct）
+    [a07] 收 2 条（过滤 0）
+[a07] 完成：抓 2 / 新 2 / 台账重复 0
 [a08] 异次元 开始
     [a08] RSS 取 30 条（via direct）
     [a08] 收 0 条（过滤 0）
 [a08] 完成：抓 0 / 新 0 / 台账重复 0
 [a09] NodeSeek 开始
     [a09] RSS 取 20 条（via direct）
-    [a09] 收 17 条（过滤 3）
-[a09] 完成：抓 17 / 新 17 / 台账重复 0
+    [a09] 收 20 条（过滤 0）
+[a09] 完成：抓 20 / 新 20 / 台账重复 0
+[a10] V2EX 推广 开始
+    [a10] V2EX 取 40 条 → 收 15 条（过滤 25）
+[a10] 完成：抓 15 / 新 15 / 台账重复 0
 [a11] aihot.news 开始
     [a11] RSS 取 0 条（via jina）
     [a11] 收 0 条（过滤 0）
@@ -73,6 +88,18 @@
     [a12] RSS 取 60 条（via direct）
     [a12] 收 0 条（过滤 0）
 [a12] 完成：抓 0 / 新 0 / 台账重复 0
+[a15] HackerNews 开始
+    [a15] HN 取 40 条 → 收 40 条
+[a15] 完成：抓 40 / 新 40 / 台账重复 0
+[a16] Simon Willison 开始
+    [a16] RSS 取 30 条（via direct）
+    [a16] 收 7 条（过滤 0）
+[a16] 完成：抓 7 / 新 7 / 台账重复 0
+[a18] Epic 喜加一 开始
+    [a18] Epic 取 10 个游戏 → 收 0 个免费
+[a18] 完成：抓 0 / 新 0 / 台账重复 0
+[a20] B站指定 UP 主投稿 开始
+[a20] 完成：抓 0 / 新 0 / 台账重复 0
 [a21] 知乎热榜 开始
 [a21] 异常：[Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
 Traceback (most recent call last):
@@ -85,21 +112,38 @@ Traceback (most recent call last):
     with open(filename) as f:
          ^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
-    [台账] 写入 seen_items.json：2740 条
+[a24] AI 平台免费额度（长期） 开始
+    [a24] 长期可领额度 0 张，本次变动 0 张
+[a24] 完成：抓 0 / 新 0 / 台账重复 0
+[a26] YouTube 精选博主 RSS 开始
+    [a26] @luananye 取 7 条视频
+[a26] 完成：抓 0 / 新 0 / 台账重复 0
+    [台账] 写入 seen_items.json：2871 条
 
 ============================================================
 汇总
 ============================================================
-OK  a01   linux.do 云资源版            抓   0 新   0 重复   0
+OK  a01   linux.do 云资源版            抓   2 新   2 重复   0
 OK  a02   linux.do 福利版             抓  25 新  25 重复   0
-OK  a03   什么值得买                    抓  19 新  19 重复   0
-OK  a04   少数派                      抓   2 新   2 重复   0
+OK  a03   什么值得买                    抓  14 新  14 重复   0
+OK  a04   少数派                      抓   1 新   1 重复   0
+OK  a05   反斗软件                     抓   0 新   0 重复   0
+OK  a06   GitHub Trending          抓   5 新   5 重复   0
+OK  a07   小众软件                     抓   2 新   2 重复   0
 OK  a08   异次元                      抓   0 新   0 重复   0
-OK  a09   NodeSeek                 抓  17 新  17 重复   0
+OK  a09   NodeSeek                 抓  20 新  20 重复   0
+OK  a10   V2EX 推广                  抓  15 新  15 重复   0
 OK  a11   aihot.news               抓   0 新   0 重复   0
 OK  a12   AgentUseCases            抓   0 新   0 重复   0
+OK  a15   HackerNews               抓  40 新  40 重复   0
+OK  a16   Simon Willison           抓   7 新   7 重复   0
+OK  a18   Epic 喜加一                 抓   0 新   0 重复   0
+OK  a20   B站指定 UP 主投稿              抓   0 新   0 重复   0
+        ! 水位线文件没读到 UP 列表
 FAIL a21   知乎热榜                     抓   0 新   0 重复   0
         ! FileNotFoundError: [Errno 2] No such file or directory: 'F:\\Program Files\\DS Harness Space\\Cookies 账号信息\\www.zhihu.com_cookies.txt'
+OK  a24   AI 平台免费额度（长期）            抓   0 新   0 重复   0
+OK  a26   YouTube 精选博主 RSS         抓   0 新   0 重复   0
 
 Jina 请求数：2
-台账：2740 条 → /home/runner/work/WEB/WEB/state/seen_items.json
+台账：2871 条 → /home/runner/work/WEB/WEB/state/seen_items.json

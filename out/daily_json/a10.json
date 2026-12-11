@@ -1,13 +1,26 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-10 00:33",
+ "fetched_at": "2026-12-11 08:09",
  "items": [
   {
-   "title": "[求] Ultra Mobile（紫卡）的实体 SIM 卡 未激活 空白卡",
-   "url": "https://www.v2ex.com/t/1263464",
-   "summary": "V2EX promotions · 1. **未激活、没有号码的空白卡**（只需要卡本身，带 ICCID），不要预激活、带号码的卡；\r\n\r\n2. 我已经有一个紫卡号码，买这张卡是为了**找客服把旧号码转进来**（SIM 补卡）；",
-   "published": "2026-12-09 23:54",
+   "title": "Roost v1.0.0：iOS 第三方 X 客户端，开源、免费、原生、无广告",
+   "url": "https://www.v2ex.com/t/1263764",
+   "summary": "V2EX create · 最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。\r",
+   "published": "2026-12-11 08:03",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "Refuseless：去审查版 GLM 5.3、DeepSeek V4.1、Kimi K3.1 API",
+   "url": "https://www.v2ex.com/t/1263760",
+   "summary": "V2EX promotions · 大家好 👋\r\n\r\nRefuseless ( https://refuseless.com ) 提供开源大模型的托管 API，所有模型都经过 abliteration（去拒绝化） 处理，也就是把权重里的",
+   "published": "2026-12-11 04:44",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +30,10 @@
    "media": []
   },
   {
-   "title": "个人体感下的当前版本模型选择，到底是 opus5.5，还是 carbon，还是 astra？",
-   "url": "https://www.v2ex.com/t/1263463",
-   "summary": "V2EX create · 用了一段时间的哈基米和 codex，也尝试了 t4 orca 等工具\r\n整体来说，多模型编排确实有用，各家的能力侧重点不一样\r\n\r\n这个表格我感觉是很中肯，框架找 opus5.5，执行方案找 6 As",
-   "published": "2026-12-09 23:51",
+   "title": "做了个圣诞小站 Peekpine：朋友往你的圣诞树上挂秘密，圣诞节才能拆",
+   "url": "https://www.v2ex.com/t/1263758",
+   "summary": "V2EX create · ",
+   "published": "2026-12-11 01:57",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,10 +43,10 @@
    "media": []
   },
   {
-   "title": "Casdoor v4.35.0：令牌可以用 ML-DSA 抗量子签名了，附实测的令牌大小",
-   "url": "https://www.v2ex.com/t/1263461",
-   "summary": "V2EX create · Casdoor 是我们社区在做的开源 IAM / SSO（Go + React，Apache 2.0）。11 月底的帖子讲了迁移和 MCP，这次只讲一件事：v4.35.0 起，令牌可以用抗量子签名了。",
-   "published": "2026-12-09 23:38",
+   "title": "开源引擎抽出来的 5 个纯本地网页小工具：Markdown 转真 Word / PDF / HTML / XMind 思维导图，零上传免注册",
+   "url": "https://www.v2ex.com/t/1263756",
+   "summary": "V2EX create · 做 Chrome 插件「网页存一下（Save Any Page）」的时候，为了不上传用户的网页内容，我自己手写了一套约 40KB、零第三方依赖的纯前端转换引擎（直接浏览器本地拼 OpenXML `.d",
+   "published": "2026-12-11 00:48",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,23 +56,10 @@
    "media": []
   },
   {
-   "title": "分享一个自己做的小众工具：把照片转成能直接进热敏打印机的纹身转印稿",
-   "url": "https://www.v2ex.com/t/1263458",
-   "summary": "V2EX create · 前阵子在找小众工具方向的时候，翻了不少纹身相关的讨论，发现一个挺有意思的断层：网上挂着“AI Tattoo Generator”名头的网站一抓一大把，但绝大部分生成的都是带光影、带颜色、甚至已经贴在模",
-   "published": "2026-12-09 23:18",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[出租] 台灣中華電信原生住宅家寬獨享 IP + 實體 Mac mini M4 空機獨享（支援 VNC / Remote-SSH，穩跑 Claude Code）",
-   "url": "https://www.v2ex.com/t/1263452",
-   "summary": "V2EX promotions · 手邊有一台閒置的實體 **Mac mini M4（16GB RAM / 256GB SSD）**，部署在台灣彰化，走中華電信 HiNet 原生家庭寬頻獨立 PPPoE 撥號，100% 物理實體消費級 ",
-   "published": "2026-12-09 22:21",
+   "title": "做了个几家生图模型共用一份积分的站，送个 40 积分的体验码（前 50 人可用）",
+   "url": "https://www.v2ex.com/t/1263755",
+   "summary": "V2EX promotions · 做了个在线生图站 image2ai：https://image2ai.cloud/zh/\r\n\r\n说白了就是把几家的生图模型接到一起，用同一份积分。现在有 Nano Banana 3 / Pro、GPT",
+   "published": "2026-12-11 00:35",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,36 +69,10 @@
    "media": []
   },
   {
-   "title": "香港全境像素志大更新：新增中环/尖沙咀全屏 3D 实景、120 条行山径 3D 地形与实时爬升飞越仪表盘",
-   "url": "https://www.v2ex.com/t/1263451",
-   "summary": "V2EX create · 接着上次在 V 站分享的[香港全境像素志 v2](https://www.v2ex.com/t/1262037)，这几天又把「城区 3D 实景」和「全港行山 3D 体系」彻底补齐上线了，全部在浏览器里",
-   "published": "2026-12-09 21:54",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了 6 个免登录、纯浏览器本地运行的阅读与 MCP 小工具（Kindle/微信读书清洗、MCP 配置生成、挖空自测、卡片图）",
-   "url": "https://www.v2ex.com/t/1263450",
-   "summary": "V2EX create · 做卡片笔记产品 reminds 的过程中，顺手把平时自己高频用的几个小需求抽出来，做成了一组**完全免费、免登录、纯浏览器本地运行**的小工具，没有任何数据上传服务器，直接打开就能用：\r\n\r\n合集入口",
-   "published": "2026-12-09 21:54",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "给视光帮增加了镜片选择器和视力自查的功能",
-   "url": "https://www.v2ex.com/t/1263448",
-   "summary": "V2EX promotions · 增加了一个[镜片选择器](https://www.shiguangbang.com/lens-choice.html)，通过选择日常使用镜片的场景，推荐合适的镜片，还有一个[视力自查](https:/",
-   "published": "2026-12-09 21:31",
+   "title": "CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 资源长期稳定",
+   "url": "https://www.v2ex.com/t/1263753",
+   "summary": "V2EX promotions · 阿里云 7 折 腾讯云 7 折 华为云 7 折\r\n\r\n阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P\r\n\r\n谷歌云 GCP65 折 亚马逊云 AWS 新号 6",
+   "published": "2026-12-10 23:39",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,10 +82,10 @@
    "media": []
   },
   {
-   "title": "分享一个新的全平台推送通知工具，欢迎体验！",
-   "url": "https://www.v2ex.com/t/1263443",
-   "summary": "V2EX create · 大家好，给大家推荐一款我们做的现代推送通知工具。\r\n\r\n如果你需要给 AI Agent、脚本、CI/CD、信息监控或自有项目配一个顺手的通知渠道，不妨试试这个更现代的 Webhook 通知工具。它全平",
-   "published": "2026-12-09 20:54",
+   "title": "陀山鹦鹉：在 App Store 上架一款救火小游戏（限免两周）",
+   "url": "https://www.v2ex.com/t/1263751",
+   "summary": "V2EX create · ### 一个故事\r\n\r\n上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！",
+   "published": "2026-12-10 23:30",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,23 +95,10 @@
    "media": []
   },
   {
-   "title": "open7x 自研 AI API Claude Code 中转",
-   "url": "https://www.v2ex.com/t/1263442",
-   "summary": "V2EX promotions · OpenAI / Anthropic 协议都支持，CC Switch 配置一下就可以用。deepseek harness 也支持  vs code\r\n官网：https://www.open7x.com",
-   "published": "2026-12-09 20:38",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "[送码]新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做语音面试训练及简历修改，送 10 个兑换码",
-   "url": "https://www.v2ex.com/t/1263441",
-   "summary": "V2EX create · 新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。\r\n\r\n\r\n![](https://i.v2ex.co",
-   "published": "2026-12-09 20:35",
+   "title": "我的出海小产品无限画布升级了",
+   "url": "https://www.v2ex.com/t/1263749",
+   "summary": "V2EX create · 上次分享的出海小产品 https://ezimg.app \r\n\r\n一个纯前端的在线图片无限画布,这段时间重新改造了下\r\n\r\n增加了不少的图片小工具和其他功能，ui 也小小的优化了下\r\n\r\n趁着 ban",
+   "published": "2026-12-10 23:04",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,10 +108,10 @@
    "media": []
   },
   {
-   "title": "给最近很火的开源项目 Peanuts Native 做了个独立社区指南与 153 款支持游戏在线查询站",
-   "url": "https://www.v2ex.com/t/1263440",
-   "summary": "V2EX create · 最近 Android 掌机圈很火的开源项目 [Peanuts Native](https://github.com/igawa6/peanuts-native)（在手机/掌机本地将 Switch 1 ",
-   "published": "2026-12-09 20:28",
+   "title": "做了个澳门全境 0.25m 八向绘本立体地图，支持 45° 旋转和 22 处地标漫游",
+   "url": "https://www.v2ex.com/t/1263736",
+   "summary": "V2EX create · 最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈：\r\n\r\n- 在线地图：https://macau.42779",
+   "published": "2026-12-10 20:58",
    "author": "",
    "source": "a10",
    "tags": [
@@ -160,10 +121,36 @@
    "media": []
   },
   {
-   "title": "Nano Banana 3 上线！生图圈这下炸了吧",
-   "url": "https://www.v2ex.com/t/1263435",
-   "summary": "V2EX promotions · Nano Banana 3 创作站来了！**4K 生图、参考图改图，视频工作台也一起安排上了。**\r\n\r\n做产品图、博客封面、社交配图的 V 友，可以带着自己的需求来试试。想要什么画面，直接写下来；手",
-   "published": "2026-12-09 19:47",
+   "title": "做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）",
+   "url": "https://www.v2ex.com/t/1263730",
+   "summary": "V2EX create · 平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含",
+   "published": "2026-12-10 20:30",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "分享我自己制作的舒压小游戏，适合摸鱼的时候玩",
+   "url": "https://www.v2ex.com/t/1263727",
+   "summary": "V2EX create · 做了个网页小游戏《[Emoji 融合小厨房](https://emojiastra.com/games/emoji-fusion-kitchen)》，放在我自己的网站“[绘文字星空](https://",
+   "published": "2026-12-10 20:20",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "霓虹 AI 聚合 API：一个 Key 接 152 个模型，回帖留 ID 送额度（够出 50 张图）",
+   "url": "https://www.v2ex.com/t/1263724",
+   "summary": "V2EX promotions · 霓虹 AI 是我做渠道代理的一个多模型聚合 API 站。一个 Key、一个 base_url，接 152 个模型，按量扣积分，不订阅、不绑卡。\r\n\r\n**一、怎么接**\r\n\r\nbase_url 填 h",
+   "published": "2026-12-10 19:51",
    "author": "",
    "source": "a10",
    "tags": [
@@ -173,23 +160,36 @@
    "media": []
   },
   {
-   "title": "国际腾讯云企业账号免费开通｜海外地区免 KYC｜优惠低至 65 折！",
-   "url": "https://www.v2ex.com/t/1263425",
-   "summary": "V2EX promotions · 🚀 **腾讯云国际站优惠活动开启！**\r\n\r\n国际腾讯云企业账号免费开通，海外地区服务器优惠低至 **65 折**！\r\n\r\n🔥 国际腾讯云账号开通及优惠充值，欢迎咨询！\r\nTG 客服 @cloudda",
-   "published": "2026-12-09 18:15",
+   "title": "根据 banana 3.0 的特性做了一个编辑器",
+   "url": "https://www.v2ex.com/t/1263723",
+   "summary": "V2EX create · 根据 banana 3.0 的特性做了一个编辑器，可以拆图，生成 3D 模型\r\n\r\n[在线编辑器](https://bananacanvas.org/editor) · [GitHub 源码和实录](",
+   "published": "2026-12-10 19:45",
    "author": "",
    "source": "a10",
    "tags": [
     "独立开发",
-    "promotions"
+    "create"
    ],
    "media": []
   },
   {
-   "title": "做了一个「游戏领航师」，让你平时已经在用的 AI 助理直接看懂 Steam 游戏陪你玩",
-   "url": "https://www.v2ex.com/t/1263418",
-   "summary": "V2EX create · 我平时做开发和各种日常工作都在重度用各家主流 AI 工具（Anthropic、OpenAI、Google、xAI 这些都在用），业余也是个比较重度的 Steam 玩家，下班和周末基本在家里台式机或者 ",
-   "published": "2026-12-09 17:33",
+   "title": "自己写代码老被各家 AI 套餐价格绕晕，干脆做了个实时查价站 + 零 Key MCP（LLMWorth）",
+   "url": "https://www.v2ex.com/t/1263722",
+   "summary": "V2EX create · 平时写代码高频用 DeepSeek V4.1 Flash、GLM 和 Claude，经常想比一下 OpenCode、Command Code、DeepInfra 和官方 API 到底哪家划算，结果一搜",
+   "published": "2026-12-10 19:39",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "3D 地理科普沙盘 cn.explorewith.dad 升级 v1.7：新增纽约/巴西利亚、上线故宫/天坛/卢沟桥互动实验与 16 级缩放",
+   "url": "https://www.v2ex.com/t/1263715",
+   "summary": "V2EX create · 距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 **v1.7 版本**，来 V 站同步一下这次的更新内容。\r\n\r\n直达地址：[https://",
+   "published": "2026-12-10 18:51",
    "author": "",
    "source": "a10",
    "tags": [

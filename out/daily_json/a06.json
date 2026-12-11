@@ -1,135 +1,65 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-10 00:33",
+ "fetched_at": "2026-12-11 08:08",
  "items": [
   {
-   "title": "magnitudedev/magnitude",
-   "url": "https://github.com/magnitudedev/magnitude",
-   "summary": "开源项目：Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "title": "forcedotcom/sf-技能",
+   "url": "https://github.com/forcedotcom/sf-skills",
+   "summary": "开源项目：Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。 Salesforce 技能和插件库",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "hindsightai/hindsight",
-   "url": "https://github.com/hindsightai/hindsight",
-   "summary": "开源项目：Hindsight: Agent Memory That Learns https://hindsight.ai/oss Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud What is Hindsight? Hindsight™ is an",
+   "title": "NousResearch/赫尔墨斯代理",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "summary": "开源项目：与你一起成长的代理商 https://hermesagent.com Hermes代理商 ☤ Hermes代理商 | Hermes Desktop 由 Nous Research 构建的自我完善的 AI 代理。这是唯一有智慧的经纪人",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "ruvnet/ruflo",
-   "url": "https://github.com/ruvnet/ruflo",
-   "summary": "开源项目：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-lear",
+   "title": "zed-industry/gpui",
+   "url": "https://github.com/zed-industries/gpui",
+   "summary": "开源项目：一个 GPU 加速的 Rust 开源 UI 框架，结合了即时模式和保留模式。 🚀 https://gpui.rs/ GPUI 什么是 GPUI？ GPUI是一个GPU加速的UI框架，用于",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "mksglu/context-mode",
-   "url": "https://github.com/mksglu/context-mode",
-   "summary": "开源项目：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex,",
+   "title": "考拉73/世界监测",
+   "url": "https://github.com/koala73/worldmonitor",
+   "summary": "开源项目：开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、航运瓶颈、市场和国家风险。 https://www.world",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "PurpleDoubleD/locally-uncensored",
-   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-   "summary": "开源项目：The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, n",
+   "title": "MiniMax-AI/minimax-代码",
+   "url": "https://github.com/MiniMax-AI/minimax-code",
+   "summary": "开源项目：MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints https://code.minimax.cn/about MiniMax Code 开源代理编码工具和本地运行时 — te",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "langbot-app/LangBot",
-   "url": "https://github.com/langbot-app/LangBot",
-   "summary": "开源项目：Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 ",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "ethanplusai/sellbird",
-   "url": "https://github.com/ethanplusai/sellbird",
-   "summary": "开源项目：Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal c",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "rancher/rancher",
-   "url": "https://github.com/rancher/rancher",
-   "summary": "开源项目：Complete container management platform http://rancher.com Rancher Rancher is an open source container management platform built for organizations that deploy containers in pro",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "XiaomingX/ai-money-maker-handbook",
-   "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-   "summary": "开源项目：ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "elastic/elasticsearch",
-   "url": "https://github.com/elastic/elasticsearch",
-   "summary": "开源项目：Free and Open Source, Distributed, RESTful Search Engine https://www.elastic.co/products/elasticsearch Elasticsearch Elasticsearch is a distributed search and analytics engine",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   }
