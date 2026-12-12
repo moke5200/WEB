@@ -1750,6 +1750,13 @@
    "source": "a06",
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
   },
+  "github:https://github.com/DietrichGebert/ponytail": {
+   "first_seen": "2026-12-12",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/DietrichGebert/ponytail"
+  },
   "github:https://github.com/HKUDS/CLI-Anything": {
    "first_seen": "2026-11-28",
    "platform": "github",
@@ -1763,6 +1770,20 @@
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/Infisical/infisical"
+  },
+  "github:https://github.com/KKKKhazix/khazix-skills": {
+   "first_seen": "2026-12-12",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/KKKKhazix/khazix-skills"
+  },
+  "github:https://github.com/MervinPraison/PraisonAI": {
+   "first_seen": "2026-12-12",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/MervinPraison/PraisonAI"
   },
   "github:https://github.com/MiniMax-AI/minimax-code": {
    "first_seen": "2026-12-11",
@@ -1784,6 +1805,13 @@
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/NousResearch/hermes-agent"
+  },
+  "github:https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+   "first_seen": "2026-12-12",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
   },
   "github:https://github.com/PurpleDoubleD/locally-uncensored": {
    "first_seen": "2026-12-10",
@@ -1840,6 +1868,13 @@
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/cathrynlavery/diagram-design"
+  },
+  "github:https://github.com/cloudflare/security-audit-skill": {
+   "first_seen": "2026-12-12",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/cloudflare/security-audit-skill"
   },
   "github:https://github.com/cursor/plugins": {
    "first_seen": "2026-11-28",
@@ -2022,6 +2057,20 @@
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/unslothai/unsloth"
+  },
+  "github:https://github.com/weave-os/router": {
+   "first_seen": "2026-12-12",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/weave-os/router"
+  },
+  "github:https://github.com/xtool-org/xtool": {
+   "first_seen": "2026-12-12",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/xtool-org/xtool"
   },
   "github:https://github.com/zed-industries/gpui": {
    "first_seen": "2026-12-11",
@@ -4402,6 +4451,251 @@
    "post_id": "50844197",
    "source": "a15",
    "url": "https://jetgirl.art/bring-back-netbooks-please"
+  },
+  "hn:50850084": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50850084",
+   "source": "a15",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border"
+  },
+  "hn:50850418": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50850418",
+   "source": "a15",
+   "url": "https://openface.co/"
+  },
+  "hn:50850547": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50850547",
+   "source": "a15",
+   "url": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  "hn:50850750": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50850750",
+   "source": "a15",
+   "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa"
+  },
+  "hn:50851912": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50851912",
+   "source": "a15",
+   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again"
+  },
+  "hn:50852005": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50852005",
+   "source": "a15",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+  },
+  "hn:50852427": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50852427",
+   "source": "a15",
+   "url": "https://cryptography-letter.ai/"
+  },
+  "hn:50852616": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50852616",
+   "source": "a15",
+   "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020"
+  },
+  "hn:50852885": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50852885",
+   "source": "a15",
+   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563"
+  },
+  "hn:50853931": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50853931",
+   "source": "a15",
+   "url": "https://earendil.com/posts/radius"
+  },
+  "hn:50854365": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50854365",
+   "source": "a15",
+   "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field"
+  },
+  "hn:50854703": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50854703",
+   "source": "a15",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act"
+  },
+  "hn:50854831": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50854831",
+   "source": "a15",
+   "url": "https://news.ycombinator.com/item?id=50854831"
+  },
+  "hn:50854844": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50854844",
+   "source": "a15",
+   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops"
+  },
+  "hn:50855390": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50855390",
+   "source": "a15",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885"
+  },
+  "hn:50855968": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50855968",
+   "source": "a15",
+   "url": "https://arxiv.org/abs/2509.24372"
+  },
+  "hn:50856029": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50856029",
+   "source": "a15",
+   "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists"
+  },
+  "hn:50856305": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50856305",
+   "source": "a15",
+   "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics"
+  },
+  "hn:50856392": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50856392",
+   "source": "a15",
+   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny"
+  },
+  "hn:50856699": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50856699",
+   "source": "a15",
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+  },
+  "hn:50856761": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50856761",
+   "source": "a15",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process"
+  },
+  "hn:50856923": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50856923",
+   "source": "a15",
+   "url": "https://news.ycombinator.com/item?id=50856923"
+  },
+  "hn:50856949": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50856949",
+   "source": "a15",
+   "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard"
+  },
+  "hn:50857341": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50857341",
+   "source": "a15",
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html"
+  },
+  "hn:50857365": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50857365",
+   "source": "a15",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative"
+  },
+  "hn:50857431": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50857431",
+   "source": "a15",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  "hn:50858627": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50858627",
+   "source": "a15",
+   "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642"
+  },
+  "hn:50859326": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50859326",
+   "source": "a15",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+  },
+  "hn:50859459": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50859459",
+   "source": "a15",
+   "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do"
+  },
+  "hn:50859578": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50859578",
+   "source": "a15",
+   "url": "https://portablemarkdown.com/"
+  },
+  "hn:50859662": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50859662",
+   "source": "a15",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
+  },
+  "hn:50860362": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50860362",
+   "source": "a15",
+   "url": "https://posthog.com/blog/posthog-attack-dec-2026"
+  },
+  "hn:50860580": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50860580",
+   "source": "a15",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+  },
+  "hn:50860741": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50860741",
+   "source": "a15",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222"
+  },
+  "hn:50861500": {
+   "first_seen": "2026-12-12",
+   "platform": "hn",
+   "post_id": "50861500",
+   "source": "a15",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
   },
   "iplaysoft:https://www.iplaysoft.com/1111.html": {
    "first_seen": "2026-11-27",
@@ -9268,6 +9562,188 @@
    "source": "a02",
    "url": "https://linux.do/t/topic/3345425"
   },
+  "linux.do:3345506": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3345506",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3345506"
+  },
+  "linux.do:3345738": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3345738",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3345738"
+  },
+  "linux.do:3345887": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3345887",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3345887"
+  },
+  "linux.do:3346025": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346025",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346025"
+  },
+  "linux.do:3346131": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346131",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346131"
+  },
+  "linux.do:3346153": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346153",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346153"
+  },
+  "linux.do:3346330": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346330",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346330"
+  },
+  "linux.do:3346516": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346516",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346516"
+  },
+  "linux.do:3346614": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346614",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346614"
+  },
+  "linux.do:3346790": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346790",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346790"
+  },
+  "linux.do:3346880": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3346880",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3346880"
+  },
+  "linux.do:3347119": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347119",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347119"
+  },
+  "linux.do:3347125": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347125",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347125"
+  },
+  "linux.do:3347267": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347267",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347267"
+  },
+  "linux.do:3347569": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347569",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347569"
+  },
+  "linux.do:3347944": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347944",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347944"
+  },
+  "linux.do:3347953": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347953",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347953"
+  },
+  "linux.do:3347978": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347978",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347978"
+  },
+  "linux.do:3347983": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3347983",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3347983"
+  },
+  "linux.do:3348003": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3348003",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3348003"
+  },
+  "linux.do:3348017": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3348017",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3348017"
+  },
+  "linux.do:3348089": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3348089",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3348089"
+  },
+  "linux.do:3348195": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3348195",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3348195"
+  },
+  "linux.do:3348259": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3348259",
+   "source": "a01",
+   "url": "https://pan.quark.cn/s/70d1a797f2dd"
+  },
+  "linux.do:3348274": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3348274",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3348274"
+  },
+  "linux.do:3348319": {
+   "first_seen": "2026-12-12",
+   "platform": "linux.do",
+   "post_id": "3348319",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3348319"
+  },
   "nodeseek:https://www.nodeseek.com/post-1086417-1": {
    "first_seen": "2026-11-27",
    "platform": "nodeseek",
@@ -13209,6 +13685,132 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1123003-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1124218-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124218-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124219-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124219-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124220-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124220-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124221-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124221-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124222-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124222-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124223-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124223-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124224-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124224-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124226-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124226-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124227-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124227-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124228-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124228-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124229-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124229-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124230-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124230-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124231-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124231-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124233-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124233-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124235-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124235-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124236-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124236-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124237-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124237-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1124238-1": {
+   "first_seen": "2026-12-12",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1124238-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -13278,6 +13880,34 @@
    "post_id": "",
    "source": "a16",
    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": {
+   "first_seen": "2026-12-12",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/11/datasette-graphql": {
+   "first_seen": "2026-12-12",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/11/gpt-63-astra": {
+   "first_seen": "2026-12-12",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson": {
+   "first_seen": "2026-12-12",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson"
   },
   "simonw:https://simonwillison.net/2026/Dec/2/datasette": {
    "first_seen": "2026-12-03",
@@ -18760,6 +19390,286 @@
    "source": "a03",
    "url": "https://www.smzdm.com/p/187692019"
   },
+  "smzdm:187717307": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187717307",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187717307"
+  },
+  "smzdm:187719351": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187719351",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187719351"
+  },
+  "smzdm:187725853": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187725853",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187725853"
+  },
+  "smzdm:187725880": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187725880",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187725880"
+  },
+  "smzdm:187725881": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187725881",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187725881"
+  },
+  "smzdm:187725905": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187725905",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187725905"
+  },
+  "smzdm:187725916": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187725916",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187725916"
+  },
+  "smzdm:187725931": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187725931",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187725931"
+  },
+  "smzdm:187725945": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187725945",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187725945"
+  },
+  "smzdm:187726060": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726060",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726060"
+  },
+  "smzdm:187726086": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726086",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726086"
+  },
+  "smzdm:187726094": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726094",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726094"
+  },
+  "smzdm:187726108": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726108",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726108"
+  },
+  "smzdm:187726110": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726110",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726110"
+  },
+  "smzdm:187726134": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726134",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726134"
+  },
+  "smzdm:187726248": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726248",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726248"
+  },
+  "smzdm:187726697": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187726697",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187726697"
+  },
+  "smzdm:187727049": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187727049",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187727049"
+  },
+  "smzdm:187727259": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187727259",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187727259"
+  },
+  "smzdm:187727931": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187727931",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187727931"
+  },
+  "smzdm:187728020": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728020",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728020"
+  },
+  "smzdm:187728067": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728067",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728067"
+  },
+  "smzdm:187728093": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728093",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728093"
+  },
+  "smzdm:187728094": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728094",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728094"
+  },
+  "smzdm:187728096": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728096",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728096"
+  },
+  "smzdm:187728097": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728097",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728097"
+  },
+  "smzdm:187728098": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728098",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728098"
+  },
+  "smzdm:187728099": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728099",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728099"
+  },
+  "smzdm:187728100": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728100",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728100"
+  },
+  "smzdm:187728101": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728101",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728101"
+  },
+  "smzdm:187728103": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728103",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728103"
+  },
+  "smzdm:187728104": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728104",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728104"
+  },
+  "smzdm:187728107": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728107",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728107"
+  },
+  "smzdm:187728113": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728113",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728113"
+  },
+  "smzdm:187728115": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728115",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728115"
+  },
+  "smzdm:187728116": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728116",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728116"
+  },
+  "smzdm:187728117": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728117",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728117"
+  },
+  "smzdm:187728118": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728118",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728118"
+  },
+  "smzdm:187728119": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728119",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728119"
+  },
+  "smzdm:187728123": {
+   "first_seen": "2026-12-12",
+   "platform": "smzdm",
+   "post_id": "187728123",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/187728123"
+  },
   "sspai:103701": {
    "first_seen": "2026-12-07",
    "platform": "sspai",
@@ -19102,6 +20012,13 @@
    "post_id": "120288",
    "source": "a04",
    "url": "https://sspai.com/post/120288"
+  },
+  "sspai:120297": {
+   "first_seen": "2026-12-12",
+   "platform": "sspai",
+   "post_id": "120297",
+   "source": "a04",
+   "url": "https://sspai.com/post/120297"
   },
   "sspai:120372": {
    "first_seen": "2026-12-11",
@@ -20286,6 +21203,90 @@
    "source": "a10",
    "url": "https://www.v2ex.com/t/1263764"
   },
+  "v2ex:1264070": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264070",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264070"
+  },
+  "v2ex:1264075": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264075",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264075"
+  },
+  "v2ex:1264077": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264077",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264077"
+  },
+  "v2ex:1264079": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264079",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264079"
+  },
+  "v2ex:1264081": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264081",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264081"
+  },
+  "v2ex:1264086": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264086",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264086"
+  },
+  "v2ex:1264091": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264091",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264091"
+  },
+  "v2ex:1264107": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264107",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264107"
+  },
+  "v2ex:1264109": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264109",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264109"
+  },
+  "v2ex:1264111": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264111",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264111"
+  },
+  "v2ex:1264112": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264112",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264112"
+  },
+  "v2ex:1264116": {
+   "first_seen": "2026-12-12",
+   "platform": "v2ex",
+   "post_id": "1264116",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1264116"
+  },
   "xiaozhong:https://www.appinn.com/123pan-free-upload-download-restrictions": {
    "first_seen": "2026-12-01",
    "platform": "xiaozhong",
@@ -20370,6 +21371,13 @@
    "source": "a07",
    "url": "https://www.appinn.com/douyin-cli-47-to-9"
   },
+  "xiaozhong:https://www.appinn.com/eggs-1year-cv-domain": {
+   "first_seen": "2026-12-12",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/eggs-1year-cv-domain"
+  },
   "xiaozhong:https://www.appinn.com/eggs-261127": {
    "first_seen": "2026-11-30",
    "platform": "xiaozhong",
@@ -20425,6 +21433,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/holding-up-the-internet"
+  },
+  "xiaozhong:https://www.appinn.com/idroid-run": {
+   "first_seen": "2026-12-12",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/idroid-run"
   },
   "xiaozhong:https://www.appinn.com/iphone-web-attacks-coruna-darksword": {
    "first_seen": "2026-11-29",
@@ -20538,6 +21553,13 @@
    "source": "a07",
    "url": "https://www.appinn.com/reims-vgpu"
   },
+  "xiaozhong:https://www.appinn.com/romacs-rust-emacs": {
+   "first_seen": "2026-12-12",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/romacs-rust-emacs"
+  },
   "xiaozhong:https://www.appinn.com/s2arm": {
    "first_seen": "2026-12-07",
    "platform": "xiaozhong",
@@ -20607,6 +21629,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/vera20k"
+  },
+  "xiaozhong:https://www.appinn.com/videoproc-26": {
+   "first_seen": "2026-12-12",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/videoproc-26"
   },
   "xiaozhong:https://www.appinn.com/windows-11-update-kb5135566": {
    "first_seen": "2026-12-10",
@@ -20693,6 +21722,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-11 23:04",
+ "updated": "2026-12-12 15:49",
  "version": 1
 }

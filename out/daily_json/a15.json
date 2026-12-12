@@ -1,525 +1,495 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-11 08:09",
+ "fetched_at": "2026-12-12 15:48",
  "items": [
   {
-   "title": "请带回上网本",
-   "url": "https://jetgirl.art/bring-back-netbooks-please/",
-   "summary": "HN 热帖：117 分 · 请带回上网本",
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "summary": "HN 热帖：176 分 · How Diplomats See the World",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "本杰明·内塔尼亚胡被赶下台，加迪·艾森科特成为以色列总理",
-   "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
-   "summary": "HN 热帖：245 分 · 本杰明·内塔尼亚胡被赶下台，加迪·艾森科特成为以色列总理",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "可视化代码有很大帮助",
-   "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-   "summary": "HN 热帖：116 分 · 可视化代码有很大帮助",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "GitLab 将提示注入推送到每个实例",
-   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "summary": "HN 热帖：330 分 · GitLab 将提示注入推送到每个实例",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "注意力确实是你所需要的",
-   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-   "summary": "HN 热帖：256 分 · 注意力确实是你所需要的",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "有史以来最糟糕的租车",
-   "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-   "summary": "HN 热帖：519 分 · 有史以来最糟糕的租车",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Grafana 推出开放权重模型以实现可观察性",
-   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-   "summary": "HN 热帖：135 分 · Grafana 推出开放权重模型以实现可观察性",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "漏洞泛滥是 40 年的技术债务 [pdf]",
-   "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
-   "summary": "HN 热帖：184 分 · 漏洞泛滥是 40 年的技术债务 [pdf]",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "据报道 DeepSeek 在上海 IPO 寻求 250B 美元估值",
-   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-   "summary": "HN 热帖：327 分 · 据报道 DeepSeek 在上海 IPO 寻求 250B 美元估值",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "两项众议院法案针对开放权重人工智能，进行 KYC 检查和权重释放禁令",
-   "url": "https://twitter.com/superalesha/status/2130956967006908910",
-   "summary": "HN 热帖：170 分 · 两项众议院法案针对开放权重人工智能，进行 KYC 检查和权重释放禁令",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "克劳德喜欢默默地改变你的合同",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-   "summary": "HN 热帖：82 分 · 克劳德喜欢默默地改变你的合同",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "新世纪福音战士用户界面",
-   "url": "https://www.ff.bio/ui/evangelion",
-   "summary": "HN 热帖：184 分 · 新世纪福音战士用户界面",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "兽医和宠物主人表示，私募股权正在使宠物护理变得更糟",
-   "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
-   "summary": "HN 热帖：348 分 · 兽医和宠物主人表示，私募股权正在使宠物护理变得更糟",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "就像萨宾·霍森菲尔德（Sabine Hossenfelder）一样，有人向我提供金钱来告诉你人工智能会杀死我们",
-   "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-   "summary": "HN 热帖：117 分 · 就像萨宾·霍森菲尔德（Sabine Hossenfelder）一样，有人向我提供金钱来告诉你人工智能会杀死我们",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "双子座转录1",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-   "summary": "HN 热帖：388 分 · 双子座转录1",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "49 万人告诉 Anthropic 他们想从人工智能中得到什么",
-   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-   "summary": "HN 热帖：87 分 · 49 万人告诉 Anthropic 他们想从人工智能中得到什么",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "由于大部分炒作都是关于人工智能的，YC 是否仍然接受非人工智能初创公司？",
-   "url": "https://news.ycombinator.com/item?id=50840177",
-   "summary": "HN 热帖：129 分 · 由于大部分炒作都是关于人工智能的，YC 是否仍然接受非人工智能初创公司？",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "谷歌翻译工程师辞职抗议人工智能递归自我改进",
-   "url": "https://whyileftgoogle.ai/",
-   "summary": "HN 热帖：80 分 · 谷歌翻译工程师辞职抗议人工智能递归自我改进",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "ShinyHunters 的 FBI 黑客攻击影响了 10 万人，其中包括法官、白宫工作人员",
-   "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-   "summary": "HN 热帖：119 分 · ShinyHunters 的 FBI 黑客攻击影响了 10 万人，其中包括法官、白宫工作人员",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "AlphaFold 激酶组：绘制细胞内部线路图",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "summary": "HN 热帖：260 分 · AlphaFold 激酶组：绘制细胞内部线路图",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Qwen-SVG",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "summary": "HN 热帖：622 分 · Qwen-SVG",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
+    "已翻译",
     "未翻译"
    ],
    "media": []
   },
   {
-   "title": "在游戏中对车辆进行编程",
-   "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
-   "summary": "HN 热帖：169 分 · 在游戏中对车辆进行编程",
+   "title": "TensorFlow Enters Maintenance Mode",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "summary": "HN 热帖：92 分 · TensorFlow Enters Maintenance Mode",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Orjson 中未修补的严重漏洞",
-   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-   "summary": "HN 热帖：193 分 · Orjson 中未修补的严重漏洞",
+   "title": "Cosmopolitan v5.0",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "summary": "HN 热帖：252 分 · Cosmopolitan v5.0",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "GitHub 赞助商对 1,000 美元的捐款收取了 1,000 美元的费用",
-   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "summary": "HN 热帖：2859 分 · GitHub 赞助商对 1,000 美元的捐款收取了 1,000 美元的费用",
+   "title": "PostHog got attacked and what we're doing about it",
+   "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+   "summary": "HN 热帖：147 分 · PostHog got attacked and what we're doing about it",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "丹麦非营利性 Facebook 替代品在两天内就完成了两年用户目标",
-   "url": "https://maccus.fr/en/theta-danish-social-network/",
-   "summary": "HN 热帖：869 分 · 丹麦非营利性 Facebook 替代品在两天内就完成了两年用户目标",
+   "title": "Detecting unreported random number generation in scientific papers",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "summary": "HN 热帖：277 分 · Detecting unreported random number generation in scientific papers",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Cloudflare 从比利时强制撤回 1.1.1.1",
-   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-   "summary": "HN 热帖：1075 分 · Cloudflare 从比利时强制撤回 1.1.1.1",
+   "title": "Portable Markdown – A PDF Alternative",
+   "url": "https://portablemarkdown.com",
+   "summary": "HN 热帖：357 分 · Portable Markdown – A PDF Alternative",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "为什么 Postgres 同步复制不必花费 3 倍的成本",
-   "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-   "summary": "HN 热帖：105 分 · 为什么 Postgres 同步复制不必花费 3 倍的成本",
+   "title": "A kind thing more people should do",
+   "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+   "summary": "HN 热帖：177 分 · A kind thing more people should do",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "苹果测试因错过设备付款而锁定 iPhone 应用程序",
-   "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
-   "summary": "HN 热帖：257 分 · 苹果测试因错过设备付款而锁定 iPhone 应用程序",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "summary": "HN 热帖：383 分 · GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "FLIT 方式追回被盗电动自行车",
-   "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-   "summary": "HN 热帖：158 分 · FLIT 方式追回被盗电动自行车",
+   "title": "IBM banning communications about HashiCorp incident",
+   "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+   "summary": "HN 热帖：399 分 · IBM banning communications about HashiCorp incident",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "用橡皮鸭让克劳德越过每堵墙，只需 7 美元即可解锁 6 个 Google WiFi 冰块",
-   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-   "summary": "HN 热帖：189 分 · 用橡皮鸭让克劳德越过每堵墙，只需 7 美元即可解锁 6 个 Google WiFi 冰块",
+   "title": "GPT-6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "summary": "HN 热帖：1364 分 · GPT-6.3 Astra",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "尽管共享 Mac 分析被禁用，macOS Golden Gate 似乎仍会发送分析",
-   "url": "https://lapcatsoftware.com/articles/2026/12/3.html",
-   "summary": "HN 热帖：130 分 · 尽管共享 Mac 分析被禁用，macOS Golden Gate 似乎仍会发送分析",
+   "title": "Jank is being renamed to ClojureNative",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "summary": "HN 热帖：360 分 · Jank is being renamed to ClojureNative",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "在 Android 上将 iOS 27 作为应用程序运行",
-   "url": "https://github.com/tiann/iDroid",
-   "summary": "HN 热帖：503 分 · 在 Android 上将 iOS 27 作为应用程序运行",
+   "title": "What insurance claims say about Waymo safety",
+   "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+   "summary": "HN 热帖：200 分 · What insurance claims say about Waymo safety",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
-   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "summary": "HN 热帖：421 分 · 一项规定联邦对前沿人工智能进行监督的法案 [pdf]",
+   "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+   "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+   "summary": "HN 热帖：98 分 · RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Meta 的通用大脑模型：一个编码器可用于五个大脑设备，113,000 小时",
-   "url": "https://github.com/facebookresearch/universal-brain",
-   "summary": "HN 热帖：329 分 · Meta 的通用大脑模型：一个编码器可用于五个大脑设备，113,000 小时",
+   "title": "Dark Mode for HN (Request)",
+   "url": "https://news.ycombinator.com/item?id=50856923",
+   "summary": "HN 热帖：249 分 · Dark Mode for HN (Request)",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Fortinet 确认 FortiManager 身份验证绕过在野外被利用 (CVSS 9.6)",
-   "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-   "summary": "HN 热帖：229 分 · Fortinet 确认 FortiManager 身份验证绕过在野外被利用 (CVSS 9.6)",
+   "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "summary": "HN 热帖：557 分 · MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "唇疱疹病毒现在是阿尔茨海默病的主要嫌疑人",
-   "url": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
-   "summary": "HN 热帖：208 分 · 唇疱疹病毒现在是阿尔茨海默病的主要嫌疑人",
+   "title": "Crush v1.0",
+   "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+   "summary": "HN 热帖：219 分 · Crush v1.0",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "x86-64级别与硬件不匹配",
-   "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-   "summary": "HN 热帖：102 分 · x86-64级别与硬件不匹配",
+   "title": "Lean is cool, but have you heard of Dafny?",
+   "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+   "summary": "HN 热帖：203 分 · Lean is cool, but have you heard of Dafny?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Nvidia 刚刚发布了一系列有关其业务问题的新警告",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-   "summary": "HN 热帖：158 分 · Nvidia 刚刚发布了一系列有关其业务问题的新警告",
+   "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+   "url": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+   "summary": "HN 热帖：101 分 · Secret Squares: Why Do Quadratic Forms Rule Physics?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "洛杉矶隐藏的油井",
-   "url": "https://lamag.com/technology/hidden-oil-wells/",
-   "summary": "HN 热帖：113 分 · 洛杉矶隐藏的油井",
+   "title": "UK police are using phone-extraction technology against activists",
+   "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+   "summary": "HN 热帖：378 分 · UK police are using phone-extraction technology against activists",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "思科安全电子邮件网关：主动利用未经身份验证的根 RCE",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-   "summary": "HN 热帖：218 分 · 思科安全电子邮件网关：主动利用未经身份验证的根 RCE",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "summary": "HN 热帖：201 分 · Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "url": "https://twitter.com/jcenters/status/2131159012800626885",
+   "summary": "HN 热帖：439 分 · Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+   "url": "https://www.techdirt.com/2026/12/11/france24-proves-iran-is-using-starlink-to-target-u-s-troops/",
+   "summary": "HN 热帖：239 分 · France24 Proves Iran Is Using Starlink to Target U.S. Troops",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Ask HN: Technical books for learning AI?",
+   "url": "https://news.ycombinator.com/item?id=50854831",
+   "summary": "HN 热帖：198 分 · Ask HN: Technical books for learning AI?",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "summary": "HN 热帖：776 分 · Stop the STOP CSAM Act",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Drones that land on live power lines and recharge from the magnetic field",
+   "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+   "summary": "HN 热帖：148 分 · Drones that land on live power lines and recharge from the magnetic field",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Radius",
+   "url": "https://earendil.com/posts/radius/",
+   "summary": "HN 热帖：276 分 · Radius",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "HashiCorp hasn't updated about the breach since 44 hours",
+   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "summary": "HN 热帖：391 分 · HashiCorp hasn't updated about the breach since 44 hours",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+   "url": "https://www.smithsonianmag.com/smart-news/researchers-in-ethiopia-unearthed-the-earliest-evidence-of-human-ancestors-butchering-an-elephant-2-millions-years-ago-180990020/",
+   "summary": "HN 热帖：92 分 · Earliest evidence of human ancestors butchering an elephant, 2.6M years ago",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "A Statement from Cryptography Researchers",
+   "url": "https://cryptography-letter.ai",
+   "summary": "HN 热帖：415 分 · A Statement from Cryptography Researchers",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "summary": "HN 热帖：1953 分 · Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+   "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+   "summary": "HN 热帖：398 分 · Whoops We All Relied on Microsoft and Got Burned Again",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Don McLean has died",
+   "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+   "summary": "HN 热帖：263 分 · Don McLean has died",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "summary": "HN 热帖：123 分 · Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co/",
+   "summary": "HN 热帖：950 分 · OpenFace – A permanent archive for open-source AI models",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Compromising Global Passport, Visa and Immigration Systems",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "summary": "HN 热帖：493 分 · Compromising Global Passport, Visa and Immigration Systems",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   }

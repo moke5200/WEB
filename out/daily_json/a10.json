@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-11 08:09",
+ "fetched_at": "2026-12-12 15:48",
  "items": [
   {
-   "title": "Roost v1.0.0：iOS 第三方 X 客户端，开源、免费、原生、无广告",
-   "url": "https://www.v2ex.com/t/1263764",
-   "summary": "V2EX create · 最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。\r",
-   "published": "2026-12-11 08:03",
+   "title": "随手做了一款简约的备忘录 Chrome 插件",
+   "url": "https://www.v2ex.com/t/1264116",
+   "summary": "V2EX create · 做它的动机是我日常工作中的一个需求点：当我在不同的网站中尝尝需要记录一些备忘的东西，例如临时的一些操作过程、或者一些经常填写的内容等，以往我都是打开电脑自带的备忘录去记录，然后下次需要的时候我再打开去",
+   "published": "2026-12-12 15:01",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "Refuseless：去审查版 GLM 5.3、DeepSeek V4.1、Kimi K3.1 API",
-   "url": "https://www.v2ex.com/t/1263760",
-   "summary": "V2EX promotions · 大家好 👋\r\n\r\nRefuseless ( https://refuseless.com ) 提供开源大模型的托管 API，所有模型都经过 abliteration（去拒绝化） 处理，也就是把权重里的",
-   "published": "2026-12-11 04:44",
+   "title": "长期采购 OpenAI、Claude、Gemini、AWS、Azure API 额度，寻找稳定供应商",
+   "url": "https://www.v2ex.com/t/1264112",
+   "summary": "V2EX promotions · 我们是 LK999，长期采购各类官方 AI API 调用服务，平台直采，无中间商，需求量大，按实际用量结算。\r\n\r\n目前主要采购：\r\n- OpenAI GPT\r\n- Anthropic Claude\r",
+   "published": "2026-12-12 14:56",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,36 +30,10 @@
    "media": []
   },
   {
-   "title": "做了个圣诞小站 Peekpine：朋友往你的圣诞树上挂秘密，圣诞节才能拆",
-   "url": "https://www.v2ex.com/t/1263758",
-   "summary": "V2EX create · ",
-   "published": "2026-12-11 01:57",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "开源引擎抽出来的 5 个纯本地网页小工具：Markdown 转真 Word / PDF / HTML / XMind 思维导图，零上传免注册",
-   "url": "https://www.v2ex.com/t/1263756",
-   "summary": "V2EX create · 做 Chrome 插件「网页存一下（Save Any Page）」的时候，为了不上传用户的网页内容，我自己手写了一套约 40KB、零第三方依赖的纯前端转换引擎（直接浏览器本地拼 OpenXML `.d",
-   "published": "2026-12-11 00:48",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个几家生图模型共用一份积分的站，送个 40 积分的体验码（前 50 人可用）",
-   "url": "https://www.v2ex.com/t/1263755",
-   "summary": "V2EX promotions · 做了个在线生图站 image2ai：https://image2ai.cloud/zh/\r\n\r\n说白了就是把几家的生图模型接到一起，用同一份积分。现在有 Nano Banana 3 / Pro、GPT",
-   "published": "2026-12-11 00:35",
+   "title": "对比了 16 家 AI API 渠道在 Prompt Cache 场景下的真实账单，顺手做了个比价与 Key 验真站 CheaperTokens",
+   "url": "https://www.v2ex.com/t/1264111",
+   "summary": "V2EX promotions · 平时重度用 Claude Code 和 Codex 写代码时发现，只看各家官网标出来的「每百万 Input 单价」很容易被带偏。很多编码助手的请求里 70%–85% 都在命中上下文缓存，各家渠道的 `",
+   "published": "2026-12-12 14:49",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,10 +43,23 @@
    "media": []
   },
   {
-   "title": "CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 资源长期稳定",
-   "url": "https://www.v2ex.com/t/1263753",
-   "summary": "V2EX promotions · 阿里云 7 折 腾讯云 7 折 华为云 7 折\r\n\r\n阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P\r\n\r\n谷歌云 GCP65 折 亚马逊云 AWS 新号 6",
-   "published": "2026-12-10 23:39",
+   "title": "[更新] 邀请你一起探索！cn.explorewith.dad 上线 5 大科学实验（手机也能玩了）+ 新西兰惠灵顿沙盘",
+   "url": "https://www.v2ex.com/t/1264109",
+   "summary": "V2EX create · 又来 V 站同步进度了！这段时间继续给 **cn.explorewith.dad** 添砖加瓦，这次带来了全新的科学实验入口和一座南半球的新城市，诚邀大家一起上线探索。\r\n\r\n直达地址：[https:",
+   "published": "2026-12-12 14:34",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "分享个 Codex 公益站：OpenMinds 每日额度",
+   "url": "https://www.v2ex.com/t/1264107",
+   "summary": "V2EX promotions · 最近在用 OpenMinds 这个 Codex 公益站，分享给有需要的朋友：https://openminds.one\r\n\r\n每天手动领额度，起步 $200/天，用得多会升档，目前最高 $500/天。",
+   "published": "2026-12-12 14:30",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,10 +69,10 @@
    "media": []
   },
   {
-   "title": "陀山鹦鹉：在 App Store 上架一款救火小游戏（限免两周）",
-   "url": "https://www.v2ex.com/t/1263751",
-   "summary": "V2EX create · ### 一个故事\r\n\r\n上高中的时候，我在董桥的一篇散文中读到了陀山鹦鹉的故事：“昔有鹦鹉飞集陀山，乃山中大火，鹦鹉遥见，入水濡羽，飞而洒之。天神言：尔虽有志意，何足云哉？对曰：常侨居是山，不忍见耳！",
-   "published": "2026-12-10 23:30",
+   "title": "做了个类似 Paste 的剪贴板工具 ClipShelf，支持 macOS 和 Windows",
+   "url": "https://www.v2ex.com/t/1264091",
+   "summary": "V2EX create · 挺喜欢 Paste 的交互，就自己折腾了个类似的，macOS 和 Windows 版本都有。\r\n\r\n用 Rust + Tauri 写的，支持文字、图片、历史搜索、收藏分组和顺序粘贴，数据纯本地\r\n\r\n",
+   "published": "2026-12-12 12:34",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,62 +82,10 @@
    "media": []
   },
   {
-   "title": "我的出海小产品无限画布升级了",
-   "url": "https://www.v2ex.com/t/1263749",
-   "summary": "V2EX create · 上次分享的出海小产品 https://ezimg.app \r\n\r\n一个纯前端的在线图片无限画布,这段时间重新改造了下\r\n\r\n增加了不少的图片小工具和其他功能，ui 也小小的优化了下\r\n\r\n趁着 ban",
-   "published": "2026-12-10 23:04",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个澳门全境 0.25m 八向绘本立体地图，支持 45° 旋转和 22 处地标漫游",
-   "url": "https://www.v2ex.com/t/1263736",
-   "summary": "V2EX create · 最近折腾了一个澳门全境的斜等轴绘本立体地图，刚把纸墨风界面和 2.5D 视差漫游页也一起推上线了，分享给 V 友们玩玩，顺便求一波体验反馈：\r\n\r\n- 在线地图：https://macau.42779",
-   "published": "2026-12-10 20:58",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）",
-   "url": "https://www.v2ex.com/t/1263730",
-   "summary": "V2EX create · 平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含",
-   "published": "2026-12-10 20:30",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "分享我自己制作的舒压小游戏，适合摸鱼的时候玩",
-   "url": "https://www.v2ex.com/t/1263727",
-   "summary": "V2EX create · 做了个网页小游戏《[Emoji 融合小厨房](https://emojiastra.com/games/emoji-fusion-kitchen)》，放在我自己的网站“[绘文字星空](https://",
-   "published": "2026-12-10 20:20",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "霓虹 AI 聚合 API：一个 Key 接 152 个模型，回帖留 ID 送额度（够出 50 张图）",
-   "url": "https://www.v2ex.com/t/1263724",
-   "summary": "V2EX promotions · 霓虹 AI 是我做渠道代理的一个多模型聚合 API 站。一个 Key、一个 base_url，接 152 个模型，按量扣积分，不订阅、不绑卡。\r\n\r\n**一、怎么接**\r\n\r\nbase_url 填 h",
-   "published": "2026-12-10 19:51",
+   "title": "gpt 0.06 接下游",
+   "url": "https://www.v2ex.com/t/1264086",
+   "summary": "V2EX promotions · api.sqface.sbs gpt 0.06 接下游\r\n源头",
+   "published": "2026-12-12 12:17",
    "author": "",
    "source": "a10",
    "tags": [
@@ -160,10 +95,10 @@
    "media": []
   },
   {
-   "title": "根据 banana 3.0 的特性做了一个编辑器",
-   "url": "https://www.v2ex.com/t/1263723",
-   "summary": "V2EX create · 根据 banana 3.0 的特性做了一个编辑器，可以拆图，生成 3D 模型\r\n\r\n[在线编辑器](https://bananacanvas.org/editor) · [GitHub 源码和实录](",
-   "published": "2026-12-10 19:45",
+   "title": "做了个世界地图，标记自己去过哪里",
+   "url": "https://www.v2ex.com/t/1264081",
+   "summary": "V2EX create · https://ivebeenmap.com/\r\n\r\n感兴趣的可以看看给点反馈意见",
+   "published": "2026-12-12 11:33",
    "author": "",
    "source": "a10",
    "tags": [
@@ -173,10 +108,10 @@
    "media": []
   },
   {
-   "title": "自己写代码老被各家 AI 套餐价格绕晕，干脆做了个实时查价站 + 零 Key MCP（LLMWorth）",
-   "url": "https://www.v2ex.com/t/1263722",
-   "summary": "V2EX create · 平时写代码高频用 DeepSeek V4.1 Flash、GLM 和 Claude，经常想比一下 OpenCode、Command Code、DeepInfra 和官方 API 到底哪家划算，结果一搜",
-   "published": "2026-12-10 19:39",
+   "title": "labelize：用 Rust 写的 ZPL/EPL 标签渲染引擎",
+   "url": "https://www.v2ex.com/t/1264079",
+   "summary": "V2EX create · 日常开发中经常有一个需求：不连接打印机，把 ZPL 渲染成图片预览。\r\n\r\n把 ZPL/EPL 标签代码渲染成 PNG 或 PDF。Labelize 是一款开源 Rust 引擎，可离线运行、嵌入应用或",
+   "published": "2026-12-12 11:25",
    "author": "",
    "source": "a10",
    "tags": [
@@ -186,10 +121,36 @@
    "media": []
   },
   {
-   "title": "3D 地理科普沙盘 cn.explorewith.dad 升级 v1.7：新增纽约/巴西利亚、上线故宫/天坛/卢沟桥互动实验与 16 级缩放",
-   "url": "https://www.v2ex.com/t/1263715",
-   "summary": "V2EX create · 距离上次发帖才过去 4 天，但这几天状态不错，集中把几个一直想做的硬骨头啃下来了。目前网站已经正式升级到 **v1.7 版本**，来 V 站同步一下这次的更新内容。\r\n\r\n直达地址：[https://",
-   "published": "2026-12-10 18:51",
+   "title": "做了一个 2026 GitHub 年度总结：除了提交数，还能算出你今年 star 项目的「眼光」涨了多少倍",
+   "url": "https://www.v2ex.com/t/1264077",
+   "summary": "V2EX create · 年底了，给 hotrepo.ai 做了个 2026 GitHub Wrapped，顺便拿出来给大家玩玩。\r\n\r\n市面上常见的 GitHub 年度总结大多只统计提交数、连续天数和语言占比。这次我们结合 ",
+   "published": "2026-12-12 11:14",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "给 Claude Code / Cursor 一个 MCP 服务，用一个 key 调用 80 个模型",
+   "url": "https://www.v2ex.com/t/1264075",
+   "summary": "V2EX promotions · 最近把自己在维护的 ModelTunnel 网关接成了远程 MCP 服务，主要想解决一个很实际的问题：写代码时不同模型要用不同厂商的 key，账单也分散。\r\n\r\n现在一个 sk-mt- key 可以通",
+   "published": "2026-12-12 11:13",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个给岩羊画石头的微信小游戏，想请大家试试手感",
+   "url": "https://www.v2ex.com/t/1264070",
+   "summary": "V2EX create · 最近在做一个叫《岩羊向上》的微信小游戏，核心操作很简单：在屏幕上画一块石头，接住掉下来的岩羊，它就会自动蹬着石头往上跳。\r\n\r\n然后继续画下一块，看看这一局能爬多高。\r\n\r\n听起来有点像接球，但实际玩",
+   "published": "2026-12-12 10:45",
    "author": "",
    "source": "a10",
    "tags": [

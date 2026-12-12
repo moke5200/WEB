@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-11 08:08",
+ "fetched_at": "2026-12-12 15:48",
  "items": [
   {
-   "title": "中国城市制霸：点亮你去过的中国城市",
-   "url": "https://www.appinn.com/china-ex-city/",
-   "summary": "还记得中国制霸么？ 这是一个开源的在线小游戏，你可以在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，然后生成一张图片。 风格是这样的： 前几天，开发者 @IdealistYu 同学在发现频道推",
-   "published": "2026-12-10 19:59",
+   "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
+   "url": "https://www.appinn.com/videoproc-26/",
+   "summary": "又到了一年一度的圣诞福利季。如果你还在为”软件正版太贵”发愁，那这次 VideoProc 的圣诞 Advent Calendar 活动值得蹲一蹲。今年 VideoProc 团队",
+   "published": "2026-12-11 17:31",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,34 @@
    "media": []
   },
   {
-   "title": "Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速",
-   "url": "https://www.appinn.com/reims-vgpu/",
-   "summary": "在普通电脑上，也能体验使用显卡加速的流畅 macOS 系统了。 Reims vGPU 是一款开源工具，可以在 Windows、Linux 以及搭载 M 系列芯片的苹果电脑上运行 macOS 虚拟机，并",
-   "published": "2026-12-10 17:30",
+   "title": "iDroid：在安卓手机上打开 App，就是 iOS",
+   "url": "https://www.appinn.com/idroid-run/",
+   "summary": "是的，你没看错。就是在安卓手机上运行 iPhone 的操作系统 iOS，以 App 的形式。 不过，有同学问了：有什么用？好像，也没什么用。 iDroid 是一款十分有趣的开源 Android 应用，",
+   "published": "2026-12-11 17:29",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "Romacs – 用 Rust 重写 Emacs：提速 180 倍，还内置了浏览器和 AI Agent",
+   "url": "https://www.appinn.com/romacs-rust-emacs/",
+   "summary": "Emacs 是一款拥有几十年历史的经典文本编辑器。由于拥有极高的可扩展性，很多开发者甚至将它当作操作系统来使用。 Emacs 是什么？ 结尾部分补充 Emacs 的趣闻。 Emacs 是一款诞生于 1",
+   "published": "2026-12-11 14:11",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "赛博领鸡蛋：1年免费 .cv 顶级域名",
+   "url": "https://www.appinn.com/eggs-1year-cv-domain/",
+   "summary": "感谢 @千里猫 同学在论坛爆料：0 元拿下一年 .cv 顶级根域名（ola.cv），免信用卡实测可用且可托管 CF 刚实测成功，.cv 域名注册商 ola.cv 放了个首年立减 $10 的优惠码，正常",
+   "published": "2026-12-11 10:39",
    "author": "",
    "source": "a07",
    "tags": [

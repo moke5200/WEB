@@ -1,65 +1,96 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-11 08:08",
+ "fetched_at": "2026-12-12 15:48",
  "items": [
   {
-   "title": "forcedotcom/sf-技能",
-   "url": "https://github.com/forcedotcom/sf-skills",
-   "summary": "开源项目：Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。 Salesforce 技能和插件库",
+   "title": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "summary": "开源项目：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings security-audit A coding-agent skill that turns your agent into a se",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "NousResearch/赫尔墨斯代理",
-   "url": "https://github.com/NousResearch/hermes-agent",
-   "summary": "开源项目：与你一起成长的代理商 https://hermesagent.com Hermes代理商 ☤ Hermes代理商 | Hermes Desktop 由 Nous Research 构建的自我完善的 AI 代理。这是唯一有智慧的经纪人",
+   "title": "KKKKhazix/khazix-skills",
+   "url": "https://github.com/KKKKhazix/khazix-skills",
+   "summary": "开源项目：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents 中文 · English 🧰 Khazix Skills 我",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "zed-industry/gpui",
-   "url": "https://github.com/zed-industries/gpui",
-   "summary": "开源项目：一个 GPU 加速的 Rust 开源 UI 框架，结合了即时模式和保留模式。 🚀 https://gpui.rs/ GPUI 什么是 GPUI？ GPUI是一个GPU加速的UI框架，用于",
+   "title": "MervinPraison/PraisonAI",
+   "url": "https://github.com/MervinPraison/PraisonAI",
+   "summary": "开源项目：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. https://praison.ai",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "考拉73/世界监测",
-   "url": "https://github.com/koala73/worldmonitor",
-   "summary": "开源项目：开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、航运瓶颈、市场和国家风险。 https://www.world",
+   "title": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "summary": "开源项目：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. https://ponytail.dev Ponytail He says nothing. He writes one line",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "MiniMax-AI/minimax-代码",
-   "url": "https://github.com/MiniMax-AI/minimax-code",
-   "summary": "开源项目：MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints https://code.minimax.cn/about MiniMax Code 开源代理编码工具和本地运行时 — te",
+   "title": "weave-os/router",
+   "url": "https://github.com/weave-os/router",
+   "summary": "开源项目：Model router for agentic systems. Routes every prompt to the right model in https://weaveos.com/products/router Weave Router Weave Router is a proxy that selects a model for e",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+   "summary": "开源项目：Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizar",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "xtool-org/xtool",
+   "url": "https://github.com/xtool-org/xtool",
+   "summary": "开源项目：Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. https://xtool.sh xtool Cross-platform Xcode replacement. Build and deploy iO",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
    ],
    "media": []
   }
