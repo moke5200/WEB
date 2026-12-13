@@ -1,96 +1,41 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-12 15:48",
+ "fetched_at": "2026-12-13 21:22",
  "items": [
   {
-   "title": "cloudflare/security-audit-skill",
-   "url": "https://github.com/cloudflare/security-audit-skill",
-   "summary": "开源项目：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings security-audit A coding-agent skill that turns your agent into a se",
+   "title": "巴莱/ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "summary": "开源项目：ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。 ARTEX 自主 p",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "KKKKhazix/khazix-skills",
-   "url": "https://github.com/KKKKhazix/khazix-skills",
-   "summary": "开源项目：数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents 中文 · English 🧰 Khazix Skills 我",
+   "title": "副驾驶套件/OpenBot",
+   "url": "https://github.com/CopilotKit/OpenBot",
+   "summary": "开源项目：封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。 https://open.bot OpenB",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "MervinPraison/PraisonAI",
-   "url": "https://github.com/MervinPraison/PraisonAI",
-   "summary": "开源项目：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. https://praison.ai",
+   "title": "Twobirdsfly/无尽公园",
+   "url": "https://github.com/twobirdsfly/Hentai-Park",
+   "summary": "开源项目：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, ranking",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "DietrichGebert/ponytail",
-   "url": "https://github.com/DietrichGebert/ponytail",
-   "summary": "开源项目：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. https://ponytail.dev Ponytail He says nothing. He writes one line",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "weave-os/router",
-   "url": "https://github.com/weave-os/router",
-   "summary": "开源项目：Model router for agentic systems. Routes every prompt to the right model in https://weaveos.com/products/router Weave Router Weave Router is a proxy that selects a model for e",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-   "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-   "summary": "开源项目：Path of Building 2 Community Welcome to Path of Building 2, an offline build planner for Path of Exile 2! Download Head over to the Releases page to download the install wizar",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "xtool-org/xtool",
-   "url": "https://github.com/xtool-org/xtool",
-   "summary": "开源项目：Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. https://xtool.sh xtool Cross-platform Xcode replacement. Build and deploy iO",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   }

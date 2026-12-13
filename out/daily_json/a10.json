@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-12 15:48",
+ "fetched_at": "2026-12-13 21:22",
  "items": [
   {
-   "title": "随手做了一款简约的备忘录 Chrome 插件",
-   "url": "https://www.v2ex.com/t/1264116",
-   "summary": "V2EX create · 做它的动机是我日常工作中的一个需求点：当我在不同的网站中尝尝需要记录一些备忘的东西，例如临时的一些操作过程、或者一些经常填写的内容等，以往我都是打开电脑自带的备忘录去记录，然后下次需要的时候我再打开去",
-   "published": "2026-12-12 15:01",
+   "title": "做了一个零广告免登录的法律速算与法考刷题桌面网页版，支持微信扫码和小程序云同步",
+   "url": "https://www.v2ex.com/t/1264350",
+   "summary": "V2EX create · 身边做小公司、干 HR 或者备考法考的朋友，平时经常要干两件挺折腾的事。\r\n\r\n一件是算各种法定口径的账——比如买卖合同逾期，要对照人民银行不同期次的 LPR 分段算利息；离职核对经济补偿金（N / ",
+   "published": "2026-12-13 21:14",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,88 @@
    "media": []
   },
   {
-   "title": "长期采购 OpenAI、Claude、Gemini、AWS、Azure API 额度，寻找稳定供应商",
-   "url": "https://www.v2ex.com/t/1264112",
-   "summary": "V2EX promotions · 我们是 LK999，长期采购各类官方 AI API 调用服务，平台直采，无中间商，需求量大，按实际用量结算。\r\n\r\n目前主要采购：\r\n- OpenAI GPT\r\n- Anthropic Claude\r",
-   "published": "2026-12-12 14:56",
+   "title": "基于 decision API 做了一个垃圾内容过滤器",
+   "url": "https://www.v2ex.com/t/1264347",
+   "summary": "V2EX create · https://i.imgur.com/srlukjQ.png  https://i.imgur.com/Sr8UDy7.png \r\n![](https://i.v2ex.co/VTAvus4B.pn",
+   "published": "2026-12-13 21:03",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "独立开发了一个跑在 iPhone 上的 AI Agent，支持本地 Linux 、SSH、Skills、插件和生成式 UI",
+   "url": "https://www.v2ex.com/t/1264346",
+   "summary": "V2EX create · ![Cuebo](https://i.imgur.com/dP3NcwW.jpeg)\r\n大家好，最近一直在开发一款叫 **Cuebo** 的 iOS App，想和大家分享一下。\r\n\r\n做这个 App ",
+   "published": "2026-12-13 21:00",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "对于大家提的智能组织，我是这样看的",
+   "url": "https://www.v2ex.com/t/1264345",
+   "summary": "V2EX create · 很多公司都在鼓励员工上传知识库到公共文档，还鼓励大家维护知识库。\r\n他们也在鼓励员工多写一些 skill，把自己的经验沉淀下来，当离职的时候，可以让新人快速的接手。\r\n但，我觉得这很反人性。都共享出去",
+   "published": "2026-12-13 21:00",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收",
+   "url": "https://www.v2ex.com/t/1264338",
+   "summary": "V2EX create · 做客户端开发的朋友应该都有类似体验：出门在外已经很习惯直接拿手机给 Codex / Claude Code / 其他 Coding Agent 派开发任务，或者用 UU 远程控制家里的电脑。写代码和编",
+   "published": "2026-12-13 20:37",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个开源的网络热梗词典：好好说话",
+   "url": "https://www.v2ex.com/t/1264335",
+   "summary": "V2EX create · 起因是在抖音刷到的短片《当孩子满口网络热梗，是否需要及时制止？》。热梗的释义网上很容易搜到，但看懂之后怎么接话，很少有人写，所以我做了这个小网站：好好说话。\r\n\r\n[![好好说话首页](https:/",
+   "published": "2026-12-13 20:27",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "开源了几个月实测的中文 AI 引擎引用信源数据集（CC BY 4.0），顺手做了个纯前端 robots.txt AI 爬虫自查工具",
+   "url": "https://www.v2ex.com/t/1264333",
+   "summary": "V2EX create · 最近半年一直在做中文 AI 搜索的引用监测，**先说明一下：不是卖 GEO 软文也不是教投毒的**，纯粹是拿固定题库连续跑了几个月，把原始引用域名数据（CC BY 4.0）和我们踩坑写出来的匹配脚本原",
+   "published": "2026-12-13 20:22",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个帮查出海法规、给 Word 加批注的 MCP / Skill，想找几个真实问题测测",
+   "url": "https://www.v2ex.com/t/1264327",
+   "summary": "V2EX promotions · 做了个查出海法规、给 Word 加批注的 MCP / Skill，想找几个真实问题测测\r\n\r\n我是做跨境业务的律师，最近做了个小工具，叫 X-Linked Counsel。\r\n\r\n起因是我自己用 AI",
+   "published": "2026-12-13 20:05",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,10 +108,23 @@
    "media": []
   },
   {
-   "title": "对比了 16 家 AI API 渠道在 Prompt Cache 场景下的真实账单，顺手做了个比价与 Key 验真站 CheaperTokens",
-   "url": "https://www.v2ex.com/t/1264111",
-   "summary": "V2EX promotions · 平时重度用 Claude Code 和 Codex 写代码时发现，只看各家官网标出来的「每百万 Input 单价」很容易被带偏。很多编码助手的请求里 70%–85% 都在命中上下文缓存，各家渠道的 `",
-   "published": "2026-12-12 14:49",
+   "title": "被手游 Color Block Jam 的倒计时和体力条劝退，自己做了个无倒计时网页版 + 可视化 BFS 求解器",
+   "url": "https://www.v2ex.com/t/1264326",
+   "summary": "V2EX create · 最近很上头 Color Block Jam 那种「彩色滑块对准边框彩门切出去」的益智玩法，但手游里 60 秒倒计时 + 体力条 + 逼氪道具太破坏思考节奏了，网上攻略的关卡编号和实际棋盘也经常对不上。",
+   "published": "2026-12-13 19:46",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "支持 GPT-6.3 Astra！Jarvis 公益站开放注册，首签 $300，新人每天另享 $100 Astra 额度",
+   "url": "https://www.v2ex.com/t/1264324",
+   "summary": "V2EX promotions · 分享一个新开的 Codex 公益站——贾维斯（Jarvis），邮箱注册，无需邀请码，无需充值。\r\n\r\n🔥 **支持模型**\r\n\r\n- GPT-6.3 Astra\r\n- GPT-6 Astra\r\n- G",
+   "published": "2026-12-13 19:32",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,10 +134,10 @@
    "media": []
   },
   {
-   "title": "[更新] 邀请你一起探索！cn.explorewith.dad 上线 5 大科学实验（手机也能玩了）+ 新西兰惠灵顿沙盘",
-   "url": "https://www.v2ex.com/t/1264109",
-   "summary": "V2EX create · 又来 V 站同步进度了！这段时间继续给 **cn.explorewith.dad** 添砖加瓦，这次带来了全新的科学实验入口和一座南半球的新城市，诚邀大家一起上线探索。\r\n\r\n直达地址：[https:",
-   "published": "2026-12-12 14:34",
+   "title": "内卷的环境，小人特别多，来打打小人吧～",
+   "url": "https://www.v2ex.com/t/1264321",
+   "summary": "V2EX create · 内卷的环境太可怕了\r\n一不小心就被甩锅\r\n内心气不过\r\n只能打打小人来发泄一下\r\n\r\n灵感来自于 香港非遗项目：打小人 :P\r\n\r\n![打小人](https://games.langcode.app/",
+   "published": "2026-12-13 19:01",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +147,10 @@
    "media": []
   },
   {
-   "title": "分享个 Codex 公益站：OpenMinds 每日额度",
-   "url": "https://www.v2ex.com/t/1264107",
-   "summary": "V2EX promotions · 最近在用 OpenMinds 这个 Codex 公益站，分享给有需要的朋友：https://openminds.one\r\n\r\n每天手动领额度，起步 $200/天，用得多会升档，目前最高 $500/天。",
-   "published": "2026-12-12 14:30",
+   "title": "做了个网页养狗小游戏，打开就能玩，狗还会跟你聊天",
+   "url": "https://www.v2ex.com/t/1264320",
+   "summary": "V2EX promotions · 地址：https://virtualpet.games\r\n\r\n  就是个养电子狗的小游戏，有柯基和比熊两只可以选。\r\n\r\n  能干的事挺日常的：喂饭、洗澡、遛弯、陪它玩，还有个训练学校能教 8 个小把",
+   "published": "2026-12-13 18:46",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,10 +160,10 @@
    "media": []
   },
   {
-   "title": "做了个类似 Paste 的剪贴板工具 ClipShelf，支持 macOS 和 Windows",
-   "url": "https://www.v2ex.com/t/1264091",
-   "summary": "V2EX create · 挺喜欢 Paste 的交互，就自己折腾了个类似的，macOS 和 Windows 版本都有。\r\n\r\n用 Rust + Tauri 写的，支持文字、图片、历史搜索、收藏分组和顺序粘贴，数据纯本地\r\n\r\n",
-   "published": "2026-12-12 12:34",
+   "title": "分享一款支持 PQC 检测的 iOS 安全审计工具（送 30 个终身 PRO 兑换码）",
+   "url": "https://www.v2ex.com/t/1264310",
+   "summary": "V2EX create · 大家好，我是一名 IT 工程师，同时也是一名独立开发者。\r\n\r\n之前开发了一款 iOS SSL 证书监控工具：SSL & TLS Security Check。随着版本迭代，它已经从单纯的证书到期监控",
+   "published": "2026-12-13 18:04",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,23 +173,10 @@
    "media": []
   },
   {
-   "title": "gpt 0.06 接下游",
-   "url": "https://www.v2ex.com/t/1264086",
-   "summary": "V2EX promotions · api.sqface.sbs gpt 0.06 接下游\r\n源头",
-   "published": "2026-12-12 12:17",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个世界地图，标记自己去过哪里",
-   "url": "https://www.v2ex.com/t/1264081",
-   "summary": "V2EX create · https://ivebeenmap.com/\r\n\r\n感兴趣的可以看看给点反馈意见",
-   "published": "2026-12-12 11:33",
+   "title": "超好看超好用的「免费」Jellyfin/Emby 播放器",
+   "url": "https://www.v2ex.com/t/1264305",
+   "summary": "V2EX create · **软件名称**\r\n\r\nJellume\r\n\r\n**一句简介**\r\n\r\n一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、A",
+   "published": "2026-12-13 17:28",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,49 +186,10 @@
    "media": []
   },
   {
-   "title": "labelize：用 Rust 写的 ZPL/EPL 标签渲染引擎",
-   "url": "https://www.v2ex.com/t/1264079",
-   "summary": "V2EX create · 日常开发中经常有一个需求：不连接打印机，把 ZPL 渲染成图片预览。\r\n\r\n把 ZPL/EPL 标签代码渲染成 PNG 或 PDF。Labelize 是一款开源 Rust 引擎，可离线运行、嵌入应用或",
-   "published": "2026-12-12 11:25",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了一个 2026 GitHub 年度总结：除了提交数，还能算出你今年 star 项目的「眼光」涨了多少倍",
-   "url": "https://www.v2ex.com/t/1264077",
-   "summary": "V2EX create · 年底了，给 hotrepo.ai 做了个 2026 GitHub Wrapped，顺便拿出来给大家玩玩。\r\n\r\n市面上常见的 GitHub 年度总结大多只统计提交数、连续天数和语言占比。这次我们结合 ",
-   "published": "2026-12-12 11:14",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "给 Claude Code / Cursor 一个 MCP 服务，用一个 key 调用 80 个模型",
-   "url": "https://www.v2ex.com/t/1264075",
-   "summary": "V2EX promotions · 最近把自己在维护的 ModelTunnel 网关接成了远程 MCP 服务，主要想解决一个很实际的问题：写代码时不同模型要用不同厂商的 key，账单也分散。\r\n\r\n现在一个 sk-mt- key 可以通",
-   "published": "2026-12-12 11:13",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个给岩羊画石头的微信小游戏，想请大家试试手感",
-   "url": "https://www.v2ex.com/t/1264070",
-   "summary": "V2EX create · 最近在做一个叫《岩羊向上》的微信小游戏，核心操作很简单：在屏幕上画一块石头，接住掉下来的岩羊，它就会自动蹬着石头往上跳。\r\n\r\n然后继续画下一块，看看这一局能爬多高。\r\n\r\n听起来有点像接球，但实际玩",
-   "published": "2026-12-12 10:45",
+   "title": "拾作 SHIZO.APP：把认真做出来的东西，带到更多人眼前。",
+   "url": "https://www.v2ex.com/t/1264302",
+   "summary": "V2EX create · 创意项目推介与导航站：拾作 SHIZUO\r\n\r\n地址：https://shizo.app\r\n\r\n为什么做这个\r\n\r\n平时逛独立开发社区，经常能看到很多认真做出来的有趣小工具、开源库或实验性 Demo，",
+   "published": "2026-12-13 17:04",
    "author": "",
    "source": "a10",
    "tags": [

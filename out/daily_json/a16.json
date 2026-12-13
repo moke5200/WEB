@@ -1,57 +1,29 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-12 15:49",
+ "fetched_at": "2026-12-13 21:22",
  "items": [
   {
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "summary": "技术博客：Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can ",
-   "published": "2026-12-12 07:52",
+   "title": "使用 Bluesky for Datasette 登录，以及 Datasette 权限简介（Advent Day 12）",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "summary": "技术博客：使用 Bluesky for Datasette 登录，并介绍 Datasette 权限（Advent Day 12）该视频介绍了 Dataset 的全新 datasette-auth-atproto 插件",
+   "published": "2026-12-13 07:54",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
    ],
    "media": []
   },
   {
-   "title": "GPT-6.3 Astra",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "summary": "技术博客：GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6",
-   "published": "2026-12-12 06:30",
+   "title": "数据集-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "summary": "技术博客：发布：datasette-auth-atproto 0.1 Datasette 的新身份验证插件，也是今天出现视频的主题。它允许您使用登录到任何 Datasette 实例",
+   "published": "2026-12-13 07:35",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "datasette-graphql 3.2a0",
-   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "summary": "技术博客：Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose ",
-   "published": "2026-12-12 05:16",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Unpatched critical vulnerabilities in orjson",
-   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-   "summary": "技术博客：Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to",
-   "published": "2026-12-11 16:30",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
    ],
    "media": []
   }

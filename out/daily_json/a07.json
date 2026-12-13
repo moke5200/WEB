@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-12 15:48",
+ "fetched_at": "2026-12-13 21:22",
  "items": [
   {
-   "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
-   "url": "https://www.appinn.com/videoproc-26/",
-   "summary": "又到了一年一度的圣诞福利季。如果你还在为”软件正版太贵”发愁，那这次 VideoProc 的圣诞 Advent Calendar 活动值得蹲一蹲。今年 VideoProc 团队",
-   "published": "2026-12-11 17:31",
+   "title": "微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能",
+   "url": "https://www.appinn.com/pwa-cross-site-install/",
+   "summary": "2026 年 12 月 10 日，微软发文介绍了与谷歌合作开发的 Web Install API。从桌面版 Chrome 158、Edge 158 开始，第三方网站也可以直接发起 PWA 应用的安装。",
+   "published": "2026-12-13 21:17",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "iDroid：在安卓手机上打开 App，就是 iOS",
-   "url": "https://www.appinn.com/idroid-run/",
-   "summary": "是的，你没看错。就是在安卓手机上运行 iPhone 的操作系统 iOS，以 App 的形式。 不过，有同学问了：有什么用？好像，也没什么用。 iDroid 是一款十分有趣的开源 Android 应用，",
-   "published": "2026-12-11 17:29",
+   "title": "28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩",
+   "url": "https://www.appinn.com/pal98-hd/",
+   "summary": "一位独立开发者基于开源游戏引擎 SDLPal，推出了《仙剑奇侠传 98 柔情版》的第三方高清重制版，对游戏地图、人物、过场动画、仙术特效进行了大规模高清化改造，并提供了完整的游戏资源，支持 iOS、A",
+   "published": "2026-12-13 17:06",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "Romacs – 用 Rust 重写 Emacs：提速 180 倍，还内置了浏览器和 AI Agent",
-   "url": "https://www.appinn.com/romacs-rust-emacs/",
-   "summary": "Emacs 是一款拥有几十年历史的经典文本编辑器。由于拥有极高的可扩展性，很多开发者甚至将它当作操作系统来使用。 Emacs 是什么？ 结尾部分补充 Emacs 的趣闻。 Emacs 是一款诞生于 1",
-   "published": "2026-12-11 14:11",
+   "title": "iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面",
+   "url": "https://www.appinn.com/iterm2-3-7-10/",
+   "summary": "macOS 下著名的免费、开源终端工具 iTerm2 在 12 月 11 日发布了 3.7.10 正式版，以及同期的 3.7.11 Beta 1 测试版。 青小蛙更新之后，感受最明显的是三个变化：标签",
+   "published": "2026-12-13 16:16",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,46 @@
    "media": []
   },
   {
-   "title": "赛博领鸡蛋：1年免费 .cv 顶级域名",
-   "url": "https://www.appinn.com/eggs-1year-cv-domain/",
-   "summary": "感谢 @千里猫 同学在论坛爆料：0 元拿下一年 .cv 顶级根域名（ola.cv），免信用卡实测可用且可托管 CF 刚实测成功，.cv 域名注册商 ola.cv 放了个首年立减 $10 的优惠码，正常",
-   "published": "2026-12-11 10:39",
+   "title": "Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞",
+   "url": "https://www.appinn.com/strata-0-2-30/",
+   "summary": "青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 cdn-lfs-cn-1.modelscope.cn，并且多线程下载",
+   "published": "2026-12-13 15:19",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力",
+   "url": "https://www.appinn.com/portable-markdown/",
+   "summary": "Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn 这是一个",
+   "published": "2026-12-12 22:28",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
+   "url": "https://www.appinn.com/tencent-cloud-261212/",
+   "summary": "腾讯云开启了 12.12 秒杀狂欢活动，价格给力，.xyz 域名免费、轻量应用服务器 58 元/年起。部分产品需要蹲点抢购，大多数可以直接购买。 活动地址 腾讯云 12.12 秒杀狂欢 应该有返利，链",
+   "published": "2026-12-12 16:54",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区",
+   "url": "https://www.appinn.com/eggs-261211/",
+   "summary": "本周赛博领鸡蛋 Epic 送出 2 款游戏：电脑端可领取《碧海黑帆 / Skull and Bones Deluxe Edition》；手机端可领取《Horn》。 注意：碧海黑帆锁区，Horn 的 i",
+   "published": "2026-12-12 16:33",
    "author": "",
    "source": "a07",
    "tags": [
