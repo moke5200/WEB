@@ -1,13 +1,13 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-12-13 21:22",
+ "fetched_at": "2026-12-14 13:08",
  "items": [
   {
-   "title": "【NQ】Bero-Host Bero-ADVENT S(2026-12-13圣诞前夕款)",
-   "url": "https://www.nodeseek.com/post-1127106-1",
-   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m94.249.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
-   "published": "Sun, 13 Dec 2026",
+   "title": "muse账号全部链接不上。你们会这样吗？",
+   "url": "https://www.nodeseek.com/post-1128432-1",
+   "summary": "muse账号全部链接不上。你们会这样吗？",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "【出】399 Chevereto V3 + V4 双永久授权",
-   "url": "https://www.nodeseek.com/post-1127105-1",
-   "summary": "CheveretoV3+V4双永久授权长期闲置，出给有需要的",
-   "published": "Sun, 13 Dec 2026",
+   "title": "Meta送中的后果是什么？用不了Muse吗？",
+   "url": "https://www.nodeseek.com/post-1128431-1",
+   "summary": "用了https://www.nodeseek.com/post-1120883-1这个哥分享的脚本，测出来Meta送中，这种机器会有什么影响？",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -28,10 +28,22 @@
    "media": []
   },
   {
-   "title": "微信输入法的屏蔽词太难受了，被迫使用豆包",
-   "url": "https://www.nodeseek.com/post-1127104-1",
+   "title": "【NQ】Cloudleadinno US ISP NTT 伪家宽",
+   "url": "https://www.nodeseek.com/post-1128430-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m198.104.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
+   "published": "Mon, 14 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "GPT6.3 vs 豆包2.1",
+   "url": "https://www.nodeseek.com/post-1128429-1",
    "summary": "",
-   "published": "Sun, 13 Dec 2026",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -40,10 +52,10 @@
    "media": []
   },
   {
-   "title": "Claude啥时候开始玩这种了？",
-   "url": "https://www.nodeseek.com/post-1127103-1",
-   "summary": "要不直接把电脑给他得了？",
-   "published": "Sun, 13 Dec 2026",
+   "title": "关于apple id 隐藏邮箱注册claude",
+   "url": "https://www.nodeseek.com/post-1128428-1",
+   "summary": "使用appleid隐藏邮箱注册claude的账号,被封掉后,是不是下一次注册,再换一个隐藏邮箱就可以了,还是会直接封禁appleid啊,之前用gmail主邮箱,被封掉一个了,用的也是appstore的内购,半个来月被要求kyc,然后秒封",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -52,10 +64,10 @@
    "media": []
   },
   {
-   "title": "bero倒爷的大笑话，我已经绷不住了",
-   "url": "https://www.nodeseek.com/post-1127102-1",
-   "summary": "大家看个乐子，我已经绷不住了，倒爷迫于评论区压力把帖子隐藏了已经",
-   "published": "Sun, 13 Dec 2026",
+   "title": "微软宕过了，Meta宕过了，下一个是谷歌吗",
+   "url": "https://www.nodeseek.com/post-1128427-1",
+   "summary": "RT",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -64,10 +76,10 @@
    "media": []
   },
   {
-   "title": "有用户称谷歌 Antigravity Cli 在 FreeBSD 上的日志每分钟增长数 GB",
-   "url": "https://www.nodeseek.com/post-1127100-1",
-   "summary": "有用户在谷歌AI开发者论坛称，AntigravityCLI在FreeBSD上反复记录文件系统监控错误，日志每分钟增长数GB存储空间，可迅速占满磁盘。另一名用户称，在Windows11上追踪发现，Antigravity2.19.1的语言服务器在一个正常工作日发出约30GiB的文件写入请求，主要写入会话数据库。谷歌尚未",
-   "published": "Sun, 13 Dec 2026",
+   "title": "gpt pro100 苹果哪个区最便宜？ plus额度太低了",
+   "url": "https://www.nodeseek.com/post-1128426-1",
+   "summary": "如题",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -76,10 +88,10 @@
    "media": []
   },
   {
-   "title": "Visual Code里边的Claude升级了，支持 Side question",
-   "url": "https://www.nodeseek.com/post-1127099-1",
-   "summary": "好用了不少。目前来说，在VS里边使用Claude比在ClaudeDesktop里边使用的封号率是低非常多的。所以能在VS里边用，还是尽量在VS里边用。",
-   "published": "Sun, 13 Dec 2026",
+   "title": "我为什么喜欢买“独服”",
+   "url": "https://www.nodeseek.com/post-1128425-1",
+   "summary": "内存坏了发工单五六个小时就换了，就现在这行情，谁家自己组服务器还会多备几根内存条以作不时之需？前几天OVH美区的一台杜甫硬盘坏了，也是发工单后六个小时就换好了。另外一台也是OVH美区的杜甫前天不知道什么原因卡死，系统监测到ping不通后自动创建工单不到20分钟运维便帮我重启恢复了，甚至是在我睡着的时候发生的，这要是",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -88,10 +100,10 @@
    "media": []
   },
   {
-   "title": "bero是不是放完了？",
-   "url": "https://www.nodeseek.com/post-1127098-1",
-   "summary": "",
-   "published": "Sun, 13 Dec 2026",
+   "title": "gemini滞销了 20x 拼车 3个位置 2人车 520 一人 3人车 340 一人 正价车 长期",
+   "url": "https://www.nodeseek.com/post-1128423-1",
+   "summary": "还剩三个位置。带额度监控插件，正价号，菲区，可提供购买记录。为什么便宜：公司报销了3个号我拼2个出来赚外快。需要直接私我。",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -100,10 +112,10 @@
    "media": []
   },
   {
-   "title": "[求]有没有专门做前端的skills",
-   "url": "https://www.nodeseek.com/post-1127097-1",
-   "summary": "给反重力用网页前端实在是太丑了",
-   "published": "Sun, 13 Dec 2026",
+   "title": "最近有啥好玩的小鸡吗",
+   "url": "https://www.nodeseek.com/post-1128422-1",
+   "summary": "天天逛交易区都看不到什么想买的小鸡啊",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -112,10 +124,10 @@
    "media": []
   },
   {
-   "title": "甲骨文东京-成都联通晚高峰 speedtest 测速情况",
-   "url": "https://www.nodeseek.com/post-1127095-1",
-   "summary": "",
-   "published": "Sun, 13 Dec 2026",
+   "title": "春川咋回事 联通线路到底行不行",
+   "url": "https://www.nodeseek.com/post-1128421-1",
+   "summary": "上上下下的实在不行直接绕全球让我死了心吧",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -124,10 +136,10 @@
    "media": []
   },
   {
-   "title": "[出]海创一折机 1c0.5g3g 月付0.63 ns邮箱push",
-   "url": "https://www.nodeseek.com/post-1127094-1",
-   "summary": "",
-   "published": "Sun, 13 Dec 2026",
+   "title": "慢慢讯 meat系列产品崩了",
+   "url": "https://www.nodeseek.com/post-1128420-1",
+   "summary": "rtmuseFbins系列meta产品都崩了服务器为啥崩了呢等待恢复时间",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -136,10 +148,10 @@
    "media": []
   },
   {
-   "title": "bero的今日活动鸡售出量倒减了，2c8g的从260变255了，",
-   "url": "https://www.nodeseek.com/post-1127092-1",
-   "summary": "这是有炒不成的退货了吗",
-   "published": "Sun, 13 Dec 2026",
+   "title": "看到坛子有老哥30出了个chevereto，同出",
+   "url": "https://www.nodeseek.com/post-1128419-1",
+   "summary": "也是v3，30出，2019年买的，改邮",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -148,10 +160,10 @@
    "media": []
   },
   {
-   "title": "【讨论】看你们抢机 感叹 鸡是真的好炒啊 2分钟买1台+50 +100出",
-   "url": "https://www.nodeseek.com/post-1127091-1",
-   "summary": "自从毕业后就对鸡鸡无感了你们继续炒我就看看戏",
-   "published": "Sun, 13 Dec 2026",
+   "title": "Surge for mac拼车，蹲长期车友",
+   "url": "https://www.nodeseek.com/post-1128418-1",
+   "summary": "还有2台，138一台",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -160,10 +172,10 @@
    "media": []
   },
   {
-   "title": "哎，今天得gemini有点不太中用！",
-   "url": "https://www.nodeseek.com/post-1127090-1",
-   "summary": "这周重置完额度干活又慢错的又多，我让claude做监工，他对gemini得评价如下",
-   "published": "Sun, 13 Dec 2026",
+   "title": "【收】只叠了 1 个 8 折空间的 fyl 老母号",
+   "url": "https://www.nodeseek.com/post-1128417-1",
+   "summary": "345席位的老转移空间（注意，老!比如8、9月的），也可以带邮DD我。主打一个求稳。",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -172,10 +184,10 @@
    "media": []
   },
   {
-   "title": "怎么没有邮箱 是级别还不到吗",
-   "url": "https://www.nodeseek.com/post-1127088-1",
-   "summary": "怎么没有邮箱是级别还不到吗",
-   "published": "Sun, 13 Dec 2026",
+   "title": "有多少用ChatGPT、Claude从飞机转为买服务器自建，快推荐下性价比高的服务器吧，现货可以的，比如dm哪些都买不到不要推了= =",
+   "url": "https://www.nodeseek.com/post-1128416-1",
+   "summary": "mjj",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -184,10 +196,10 @@
    "media": []
   },
   {
-   "title": "【出】Breohost 9.9 Ryzen 4c16G",
-   "url": "https://www.nodeseek.com/post-1127087-1",
-   "summary": "喝茶的时候顺便上了两台，换包烟抽。留一台出一台。9.9欧元+25，一共96",
-   "published": "Sun, 13 Dec 2026",
+   "title": "完蛋，muse服务器崩了，中午不知道吃什么了",
+   "url": "https://www.nodeseek.com/post-1128415-1",
+   "summary": "完蛋，muse服务器崩了，中午不知道吃什么了!",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -196,10 +208,10 @@
    "media": []
   },
   {
-   "title": "vircs us加州家宽，剩余价值1361，500出",
-   "url": "https://www.nodeseek.com/post-1127086-1",
-   "summary": "",
-   "published": "Sun, 13 Dec 2026",
+   "title": "30￥出shandun de 9929 3$",
+   "url": "https://www.nodeseek.com/post-1128414-1",
+   "summary": "下次付款日期：2027-01-1100:04剩餘流量:453.11GB口令，NS邮箱转移NQ：https://nodequality.com/r/Y9TM0BUyN7vAfvgxwZjGcwqvNYIELXfC",
+   "published": "Mon, 14 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
