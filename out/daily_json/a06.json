@@ -1,41 +1,135 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-13 21:22",
+ "fetched_at": "2026-12-15 06:30",
  "items": [
   {
-   "title": "巴莱/ARTEX",
-   "url": "https://github.com/BaaRai/ARTEX",
-   "summary": "开源项目：ARTEX：AI自主渗透测试系统。自托管、模型不可知、有证据支持的发现。 Autumn-27/ARTEX、AGPL-3.0 的社区延续。 ARTEX 自主 p",
+   "title": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "summary": "开源项目：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. https://h",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "副驾驶套件/OpenBot",
-   "url": "https://github.com/CopilotKit/OpenBot",
-   "summary": "开源项目：封闭式人工智能机器人的开放、自托管替代方案。生产就绪、完全可定制，并可插入每个堆栈：任何代理、任何模型、任何工具。 https://open.bot OpenB",
+   "title": "abhinavxd/libredesk",
+   "url": "https://github.com/abhinavxd/libredesk",
+   "summary": "开源项目：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. https://libredesk.io Open source, self-hosted cust",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Twobirdsfly/无尽公园",
-   "url": "https://github.com/twobirdsfly/Hentai-Park",
-   "summary": "开源项目：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, ranking",
+   "title": "horizon-rust/horizon",
+   "url": "https://github.com/horizon-rust/horizon",
+   "summary": "开源项目：Minecraft 26.3 rewritten in Rust. https://playhorizon.dev Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecr",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "summary": "开源项目：Skills Catalog for Codex Important This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository . If you want to add your own ",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "summary": "开源项目：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the bro",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "AlexsJones/llmfit",
+   "url": "https://github.com/AlexsJones/llmfit",
+   "summary": "开源项目：Hundreds of models & providers. One command to find what runs on your hardware. llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) you",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "KeygraphHQ/shannon",
+   "url": "https://github.com/KeygraphHQ/shannon",
+   "summary": "开源项目：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before t",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "qbittorrent/qBittorrent",
+   "url": "https://github.com/qbittorrent/qBittorrent",
+   "summary": "开源项目：qBittorrent BitTorrent client https://www.qbittorrent.org qBittorrent - A BitTorrent client in Qt qBittorrent is a BitTorrent client programmed in C++ / Qt that uses libtorren",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "openai/openai-cookbook",
+   "url": "https://github.com/openai/openai-cookbook",
+   "summary": "开源项目：Examples and guides for using the OpenAI API https://cookbook.openai.com ✨ Navigate at cookbook.openai.com Example code and guides for accomplishing common tasks with the Open",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Genymobile/scrcpy",
+   "url": "https://github.com/Genymobile/scrcpy",
+   "summary": "开源项目：Display and control your Android device Warning This GitHub repo ( https://github.com/Genymobile/scrcpy ) is the only official source for the project. Do not download releases",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
    ],
    "media": []
   }

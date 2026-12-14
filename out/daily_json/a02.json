@@ -1,13 +1,13 @@
 {
  "id": "a02",
  "name": "linux.do 福利版",
- "fetched_at": "2026-12-14 13:08",
+ "fetched_at": "2026-12-15 06:30",
  "items": [
   {
-   "title": "[neoheberg v6免费鸡](https://linux.do/t/topic/3357873)",
-   "url": "https://linux.do/t/topic/3357873",
+   "title": "[Workbuddy国际版限免DS1214到月底](https://linux.do/t/topic/3362560)",
+   "url": "https://linux.do/t/topic/3362560",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 12:26",
+   "published": "2026-12-15 05:56",
    "author": "",
    "source": "a02",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "[【富可敌国】Sidrune AI中转站，全球100+企业客户｜留言送 $3，抽 $100 / $35丨6.3 Astra全部上线逆向组，0.1分组还在｜企业/大户最高折扣13.5%，持续招代理可自返](https://linux.do/t/topic/3357788)",
-   "url": "https://linux.do/t/topic/3357788",
+   "title": "[【Fast1 万能加速公益站】国内三线优化，支持自定义域名了，可以当CDN用了！给各位小站站长发福利了！](https://linux.do/t/topic/3362507)",
+   "url": "https://linux.do/t/topic/3362507",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 12:08",
+   "published": "2026-12-15 03:54",
    "author": "",
    "source": "a02",
    "tags": [
@@ -30,10 +30,23 @@
    "media": []
   },
   {
-   "title": "[电信年末福利活动[最高100话费]](https://linux.do/t/topic/3357740)",
-   "url": "https://linux.do/t/topic/3357740",
+   "title": "[gpt和ds模型分享-HUB小教程](https://linux.do/t/topic/3362443)",
+   "url": "https://linux.do/t/topic/3362443",
+   "summary": "[普通] 教程/方法",
+   "published": "2026-12-15 02:37",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "教程/方法",
+    "普通"
+   ],
+   "media": []
+  },
+  {
+   "title": "[小豆ai助手 邀请码 有需要的吗](https://linux.do/t/topic/3362380)",
+   "url": "https://linux.do/t/topic/3362380",
    "summary": "[普通] 其他",
-   "published": "2026-12-14 12:01",
+   "published": "2026-12-15 01:45",
    "author": "",
    "source": "a02",
    "tags": [
@@ -43,62 +56,23 @@
    "media": []
   },
   {
-   "title": "[之前分享的Alipay HK的esim优惠又可以领了](https://linux.do/t/topic/3357715)",
-   "url": "https://linux.do/t/topic/3357715",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 11:59",
+   "title": "[grok premium](https://linux.do/t/topic/3362187)",
+   "url": "https://linux.do/t/topic/3362187",
+   "summary": "[普通] 其他",
+   "published": "2026-12-15 00:27",
    "author": "",
    "source": "a02",
    "tags": [
-    "羊毛/优惠",
-    "强相关"
+    "其他",
+    "普通"
    ],
    "media": []
   },
   {
-   "title": "[广东移动的宽带免费提速到600M了](https://linux.do/t/topic/3357683)",
-   "url": "https://linux.do/t/topic/3357683",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 11:54",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[14号Free生图GPT （剩余1.5w+额度）](https://linux.do/t/topic/3357256)",
-   "url": "https://linux.do/t/topic/3357256",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 11:02",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[【RelayRouter】留 ID 送最高价值人民币 50 元额度｜GPT-6.3 Astra 已上架，最高比 OpenAI 官方优惠 96% | 送 CDK 每日补量](https://linux.do/t/topic/3357083)",
-   "url": "https://linux.do/t/topic/3357083",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 10:41",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[【富可敌国】【TeamoRouter】GPT 6.3 Astra 上线 TeamoRouter丨 低至 1.6 折，纯血不降智丨回帖即领$1体验金丨 SLA≥99.8% 可用于生产环境](https://linux.do/t/topic/3357052)",
-   "url": "https://linux.do/t/topic/3357052",
+   "title": "[君の星辰 已上线 deepseek-v4.1-flash-1214](https://linux.do/t/topic/3362167)",
+   "url": "https://linux.do/t/topic/3362167",
    "summary": "[普通] 资讯/新闻",
-   "published": "2026-12-14 10:37",
+   "published": "2026-12-15 00:21",
    "author": "",
    "source": "a02",
    "tags": [
@@ -108,10 +82,10 @@
    "media": []
   },
   {
-   "title": "[中信银行app保底1元支付宝红包，或者读书会员](https://linux.do/t/topic/3356997)",
-   "url": "https://linux.do/t/topic/3356997",
+   "title": "[免费 .com 白嫖成功](https://linux.do/t/topic/3362039)",
+   "url": "https://linux.do/t/topic/3362039",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 10:30",
+   "published": "2026-12-14 23:54",
    "author": "",
    "source": "a02",
    "tags": [
@@ -121,36 +95,10 @@
    "media": []
   },
   {
-   "title": "[抽到L站邮箱邀请码一个](https://linux.do/t/topic/3356930)",
-   "url": "https://linux.do/t/topic/3356930",
-   "summary": "[普通] 其他",
-   "published": "2026-12-14 10:23",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[周一抽磁轴键盘迈从 Ace 68 V2，股票基金ETF免5证券开户。【富敌可国】](https://linux.do/t/topic/3356765)",
-   "url": "https://linux.do/t/topic/3356765",
-   "summary": "[普通] 其他",
-   "published": "2026-12-14 09:59",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[【富可敌国】嘀嘀嘀 AI 之前免费组放了 Luna，这次把 GPT 绘图也加进来了，常规组支持大量生图欢迎体验。Gemini 4 稳定。新注册用户评论再送 ¥3](https://linux.do/t/topic/3356707)",
-   "url": "https://linux.do/t/topic/3356707",
+   "title": "[鸟人站上了1214，额度不多，轻点蹬](https://linux.do/t/topic/3362036)",
+   "url": "https://linux.do/t/topic/3362036",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 09:49",
+   "published": "2026-12-14 23:53",
    "author": "",
    "source": "a02",
    "tags": [
@@ -160,36 +108,10 @@
    "media": []
   },
   {
-   "title": "[【两元羊毛】支付宝点击就送](https://linux.do/t/topic/3356509)",
-   "url": "https://linux.do/t/topic/3356509",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 09:14",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[送177个muse 回馈一下各位L站佬的帮助（可以关注一下，随时补）](https://linux.do/t/topic/3356481)",
-   "url": "https://linux.do/t/topic/3356481",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 09:09",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[建行1元喝瑞幸 数币9-8，早点下单名额有限](https://linux.do/t/topic/3356425)",
-   "url": "https://linux.do/t/topic/3356425",
+   "title": "[ChatGpt Free账号100个，先到先得](https://linux.do/t/topic/3362026)",
+   "url": "https://linux.do/t/topic/3362026",
    "summary": "[普通] 其他",
-   "published": "2026-12-14 08:58",
+   "published": "2026-12-14 23:51",
    "author": "",
    "source": "a02",
    "tags": [
@@ -199,10 +121,10 @@
    "media": []
   },
   {
-   "title": "[学生认证卡在上传注册证明](https://linux.do/t/topic/3356052)",
-   "url": "https://linux.do/t/topic/3356052",
+   "title": "[6.1 sol 继续蹬](https://linux.do/t/topic/3361705)",
+   "url": "https://linux.do/t/topic/3361705",
    "summary": "[普通] 其他",
-   "published": "2026-12-14 02:11",
+   "published": "2026-12-14 22:36",
    "author": "",
    "source": "a02",
    "tags": [
@@ -212,36 +134,10 @@
    "media": []
   },
   {
-   "title": "[6.1 sol 继续蹬把 蹬完为止](https://linux.do/t/topic/3355871)",
-   "url": "https://linux.do/t/topic/3355871",
-   "summary": "[普通] 其他",
-   "published": "2026-12-14 01:02",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[AI福利，GPT 6.3，速来使用](https://linux.do/t/topic/3355738)",
-   "url": "https://linux.do/t/topic/3355738",
-   "summary": "[普通] 其他",
-   "published": "2026-12-14 00:32",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[我的极品muse号的2fa丢了，我决定送给佬友30个muse1B账号😫](https://linux.do/t/topic/3355721)",
-   "url": "https://linux.do/t/topic/3355721",
+   "title": "[（已无）薅羊毛，十天WPS大会员 (看到大佬发，我也发一个)](https://linux.do/t/topic/3361501)",
+   "url": "https://linux.do/t/topic/3361501",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 00:26",
+   "published": "2026-12-14 21:58",
    "author": "",
    "source": "a02",
    "tags": [
@@ -251,10 +147,10 @@
    "media": []
   },
   {
-   "title": "[【公益推广】MengMaAI猛蹬公益生图站、支持API、画廊与创意广场。](https://linux.do/t/topic/3355707)",
-   "url": "https://linux.do/t/topic/3355707",
+   "title": "[中国银行苏州分行特邀专享，话费充值立减10元](https://linux.do/t/topic/3361422)",
+   "url": "https://linux.do/t/topic/3361422",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-14 00:22",
+   "published": "2026-12-14 21:39",
    "author": "",
    "source": "a02",
    "tags": [
@@ -264,10 +160,10 @@
    "media": []
   },
   {
-   "title": "[无了 可能有点降智会 ，gpt 6.3 astra 蹬完为止](https://linux.do/t/topic/3355671)",
-   "url": "https://linux.do/t/topic/3355671",
+   "title": "[【FastAI·DS1214七折！】回复/注册领3刀鸡蛋 | DeepSeek V4.1-Flash-1214 真王朝了！SWE-sweep 反超 Opus 5.5 与 GPT 6.2 Sol | 满血直连官方 7 折（缓存 0.014 元/M） | 原生支持 Claude Code / Codex / DSH](https://linux.do/t/topic/3361288)",
+   "url": "https://linux.do/t/topic/3361288",
    "summary": "[普通] 其他",
-   "published": "2026-12-14 00:11",
+   "published": "2026-12-14 21:14",
    "author": "",
    "source": "a02",
    "tags": [
@@ -277,10 +173,10 @@
    "media": []
   },
   {
-   "title": "[免费 deepseek-v4.1-1017](https://linux.do/t/topic/3355396)",
-   "url": "https://linux.do/t/topic/3355396",
+   "title": "[【公益推广】GPT-image系列公益生图站、支持API、画廊与创意广场挑选喜爱的图](https://linux.do/t/topic/3361251)",
+   "url": "https://linux.do/t/topic/3361251",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-13 23:12",
+   "published": "2026-12-14 21:04",
    "author": "",
    "source": "a02",
    "tags": [
@@ -290,10 +186,23 @@
    "media": []
   },
   {
-   "title": "[Muse 抽拉满 token](https://linux.do/t/topic/3355340)",
-   "url": "https://linux.do/t/topic/3355340",
+   "title": "[豆包教师免费套餐可薅](https://linux.do/t/topic/3361234)",
+   "url": "https://linux.do/t/topic/3361234",
+   "summary": "[强相关] 羊毛/优惠",
+   "published": "2026-12-14 21:01",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "羊毛/优惠",
+    "强相关"
+   ],
+   "media": []
+  },
+  {
+   "title": "[豆包手机挂了，两款产品已经开始大降价，买二手手机的可以考虑](https://linux.do/t/topic/3361203)",
+   "url": "https://linux.do/t/topic/3361203",
    "summary": "[普通] 其他",
-   "published": "2026-12-13 22:59",
+   "published": "2026-12-14 20:56",
    "author": "",
    "source": "a02",
    "tags": [
@@ -303,10 +212,10 @@
    "media": []
   },
   {
-   "title": "[DediRock 服务商 支持已有订单申请带宽翻倍+免费ipv6](https://linux.do/t/topic/3355096)",
-   "url": "https://linux.do/t/topic/3355096",
+   "title": "[【哔哩公益站】deepseek-v4.1-flash-1214震撼上新](https://linux.do/t/topic/3361089)",
+   "url": "https://linux.do/t/topic/3361089",
    "summary": "[强相关] 羊毛/优惠",
-   "published": "2026-12-13 22:06",
+   "published": "2026-12-14 20:32",
    "author": "",
    "source": "a02",
    "tags": [
@@ -316,15 +225,106 @@
    "media": []
   },
   {
-   "title": "[好事分享，顺便做个年度总结吧（最近更新了astra6.3，给佬们抽一个gpt plus）](https://linux.do/t/topic/3354867)",
-   "url": "https://linux.do/t/topic/3354867",
-   "summary": "[普通] 资讯/新闻",
-   "published": "2026-12-13 21:21",
+   "title": "[kiro大善人发力了](https://linux.do/t/topic/3361080)",
+   "url": "https://linux.do/t/topic/3361080",
+   "summary": "[普通] 其他",
+   "published": "2026-12-14 20:30",
    "author": "",
    "source": "a02",
    "tags": [
-    "资讯/新闻",
+    "其他",
     "普通"
+   ],
+   "media": []
+  },
+  {
+   "title": "[薅羊毛，十天WPS大会员，已经没了](https://linux.do/t/topic/3361028)",
+   "url": "https://linux.do/t/topic/3361028",
+   "summary": "[强相关] 羊毛/优惠",
+   "published": "2026-12-14 20:18",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "羊毛/优惠",
+    "强相关"
+   ],
+   "media": []
+  },
+  {
+   "title": "[[洛杉矶的鸟./] 金库解密第二期：你的 Agent 会一边干活一边骂你｜顺便，签到搬家了](https://linux.do/t/topic/3360792)",
+   "url": "https://linux.do/t/topic/3360792",
+   "summary": "[普通] 其他",
+   "published": "2026-12-14 19:25",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "其他",
+    "普通"
+   ],
+   "media": []
+  },
+  {
+   "title": "[Gigsky × Visa 免费领取esim流量卡 中国可用](https://linux.do/t/topic/3360578)",
+   "url": "https://linux.do/t/topic/3360578",
+   "summary": "[强相关] 羊毛/优惠",
+   "published": "2026-12-14 18:43",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "羊毛/优惠",
+    "强相关"
+   ],
+   "media": []
+  },
+  {
+   "title": "[香港HK节点分享300G 速度1000M](https://linux.do/t/topic/3360568)",
+   "url": "https://linux.do/t/topic/3360568",
+   "summary": "[普通] 其他",
+   "published": "2026-12-14 18:41",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "其他",
+    "普通"
+   ],
+   "media": []
+  },
+  {
+   "title": "[（无了）抽个奖吧！claude访客通行证可免费使用一周](https://linux.do/t/topic/3360214)",
+   "url": "https://linux.do/t/topic/3360214",
+   "summary": "[强相关] 羊毛/优惠",
+   "published": "2026-12-14 17:46",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "羊毛/优惠",
+    "强相关"
+   ],
+   "media": []
+  },
+  {
+   "title": "[现在用 Gemini 有什么性价比高点的渠道吗？](https://linux.do/t/topic/3360187)",
+   "url": "https://linux.do/t/topic/3360187",
+   "summary": "[普通] 其他",
+   "published": "2026-12-14 17:40",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "其他",
+    "普通"
+   ],
+   "media": []
+  },
+  {
+   "title": "[送些claude账号](https://linux.do/t/topic/3359998)",
+   "url": "https://linux.do/t/topic/3359998",
+   "summary": "[强相关] 羊毛/优惠",
+   "published": "2026-12-14 17:19",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "羊毛/优惠",
+    "强相关"
    ],
    "media": []
   }

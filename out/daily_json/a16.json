@@ -1,29 +1,31 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-13 21:22",
+ "fetched_at": "2026-12-15 06:31",
  "items": [
   {
-   "title": "使用 Bluesky for Datasette 登录，以及 Datasette 权限简介（Advent Day 12）",
-   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-   "summary": "技术博客：使用 Bluesky for Datasette 登录，并介绍 Datasette 权限（Advent Day 12）该视频介绍了 Dataset 的全新 datasette-auth-atproto 插件",
-   "published": "2026-12-13 07:54",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "summary": "技术博客：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for",
+   "published": "2026-12-14 07:45",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "数据集-auth-atproto 0.1",
-   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-   "summary": "技术博客：发布：datasette-auth-atproto 0.1 Datasette 的新身份验证插件，也是今天出现视频的主题。它允许您使用登录到任何 Datasette 实例",
-   "published": "2026-12-13 07:35",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "summary": "技术博客：It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its tal",
+   "published": "2026-12-14 06:16",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   }

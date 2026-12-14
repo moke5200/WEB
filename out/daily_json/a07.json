@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-13 21:22",
+ "fetched_at": "2026-12-15 06:30",
  "items": [
   {
-   "title": "微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能",
-   "url": "https://www.appinn.com/pwa-cross-site-install/",
-   "summary": "2026 年 12 月 10 日，微软发文介绍了与谷歌合作开发的 Web Install API。从桌面版 Chrome 158、Edge 158 开始，第三方网站也可以直接发起 PWA 应用的安装。",
-   "published": "2026-12-13 21:17",
+   "title": "TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧",
+   "url": "https://www.appinn.com/tailremote/",
+   "summary": "TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码",
+   "published": "2026-12-14 12:17",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩",
-   "url": "https://www.appinn.com/pal98-hd/",
-   "summary": "一位独立开发者基于开源游戏引擎 SDLPal，推出了《仙剑奇侠传 98 柔情版》的第三方高清重制版，对游戏地图、人物、过场动画、仙术特效进行了大规模高清化改造，并提供了完整的游戏资源，支持 iOS、A",
-   "published": "2026-12-13 17:06",
+   "title": "年末特惠，正版软件大促 6 折起！Fences 7、Start11 v3、Unfold 等多款软件",
+   "url": "https://www.appinn.com/lizhi-2612122/",
+   "summary": "数码荔枝双 12 年终特惠现已开启，本次活动精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。 其中，Fences 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优",
+   "published": "2026-12-14 11:09",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "iTerm2 3.7.10 更新：更丰富（大）的标签页信息、新垂直标签页，以及全新的设置界面",
-   "url": "https://www.appinn.com/iterm2-3-7-10/",
-   "summary": "macOS 下著名的免费、开源终端工具 iTerm2 在 12 月 11 日发布了 3.7.10 正式版，以及同期的 3.7.11 Beta 1 测试版。 青小蛙更新之后，感受最明显的是三个变化：标签",
-   "published": "2026-12-13 16:16",
+   "title": "新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器",
+   "url": "https://www.appinn.com/ubuntu-debian-automatic-security-updates/",
+   "summary": "青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。 那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭 实在不好意思，我",
+   "published": "2026-12-14 10:58",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,46 +40,10 @@
    "media": []
   },
   {
-   "title": "Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞",
-   "url": "https://www.appinn.com/strata-0-2-30/",
-   "summary": "青小蛙在今天 Strata 0.2.30 更新后，准备试试 Qwen4-35B-A3B 的新量化模型时，突然发现下载地址居然变成了 cdn-lfs-cn-1.modelscope.cn，并且多线程下载",
-   "published": "2026-12-13 15:19",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力",
-   "url": "https://www.appinn.com/portable-markdown/",
-   "summary": "Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn 这是一个",
-   "published": "2026-12-12 22:28",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
-   "url": "https://www.appinn.com/tencent-cloud-261212/",
-   "summary": "腾讯云开启了 12.12 秒杀狂欢活动，价格给力，.xyz 域名免费、轻量应用服务器 58 元/年起。部分产品需要蹲点抢购，大多数可以直接购买。 活动地址 腾讯云 12.12 秒杀狂欢 应该有返利，链",
-   "published": "2026-12-12 16:54",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "本周赛博领鸡蛋（12.11~12.17）：《碧海黑帆》《Horn》｜锁区",
-   "url": "https://www.appinn.com/eggs-261211/",
-   "summary": "本周赛博领鸡蛋 Epic 送出 2 款游戏：电脑端可领取《碧海黑帆 / Skull and Bones Deluxe Edition》；手机端可领取《Horn》。 注意：碧海黑帆锁区，Horn 的 i",
-   "published": "2026-12-12 16:33",
+   "title": "发现频道：9款大家发现的好评软件[2026年第50期]",
+   "url": "https://www.appinn.com/faxian-top10-2650/",
+   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 月兔音乐（Lekis Music） Rust 内核驱动的开源无损音乐播放器：10 万首歌 0.3 秒冷启动，免",
+   "published": "2026-12-14 09:00",
    "author": "",
    "source": "a07",
    "tags": [
