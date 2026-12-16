@@ -1,453 +1,460 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-15 06:31",
+ "fetched_at": "2026-12-16 16:10",
  "items": [
   {
-   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-   "url": "https://github.com/ds-kimi/keytremor",
-   "summary": "HN 热帖：84 分 · MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "title": "我不想吹牛，但我在教室里解决了手机问题",
+   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+   "summary": "HN 热帖：231 分 · 我不想吹牛，但我在教室里解决了手机问题",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "I got hacked and now treat local security with more care",
-   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-   "summary": "HN 热帖：83 分 · I got hacked and now treat local security with more care",
+   "title": "麦肯齐·斯科特 (MacKenzie Scott) 向 Feeding America 捐赠 10 亿美元",
+   "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+   "summary": "HN 热帖：102 分 · 麦肯齐·斯科特 (MacKenzie Scott) 向 Feeding America 捐赠 10 亿美元",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Skydive",
-   "url": "https://openai.com/index/meet-skydive/",
-   "summary": "HN 热帖：757 分 · Skydive",
+   "title": "人工智能攻击工具正在对科技债务发出追加保证金通知",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "summary": "HN 热帖：172 分 · 人工智能攻击工具正在对科技债务发出追加保证金通知",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Simulating iOS and Android",
-   "url": "https://peachsim.com/why",
-   "summary": "HN 热帖：108 分 · Simulating iOS and Android",
+   "title": "使用 LLM 实现更快的无损压缩",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "summary": "HN 热帖：120 分 · 使用 LLM 实现更快的无损压缩",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Permission received from Arm to keep running this site",
-   "url": "https://arm.jonpalmisc.com/?date=20261214",
-   "summary": "HN 热帖：576 分 · Permission received from Arm to keep running this site",
+   "title": "我们呼吁国会保护开源和开放重量的人工智能。",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "summary": "HN 热帖：716 分 · 我们呼吁国会保护开源和开放重量的人工智能。",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "No home",
-   "url": "https://ethanmarcotte.com/wrote/no-home/",
-   "summary": "HN 热帖：224 分 · No home",
+   "title": "Rtings 发现电视固件提及其名称，用于在测试过程中作弊 [视频]",
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "summary": "HN 热帖：570 分 · Rtings 发现电视固件提及其名称，用于在测试过程中作弊 [视频]",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "I cut GTA Online loading times by 70% (2021)",
-   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-   "summary": "HN 热帖：197 分 · I cut GTA Online loading times by 70% (2021)",
+   "title": "黄仁勋承认与更多外国女性发生性关系，引发担忧",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "summary": "HN 热帖：99 分 · 黄仁勋承认与更多外国女性发生性关系，引发担忧",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-   "summary": "HN 热帖：173 分 · US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "title": "医院关闭通过将患者转移到更好的医院来降低患者死亡率",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+   "summary": "HN 热帖：108 分 · 医院关闭通过将患者转移到更好的医院来降低患者死亡率",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Show HN: Grad – open-source post-training stack for developers",
-   "url": "https://github.com/gradiated/grad",
-   "summary": "HN 热帖：122 分 · Show HN: Grad – open-source post-training stack for developers",
+   "title": "双子座的决定2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "summary": "HN 热帖：382 分 · 双子座的决定2",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Gemini Agent",
-   "url": "https://gemini.google/overview/agent/",
-   "summary": "HN 热帖：321 分 · Gemini Agent",
+   "title": "人工智能很便宜，直到我们没有它就无法工作",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "summary": "HN 热帖：205 分 · 人工智能很便宜，直到我们没有它就无法工作",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-   "summary": "HN 热帖：92 分 · Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "title": "关于黑光调查结果的声明",
+   "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+   "summary": "HN 热帖：98 分 · 关于黑光调查结果的声明",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Tell Congress: No ID Checks for Open Models",
-   "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-   "summary": "HN 热帖：348 分 · Tell Congress: No ID Checks for Open Models",
+   "title": "问 HN：Hacker News 是否变慢了？",
+   "url": "https://news.ycombinator.com/item?id=50910683",
+   "summary": "HN 热帖：252 分 · 问 HN：Hacker News 是否变慢了？",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Recalculating How We Use WebAssembly",
-   "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
-   "summary": "HN 热帖：92 分 · Recalculating How We Use WebAssembly",
+   "title": "隐私和安全声明：Health100 个人健康记录隐私政策",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "summary": "HN 热帖：367 分 · 隐私和安全声明：Health100 个人健康记录隐私政策",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
-   "url": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
-   "summary": "HN 热帖：117 分 · Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+   "title": "开放试点1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "summary": "HN 热帖：811 分 · 开放试点1.0",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Algorithmic Wage Experiments Destabilize Nursing",
-   "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-   "summary": "HN 热帖：160 分 · Algorithmic Wage Experiments Destabilize Nursing",
+   "title": "Lyria 4：将音乐生成发展为联合制作",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "summary": "HN 热帖：108 分 · Lyria 4：将音乐生成发展为联合制作",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Service Degradation on Microsoft 365",
-   "url": "https://status.cloud.microsoft/#2026-12-14",
-   "summary": "HN 热帖：235 分 · Service Degradation on Microsoft 365",
+   "title": "询问 HN：您是否使用同事的 vivicoded 工具？",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "summary": "HN 热帖：325 分 · 询问 HN：您是否使用同事的 vivicoded 工具？",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "If Lisp and C made a super-baby",
-   "url": "https://x2c-lang.dev/",
-   "summary": "HN 热帖：100 分 · If Lisp and C made a super-baby",
+   "title": "Fibmalloc，新的最快通用内存分配器",
+   "url": "https://github.com/rfgplk/fibmalloc",
+   "summary": "HN 热帖：170 分 · Fibmalloc，新的最快通用内存分配器",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Force People to Form Models",
-   "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
-   "summary": "HN 热帖：81 分 · Force People to Form Models",
+   "title": "精灵2",
+   "url": "https://docs.fly.io/sprites/sprites-2/overview",
+   "summary": "HN 热帖：140 分 · 精灵2",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Ask HN: How do you deal with AI anxiety?",
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "summary": "HN 热帖：479 分 · Ask HN: How do you deal with AI anxiety?",
+   "title": "ChatGPT：聊天、工作和 Codex 现在共享使用限制",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "summary": "HN 热帖：148 分 · ChatGPT：聊天、工作和 Codex 现在共享使用限制",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "GPUI Kit 1.0",
-   "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
-   "summary": "HN 热帖：165 分 · GPUI Kit 1.0",
+   "title": "亚马逊针对纽约市 Intro 518（《送货保护法》）发起的电子邮件活动",
+   "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+   "summary": "HN 热帖：171 分 · 亚马逊针对纽约市 Intro 518（《送货保护法》）发起的电子邮件活动",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-   "summary": "HN 热帖：154 分 · DeepSeek v4.1 Flash 1214 after an hour of use",
+   "title": "Anthropic 和 OpenAI SDK 将我的 Go 二进制文件大小增加了 75 MB",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "summary": "HN 热帖：208 分 · Anthropic 和 OpenAI SDK 将我的 Go 二进制文件大小增加了 75 MB",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "The tech industry is discarding fifty years of software engineering wisdom",
-   "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
-   "summary": "HN 热帖：92 分 · The tech industry is discarding fifty years of software engineering wisdom",
+   "title": "在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "summary": "HN 热帖：2104 分 · 在苹果未做出回应后，研究人员发布了 iOS 零日漏洞",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "HashiCorp HCP Terraform is still down after the weekend",
-   "url": "https://status.hashicorp.com",
-   "summary": "HN 热帖：492 分 · HashiCorp HCP Terraform is still down after the weekend",
+   "title": "西班牙法院已命令宝腾遵守西甲联赛的要求并封锁网站",
+   "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+   "summary": "HN 热帖：208 分 · 西班牙法院已命令宝腾遵守西甲联赛的要求并封锁网站",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "summary": "HN 热帖：1707 分 · DeepSeek-v4.1-Flash-1214",
+   "title": "ZRuby：Zig 中的 Ruby 实现",
+   "url": "https://github.com/tenderlove/zruby",
+   "summary": "HN 热帖：248 分 · ZRuby：Zig 中的 Ruby 实现",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "summary": "HN 热帖：1600 分 · GitHub Sponsors is still not paying thousands of dollars to open source devs",
+   "title": "问 HN：我怎样才能不再变得愚蠢",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "summary": "HN 热帖：604 分 · 问 HN：我怎样才能不再变得愚蠢",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Advent of NT4",
-   "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-   "summary": "HN 热帖：106 分 · Advent of NT4",
+   "title": "显示 HN：AMDA – 在没有 ROCm 的 AMD GPU 上运行 CUDA 二进制文件（10 MB，纯 Rust）",
+   "url": "https://github.com/cleett/amda",
+   "summary": "HN 热帖：163 分 · 显示 HN：AMDA – 在没有 ROCm 的 AMD GPU 上运行 CUDA 二进制文件（10 MB，纯 Rust）",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-   "summary": "HN 热帖：455 分 · Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+   "title": "OpenAI 解决了 Beal 猜想 [pdf]",
+   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "summary": "HN 热帖：91 分 · OpenAI 解决了 Beal 猜想 [pdf]",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Young viewers are losing interest in AI-made content",
-   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-   "summary": "HN 热帖：563 分 · Young viewers are losing interest in AI-made content",
+   "title": "代理 API 中的浏览器",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "summary": "HN 热帖：91 分 · 代理 API 中的浏览器",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-   "url": "https://colo.to/vtv.html",
-   "summary": "HN 热帖：121 分 · Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+   "title": "Show HN：Dedalus Machines – 将 E 放回 EC2",
+   "url": "https://news.ycombinator.com/item?id=50905886",
+   "summary": "HN 热帖：121 分 · Show HN：Dedalus Machines – 将 E 放回 EC2",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Be sure to clean up your SPF records when moving hosts",
-   "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
-   "summary": "HN 热帖：145 分 · Be sure to clean up your SPF records when moving hosts",
+   "title": "这个重量并不能激发快乐",
+   "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+   "summary": "HN 热帖：123 分 · 这个重量并不能激发快乐",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-   "summary": "HN 热帖：323 分 · CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+   "title": "LLM 时代的 Go 贡献",
+   "url": "https://go.dev/blog/llm-era",
+   "summary": "HN 热帖：410 分 · LLM 时代的 Go 贡献",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-   "url": "https://vurt.org/articles/leaving-canonical/",
-   "summary": "HN 热帖：594 分 · I’m leaving Canonical and planning to support open source software in Namibia",
+   "title": "发达国家的性衰退正在恶化",
+   "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+   "summary": "HN 热帖：106 分 · 发达国家的性衰退正在恶化",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "循环工程原理",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "summary": "HN 热帖：557 分 · 循环工程原理",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Xserve Raid 电池模块内置 iBook G3 电池",
+   "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+   "summary": "HN 热帖：97 分 · Xserve Raid 电池模块内置 iBook G3 电池",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "比尔猜想的解决 [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "summary": "HN 热帖：168 分 · 比尔猜想的解决 [pdf]",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
    ],
    "media": []
   }

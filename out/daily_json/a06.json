@@ -1,135 +1,53 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-15 06:30",
+ "fetched_at": "2026-12-16 16:09",
  "items": [
   {
-   "title": "heygen-com/hyperframes",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "summary": "开源项目：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. https://h",
+   "title": "shiyu-coder/Kronos",
+   "url": "https://github.com/shiyu-coder/Kronos",
+   "summary": "开源项目：Kronos：金融市场语言的基础模型 Kronos：金融市场语言的基础模型 德语 | 开源项目：Kronos：金融市场语言的基础模型西班牙语 |法语 | 日本语 | 한국어 |宝",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "abhinavxd/libredesk",
-   "url": "https://github.com/abhinavxd/libredesk",
-   "summary": "开源项目：Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. https://libredesk.io Open source, self-hosted cust",
+   "title": "马特波科克/技能",
+   "url": "https://github.com/mattpocock/skills",
+   "summary": "开源项目：真正工程师的技能。直接来自我的 .agents 目录。 https://aihero.dev/skills 真正工程师的技能 我每天用来进行真正工程的代理技能",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "horizon-rust/horizon",
-   "url": "https://github.com/horizon-rust/horizon",
-   "summary": "开源项目：Minecraft 26.3 rewritten in Rust. https://playhorizon.dev Minecraft 26.3, rewritten from scratch in Rust. Play on existing worlds and servers. You need your own copy of Minecr",
+   "title": "danieldaeschle/rusty-teams",
+   "url": "https://github.com/danieldaeschle/rusty-teams",
+   "summary": "开源项目：一个快速、原生的 Microsoft Teams 聊天客户端。 https://danieldaeschle.github.io/rusty-teams/ Rusty Teams 原生 Microsoft Teams 客户端，用 Rust 编写。运行于 Windows、Linux",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "openai/skills",
-   "url": "https://github.com/openai/skills",
-   "summary": "开源项目：Skills Catalog for Codex Important This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository . If you want to add your own ",
+   "title": "openai/插件",
+   "url": "https://github.com/openai/plugins",
+   "summary": "开源项目：OpenAI Plugins Plugins 该存储库包含 Codex 插件示例的精选集合。每个插件都位于plugins/<name>/下，并带有必需的.codex-plugin/plugin.jso",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Alishahryar1/free-claude-code",
-   "url": "https://github.com/Alishahryar1/free-claude-code",
-   "summary": "开源项目：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the bro",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "AlexsJones/llmfit",
-   "url": "https://github.com/AlexsJones/llmfit",
-   "summary": "开源项目：Hundreds of models & providers. One command to find what runs on your hardware. llmfit English · 中文 · 日本語 · Deutsch Find out which open-source Large Language Models (LLMs) you",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "KeygraphHQ/shannon",
-   "url": "https://github.com/KeygraphHQ/shannon",
-   "summary": "开源项目：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before t",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "qbittorrent/qBittorrent",
-   "url": "https://github.com/qbittorrent/qBittorrent",
-   "summary": "开源项目：qBittorrent BitTorrent client https://www.qbittorrent.org qBittorrent - A BitTorrent client in Qt qBittorrent is a BitTorrent client programmed in C++ / Qt that uses libtorren",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "openai/openai-cookbook",
-   "url": "https://github.com/openai/openai-cookbook",
-   "summary": "开源项目：Examples and guides for using the OpenAI API https://cookbook.openai.com ✨ Navigate at cookbook.openai.com Example code and guides for accomplishing common tasks with the Open",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Genymobile/scrcpy",
-   "url": "https://github.com/Genymobile/scrcpy",
-   "summary": "开源项目：Display and control your Android device Warning This GitHub repo ( https://github.com/Genymobile/scrcpy ) is the only official source for the project. Do not download releases",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   }

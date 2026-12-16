@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-15 06:30",
+ "fetched_at": "2026-12-16 16:09",
  "items": [
   {
-   "title": "TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧",
-   "url": "https://www.appinn.com/tailremote/",
-   "summary": "TailRemote 是一款基于 Tailscale 网络的免费、开源远程桌面工具，支持 Windows、macOS 和 Linux，安装包仅有 500KB 左右，支持最高 120 FPS 的硬件编码",
-   "published": "2026-12-14 12:17",
+   "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
+   "url": "https://www.appinn.com/iphone-backup-for-qnap/",
+   "summary": "如果家里有一台常年开机的 NAS，为什么不直接用它来备份 iPhone 呢？ 来自发现频道，QNAP 的老朋友 枫叶飘落 同学自荐：https://meta.appinn.net/t/topic/98",
+   "published": "2026-12-16 15:04",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "年末特惠，正版软件大促 6 折起！Fences 7、Start11 v3、Unfold 等多款软件",
-   "url": "https://www.appinn.com/lizhi-2612122/",
-   "summary": "数码荔枝双 12 年终特惠现已开启，本次活动精选了数十款软件，涵盖桌面整理、系统美化、文件预览和搜索等实用功能。 其中，Fences 和 Start11 刚刚迎来大版本更新，现在入手新版还能享受折扣优",
-   "published": "2026-12-14 11:09",
+   "title": "Sculta – 不会 3D 建模？让 AI 帮你做！仅 1.7MB，比 Blender 小 500 多倍",
+   "url": "https://www.appinn.com/sculta/",
+   "summary": "想玩 3D 打印，没有 3D 打印机？ 有了 3D 打印机，不会自己设计模型？ 只能从网上下载别人做好的模型，想改个尺寸都不知道从哪下手？ 归根结底：我不会 3D 建模，但 AI 会啊！ Sculta",
+   "published": "2026-12-16 12:32",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器",
-   "url": "https://www.appinn.com/ubuntu-debian-automatic-security-updates/",
-   "summary": "青小蛙真的是今天才知道，原来 Ubuntu、Debian 早就有了官方的自动更新工具。 那我每天登录服务器，然后 apt update / apt upgrade 都是为了个啥啊 😭 实在不好意思，我",
-   "published": "2026-12-14 10:58",
+   "title": "《王国之泪》PC 原生移植版 TotK PC Recomp v0.5.3 发布：性能提升 9%～21%，9 年前的 GTX 1050 Ti 也能跑到 60 FPS",
+   "url": "https://www.appinn.com/totk-pc-recomp-0-5-3/",
+   "summary": "《塞尔达传说：王国之泪》PC 原生重编译项目 TotK PC Recomp 今天发布了 v0.5.3 版本，进一步降低了游戏的硬件要求。在开发者使用一台搭载 i7-9750H 处理器、GTX 1050",
+   "published": "2026-12-15 15:15",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "发现频道：9款大家发现的好评软件[2026年第50期]",
-   "url": "https://www.appinn.com/faxian-top10-2650/",
-   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 月兔音乐（Lekis Music） Rust 内核驱动的开源无损音乐播放器：10 万首歌 0.3 秒冷启动，免",
-   "published": "2026-12-14 09:00",
+   "title": "Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载",
+   "url": "https://www.appinn.com/strata-0-2-31/",
+   "summary": "本地大模型运行工具 Strata 发布了 0.2.31 版本，主要完善了上一版本引入的 Qwen4-35B-A3B v3 模型支持，新增 7 款量化模型，并修复了不少影响使用体验的问题。 此次更新也让",
+   "published": "2026-12-15 15:01",
    "author": "",
    "source": "a07",
    "tags": [

@@ -1,31 +1,113 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-15 06:31",
+ "fetched_at": "2026-12-16 16:10",
  "items": [
   {
-   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-   "summary": "技术博客：shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for",
-   "published": "2026-12-14 07:45",
+   "title": "数据集 1.0a49",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+   "summary": "技术博客：发布：datasette 1.0a49 几天前，我在这个发布视频中介绍了此版本中最大的功能：列提取，允许您选择一个或多个列",
+   "published": "2026-12-16 13:30",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
    ],
    "media": []
   },
   {
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "summary": "技术博客：It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its tal",
-   "published": "2026-12-14 06:16",
+   "title": "使用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境（Advent Day 15）",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "summary": "技术博客：使用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境（Advent Day 15） Fly.io 今天发布了 Sprites 2.0 - 他们的 Sprites sandb 的升级版本",
+   "published": "2026-12-16 07:54",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "数据集代理-沙箱-精灵 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+   "summary": "技术博客：发布：datasette-agent-sandbox-sprites 0.1a0 Datasette Agent 的新插件，可让您的代理会话在由 Fly 的新 Sprites 2.0 提供支持的沙箱中执行代码。看",
+   "published": "2026-12-16 06:58",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "数据集代理沙箱 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "summary": "技术博客：发布：datasette-agent-sandbox 0.1a0 一个底层抽象，目前仅支持 datasette-agent-sandbox-sprites 。标签: datasette-agent , 沙箱 , datasette",
+   "published": "2026-12-16 06:50",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "数据集秘密 0.3a1",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+   "summary": "技术博客：发布：datasette-secrets 0.3a1 该插件允许您直接在 Datasette 实例中管理机密（API 密钥等），并将它们作为加密值存储在您的",
+   "published": "2026-12-16 06:27",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "问 HN：我怎样才能不再变得愚蠢",
+   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+   "summary": "技术博客：我对 Ask HN：我如何不再变得愚蠢 — Hacker News 的评论。保持好奇心。我所得到的最有影响力的编程建议之一来自 Brad Fitzpatri",
+   "published": "2026-12-15 23:58",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "使用“提取列”重构 Datasette 中的表（Datasette Advent Day 14）",
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "summary": "技术博客：使用“提取列”重构 Datasette 中的表（Datasette Advent Day 14）今天的演示是我刚刚登陆但尚未在 alpha 版本中发布的功能 - “提取”",
+   "published": "2026-12-15 07:52",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "引用莎拉·德拉斯纳的话",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "summary": "技术博客：人工智能改变了一切：它吸收了大量工具链和 FFI/绑定摩擦，使团队远离 WASM，同时创造了对快速、可移植的巨大新需求",
+   "published": "2026-12-15 07:01",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "sqlite-utils 4.4",
+   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "summary": "技术博客：发布：sqlite-utils 4.4 table.transform() 和 table.extract() 现在接受 before_swap= 回调。您可以使用它来检查或修改行之后的替换表",
+   "published": "2026-12-15 06:41",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
    ],
    "media": []
   }
