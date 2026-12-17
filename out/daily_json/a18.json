@@ -1,6 +1,20 @@
 {
  "id": "a18",
  "name": "Epic 喜加一",
- "fetched_at": "2026-12-11 08:09",
- "items": []
+ "fetched_at": "2026-12-18 03:41",
+ "items": [
+  {
+   "title": "My Time at Sandrock",
+   "url": "https://store.epicgames.com/zh-CN/p/my-time-at-sandrock",
+   "summary": "Epic 免费游戏 · B站评测：https://search.bilibili.com/all?keyword=My%20Time%20at%20Sandrock",
+   "published": "",
+   "author": "",
+   "source": "a18",
+   "tags": [
+    "免费游戏",
+    "喜加一"
+   ],
+   "media": []
+  }
+ ]
 }
