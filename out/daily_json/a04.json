@@ -1,6 +1,43 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-17 08:51",
- "items": []
+ "fetched_at": "2026-12-17 15:15",
+ "items": [
+  {
+   "title": "趁着年底，我们把几款复古周边做成了盲盒",
+   "url": "https://sspai.com/post/120850",
+   "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ... 查看全文",
+   "published": "2026-12-17 12:24",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+   "url": "https://sspai.com/post/120537",
+   "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+   "published": "2026-12-17 11:30",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+   "url": "https://sspai.com/post/120876",
+   "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
+   "published": "2026-12-17 08:40",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  }
+ ]
 }
