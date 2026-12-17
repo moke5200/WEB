@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-16 16:09",
+ "fetched_at": "2026-12-17 23:12",
  "items": [
   {
-   "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
-   "url": "https://www.appinn.com/iphone-backup-for-qnap/",
-   "summary": "如果家里有一台常年开机的 NAS，为什么不直接用它来备份 iPhone 呢？ 来自发现频道，QNAP 的老朋友 枫叶飘落 同学自荐：https://meta.appinn.net/t/topic/98",
-   "published": "2026-12-16 15:04",
+   "title": "自建相册 Immich 紧急安全更新：上传图片可能触发远程代码执行漏洞",
+   "url": "https://www.appinn.com/immich-3-4-3-rce-security-update/",
+   "summary": "2026 年 12 月 16 日，开源、自托管照片管理工具 Immich 发布了 v3.4.3 版本，修复了一个严重的远程代码执行（RCE）漏洞。开发者在更新公告中明确敦促用户尽快升级。 如果你在 N",
+   "published": "2026-12-17 17:22",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "Sculta – 不会 3D 建模？让 AI 帮你做！仅 1.7MB，比 Blender 小 500 多倍",
-   "url": "https://www.appinn.com/sculta/",
-   "summary": "想玩 3D 打印，没有 3D 打印机？ 有了 3D 打印机，不会自己设计模型？ 只能从网上下载别人做好的模型，想改个尺寸都不知道从哪下手？ 归根结底：我不会 3D 建模，但 AI 会啊！ Sculta",
-   "published": "2026-12-16 12:32",
+   "title": "Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android",
+   "url": "https://www.appinn.com/typora-2-0-beta-5-download/",
+   "summary": "知名的所见即所得 Markdown 编辑器 Typora 意外开放 2.0 测试版下载，目前版本为 v2.0.0-beta5，支持 Windows、macOS 和 Linux。@Appinn 在新版下",
+   "published": "2026-12-17 16:21",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "《王国之泪》PC 原生移植版 TotK PC Recomp v0.5.3 发布：性能提升 9%～21%，9 年前的 GTX 1050 Ti 也能跑到 60 FPS",
-   "url": "https://www.appinn.com/totk-pc-recomp-0-5-3/",
-   "summary": "《塞尔达传说：王国之泪》PC 原生重编译项目 TotK PC Recomp 今天发布了 v0.5.3 版本，进一步降低了游戏的硬件要求。在开发者使用一台搭载 i7-9750H 处理器、GTX 1050",
-   "published": "2026-12-15 15:15",
+   "title": "安娜的档案或将永久关闭：7200 万本电子书、2.4 亿篇论文、1100 TB 文件",
+   "url": "https://www.appinn.com/the-end-of-annas-archive/",
+   "summary": "2026 年 12 月 16 日，全球最大的影子图书馆之一「安娜的档案」（Anna’s Archive），在他们目前仍掌握的多个域名下，同时发布了一则告别公告：The end of Ann",
+   "published": "2026-12-17 14:53",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载",
-   "url": "https://www.appinn.com/strata-0-2-31/",
-   "summary": "本地大模型运行工具 Strata 发布了 0.2.31 版本，主要完善了上一版本引入的 Qwen4-35B-A3B v3 模型支持，新增 7 款量化模型，并修复了不少影响使用体验的问题。 此次更新也让",
-   "published": "2026-12-15 15:01",
+   "title": "MagHue – 自定义 MacBook 的 MagSafe 磁吸充电线指示灯：绿色、橙色，还能定时控制开关",
+   "url": "https://www.appinn.com/maghue-macbook-magsafe-led-light/",
+   "summary": "MagSafe 是 MacBook 系列笔记本的传统设计，早在 2006 年就随 MacBook Pro 附赠的充电线上市，深受用户喜爱。10年后，苹果一度取消 MagSafe 改用 USB-C 充电",
+   "published": "2026-12-16 16:19",
    "author": "",
    "source": "a07",
    "tags": [

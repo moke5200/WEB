@@ -1,12 +1,12 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-16 16:09",
+ "fetched_at": "2026-12-17 23:12",
  "items": [
   {
-   "title": "shiyu-coder/Kronos",
-   "url": "https://github.com/shiyu-coder/Kronos",
-   "summary": "开源项目：Kronos：金融市场语言的基础模型 Kronos：金融市场语言的基础模型 德语 | 开源项目：Kronos：金融市场语言的基础模型西班牙语 |法语 | 日本语 | 한국어 |宝",
+   "title": "shanraisshan/克劳德代码最佳实践",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "summary": "开源项目：从vibe编码到代理工程 - 实践使克劳德完美 https://linkedin.com/in/shanraisshan claude-code-best-practice 从vibe编码到代理工程",
    "published": "",
    "author": "",
    "source": "a06",
@@ -16,9 +16,9 @@
    "media": []
   },
   {
-   "title": "马特波科克/技能",
-   "url": "https://github.com/mattpocock/skills",
-   "summary": "开源项目：真正工程师的技能。直接来自我的 .agents 目录。 https://aihero.dev/skills 真正工程师的技能 我每天用来进行真正工程的代理技能",
+   "title": "扎内里斯/乘客",
+   "url": "https://github.com/Zaneris/passenger",
+   "summary": "开源项目：一个用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带有热重载功能的自己的调试器、CPU 和内存分析器、XA",
    "published": "",
    "author": "",
    "source": "a06",
@@ -28,9 +28,9 @@
    "media": []
   },
   {
-   "title": "danieldaeschle/rusty-teams",
-   "url": "https://github.com/danieldaeschle/rusty-teams",
-   "summary": "开源项目：一个快速、原生的 Microsoft Teams 聊天客户端。 https://danieldaeschle.github.io/rusty-teams/ Rusty Teams 原生 Microsoft Teams 客户端，用 Rust 编写。运行于 Windows、Linux",
+   "title": "jamwithai/生产代理抹布课程",
+   "url": "https://github.com/jamwithai/production-agentic-rag-course",
+   "summary": "开源项目：The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems 学习如何从头开始构建现代人工智能系统",
    "published": "",
    "author": "",
    "source": "a06",
@@ -40,9 +40,33 @@
    "media": []
   },
   {
-   "title": "openai/插件",
-   "url": "https://github.com/openai/plugins",
-   "summary": "开源项目：OpenAI Plugins Plugins 该存储库包含 Codex 插件示例的精选集合。每个插件都位于plugins/<name>/下，并带有必需的.codex-plugin/plugin.jso",
+   "title": "vllm-项目/vllm-ascend",
+   "url": "https://github.com/vllm-project/vllm-ascend",
+   "summary": "开源项目：社区维护华为 Ascend 上 vLLM 的硬件插件 https://docs.vllm.ai/projects/ascend vLLM Ascend Plugin |关于奥升德 |文档 |支持矩阵 | #SIG-A",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "水产安全/trivy",
+   "url": "https://github.com/aquasecurity/trivy",
+   "summary": "开源项目：在容器、Kubernetes、代码存储库、云等中查找漏洞、错误配置、秘密、SBOM https://trivy.dev 📖 Documentation Trivy ( 发音 )",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "光纤/光纤",
+   "url": "https://github.com/gofiber/fiber",
+   "summary": "开源项目：⚡️ 用 Go 编写的受 Express 启发的 Web 框架 https://go Fiber.io Fiber 是一个基于 Express 启发的 Web 框架，构建在 Fasthttp 之上，Fasthttp 是 Go 最快的 HTTP 引擎。设计",
    "published": "",
    "author": "",
    "source": "a06",

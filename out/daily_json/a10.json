@@ -1,39 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-16 16:09",
+ "fetched_at": "2026-12-17 23:13",
  "items": [
   {
-   "title": "Korgino：Mac 上的免费翻译工具，支持实时字幕和总结，划词/OCR/文档/音视频等翻译",
-   "url": "https://www.v2ex.com/t/1265209",
-   "summary": "V2EX create · 今天发一下自己闷头写了几个月的 Mac 翻译软件：**Korgino**（刚更到 1.57），App Store 正在审核，可以在 TestFlight 上优先体验。\r\n\r\n- **TestFligh",
-   "published": "2026-12-16 16:07",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[开源] Keyrow：用 Vim 键位操作 Mac，全程无须鼠标",
-   "url": "https://www.v2ex.com/t/1265206",
-   "summary": "V2EX create · 用惯键盘与电脑交互后，觉得找鼠标或触控板麻烦。在浏览器里有插件还好，但一离开浏览器，点个按钮、滚个页面还是得去摸触控板。所以自己写了一个全局可用的工具——Keyrow。\r\n\r\n经过一段时间的使用和打磨",
-   "published": "2026-12-16 15:59",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "免费送 gpt 额度",
-   "url": "https://www.v2ex.com/t/1265205",
-   "summary": "V2EX promotions · 发现一个中转站，签到就送 100 元 gpt 的兑换券，抓紧蹭\r\n[签到](https://t.me/+QkxtT5ondR5jYzJh)",
-   "published": "2026-12-16 15:59",
+   "title": "云厂商 DeepSeek-v4.1-flash-1214 官 KEY 资源 输入 5 毛 输出 2 块",
+   "url": "https://www.v2ex.com/t/1265553",
+   "summary": "V2EX promotions · 云厂商 DeepSeek 官 KEY 资源 输入￥0.5 输出￥2.0 适用于个人 https://api.omymodel.net/ 有意向的联系 QQ 1066690060 获取 1 元体验金额",
+   "published": "2026-12-17 21:39",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,49 +17,10 @@
    "media": []
   },
   {
-   "title": "为了让 Claude 稳定走马来西亚住宅网络，折腾了半个多月，最后写了一套双端客户端",
-   "url": "https://www.v2ex.com/t/1265203",
-   "summary": "V2EX promotions · > 利益相关：这套方案目前我们自己每天都在使用，也计划开放少量内测。分享一下这段时间的折腾过程和踩过的坑。\r\n\r\n一、为什么要折腾这件事\r\n\r\n平时我们主要使用 Claude Code 和 Claud",
-   "published": "2026-12-16 15:55",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "家里给了 20 万创业，我抽点福利给 v 友",
-   "url": "https://www.v2ex.com/t/1265201",
-   "summary": "V2EX promotions · 楼主今年大学毕业，毕业以后就一直在玩。家里条件还不错，没什么经济压力，本来想着先玩两个月，一不留神都快过年了。\r\n\r\n想想总这样也不是个事，就跟家里商量了下，想自己搞点项目。给家里要了 20 万，让我",
-   "published": "2026-12-16 15:45",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "🎄 B2Proxy 圣诞狂欢优惠 | 静态住宅最高 85 折 | 免费试用 + 全站 9 折券！",
-   "url": "https://www.v2ex.com/t/1265198",
-   "summary": "V2EX promotions · 年末旺季，正在寻找稳定、可靠的全球住宅代理 IP？\r\n无论你是做 跨境电商、SEO 监控、全球市场调研、数据采集，还是自动化 QA 测试，一个稳定的代理网络都能让工作事半功倍。\r\n🎁 B2Proxy ",
-   "published": "2026-12-16 15:36",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "快捷键管理 macOS 窗口位置与大小（类似 Spectacle）",
-   "url": "https://www.v2ex.com/t/1265196",
-   "summary": "V2EX create · 半年前做了一个 Window Switcher 应用，提供可视化的同应用下的多窗口切换功能。\r\n\r\nhttps://i.v2ex.co/u51y90kS.gif\r\n\r\n最近看到老牌的窗口管理工具 Sp",
-   "published": "2026-12-16 15:30",
+   "title": "做了个可能是 macOS 上颜值最高的风扇控制 Menubar App",
+   "url": "https://www.v2ex.com/t/1265550",
+   "summary": "V2EX create · 最近这段时间一直在看一些设计相关的书，提升自己的审美和设计思维，学以致用做了一个风扇控制 App，欢迎大家来试试。\r\n\r\nUI 主界面如下，主要的优点就是颜值和性能。\r\n\r\n![Fanito 菜单栏面",
+   "published": "2026-12-17 21:37",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,10 +30,10 @@
    "media": []
   },
   {
-   "title": "5 个月的野生开发，把 Tutti 磨到 v2.3.0：免驱动补上 AirPlay 2/HomePod 同播，来交个作业",
-   "url": "https://www.v2ex.com/t/1265192",
-   "summary": "V2EX create · 7 月在站里发过 Tutti 第一版（ https://www.v2ex.com/t/1228355 ），当时并不是太满意，因为不支持 AirPlay 多输出。\r\n\r\n这 5 个月一路听大家的反馈磨到",
-   "published": "2026-12-16 15:26",
+   "title": "给 Mearl 做了个「AI 油猴」Skill：让 Agent 看完网页 DOM 直接帮你写、试跑和修 Tampermonkey 脚本",
+   "url": "https://www.v2ex.com/t/1265549",
+   "summary": "V2EX create · 平时用油猴脚本一直有个小痛点：每次想改某个网站的布局、加个导出按钮，或者网站改版导致旧脚本挂了，都得自己 F12 翻 DOM、改代码、切回 Tampermonkey 粘贴保存、刷新看 Console ",
+   "published": "2026-12-17 21:31",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,10 +43,10 @@
    "media": []
   },
   {
-   "title": "做了个过年回家地位测评，年薪 50 万单身竟然干不过月薪 5000 已婚的",
-   "url": "https://www.v2ex.com/t/1265190",
-   "summary": "V2EX create · 马上又到了一年一度回家接受亲戚审判的时候了。\r\n\r\n于是花了点时间搓了个小玩具。\r\n\r\n输入年龄、老家、工作、年收入、存款、有没有房、怎么回家、婚恋状态，让 AI 扮演二姨，分析一下你今年回家的家庭地",
-   "published": "2026-12-16 15:24",
+   "title": "别再为了在 MCP Server 里画图，塞一个几百 MB 的 Headless Chromium + Node.js 了",
+   "url": "https://www.v2ex.com/t/1265543",
+   "summary": "V2EX create · 纯 Rust 图表库 charts-rs（现已 v2.7）是一个专为 AI Agent & MCP 打造的零浏览器渲染引擎：单个 crate 现已支持 32 种数据图表 + 8 种架构/流程图语言（共",
+   "published": "2026-12-17 20:55",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,10 +56,62 @@
    "media": []
   },
   {
-   "title": "Claude 马来住宅专线内测，找长期用户",
-   "url": "https://www.v2ex.com/t/1265189",
-   "summary": "V2EX promotions · 利益相关：本人是服务提供方。\r\n服务网站，https://clauseeker.com/\r\n\r\n我们提供一套自建的环境：使用 NetBird 私有控制面和马来西亚住宅出口，只代理 Claude 相关域",
-   "published": "2026-12-16 15:21",
+   "title": "做了个开源 Mac 桌宠，打字时猫和狗会打拳，改用语音它俩还在打",
+   "url": "https://www.v2ex.com/t/1265542",
+   "summary": "V2EX create · 浏览器里直接玩 https://keykin.defiabell.com/ ，手机也能点。网页版只响应页面里的操作。\r\n\r\n第一版做了四个 3D 模型，按键时头和身体会晃，四肢却没什么动作。后来换成 ",
+   "published": "2026-12-17 20:41",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "C 盘只剩 3 个 G，我却一个文件都不敢删，于是写了个工具",
+   "url": "https://www.v2ex.com/t/1265540",
+   "summary": "V2EX create · 上个月 C 盘又红了。\r\n\r\n我按文件夹大小排了一遍，前几名是这些：\r\n\r\n```\r\n.cache\\huggingface        41 GB\r\n.ollama\\models          ",
+   "published": "2026-12-17 19:31",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个可审计的问数 Agent：模型只提意图，SQL 由平台编译和裁决",
+   "url": "https://www.v2ex.com/t/1265539",
+   "summary": "V2EX create · 做数据分析工具的人大概都遇到过这种场面：业务问「这个月华东为什么掉」，模型给一段 SQL，跑出来掉 18%，看着挺像那么回事。但财务口径是按 `pay_time` 归属月份、用扣掉退款和折扣的净额，实",
+   "published": "2026-12-17 19:25",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "为什么我们开源了 Mirabase：构建多 Agent 协作的共享上下文层",
+   "url": "https://www.v2ex.com/t/1265538",
+   "summary": "V2EX create · 我们近期正式开源了 Mirabase。\r\n\r\n这是一套面向多 Agent 协作网络（Agentic Network）的共享上下文基础设施，将版本化文件系统、知识库、长期记忆与 Context Comp",
+   "published": "2026-12-17 19:21",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "AI 网吧全新升级，提供 Claude Team 席位，访问 aicafe.work，给 V 友送 10 个免费试用名额，先到先得",
+   "url": "https://www.v2ex.com/t/1265535",
+   "summary": "V2EX promotions · AI 网吧的地址：aicafe.work，提供新加坡家庭网络环境和 ClaudeCode 运行环境，像网吧一样开机即用，支持按小时付费，领先的技术，敢包售后。\r\n另外我们极度重视你的数据安全，敏感数据",
+   "published": "2026-12-17 19:11",
    "author": "",
    "source": "a10",
    "tags": [
@@ -134,10 +121,10 @@
    "media": []
   },
   {
-   "title": "deepseek-v4-1-flash-261214，官 key 直连， 3.5 折",
-   "url": "https://www.v2ex.com/t/1265186",
-   "summary": "V2EX promotions · 同官方峰谷价，缓存命中 95%，3.5 折火山官 key 直连，质量保证，隐私无忧\r\n\r\n欢迎中转老板和公司开发采购，可以开票\r\n\r\n微信号（ base64 ）：eXlxYW5kemhq\r\n\r\n121",
-   "published": "2026-12-16 15:20",
+   "title": "聊聊我做的 AI 账号比价导航站",
+   "url": "https://www.v2ex.com/t/1265533",
+   "summary": "V2EX promotions · 我是今年 5 月份开始做这个站的。当时纯粹是因为自己要找账号和各种订阅渠道，信息散在各处翻起来太麻烦，就想做个小工具自用。顺便在往上分享了一下，拿到了一些初始流量，没想到还真有不少人在用。这个站主要用",
+   "published": "2026-12-17 18:58",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,106 +134,67 @@
    "media": []
   },
   {
-   "title": "🎁 新用户 5 折 + 免费试用！动态住宅 / 静态 ISP / 不限流量，三大方案任选",
-   "url": "https://www.v2ex.com/t/1265185",
-   "summary": "V2EX promotions · 数据采集老被封？多账号总被关联？高并发跑不动？一站解决 👇\r\n\r\n**ZooProxy｜专注大规模网页数据采集的住宅代理服务商**\r\n🔥 **三大核心方案**\r\n\r\n🔄 **动态住宅 IP｜$0.46",
-   "published": "2026-12-16 15:18",
+   "title": "winFloat：把 windows 上的任意画面变成画中画，可能是你的下一个日常工具[不送码🤪开源]",
+   "url": "https://www.v2ex.com/t/1265529",
+   "summary": "V2EX create · ![](https://cdn.jsdelivr.net/gh/lyfZhixing/winfloat@v0.1.0/docs/assets/winfloat-01-hero-overview.gif",
+   "published": "2026-12-17 18:33",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "你用 AI 对过话、写过代码，试过亲手训一个模型吗？一个市场人花 7 分钟训出思维分身「折光 Refract-14B」（附在线试玩）",
+   "url": "https://www.v2ex.com/t/1265524",
+   "summary": "V2EX create · 你用 AI 对过话，用它改过方案、画过图，甚至让它帮你写过代码——**但你试过亲手“训”一个只属于自己的模型吗？**\r\n\r\n作为一个平时做市场与商业一线工作、并非算法科班出身的人，以前一听到“训练模型",
+   "published": "2026-12-17 18:00",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "靠近解锁 | 开源\r\nAndroid 设备自动解锁 Mac",
+   "url": "https://www.v2ex.com/t/1265520",
+   "summary": "V2EX create · 一个自用的小工具\r\npromo-poster.png https://i.imgur.com/twGpzdV.png \r\n地址：https://github.com/lei1024/proximity",
+   "published": "2026-12-17 17:19",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "基于书法的理念，自己做了套等宽编程字体，叫「梢 Mono」",
+   "url": "https://www.v2ex.com/t/1265518",
+   "summary": "V2EX create · 编程 10 多年了，以前一直喜欢用 Monaco，MonoLisa，Consolas，Inconsolata 之类的字体，也会尝试一些手写字体，但是手写过于跳脱，用久了会觉得花哨；规整的字体工整，但是",
+   "published": "2026-12-17 17:10",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "Zenlayer 圣诞返现：12/17–12/31 下单，满 $10 返 $20，累计最高返 $200",
+   "url": "https://www.v2ex.com/t/1265517",
+   "summary": "V2EX promotions · 12 月 17 日到 31 日（UTC）新开的弹性云服务器（VPS）或裸金属，上面付的钱每到一档就返代金券：\r\n\r\n- 满 **$10**，返 **$20**\r\n- 满 **$100**，返 **$5",
+   "published": "2026-12-17 17:08",
    "author": "",
    "source": "a10",
    "tags": [
     "独立开发",
     "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "免费额度领取 不降智 满血纯净匿名灵活",
-   "url": "https://www.v2ex.com/t/1265181",
-   "summary": "V2EX promotions · **领导的佬留一下 方便后来的佬**\r\n\r\n分享下 **1024Proxy** 年终福利。纯正原生 ISP 住宅 IP，主打不降智、防连坐、高匿灵活。\r\n满血原生家宽 / 真·静态三不限（不限流不限速",
-   "published": "2026-12-16 15:14",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "Astra 6.3 做视频有点猛啊，Plus 的 5 小时额度都没用到一半",
-   "url": "https://www.v2ex.com/t/1265177",
-   "summary": "V2EX create · 顺便给自己写的原生剪贴板管理器 vPaste 打个广告 😂\r\n视频传到了 Github 和 B 站：\r\nGitHub ：https://github.com/Loxonl/vPaste-desktop",
-   "published": "2026-12-16 15:01",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "SeePic · 图片浏览器、图片处理工具（MacOS）[送兑换码]",
-   "url": "https://www.v2ex.com/t/1265174",
-   "summary": "V2EX create · 专业图片浏览器：不止于看图，让图片浏览、整理与处理更加高效。\r\n\r\nApp Store 下载连接：[https://apps.apple.com/cn/app/seepic/id6804842741?",
-   "published": "2026-12-16 14:56",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "开发了一个媳妇夸夸卡小程序,已经上线",
-   "url": "https://www.v2ex.com/t/1265169",
-   "summary": "V2EX create · >发现最难不是代码,是备案/认证,还要缴费 30 元.....\r\n\r\n### 功能\r\n- 可以换文案/ 上传对方看的图片.\r\n\r\n- 定时这个因为小程序限制大概率鸡肋.\r\n\r\n- 起因是最近是看 可以",
-   "published": "2026-12-16 14:47",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[抽奖送 2 个 $20 套餐] 之前开源的 Grok Bot 平替 Acestes 上线云端版了：$20/月含 $50 AI 用量 + 2 核 4G 云电脑",
-   "url": "https://www.v2ex.com/t/1265166",
-   "summary": "V2EX create · 大家好，前段时间在这里发过我开源的桌面端 Grok Bot 替代品 **Acestes Agent**（原帖：https://www.v2ex.com/t/1263152 ），当时在 3 楼问过大家：",
-   "published": "2026-12-16 14:42",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了一个 AI 海报生成器，支持生成后拆分图层、修改文字，欢迎大家试试",
-   "url": "https://www.v2ex.com/t/1265165",
-   "summary": "V2EX promotions · 最近做了一个 AI 海报生成工具，叫 AI Flyers。\r\n\r\n\r\n现在 AI 生图能力已经很强了，做一张看起来不错的海报其实挺容易的。\r\n\r\n但真正拿来用的时候，还是有几个很烦的问题：\r\n\r\n海报",
-   "published": "2026-12-16 14:38",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "受够了 Mac 自带看图，自己写了个看图 + 文件管理工具「快整理」",
-   "url": "https://www.v2ex.com/t/1265162",
-   "summary": "V2EX create · 我们平时工作要管理的文件特别多，游戏素材、设计素材，还有各种参考图，反正就是很多。系统自带的用不惯，其他工具很多，比如 eagle 啊，都用过，但是 ui 又不喜欢，所以我们就自己做了\r\n\r\n给其他人",
-   "published": "2026-12-16 14:37",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
    ],
    "media": []
   }
