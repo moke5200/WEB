@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-17 23:13",
+ "fetched_at": "2026-12-19 01:50",
  "items": [
   {
-   "title": "数据集丰富（数据集降临日 16）",
-   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "summary": "技术博客：Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments 提供了一种对表应用逐行转换的方法，用于地理编码或提取数据等",
-   "published": "2026-12-17 07:54",
+   "title": "引用 徐航",
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "summary": "技术博客：与以往从简单的MVP到大型复杂产品的构建方法不同，人工智能设计工具首先要广泛而复杂，因此需要设计者积极主动",
+   "published": "2026-12-18 16:03",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "数据集丰富 0.7a0",
-   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "summary": "技术博客：发布：datasette-enrichments 0.7a0 Datasette Enrichments 提供了一个用于丰富 Datasette 中表的平台 - 通过执行针对表中每一行的操作",
-   "published": "2026-12-17 06:37",
+   "title": "llm-openai-via-codex 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "summary": "技术博客：发布：llm-openai-via-codex 0.1a1 我修复了此插件以与最新的 LLM 版本兼容。它使用您现有的 OpenAI Codex/ChatGPT 会话来提供对",
+   "published": "2026-12-18 15:10",
    "author": "",
    "source": "a16",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "xkcd 3338：网友",
-   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-   "summary": "技术博客：xkcd 3338: 网友 今天的xkcd很漂亮，值得花一些时间（很长）。通过 Lobste.rs 标签： internet-history , xkcd , ai , Generative-ai ,",
-   "published": "2026-12-17 06:17",
+   "title": "引用吉拉德·埃德尔曼的话",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "summary": "技术博客：这里的受害者是那些不作弊的作家，他们以老式的方式选择自己的文字——也就是说，以痛苦的情感成本——然后把它们写下来，",
+   "published": "2026-12-18 08:27",
    "author": "",
    "source": "a16",
    "tags": [
@@ -40,10 +40,46 @@
    "media": []
   },
   {
-   "title": "加州棕鹈鹕",
-   "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-   "summary": "技术博客：加州棕鹈鹕，位于美国加利福尼亚州望后石港每年的这个时候，我们当地的海滩上仍然有这些美丽的鹈鹕，这是一个坏消息。海洋条件米",
-   "published": "2026-12-17 00:35",
+   "title": "英国大峡谷山脉",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "summary": "技术博客：工具：大峡谷中的英国山脉 几年前，当我参观亚利桑那州的大峡谷并俯视南缘时，我的第一个想法是思考是否",
+   "published": "2026-12-18 06:32",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "Datasette Paper，Datasette 内的协作降价文档（Datasette Advent Day 17）",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "summary": "技术博客：Datasette Paper，Datasette 内部的协作 Markdown 文档（Datasette Advent Day 17） 今天的 Datasette Advent 视频是客座演讲者的第一个视频：频繁的 coll",
+   "published": "2026-12-18 05:14",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "数据集丰富-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "summary": "技术博客：发布：datasette-enrichments-re2 0.2a0 丰富插件，用于使用 Google 的 re2 库对 SQLite 中存储的数据运行正则表达式转换。这个版本",
+   "published": "2026-12-17 09:02",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "re2-pyodide v1.1.20261208",
+   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "summary": "技术博客：Release: re2-pyodide v1.1.20261208 Google 的 re2 库提供了快速安全的正则表达式实现，旨在处理来自不受信任来源的正则表达式",
+   "published": "2026-12-17 08:42",
    "author": "",
    "source": "a16",
    "tags": [

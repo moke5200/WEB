@@ -1,12 +1,12 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-17 23:12",
+ "fetched_at": "2026-12-19 01:49",
  "items": [
   {
-   "title": "shanraisshan/克劳德代码最佳实践",
-   "url": "https://github.com/shanraisshan/claude-code-best-practice",
-   "summary": "开源项目：从vibe编码到代理工程 - 实践使克劳德完美 https://linkedin.com/in/shanraisshan claude-code-best-practice 从vibe编码到代理工程",
+   "title": "谷歌双子座/双子座技能",
+   "url": "https://github.com/google-gemini/gemini-skills",
+   "summary": "开源项目：Gemini API、SDK 和模型/代理交互的技能 https://ai.google.dev/gemini-api/docs Gemini API 技能 Gemini API、SDK 和模型交互的技能库",
    "published": "",
    "author": "",
    "source": "a06",
@@ -16,57 +16,9 @@
    "media": []
   },
   {
-   "title": "扎内里斯/乘客",
-   "url": "https://github.com/Zaneris/passenger",
-   "summary": "开源项目：一个用于 C# 和 .NET 的开源 IDE，使用 Avalonia 构建，适用于 Windows、macOS 和 Linux：Roslyn 支持的编辑器、带有热重载功能的自己的调试器、CPU 和内存分析器、XA",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源"
-   ],
-   "media": []
-  },
-  {
-   "title": "jamwithai/生产代理抹布课程",
-   "url": "https://github.com/jamwithai/production-agentic-rag-course",
-   "summary": "开源项目：The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems 学习如何从头开始构建现代人工智能系统",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源"
-   ],
-   "media": []
-  },
-  {
-   "title": "vllm-项目/vllm-ascend",
-   "url": "https://github.com/vllm-project/vllm-ascend",
-   "summary": "开源项目：社区维护华为 Ascend 上 vLLM 的硬件插件 https://docs.vllm.ai/projects/ascend vLLM Ascend Plugin |关于奥升德 |文档 |支持矩阵 | #SIG-A",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源"
-   ],
-   "media": []
-  },
-  {
-   "title": "水产安全/trivy",
-   "url": "https://github.com/aquasecurity/trivy",
-   "summary": "开源项目：在容器、Kubernetes、代码存储库、云等中查找漏洞、错误配置、秘密、SBOM https://trivy.dev 📖 Documentation Trivy ( 发音 )",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源"
-   ],
-   "media": []
-  },
-  {
-   "title": "光纤/光纤",
-   "url": "https://github.com/gofiber/fiber",
-   "summary": "开源项目：⚡️ 用 Go 编写的受 Express 启发的 Web 框架 https://go Fiber.io Fiber 是一个基于 Express 启发的 Web 框架，构建在 Fasthttp 之上，Fasthttp 是 Go 最快的 HTTP 引擎。设计",
+   "title": "commaai/openpilot",
+   "url": "https://github.com/commaai/openpilot",
+   "summary": "开源项目：openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。 https://comma.ai/openpilot openpilot openpilot 是一个",
    "published": "",
    "author": "",
    "source": "a06",

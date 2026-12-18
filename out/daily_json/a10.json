@@ -1,13 +1,52 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-17 23:13",
+ "fetched_at": "2026-12-19 01:49",
  "items": [
   {
-   "title": "云厂商 DeepSeek-v4.1-flash-1214 官 KEY 资源 输入 5 毛 输出 2 块",
-   "url": "https://www.v2ex.com/t/1265553",
-   "summary": "V2EX promotions · 云厂商 DeepSeek 官 KEY 资源 输入￥0.5 输出￥2.0 适用于个人 https://api.omymodel.net/ 有意向的联系 QQ 1066690060 获取 1 元体验金额",
-   "published": "2026-12-17 21:39",
+   "title": "开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）",
+   "url": "https://www.v2ex.com/t/1265833",
+   "summary": "V2EX create · 受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding",
+   "published": "2026-12-18 23:15",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折",
+   "url": "https://www.v2ex.com/t/1265825",
+   "summary": "V2EX create · TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。\r\n\r\n[上一帖](https://www.v2ex.com/t/1254275)",
+   "published": "2026-12-18 22:20",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一个复古文字江湖聊天室「天涯客栈」，带一键终端老板键、现代经济与策略 PK，现开放公开内测",
+   "url": "https://www.v2ex.com/t/1265823",
+   "summary": "V2EX create · 大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。\r\n\r\n体验地址：https://tiany",
+   "published": "2026-12-18 22:06",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "omp 开始卖 token plan",
+   "url": "https://www.v2ex.com/t/1265799",
+   "summary": "V2EX promotions · 官网地址 https://pass.omp.sh/\r\n\r\n价格 \r\n$29.67 every 3 months\r\n$14.99 Billed monthly\r\nStart with $60 of us",
+   "published": "2026-12-18 19:36",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +56,10 @@
    "media": []
   },
   {
-   "title": "做了个可能是 macOS 上颜值最高的风扇控制 Menubar App",
-   "url": "https://www.v2ex.com/t/1265550",
-   "summary": "V2EX create · 最近这段时间一直在看一些设计相关的书，提升自己的审美和设计思维，学以致用做了一个风扇控制 App，欢迎大家来试试。\r\n\r\nUI 主界面如下，主要的优点就是颜值和性能。\r\n\r\n![Fanito 菜单栏面",
-   "published": "2026-12-17 21:37",
+   "title": "用 Opus5.5 Extra 给我的 app 做了一个宣传片",
+   "url": "https://www.v2ex.com/t/1265797",
+   "summary": "V2EX create · https://youtu.be/M7yXg7_NIDo",
+   "published": "2026-12-18 19:30",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,171 +69,15 @@
    "media": []
   },
   {
-   "title": "给 Mearl 做了个「AI 油猴」Skill：让 Agent 看完网页 DOM 直接帮你写、试跑和修 Tampermonkey 脚本",
-   "url": "https://www.v2ex.com/t/1265549",
-   "summary": "V2EX create · 平时用油猴脚本一直有个小痛点：每次想改某个网站的布局、加个导出按钮，或者网站改版导致旧脚本挂了，都得自己 F12 翻 DOM、改代码、切回 Tampermonkey 粘贴保存、刷新看 Console ",
-   "published": "2026-12-17 21:31",
+   "title": "[开源分享] 给大家推荐我平时在 mac 上用的全免费 4MB 多的 typeless ai 语音输入法工具-Tarobird Voice-清语。",
+   "url": "https://www.v2ex.com/t/1265795",
+   "summary": "V2EX create · https://github.com/cloveric/tarobird-voice\r\n\r\n![image](https://i.postimg.cc/Twcj2k8Z/voice-1-cover.j",
+   "published": "2026-12-18 19:23",
    "author": "",
    "source": "a10",
    "tags": [
     "独立开发",
     "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "别再为了在 MCP Server 里画图，塞一个几百 MB 的 Headless Chromium + Node.js 了",
-   "url": "https://www.v2ex.com/t/1265543",
-   "summary": "V2EX create · 纯 Rust 图表库 charts-rs（现已 v2.7）是一个专为 AI Agent & MCP 打造的零浏览器渲染引擎：单个 crate 现已支持 32 种数据图表 + 8 种架构/流程图语言（共",
-   "published": "2026-12-17 20:55",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个开源 Mac 桌宠，打字时猫和狗会打拳，改用语音它俩还在打",
-   "url": "https://www.v2ex.com/t/1265542",
-   "summary": "V2EX create · 浏览器里直接玩 https://keykin.defiabell.com/ ，手机也能点。网页版只响应页面里的操作。\r\n\r\n第一版做了四个 3D 模型，按键时头和身体会晃，四肢却没什么动作。后来换成 ",
-   "published": "2026-12-17 20:41",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "C 盘只剩 3 个 G，我却一个文件都不敢删，于是写了个工具",
-   "url": "https://www.v2ex.com/t/1265540",
-   "summary": "V2EX create · 上个月 C 盘又红了。\r\n\r\n我按文件夹大小排了一遍，前几名是这些：\r\n\r\n```\r\n.cache\\huggingface        41 GB\r\n.ollama\\models          ",
-   "published": "2026-12-17 19:31",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个可审计的问数 Agent：模型只提意图，SQL 由平台编译和裁决",
-   "url": "https://www.v2ex.com/t/1265539",
-   "summary": "V2EX create · 做数据分析工具的人大概都遇到过这种场面：业务问「这个月华东为什么掉」，模型给一段 SQL，跑出来掉 18%，看着挺像那么回事。但财务口径是按 `pay_time` 归属月份、用扣掉退款和折扣的净额，实",
-   "published": "2026-12-17 19:25",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "为什么我们开源了 Mirabase：构建多 Agent 协作的共享上下文层",
-   "url": "https://www.v2ex.com/t/1265538",
-   "summary": "V2EX create · 我们近期正式开源了 Mirabase。\r\n\r\n这是一套面向多 Agent 协作网络（Agentic Network）的共享上下文基础设施，将版本化文件系统、知识库、长期记忆与 Context Comp",
-   "published": "2026-12-17 19:21",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "AI 网吧全新升级，提供 Claude Team 席位，访问 aicafe.work，给 V 友送 10 个免费试用名额，先到先得",
-   "url": "https://www.v2ex.com/t/1265535",
-   "summary": "V2EX promotions · AI 网吧的地址：aicafe.work，提供新加坡家庭网络环境和 ClaudeCode 运行环境，像网吧一样开机即用，支持按小时付费，领先的技术，敢包售后。\r\n另外我们极度重视你的数据安全，敏感数据",
-   "published": "2026-12-17 19:11",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "聊聊我做的 AI 账号比价导航站",
-   "url": "https://www.v2ex.com/t/1265533",
-   "summary": "V2EX promotions · 我是今年 5 月份开始做这个站的。当时纯粹是因为自己要找账号和各种订阅渠道，信息散在各处翻起来太麻烦，就想做个小工具自用。顺便在往上分享了一下，拿到了一些初始流量，没想到还真有不少人在用。这个站主要用",
-   "published": "2026-12-17 18:58",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "winFloat：把 windows 上的任意画面变成画中画，可能是你的下一个日常工具[不送码🤪开源]",
-   "url": "https://www.v2ex.com/t/1265529",
-   "summary": "V2EX create · ![](https://cdn.jsdelivr.net/gh/lyfZhixing/winfloat@v0.1.0/docs/assets/winfloat-01-hero-overview.gif",
-   "published": "2026-12-17 18:33",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "你用 AI 对过话、写过代码，试过亲手训一个模型吗？一个市场人花 7 分钟训出思维分身「折光 Refract-14B」（附在线试玩）",
-   "url": "https://www.v2ex.com/t/1265524",
-   "summary": "V2EX create · 你用 AI 对过话，用它改过方案、画过图，甚至让它帮你写过代码——**但你试过亲手“训”一个只属于自己的模型吗？**\r\n\r\n作为一个平时做市场与商业一线工作、并非算法科班出身的人，以前一听到“训练模型",
-   "published": "2026-12-17 18:00",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "靠近解锁 | 开源\r\nAndroid 设备自动解锁 Mac",
-   "url": "https://www.v2ex.com/t/1265520",
-   "summary": "V2EX create · 一个自用的小工具\r\npromo-poster.png https://i.imgur.com/twGpzdV.png \r\n地址：https://github.com/lei1024/proximity",
-   "published": "2026-12-17 17:19",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "基于书法的理念，自己做了套等宽编程字体，叫「梢 Mono」",
-   "url": "https://www.v2ex.com/t/1265518",
-   "summary": "V2EX create · 编程 10 多年了，以前一直喜欢用 Monaco，MonoLisa，Consolas，Inconsolata 之类的字体，也会尝试一些手写字体，但是手写过于跳脱，用久了会觉得花哨；规整的字体工整，但是",
-   "published": "2026-12-17 17:10",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "Zenlayer 圣诞返现：12/17–12/31 下单，满 $10 返 $20，累计最高返 $200",
-   "url": "https://www.v2ex.com/t/1265517",
-   "summary": "V2EX promotions · 12 月 17 日到 31 日（UTC）新开的弹性云服务器（VPS）或裸金属，上面付的钱每到一档就返代金券：\r\n\r\n- 满 **$10**，返 **$20**\r\n- 满 **$100**，返 **$5",
-   "published": "2026-12-17 17:08",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
    ],
    "media": []
   }
