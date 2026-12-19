@@ -1,61 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-19 01:49",
+ "fetched_at": "2026-12-20 02:18",
  "items": [
   {
-   "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
-   "url": "https://www.appinn.com/immich/",
-   "summary": "2026年12月18日，就在刚刚，开源、自托管照片管理工具 Immich 迎来了 4.0 大版本更新。距离 3.0 发布刚刚过去5个月。 Immich 是目前非常流行的 Google Photos 替",
-   "published": "2026-12-18 23:25",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
-   "url": "https://www.appinn.com/dearmob-iphone-manager-26/",
-   "summary": "先说一个很多人都经历过的场景：iPhone手机弹出”存储空间不足”，你打开设置一看，照片和视频占了大头。想清理，舍不得删；想备份，iCloud免费只有5GB，升级要按月付费；用",
-   "published": "2026-12-18 18:52",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "苹果进一步限制中国大陆 Apple 账户转区操作：双向 90 天冷却期",
-   "url": "https://www.appinn.com/apple-account-china-region-change-90-days/",
-   "summary": "苹果在 2026 年 12 月 15 日更新了 Apple 账户（原 Apple ID）的转区支持文档，宣布从 2027 年 1 月 21 日起，进一步限制中国大陆 Apple 账户的跨区操作。 如果",
-   "published": "2026-12-18 17:08",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "本周赛博领鸡蛋（12.18~12.24）：《沙石镇时光》《The Dark Meadow》",
-   "url": "https://www.appinn.com/eggs-261218/",
-   "summary": "本周赛博领鸡蛋 Epic 送出 2 款游戏：电脑端可领取《沙石镇时光 / My Time at Sandrock》；手机端可领取《The Dark Meadow》。 《沙石镇时光 / My Time",
-   "published": "2026-12-18 16:43",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "10 月埋雷，12 月安全更新失败，微软建议用户重装系统[Windows 11]",
-   "url": "https://www.appinn.com/windows-11-update-error-0x800f081f/",
-   "summary": "青小蛙表示也是第一次听微软说，建议重装系统的。 12 月 16 日，微软更新了 Windows 11 已知问题公告，确认今年 10 月份的一次系统更新，导致部分用户无法安装 12 月份的安全更新，甚至",
-   "published": "2026-12-18 16:02",
+   "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
+   "url": "https://www.appinn.com/motrix-2-7-1/",
+   "summary": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。当时的版本号还是 2.0.0-b",
+   "published": "2026-12-19 21:52",
    "author": "",
    "source": "a07",
    "tags": [

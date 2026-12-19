@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-19 01:49",
+ "fetched_at": "2026-12-20 02:18",
  "items": [
   {
-   "title": "开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）",
-   "url": "https://www.v2ex.com/t/1265833",
-   "summary": "V2EX create · 受够了每次新开对话、换台电脑，Claude Code / Cursor / Codex 就彻底失忆，而且市面上常见的 Agent 记忆方案动不动就要起 Docker + 向量库 + Embedding",
-   "published": "2026-12-18 23:15",
+   "title": "分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent",
+   "url": "https://www.v2ex.com/t/1265991",
+   "summary": "V2EX create · 我经常在 Mac 和远程机器上同时开着同一个项目。一个 Pi 在改代码，一个在跑测试，另一个已经回了我一句“查完了”，展开一看，它派出去的子任务还在跑。\r\n\r\n这时候我最想知道两件事。**刚才改的那份",
+   "published": "2026-12-20 01:32",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折",
-   "url": "https://www.v2ex.com/t/1265825",
-   "summary": "V2EX create · TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。\r\n\r\n[上一帖](https://www.v2ex.com/t/1254275)",
-   "published": "2026-12-18 22:20",
+   "title": "开源了 Stow 的 Rust 同步引擎，聊聊为什么自己写了离线合并逻辑",
+   "url": "https://www.v2ex.com/t/1265990",
+   "summary": "V2EX create · 做 Stow 这个任务管理工具时，有个同步问题让我决定自己写合并逻辑。两台设备离线改了同一条任务，保留两份之后，其中一台还不知道发生过冲突，接着改了几次。这几次修改该落在哪一份上？\r\n\r\n举个例子，手",
+   "published": "2026-12-20 01:28",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,23 +30,10 @@
    "media": []
   },
   {
-   "title": "做了一个复古文字江湖聊天室「天涯客栈」，带一键终端老板键、现代经济与策略 PK，现开放公开内测",
-   "url": "https://www.v2ex.com/t/1265823",
-   "summary": "V2EX create · 大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。\r\n\r\n体验地址：https://tiany",
-   "published": "2026-12-18 22:06",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "omp 开始卖 token plan",
-   "url": "https://www.v2ex.com/t/1265799",
-   "summary": "V2EX promotions · 官网地址 https://pass.omp.sh/\r\n\r\n价格 \r\n$29.67 every 3 months\r\n$14.99 Billed monthly\r\nStart with $60 of us",
-   "published": "2026-12-18 19:36",
+   "title": "阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 Ai 模型最低至 4 折 CDN3900U/P",
+   "url": "https://www.v2ex.com/t/1265983",
+   "summary": "V2EX promotions · 阿里云 7 折 腾讯云 7 折 华为云 7 折\r\n\r\n阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P\r\n\r\n谷歌云 GCP65 折 亚马逊云 AWS 新号 6",
+   "published": "2026-12-19 23:30",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +43,10 @@
    "media": []
   },
   {
-   "title": "用 Opus5.5 Extra 给我的 app 做了一个宣传片",
-   "url": "https://www.v2ex.com/t/1265797",
-   "summary": "V2EX create · https://youtu.be/M7yXg7_NIDo",
-   "published": "2026-12-18 19:30",
+   "title": "Codex 明早重置，我做了一个监控 4 大 AI 厂家额度重置信息的网站",
+   "url": "https://www.v2ex.com/t/1265982",
+   "summary": "V2EX create · https://resets.page\r\n这个域名如何？\r\n所有 AI 重置，一页掌握，Telegram 和 QQ 群组都可以订阅\r\n\r\nhttps://i.imgur.com/hAHsNRC.png",
+   "published": "2026-12-19 23:24",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,15 +56,197 @@
    "media": []
   },
   {
-   "title": "[开源分享] 给大家推荐我平时在 mac 上用的全免费 4MB 多的 typeless ai 语音输入法工具-Tarobird Voice-清语。",
-   "url": "https://www.v2ex.com/t/1265795",
-   "summary": "V2EX create · https://github.com/cloveric/tarobird-voice\r\n\r\n![image](https://i.postimg.cc/Twcj2k8Z/voice-1-cover.j",
-   "published": "2026-12-18 19:23",
+   "title": "分享一个自用 SingBox 面板",
+   "url": "https://www.v2ex.com/t/1265980",
+   "summary": "V2EX create · # [CantaBox(原 3s-ui)](https://github.com/KnifelfStudio/cantabox)\r\n\r\n轻量的 sing-box 服务端管理面板：单二进制、SQLite",
+   "published": "2026-12-19 23:11",
    "author": "",
    "source": "a10",
    "tags": [
     "独立开发",
     "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[自荐] 回声 EchoVoice：本地识别的 macOS 听写替代品，送 10 个永久激活码",
+   "url": "https://www.v2ex.com/t/1265977",
+   "summary": "V2EX create · 系统听写能用，但用久了不太顺手：说完要等、标点要自己补、字有时落不到想落的地方。我每天写东西都要说话输入，就自己写了个小工具，用了三个月，现在基本不用系统听写了。\r\n\r\n**用起来是这样的**\r\n\r\n",
+   "published": "2026-12-19 22:49",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "给我的小社区做了个「谷林」：把你正在做的项目种成一棵像素树",
+   "url": "https://www.v2ex.com/t/1265976",
+   "summary": "V2EX create · 布丁谷 https://budingu.com 前天上线后，到目前一共来了 6 个注册用户，2 个是现实中的朋友，4 个是看到帖子要邀请码加入的。\r\n\r\n人不多，但每个都是真实的。\r\n\r\n这两天想了想",
+   "published": "2026-12-19 22:39",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单",
+   "url": "https://www.v2ex.com/t/1265972",
+   "summary": "V2EX create · 用 AI 做了十几个项目后，我发现自己越来越擅长一件事——切后台。\r\n\r\n前端在 EdgeOne，API 走多吉云 CDN，后端部署在几台不同的服务器上，还有 Docker、MySQL、Redis 和",
+   "published": "2026-12-19 21:55",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[开源] Reelay: 115 网盘最佳影视助手，自动识别并转存 TG 影视",
+   "url": "https://www.v2ex.com/t/1265969",
+   "summary": "V2EX create · 趁最近 115 网盘 18 周年活动人多，宣传下自己开发并使用的开源免费项目：Reelay\r\n\r\n![image](https://imgs.derrors.cn/api/images/IMG_202",
+   "published": "2026-12-19 21:39",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "最新 deepseek 1214 免费薅",
+   "url": "https://www.v2ex.com/t/1265960",
+   "summary": "V2EX promotions · 商汤小浣熊送 12000 积分，约等于 9600 万 token 的 DeepSeek 用量\r\n\r\n先说结论：通过邀请链接注册商汤小浣熊，新用户最高能拿 12000 积分。不付费也能拿满 10000 ",
+   "published": "2026-12-19 20:30",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一个叫「墨河」的 AI 图文创作工具，想让做小红书图文这件事简单一点",
+   "url": "https://www.v2ex.com/t/1265959",
+   "summary": "V2EX create · 大家好，最近一直在折腾一个自己的产品，叫墨河（InkRiver），今天想拿出来给大家看看。\r\n\r\n地址：https://inkriver.app\r\n\r\n起初有一个很简单的想法。\r\n\r\n现在 AI 写文",
+   "published": "2026-12-19 20:27",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个英文小游戏攻略站：把原版游戏嵌进来，配了 1–10 关的摆法和剪法",
+   "url": "https://www.v2ex.com/t/1265954",
+   "summary": "V2EX create · 最近有个网页小游戏 block puzzle torture 突然火起来，韩国的作者 Hyeomgyu Arcade 做的，玩法是把固定形状的方块拖进木托盘铺满，剩下的扔进垃圾桶，后面关卡给几把剪刀，",
+   "published": "2026-12-19 19:48",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "你们的 Claude API 成本最近涨了吗？",
+   "url": "https://www.v2ex.com/t/1265953",
+   "summary": "V2EX promotions · **元启 AI** | 2026-12-19\r\n\r\n---\r\n\r\n这两天有个用户问我：他们 Claude 账单从 $300 跳到 $450，业务量根本没增加，问是怎么回事。\r\n\r\n我看了下日志数据，发",
+   "published": "2026-12-19 19:37",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一套带自动质量 CI 的开源 Awesome 目录（MCP / SEO / Skills / Games），解决大仓几千 PR 积压问题",
+   "url": "https://www.v2ex.com/t/1265951",
+   "summary": "V2EX create · 现在 GitHub 上很多头部 awesome 仓库都被 PR 淹没了：`awesome-mcp-servers` 积压 7,900+、`awesome-seo-tools` 积压 600+、`awe",
+   "published": "2026-12-19 18:58",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[茉莉 API] 注册免费送两美刀，276 个模型一个 Key，稳定的官方企业级渠道，36 个月稳定运营",
+   "url": "https://www.v2ex.com/t/1265949",
+   "summary": "V2EX promotions · 站点：https://moliapi.com\r\n\r\n\r\n充值：最低 1 美元起，按 token 计费，倍率全部公开；充得多折扣更多\r\n\r\n常用模型（同一个 Key，改 base_url 就能用）\r\ng",
+   "published": "2026-12-19 18:50",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "[开源] 跨端原生 Rust 启动器 Lumen 发了 v0.13.0（60s 演示片）：双击 Ctrl、局域网模型、剪贴板多选连贴",
+   "url": "https://www.v2ex.com/t/1265948",
+   "summary": "V2EX create · 业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（bu",
+   "published": "2026-12-19 18:45",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "自己做了个生肉漫画 AI 翻译工具 Rawless，支持整话 CBZ/ZIP/PDF 与韩漫长条漫",
+   "url": "https://www.v2ex.com/t/1265947",
+   "summary": "V2EX create · 平时追日漫和韩漫生肉的时候，用过不少现成的漫画翻译工具，但一直有几个挺难受的痛点：\r\n\r\n- 要么一上来就强迫注册、弹图形验证码；\r\n- 要么擦字太粗暴，把韩漫的发光系统框、背景网点甚至纯插画上的拟声",
+   "published": "2026-12-19 18:42",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[开源] 做了个微信桥，在微信里用电脑上的 Codex，还能拉几个 AI 一起干活",
+   "url": "https://www.v2ex.com/t/1265944",
+   "summary": "V2EX create · 我做了个开源的 MCP 工具，叫**微信桥**，用来连接个人微信和电脑上正在运行的 AI 助手。\r\n\r\n比如我在电脑上用 Codex 改代码，测试还没跑完，人要出门了。把当前这段对话连到微信，路上就能",
+   "published": "2026-12-19 18:32",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "限时特惠, CCMAX 0.6x, gemini ultra 0.4x, 满血 0 注入高缓存",
+   "url": "https://www.v2ex.com/t/1265943",
+   "summary": "V2EX promotions · claude 99%缓存, gemini ultra 95%缓存, 全都是满血 0 注入, 不挂梯子即可使用\r\n自研桌面 coding agent 客户端, 下载即用无需手动配置\r\n支持自定义各种插件",
+   "published": "2026-12-19 18:25",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
    ],
    "media": []
   }

@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-19 01:50",
+ "fetched_at": "2026-12-20 02:18",
  "items": [
   {
-   "title": "引用 徐航",
-   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "summary": "技术博客：与以往从简单的MVP到大型复杂产品的构建方法不同，人工智能设计工具首先要广泛而复杂，因此需要设计者积极主动",
-   "published": "2026-12-18 16:03",
+   "title": "搜索开放数据门户并将数据导入 Datasette（Datasette Advent Day 18）",
+   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "summary": "技术博客：搜索开放数据门户并将数据导入 Datasette（Datasette Advent 第 18 天） 今天 Datasette Advent 的两个新插件： datasette-import-from-url 提供了用于 Pasti 的 UI",
+   "published": "2026-12-19 05:31",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "llm-openai-via-codex 0.1a1",
-   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-   "summary": "技术博客：发布：llm-openai-via-codex 0.1a1 我修复了此插件以与最新的 LLM 版本兼容。它使用您现有的 OpenAI Codex/ChatGPT 会话来提供对",
-   "published": "2026-12-18 15:10",
+   "title": "数据集导入自 url 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "summary": "技术博客：发布：datasette-import-from-url 0.1a1 今天的出现视频中演示的两个新插件中的另一个。标签： 数据集",
+   "published": "2026-12-19 03:58",
    "author": "",
    "source": "a16",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "引用吉拉德·埃德尔曼的话",
-   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-   "summary": "技术博客：这里的受害者是那些不作弊的作家，他们以老式的方式选择自己的文字——也就是说，以痛苦的情感成本——然后把它们写下来，",
-   "published": "2026-12-18 08:27",
+   "title": "数据集-开放-数据-搜索 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "summary": "技术博客：发布：datasette-open-data-search 0.1a0 今天的降临视频中演示的两个新插件之一。标签： 数据集",
+   "published": "2026-12-19 03:54",
    "author": "",
    "source": "a16",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "英国大峡谷山脉",
-   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-   "summary": "技术博客：工具：大峡谷中的英国山脉 几年前，当我参观亚利桑那州的大峡谷并俯视南缘时，我的第一个想法是思考是否",
-   "published": "2026-12-18 06:32",
+   "title": "ijson-pyodide 3.6.0.post1",
+   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "summary": "技术博客：发布：ijson-pyodide 3.6.0.post1 另请参阅前几天的 re2-pyodide - ijson Python 流 JSON 解析器库在 PyPI 上还没有 WebAssembly/Pyodide 轮，所以",
+   "published": "2026-12-19 01:30",
    "author": "",
    "source": "a16",
    "tags": [
@@ -52,34 +52,10 @@
    "media": []
   },
   {
-   "title": "Datasette Paper，Datasette 内的协作降价文档（Datasette Advent Day 17）",
-   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-   "summary": "技术博客：Datasette Paper，Datasette 内部的协作 Markdown 文档（Datasette Advent Day 17） 今天的 Datasette Advent 视频是客座演讲者的第一个视频：频繁的 coll",
-   "published": "2026-12-18 05:14",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "数据集丰富-re2 0.2a0",
-   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-   "summary": "技术博客：发布：datasette-enrichments-re2 0.2a0 丰富插件，用于使用 Google 的 re2 库对 SQLite 中存储的数据运行正则表达式转换。这个版本",
-   "published": "2026-12-17 09:02",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "re2-pyodide v1.1.20261208",
-   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-   "summary": "技术博客：Release: re2-pyodide v1.1.20261208 Google 的 re2 库提供了快速安全的正则表达式实现，旨在处理来自不受信任来源的正则表达式",
-   "published": "2026-12-17 08:42",
+   "title": "数据集-不安全-根-for-all 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "summary": "技术博客：发布：datasette-unsafe-root-for-all 0.1a0 一个非常简单的 Datasette 插件 - 这是完整的实现： from datasette import hookimpl @ hookimpl def actor_from_reques",
+   "published": "2026-12-18 23:33",
    "author": "",
    "source": "a16",
    "tags": [

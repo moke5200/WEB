@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-19 01:49",
+ "fetched_at": "2026-12-20 02:18",
  "items": [
   {
-   "title": "双子座氦气",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "summary": "HN 热帖：222 分 · 双子座氦气",
+   "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+   "url": "https://github.com/the-shop/mitnc",
+   "summary": "HN 热帖：589 分 · Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
    "published": "",
    "author": "",
    "source": "a15",
@@ -17,9 +17,9 @@
    "media": []
   },
   {
-   "title": "人类的拨浪鼓语言",
-   "url": "https://github.com/anthropics/rattle",
-   "summary": "HN 热帖：202 分 · 人类的拨浪鼓语言",
+   "title": "YouTube (2025) 认为自行托管您自己的媒体被视为有害",
+   "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+   "summary": "HN 热帖：124 分 · YouTube (2025) 认为自行托管您自己的媒体被视为有害",
    "published": "",
    "author": "",
    "source": "a15",
@@ -30,9 +30,9 @@
    "media": []
   },
   {
-   "title": "带全双工视频的 GPT‑Live‑1.2",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "summary": "HN 热帖：183 分 · 带全双工视频的 GPT‑Live‑1.2",
+   "title": "人择正在成为科学自由的最大威胁之一",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "summary": "HN 热帖：943 分 · 人择正在成为科学自由的最大威胁之一",
    "published": "",
    "author": "",
    "source": "a15",
@@ -43,9 +43,9 @@
    "media": []
   },
   {
-   "title": "Libjpeg-Turbo 的未来",
-   "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-   "summary": "HN 热帖：87 分 · Libjpeg-Turbo 的未来",
+   "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "summary": "HN 热帖：257 分 · 前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
    "published": "",
    "author": "",
    "source": "a15",
@@ -56,9 +56,9 @@
    "media": []
   },
   {
-   "title": "康塔博被打败了。有多糟糕？他们也想知道",
-   "url": "https://chalmovsky.com/posts/contabo",
-   "summary": "HN 热帖：203 分 · 康塔博被打败了。有多糟糕？他们也想知道",
+   "title": "技术的浪费",
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "summary": "HN 热帖：329 分 · 技术的浪费",
    "published": "",
    "author": "",
    "source": "a15",
@@ -69,9 +69,9 @@
    "media": []
   },
   {
-   "title": "安娜档案万岁",
-   "url": "https://murugappan.com/long-live-annas-archive/",
-   "summary": "HN 热帖：725 分 · 安娜档案万岁",
+   "title": "Wix 退还了我的 com 域名转让费用，锁定了我的帐户，现在声明了所有权",
+   "url": "https://news.ycombinator.com/item?id=50962809",
+   "summary": "HN 热帖：815 分 · Wix 退还了我的 com 域名转让费用，锁定了我的帐户，现在声明了所有权",
    "published": "",
    "author": "",
    "source": "a15",
@@ -82,9 +82,9 @@
    "media": []
   },
   {
-   "title": "安娜档案馆关闭背后的讽刺",
-   "url": "https://carette.xyz/posts/money_vs_justice/",
-   "summary": "HN 热帖：213 分 · 安娜档案馆关闭背后的讽刺",
+   "title": "“全部拒绝”并没有停止对点击有效的热门网站进行跟踪",
+   "url": "https://opendingo.com/research/2026-11-popular-websites",
+   "summary": "HN 热帖：345 分 · “全部拒绝”并没有停止对点击有效的热门网站进行跟踪",
    "published": "",
    "author": "",
    "source": "a15",
@@ -95,9 +95,9 @@
    "media": []
   },
   {
-   "title": "询问 HN：HN 应该有自己的 /meet 页面吗？",
-   "url": "https://news.ycombinator.com/item?id=50950472",
-   "summary": "HN 热帖：205 分 · 询问 HN：HN 应该有自己的 /meet 页面吗？",
+   "title": "Gitlab.com 现在支持后量子 SSH 密钥",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "summary": "HN 热帖：252 分 · Gitlab.com 现在支持后量子 SSH 密钥",
    "published": "",
    "author": "",
    "source": "a15",
@@ -108,9 +108,9 @@
    "media": []
   },
   {
-   "title": "现在一切都是狗屎",
-   "url": "https://enshittification.peng.ly/",
-   "summary": "HN 热帖：758 分 · 现在一切都是狗屎",
+   "title": "问 HN：如何帮助改进开放模型？",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "summary": "HN 热帖：379 分 · 问 HN：如何帮助改进开放模型？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -121,9 +121,9 @@
    "media": []
   },
   {
-   "title": "德国批准的 ISP 保留 IP 地址",
-   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-   "summary": "HN 热帖：380 分 · 德国批准的 ISP 保留 IP 地址",
+   "title": "扩大对人工智能研究的保障",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "summary": "HN 热帖：648 分 · 扩大对人工智能研究的保障",
    "published": "",
    "author": "",
    "source": "a15",
@@ -134,9 +134,9 @@
    "media": []
   },
   {
-   "title": "谎言、该死的谎言和人工智能基准",
-   "url": "https://hamel.dev/blog/posts/benchmarks/",
-   "summary": "HN 热帖：346 分 · 谎言、该死的谎言和人工智能基准",
+   "title": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行",
+   "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+   "summary": "HN 热帖：380 分 · 《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行",
    "published": "",
    "author": "",
    "source": "a15",
@@ -147,9 +147,9 @@
    "media": []
   },
   {
-   "title": "NoModem – 5 美元 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "summary": "HN 热帖：529 分 · NoModem – 5 美元 ESP32-S3 上的 LTE：无调制解调器芯片，无 SIM 卡",
+   "title": "缪斯视频2",
+   "url": "https://dev.meta.ai/models/muse-video",
+   "summary": "HN 热帖：112 分 · 缪斯视频2",
    "published": "",
    "author": "",
    "source": "a15",
@@ -160,9 +160,9 @@
    "media": []
   },
   {
-   "title": "OpenAI Skydive 的开源约 30 MB Go 替代方案",
-   "url": "https://github.com/web-casa/divemakeup",
-   "summary": "HN 热帖：225 分 · OpenAI Skydive 的开源约 30 MB Go 替代方案",
+   "title": "Anthropic 验证的 Rattle 解析器中的三个错误",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "summary": "HN 热帖：542 分 · Anthropic 验证的 Rattle 解析器中的三个错误",
    "published": "",
    "author": "",
    "source": "a15",
@@ -173,9 +173,9 @@
    "media": []
   },
   {
-   "title": "您所在城市的黑客新闻社区",
-   "url": "https://meet.hn",
-   "summary": "HN 热帖：704 分 · 您所在城市的黑客新闻社区",
+   "title": "单 CPU 核心上 0.76 毫秒内预测下一个令牌",
+   "url": "https://arxiv.org/abs/2612.28930",
+   "summary": "HN 热帖：103 分 · 单 CPU 核心上 0.76 毫秒内预测下一个令牌",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +186,9 @@
    "media": []
   },
   {
-   "title": "Relic-Y2K 是一个新模型，其知识截止日期为 1999 年 12 月 31 日",
-   "url": "https://www.gr.inc/releases/relic",
-   "summary": "HN 热帖：124 分 · Relic-Y2K 是一个新模型，其知识截止日期为 1999 年 12 月 31 日",
+   "title": "伊米奇 v4.0",
+   "url": "https://immich.app/blog/v4.0.0-release",
+   "summary": "HN 热帖：338 分 · 伊米奇 v4.0",
    "published": "",
    "author": "",
    "source": "a15",
@@ -199,9 +199,9 @@
    "media": []
   },
   {
-   "title": "我在深圳的第一个硬件项目",
-   "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-   "summary": "HN 热帖：237 分 · 我在深圳的第一个硬件项目",
+   "title": "GTA VI 现在可以在 Linux 上以 30 FPS 运行",
+   "url": "https://portwatch-vi.xyz/",
+   "summary": "HN 热帖：651 分 · GTA VI 现在可以在 Linux 上以 30 FPS 运行",
    "published": "",
    "author": "",
    "source": "a15",
@@ -212,9 +212,9 @@
    "media": []
   },
   {
-   "title": "在机器代码级别正式验证信号的安全性",
-   "url": "https://arxiv.org/abs/2612.26424",
-   "summary": "HN 热帖：181 分 · 在机器代码级别正式验证信号的安全性",
+   "title": "路易吉·曼吉奥内 (Luigi Mangione) 被判 35 年监禁",
+   "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+   "summary": "HN 热帖：273 分 · 路易吉·曼吉奥内 (Luigi Mangione) 被判 35 年监禁",
    "published": "",
    "author": "",
    "source": "a15",
@@ -225,9 +225,9 @@
    "media": []
   },
   {
-   "title": "GCC、Clang 和 Rust 字符串排序速度呈二次方慢",
-   "url": "https://github.com/tczajka/slow-sort",
-   "summary": "HN 热帖：102 分 · GCC、Clang 和 Rust 字符串排序速度呈二次方慢",
+   "title": "缪斯微光1.5",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "summary": "HN 热帖：695 分 · 缪斯微光1.5",
    "published": "",
    "author": "",
    "source": "a15",
@@ -238,9 +238,9 @@
    "media": []
   },
   {
-   "title": "数学灾难追踪器",
-   "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-   "summary": "HN 热帖：194 分 · 数学灾难追踪器",
+   "title": "Redis 确认 GitHub 漏洞：被劫持的帐户击中了签名密钥",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "summary": "HN 热帖：344 分 · Redis 确认 GitHub 漏洞：被劫持的帐户击中了签名密钥",
    "published": "",
    "author": "",
    "source": "a15",
@@ -251,9 +251,9 @@
    "media": []
   },
   {
-   "title": "Π1：扩大物理自主的范围",
-   "url": "https://www.pi.website/blog/pi1",
-   "summary": "HN 热帖：150 分 · Π1：扩大物理自主的范围",
+   "title": "新版本的 CockroachDB 将是闭源的",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "summary": "HN 热帖：436 分 · 新版本的 CockroachDB 将是闭源的",
    "published": "",
    "author": "",
    "source": "a15",
@@ -264,9 +264,9 @@
    "media": []
   },
   {
-   "title": "已领取 Pangram 赏金",
-   "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-   "summary": "HN 热帖：295 分 · 已领取 Pangram 赏金",
+   "title": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年",
+   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "summary": "HN 热帖：155 分 · 我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年",
    "published": "",
    "author": "",
    "source": "a15",
@@ -277,9 +277,9 @@
    "media": []
   },
   {
-   "title": "macOS 安全将系统钥匙串主密钥交给任何进程",
-   "url": "https://seriot.ch/security/macos_securityd_system.html",
-   "summary": "HN 热帖：98 分 · macOS 安全将系统钥匙串主密钥交给任何进程",
+   "title": "邦戈猫",
+   "url": "https://bongo.cat/",
+   "summary": "HN 热帖：383 分 · 邦戈猫",
    "published": "",
    "author": "",
    "source": "a15",
@@ -290,9 +290,9 @@
    "media": []
   },
   {
-   "title": "人工智能公司大声说出安静的部分",
-   "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-   "summary": "HN 热帖：140 分 · 人工智能公司大声说出安静的部分",
+   "title": "显示 HN：在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "summary": "HN 热帖：393 分 · 显示 HN：在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
    "published": "",
    "author": "",
    "source": "a15",
@@ -303,9 +303,9 @@
    "media": []
   },
   {
-   "title": "Keycloak 身份验证绕过/帐户接管漏洞",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-   "summary": "HN 热帖：446 分 · Keycloak 身份验证绕过/帐户接管漏洞",
+   "title": "M 7.1 – 日本北海道东部",
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+   "summary": "HN 热帖：162 分 · M 7.1 – 日本北海道东部",
    "published": "",
    "author": "",
    "source": "a15",
@@ -316,61 +316,9 @@
    "media": []
   },
   {
-   "title": "Magnolia，在欧洲运营的免费后量子 CA",
-   "url": "https://blog.magnolia-ca.eu/hello/",
-   "summary": "HN 热帖：471 分 · Magnolia，在欧洲运营的免费后量子 CA",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "我的v1.3.0",
-   "url": "https://mojolang.org/releases/v1.3.0/",
-   "summary": "HN 热帖：157 分 · 我的v1.3.0",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Mistral 5 Nano 和闪存",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "summary": "HN 热帖：1589 分 · Mistral 5 Nano 和闪存",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "32GB DDR5 RDIMM成品现货价格下跌约38%",
-   "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
-   "summary": "HN 热帖：144 分 · 32GB DDR5 RDIMM成品现货价格下跌约38%",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "米斯塔拉5闪光",
-   "url": "https://docs.mistral.ai/models/mistral-5-flash",
-   "summary": "HN 热帖：83 分 · 米斯塔拉5闪光",
+   "title": "英国税务机构遭到黑客攻击却从未告诉 850 万人他们的数据被盗",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "summary": "HN 热帖：504 分 · 英国税务机构遭到黑客攻击却从未告诉 850 万人他们的数据被盗",
    "published": "",
    "author": "",
    "source": "a15",

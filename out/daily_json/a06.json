@@ -1,12 +1,12 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-19 01:49",
+ "fetched_at": "2026-12-20 02:18",
  "items": [
   {
-   "title": "谷歌双子座/双子座技能",
-   "url": "https://github.com/google-gemini/gemini-skills",
-   "summary": "开源项目：Gemini API、SDK 和模型/代理交互的技能 https://ai.google.dev/gemini-api/docs Gemini API 技能 Gemini API、SDK 和模型交互的技能库",
+   "title": "Leonxlnx/电影",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "summary": "开源项目：由您的编码代理指导，通过代码进行电影放映和动作设计。有声观看 · 60 秒 · 1080p60 · 字幕 · 制作人员 Cinematic v3 是一款动作设计软件",
    "published": "",
    "author": "",
    "source": "a06",
@@ -16,9 +16,45 @@
    "media": []
   },
   {
-   "title": "commaai/openpilot",
-   "url": "https://github.com/commaai/openpilot",
-   "summary": "开源项目：openpilot 是一个机器人操作系统。目前，它升级了 300 多辆支持的汽车的驾驶员辅助系统。 https://comma.ai/openpilot openpilot openpilot 是一个",
+   "title": "php/php-src",
+   "url": "https://github.com/php/php-src",
+   "summary": "开源项目：The PHP Interpreter https://www.php.net The PHP Interpreter PHP 是一种流行的通用脚本语言，特别适合 Web 开发。快速、灵活",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "统一目录/统一目录",
+   "url": "https://github.com/unitycatalog/unitycatalog",
+   "summary": "开源项目：Open, Multi-modal Catalog for Data & AI https://unitycatalog.io/ Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog 是业界唯一的通用目录",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "快速复制/模拟",
+   "url": "https://github.com/fastrepl/anarlog",
+   "summary": "开源项目：开源、本地首创的私人会议AI记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。 https://anarlog.so anarlog 本地优先，o",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "NVIDIA/物理NEMO",
+   "url": "https://github.com/NVIDIA/physicsnemo",
+   "summary": "开源项目：PhysicsNeMo 是一个开源框架，用于研究、实施、培训和部署最先进的物理 AI 模型 https://developer.nvidia.com/physicalsnemo NVID",
    "published": "",
    "author": "",
    "source": "a06",
