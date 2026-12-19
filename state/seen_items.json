@@ -13734,6 +13734,34 @@
    "source": "a02",
    "url": "https://linux.do/t/topic/3393109"
   },
+  "linux.do:3393165": {
+   "first_seen": "2026-12-20",
+   "platform": "linux.do",
+   "post_id": "3393165",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3393165"
+  },
+  "linux.do:3393176": {
+   "first_seen": "2026-12-20",
+   "platform": "linux.do",
+   "post_id": "3393176",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3393176"
+  },
+  "linux.do:3393193": {
+   "first_seen": "2026-12-20",
+   "platform": "linux.do",
+   "post_id": "3393193",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3393193"
+  },
+  "linux.do:3393202": {
+   "first_seen": "2026-12-20",
+   "platform": "linux.do",
+   "post_id": "3393202",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3393202"
+  },
   "nodeseek:https://www.nodeseek.com/post-1086417-1": {
    "first_seen": "2026-11-27",
    "platform": "nodeseek",
@@ -20313,6 +20341,146 @@
    "post_id": "",
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1142152-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142210-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142210-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142211-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142211-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142212-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142212-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142213-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142213-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142214-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142214-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142215-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142215-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142216-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142216-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142217-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142217-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142218-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142218-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142219-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142219-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142220-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142220-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142221-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142221-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142222-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142222-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142223-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142223-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142224-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142224-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142225-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142225-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142226-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142226-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142227-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142227-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142228-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142228-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1142229-1": {
+   "first_seen": "2026-12-20",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1142229-1"
   },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
@@ -30282,6 +30450,13 @@
    "source": "a03",
    "url": "https://www.smzdm.com/p/188033586"
   },
+  "smzdm:188034423": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188034423",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188034423"
+  },
   "smzdm:188038125": {
    "first_seen": "2026-12-19",
    "platform": "smzdm",
@@ -30519,6 +30694,27 @@
    "post_id": "188051673",
    "source": "a03",
    "url": "https://www.smzdm.com/p/188051673"
+  },
+  "smzdm:188054645": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188054645",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188054645"
+  },
+  "smzdm:188059205": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188059205",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188059205"
+  },
+  "smzdm:188060361": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188060361",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188060361"
   },
   "smzdm:188061633": {
    "first_seen": "2026-12-19",
@@ -31297,12 +31493,33 @@
    "source": "a03",
    "url": "https://www.smzdm.com/p/188086572"
   },
+  "smzdm:188087858": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188087858",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188087858"
+  },
+  "smzdm:188087990": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188087990",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188087990"
+  },
   "smzdm:188088265": {
    "first_seen": "2026-12-19",
    "platform": "smzdm",
    "post_id": "188088265",
    "source": "a03",
    "url": "https://www.smzdm.com/p/188088265"
+  },
+  "smzdm:188088534": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188088534",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188088534"
   },
   "smzdm:188088723": {
    "first_seen": "2026-12-19",
@@ -31346,12 +31563,26 @@
    "source": "a03",
    "url": "https://www.smzdm.com/p/188089717"
   },
+  "smzdm:188090667": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188090667",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188090667"
+  },
   "smzdm:188091701": {
    "first_seen": "2026-12-19",
    "platform": "smzdm",
    "post_id": "188091701",
    "source": "a03",
    "url": "https://www.smzdm.com/p/188091701"
+  },
+  "smzdm:188091799": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188091799",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188091799"
   },
   "smzdm:188092225": {
    "first_seen": "2026-12-19",
@@ -31570,6 +31801,55 @@
    "source": "a03",
    "url": "https://www.smzdm.com/p/188093780"
   },
+  "smzdm:188093848": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188093848",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188093848"
+  },
+  "smzdm:188097031": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188097031",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188097031"
+  },
+  "smzdm:188097068": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188097068",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188097068"
+  },
+  "smzdm:188099333": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188099333",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188099333"
+  },
+  "smzdm:188099423": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188099423",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188099423"
+  },
+  "smzdm:188100173": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188100173",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188100173"
+  },
+  "smzdm:188101569": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188101569",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188101569"
+  },
   "smzdm:188104343": {
    "first_seen": "2026-12-19",
    "platform": "smzdm",
@@ -31717,12 +31997,33 @@
    "source": "a03",
    "url": "https://www.smzdm.com/p/188104381"
   },
+  "smzdm:188104443": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188104443",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188104443"
+  },
   "smzdm:188104711": {
    "first_seen": "2026-12-20",
    "platform": "smzdm",
    "post_id": "188104711",
    "source": "a03",
    "url": "https://www.smzdm.com/p/188104711"
+  },
+  "smzdm:188105026": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188105026",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188105026"
+  },
+  "smzdm:188105047": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188105047",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188105047"
   },
   "smzdm:188107207": {
    "first_seen": "2026-12-20",
@@ -31828,6 +32129,13 @@
    "post_id": "188109790",
    "source": "a03",
    "url": "https://www.smzdm.com/p/188109790"
+  },
+  "smzdm:188109928": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188109928",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188109928"
   },
   "smzdm:188109944": {
    "first_seen": "2026-12-20",
@@ -32094,6 +32402,237 @@
    "post_id": "188110964",
    "source": "a03",
    "url": "https://www.smzdm.com/p/188110964"
+  },
+  "smzdm:188113602": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113602",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113602"
+  },
+  "smzdm:188113603": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113603",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113603"
+  },
+  "smzdm:188113604": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113604",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113604"
+  },
+  "smzdm:188113605": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113605",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113605"
+  },
+  "smzdm:188113606": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113606",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113606"
+  },
+  "smzdm:188113608": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113608",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113608"
+  },
+  "smzdm:188113609": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113609",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113609"
+  },
+  "smzdm:188113610": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113610",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113610"
+  },
+  "smzdm:188113611": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113611",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113611"
+  },
+  "smzdm:188113612": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113612",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113612"
+  },
+  "smzdm:188113613": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113613",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113613"
+  },
+  "smzdm:188113616": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113616",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113616"
+  },
+  "smzdm:188113632": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113632",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113632"
+  },
+  "smzdm:188113633": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113633",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113633"
+  },
+  "smzdm:188113645": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113645",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113645"
+  },
+  "smzdm:188113680": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113680",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113680"
+  },
+  "smzdm:188113732": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113732",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113732"
+  },
+  "smzdm:188113748": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113748",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113748"
+  },
+  "smzdm:188113750": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113750",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113750"
+  },
+  "smzdm:188113751": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113751",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113751"
+  },
+  "smzdm:188113752": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113752",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113752"
+  },
+  "smzdm:188113753": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113753",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113753"
+  },
+  "smzdm:188113754": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113754",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113754"
+  },
+  "smzdm:188113755": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113755",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113755"
+  },
+  "smzdm:188113756": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113756",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113756"
+  },
+  "smzdm:188113757": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113757",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113757"
+  },
+  "smzdm:188113758": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113758",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113758"
+  },
+  "smzdm:188113760": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113760",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113760"
+  },
+  "smzdm:188113762": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113762",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113762"
+  },
+  "smzdm:188113764": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113764",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113764"
+  },
+  "smzdm:188113765": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113765",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113765"
+  },
+  "smzdm:188113766": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113766",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113766"
+  },
+  "smzdm:188113767": {
+   "first_seen": "2026-12-20",
+   "platform": "smzdm",
+   "post_id": "188113767",
+   "source": "a03",
+   "url": "https://www.smzdm.com/p/188113767"
   },
   "sspai:103701": {
    "first_seen": "2026-12-07",
@@ -35190,6 +35729,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-20 02:18",
+ "updated": "2026-12-20 06:10",
  "version": 1
 }
