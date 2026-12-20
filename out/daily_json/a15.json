@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-20 02:18",
+ "fetched_at": "2026-12-21 06:26",
  "items": [
   {
-   "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
-   "url": "https://github.com/the-shop/mitnc",
-   "summary": "HN 热帖：589 分 · Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+   "title": "我收到了每个人的双子座聊天标题的实时动态",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "summary": "HN 热帖：165 分 · 我收到了每个人的双子座聊天标题的实时动态",
    "published": "",
    "author": "",
    "source": "a15",
@@ -17,9 +17,9 @@
    "media": []
   },
   {
-   "title": "YouTube (2025) 认为自行托管您自己的媒体被视为有害",
-   "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-   "summary": "HN 热帖：124 分 · YouTube (2025) 认为自行托管您自己的媒体被视为有害",
+   "title": "3FS：高性能分布式文件系统",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "summary": "HN 热帖：211 分 · 3FS：高性能分布式文件系统",
    "published": "",
    "author": "",
    "source": "a15",
@@ -30,9 +30,9 @@
    "media": []
   },
   {
-   "title": "人择正在成为科学自由的最大威胁之一",
-   "url": "https://twitter.com/mark_k/status/2134189805395120497",
-   "summary": "HN 热帖：943 分 · 人择正在成为科学自由的最大威胁之一",
+   "title": "一个 17 年前的 macOS bug",
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "summary": "HN 热帖：106 分 · 一个 17 年前的 macOS bug",
    "published": "",
    "author": "",
    "source": "a15",
@@ -43,9 +43,9 @@
    "media": []
   },
   {
-   "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "summary": "HN 热帖：257 分 · 前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+   "title": "吃蓝莓会增加流向与认知相关的大脑区域的血流量",
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+   "summary": "HN 热帖：162 分 · 吃蓝莓会增加流向与认知相关的大脑区域的血流量",
    "published": "",
    "author": "",
    "source": "a15",
@@ -56,9 +56,9 @@
    "media": []
   },
   {
-   "title": "技术的浪费",
-   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-   "summary": "HN 热帖：329 分 · 技术的浪费",
+   "title": "已经太晚了",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "summary": "HN 热帖：648 分 · 已经太晚了",
    "published": "",
    "author": "",
    "source": "a15",
@@ -69,9 +69,9 @@
    "media": []
   },
   {
-   "title": "Wix 退还了我的 com 域名转让费用，锁定了我的帐户，现在声明了所有权",
-   "url": "https://news.ycombinator.com/item?id=50962809",
-   "summary": "HN 热帖：815 分 · Wix 退还了我的 com 域名转让费用，锁定了我的帐户，现在声明了所有权",
+   "title": "问 HN：您对 2027 年有何预测？",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "summary": "HN 热帖：265 分 · 问 HN：您对 2027 年有何预测？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -82,9 +82,9 @@
    "media": []
   },
   {
-   "title": "“全部拒绝”并没有停止对点击有效的热门网站进行跟踪",
-   "url": "https://opendingo.com/research/2026-11-popular-websites",
-   "summary": "HN 热帖：345 分 · “全部拒绝”并没有停止对点击有效的热门网站进行跟踪",
+   "title": "Show HN：打开51个直接取消链接列表和退款纠纷脚本",
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "summary": "HN 热帖：128 分 · Show HN：打开51个直接取消链接列表和退款纠纷脚本",
    "published": "",
    "author": "",
    "source": "a15",
@@ -95,9 +95,9 @@
    "media": []
   },
   {
-   "title": "Gitlab.com 现在支持后量子 SSH 密钥",
-   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-   "summary": "HN 热帖：252 分 · Gitlab.com 现在支持后量子 SSH 密钥",
+   "title": "问 HN：人工智能的未来？",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "summary": "HN 热帖：144 分 · 问 HN：人工智能的未来？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -108,9 +108,9 @@
    "media": []
   },
   {
-   "title": "问 HN：如何帮助改进开放模型？",
-   "url": "https://news.ycombinator.com/item?id=50960937",
-   "summary": "HN 热帖：379 分 · 问 HN：如何帮助改进开放模型？",
+   "title": "阻止来自您网站的人为流量",
+   "url": "https://github.com/LEXUGE/robotic",
+   "summary": "HN 热帖：1306 分 · 阻止来自您网站的人为流量",
    "published": "",
    "author": "",
    "source": "a15",
@@ -121,9 +121,9 @@
    "media": []
   },
   {
-   "title": "扩大对人工智能研究的保障",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "summary": "HN 热帖：648 分 · 扩大对人工智能研究的保障",
+   "title": "Cloudflare 会阻止试图避免被指纹识别的用户",
+   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "summary": "HN 热帖：601 分 · Cloudflare 会阻止试图避免被指纹识别的用户",
    "published": "",
    "author": "",
    "source": "a15",
@@ -134,9 +134,9 @@
    "media": []
   },
   {
-   "title": "《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行",
-   "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-   "summary": "HN 热帖：380 分 · 《赛博朋克 2077》可在 M5 Max MacBook 上的 Linux 上以 70 fps 的速度运行",
+   "title": "美国在牛奶、牛肉中发现永久化学物质、污水污泥；淡化风险",
+   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+   "summary": "HN 热帖：323 分 · 美国在牛奶、牛肉中发现永久化学物质、污水污泥；淡化风险",
    "published": "",
    "author": "",
    "source": "a15",
@@ -147,9 +147,9 @@
    "media": []
   },
   {
-   "title": "缪斯视频2",
-   "url": "https://dev.meta.ai/models/muse-video",
-   "summary": "HN 热帖：112 分 · 缪斯视频2",
+   "title": "40C3 – 日程日历",
+   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+   "summary": "HN 热帖：194 分 · 40C3 – 日程日历",
    "published": "",
    "author": "",
    "source": "a15",
@@ -160,9 +160,9 @@
    "media": []
   },
   {
-   "title": "Anthropic 验证的 Rattle 解析器中的三个错误",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "summary": "HN 热帖：542 分 · Anthropic 验证的 Rattle 解析器中的三个错误",
+   "title": "谷歌确认广泛搜索结果需要登录",
+   "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+   "summary": "HN 热帖：123 分 · 谷歌确认广泛搜索结果需要登录",
    "published": "",
    "author": "",
    "source": "a15",
@@ -173,9 +173,9 @@
    "media": []
   },
   {
-   "title": "单 CPU 核心上 0.76 毫秒内预测下一个令牌",
-   "url": "https://arxiv.org/abs/2612.28930",
-   "summary": "HN 热帖：103 分 · 单 CPU 核心上 0.76 毫秒内预测下一个令牌",
+   "title": "Show HN：一个可以深入兔子洞的网络浏览器",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "summary": "HN 热帖：377 分 · Show HN：一个可以深入兔子洞的网络浏览器",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +186,9 @@
    "media": []
   },
   {
-   "title": "伊米奇 v4.0",
-   "url": "https://immich.app/blog/v4.0.0-release",
-   "summary": "HN 热帖：338 分 · 伊米奇 v4.0",
+   "title": "TypeScript 的新 Content Mapper API 意义重大",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "summary": "HN 热帖：510 分 · TypeScript 的新 Content Mapper API 意义重大",
    "published": "",
    "author": "",
    "source": "a15",
@@ -199,9 +199,9 @@
    "media": []
   },
   {
-   "title": "GTA VI 现在可以在 Linux 上以 30 FPS 运行",
-   "url": "https://portwatch-vi.xyz/",
-   "summary": "HN 热帖：651 分 · GTA VI 现在可以在 Linux 上以 30 FPS 运行",
+   "title": "AMD 的 Venice SoC：畅游数据运河",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "summary": "HN 热帖：98 分 · AMD 的 Venice SoC：畅游数据运河",
    "published": "",
    "author": "",
    "source": "a15",
@@ -212,9 +212,9 @@
    "media": []
   },
   {
-   "title": "路易吉·曼吉奥内 (Luigi Mangione) 被判 35 年监禁",
-   "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
-   "summary": "HN 热帖：273 分 · 路易吉·曼吉奥内 (Luigi Mangione) 被判 35 年监禁",
+   "title": "最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "summary": "HN 热帖：467 分 · 最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
    "published": "",
    "author": "",
    "source": "a15",
@@ -225,9 +225,9 @@
    "media": []
   },
   {
-   "title": "缪斯微光1.5",
-   "url": "https://dev.meta.ai/models/muse-glimmer",
-   "summary": "HN 热帖：695 分 · 缪斯微光1.5",
+   "title": "Show HN：ESP-DECT，5 美元 ESP32-S3 上的 DECT 基站，无 DECT 芯片",
+   "url": "https://github.com/gianklug/esp-dect",
+   "summary": "HN 热帖：148 分 · Show HN：ESP-DECT，5 美元 ESP32-S3 上的 DECT 基站，无 DECT 芯片",
    "published": "",
    "author": "",
    "source": "a15",
@@ -238,9 +238,9 @@
    "media": []
   },
   {
-   "title": "Redis 确认 GitHub 漏洞：被劫持的帐户击中了签名密钥",
-   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-   "summary": "HN 热帖：344 分 · Redis 确认 GitHub 漏洞：被劫持的帐户击中了签名密钥",
+   "title": "Claudnt：拒绝所有请求的聊天机器人",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "summary": "HN 热帖：382 分 · Claudnt：拒绝所有请求的聊天机器人",
    "published": "",
    "author": "",
    "source": "a15",
@@ -251,9 +251,9 @@
    "media": []
   },
   {
-   "title": "新版本的 CockroachDB 将是闭源的",
-   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-   "summary": "HN 热帖：436 分 · 新版本的 CockroachDB 将是闭源的",
+   "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "summary": "HN 热帖：86 分 · OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
    "published": "",
    "author": "",
    "source": "a15",
@@ -264,9 +264,9 @@
    "media": []
   },
   {
-   "title": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年",
-   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-   "summary": "HN 热帖：155 分 · 我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年",
+   "title": "Birch 和 Swinnerton-Dyer 对于 Q 上的椭圆曲线的秩猜想",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "summary": "HN 热帖：373 分 · Birch 和 Swinnerton-Dyer 对于 Q 上的椭圆曲线的秩猜想",
    "published": "",
    "author": "",
    "source": "a15",
@@ -277,9 +277,9 @@
    "media": []
   },
   {
-   "title": "邦戈猫",
-   "url": "https://bongo.cat/",
-   "summary": "HN 热帖：383 分 · 邦戈猫",
+   "title": "他妈的达里奥阿莫代",
+   "url": "https://fuckdarioamodei.com",
+   "summary": "HN 热帖：186 分 · 他妈的达里奥阿莫代",
    "published": "",
    "author": "",
    "source": "a15",
@@ -290,9 +290,9 @@
    "media": []
   },
   {
-   "title": "显示 HN：在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
-   "url": "https://github.com/V3sr/chonk.cpp",
-   "summary": "HN 热帖：393 分 · 显示 HN：在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
+   "title": "不支付 Claude API 费率",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "summary": "HN 热帖：948 分 · 不支付 Claude API 费率",
    "published": "",
    "author": "",
    "source": "a15",
@@ -303,22 +303,9 @@
    "media": []
   },
   {
-   "title": "M 7.1 – 日本北海道东部",
-   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-   "summary": "HN 热帖：162 分 · M 7.1 – 日本北海道东部",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "英国税务机构遭到黑客攻击却从未告诉 850 万人他们的数据被盗",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "summary": "HN 热帖：504 分 · 英国税务机构遭到黑客攻击却从未告诉 850 万人他们的数据被盗",
+   "title": "SSHush – 策略感知的 SSH 代理",
+   "url": "https://sshu.sh/",
+   "summary": "HN 热帖：92 分 · SSHush – 策略感知的 SSH 代理",
    "published": "",
    "author": "",
    "source": "a15",

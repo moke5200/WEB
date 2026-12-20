@@ -1,12 +1,12 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-20 02:18",
+ "fetched_at": "2026-12-21 06:26",
  "items": [
   {
-   "title": "Leonxlnx/电影",
-   "url": "https://github.com/Leonxlnx/cinetic",
-   "summary": "开源项目：由您的编码代理指导，通过代码进行电影放映和动作设计。有声观看 · 60 秒 · 1080p60 · 字幕 · 制作人员 Cinematic v3 是一款动作设计软件",
+   "title": "谷歌/GNM",
+   "url": "https://github.com/google/GNM",
+   "summary": "开源项目：一个开放的参数化人体模型和感知堆栈生态系统，从 GNM Head 开始。 https://google.github.io/GNM/ GNM：生成人体测量模型和生态系统 [",
    "published": "",
    "author": "",
    "source": "a06",
@@ -16,9 +16,9 @@
    "media": []
   },
   {
-   "title": "php/php-src",
-   "url": "https://github.com/php/php-src",
-   "summary": "开源项目：The PHP Interpreter https://www.php.net The PHP Interpreter PHP 是一种流行的通用脚本语言，特别适合 Web 开发。快速、灵活",
+   "title": "病态的33/特工-真棒-技能",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "summary": "开源项目：3,823+可重用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件",
    "published": "",
    "author": "",
    "source": "a06",
@@ -28,9 +28,9 @@
    "media": []
   },
   {
-   "title": "统一目录/统一目录",
-   "url": "https://github.com/unitycatalog/unitycatalog",
-   "summary": "开源项目：Open, Multi-modal Catalog for Data & AI https://unitycatalog.io/ Unity Catalog: Open, Multimodal Catalog for Data, AI & Context Unity Catalog 是业界唯一的通用目录",
+   "title": "HiveForensics-AI/knolo-core",
+   "url": "https://github.com/HiveForensics-AI/knolo-core",
+   "summary": "开源项目：人工智能代理用于相互共享知识的开放框架。将知识打包到可移植的、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，",
    "published": "",
    "author": "",
    "source": "a06",
@@ -40,9 +40,9 @@
    "media": []
   },
   {
-   "title": "快速复制/模拟",
-   "url": "https://github.com/fastrepl/anarlog",
-   "summary": "开源项目：开源、本地首创的私人会议AI记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。 https://anarlog.so anarlog 本地优先，o",
+   "title": "安蒂雷兹/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "summary": "开源项目：DeepSeek 4 Flash 和 PRO 本地推理引擎，适用于 Metal、CUDA 和 ROCm DwarfStar 旨在成为在消费类硬件（t",
    "published": "",
    "author": "",
    "source": "a06",
@@ -52,9 +52,45 @@
    "media": []
   },
   {
-   "title": "NVIDIA/物理NEMO",
-   "url": "https://github.com/NVIDIA/physicsnemo",
-   "summary": "开源项目：PhysicsNeMo 是一个开源框架，用于研究、实施、培训和部署最先进的物理 AI 模型 https://developer.nvidia.com/physicalsnemo NVID",
+   "title": "0x4m4/hexstrike-ai",
+   "url": "https://github.com/0x4m4/hexstrike-ai",
+   "summary": "开源项目：HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动化渗透测试、漏洞测试",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "seemoo 实验室/openhaystack",
+   "url": "https://github.com/seemoo-lab/openhaystack",
+   "summary": "开源项目：立即构建您自己的“AirTags”🏷！通过 Apple 庞大的“查找我的”网络跟踪个人蓝牙设备的框架。 https://owlink.org OpenHaystack OpenHaystack 是一个框架",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "伊米奇应用程序/伊米奇",
+   "url": "https://github.com/immich-app/immich",
+   "summary": "开源项目：高性能自托管照片和视频管理解决方案。 https://immich.app 高性能自托管照片和视频管理解决方案 Català Español Français I",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "summary": "开源项目：\"Vibe-Trading: Your Personal Trading Agent\" https://vibetrading.wiki/ English | 中文 | 日本语 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent",
    "published": "",
    "author": "",
    "source": "a06",

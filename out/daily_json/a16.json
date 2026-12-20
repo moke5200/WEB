@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-20 02:18",
+ "fetched_at": "2026-12-21 06:26",
  "items": [
   {
-   "title": "搜索开放数据门户并将数据导入 Datasette（Datasette Advent Day 18）",
-   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-   "summary": "技术博客：搜索开放数据门户并将数据导入 Datasette（Datasette Advent 第 18 天） 今天 Datasette Advent 的两个新插件： datasette-import-from-url 提供了用于 Pasti 的 UI",
-   "published": "2026-12-19 05:31",
+   "title": "datasette.io（以及 Datasette 降临日历）如何构建在 Datasette 之上（降临日 19）",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "summary": "技术博客：Datasette.io（以及 Datasette 降临日历）如何构建在 Datasette 之上（Advent Day 19）幕后花絮，了解 datasette.io 如何在 Datasette 之上运行，如何在 Datasette 之上构建",
+   "published": "2026-12-20 07:56",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,46 +16,10 @@
    "media": []
   },
   {
-   "title": "数据集导入自 url 0.1a1",
-   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-   "summary": "技术博客：发布：datasette-import-from-url 0.1a1 今天的出现视频中演示的两个新插件中的另一个。标签： 数据集",
-   "published": "2026-12-19 03:58",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "数据集-开放-数据-搜索 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-   "summary": "技术博客：发布：datasette-open-data-search 0.1a0 今天的降临视频中演示的两个新插件之一。标签： 数据集",
-   "published": "2026-12-19 03:54",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "ijson-pyodide 3.6.0.post1",
-   "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-   "summary": "技术博客：发布：ijson-pyodide 3.6.0.post1 另请参阅前几天的 re2-pyodide - ijson Python 流 JSON 解析器库在 PyPI 上还没有 WebAssembly/Pyodide 轮，所以",
-   "published": "2026-12-19 01:30",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "数据集-不安全-根-for-all 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "summary": "技术博客：发布：datasette-unsafe-root-for-all 0.1a0 一个非常简单的 Datasette 插件 - 这是完整的实现： from datasette import hookimpl @ hookimpl def actor_from_reques",
-   "published": "2026-12-18 23:33",
+   "title": "引用 Maciej Cegłowski 的话",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "summary": "技术博客：在工作中使用人工智能编码助手的参与者和仅通过文本与其交互的参与者之间存在明显的分歧。任何编写代码或按摩的人",
+   "published": "2026-12-20 05:53",
    "author": "",
    "source": "a16",
    "tags": [

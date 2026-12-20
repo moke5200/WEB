@@ -1,12 +1,12 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-12-21 02:14",
+ "fetched_at": "2026-12-21 06:26",
  "items": [
   {
-   "title": "【NQ】DDPS CDN77, 4335 JPY / YEAR",
-   "url": "https://www.nodeseek.com/post-1144054-1",
-   "summary": "国际互联优秀，IP质量似乎不那么好了，不过依然领先一般落地。💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m158.51.*.*[0m[4mhttps://gi",
+   "title": "vibe项目有一个缺点，项目维持久了变动太多次的话，人根本看不懂哪些代码哪些配置文件是干嘛的",
+   "url": "https://www.nodeseek.com/post-1144109-1",
+   "summary": "Vibe项目有一个缺点：项目维持久了、变动太多次的话，人根本看不懂哪些代码、哪些配置文件是干嘛的，导致只能用AI去看，再和AI一个一个去对。但有些bug非常刁钻，AI都看不出来，但是人一眼能（直觉？）发现。屎山太高，一个一个排查累个半死，折腾了我四个小时没睡……这种原因是不是我没做好版本管理？很麻",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -16,9 +16,9 @@
    "media": []
   },
   {
-   "title": "飞机账号id：11112722 老号8位2014年的 卖一下",
-   "url": "https://www.nodeseek.com/post-1144053-1",
-   "summary": "挺好看的号豹子开头，388r卖一下",
+   "title": "12.19日抽奖基本发放完毕，最后一人尽快登录授权邮箱，否则搜不到到你",
+   "url": "https://www.nodeseek.com/post-1144108-1",
+   "summary": "@elevation",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -28,9 +28,9 @@
    "media": []
   },
   {
-   "title": "【收】T-Mobile 3刀卡和Ultra Mobile紫卡",
-   "url": "https://www.nodeseek.com/post-1144052-1",
-   "summary": "只要实体最好已激活带价来",
+   "title": "今天的事情 发现一个巨坑",
+   "url": "https://www.nodeseek.com/post-1144107-1",
+   "summary": "ai如果出点问题，你可能就被搞死，如果他神经出点问题就好比有了车的方便就有了出车祸",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -40,9 +40,9 @@
    "media": []
   },
   {
-   "title": "「NQ留档」Bero Ryzen9950X 4c16g 99€/yr",
-   "url": "https://www.nodeseek.com/post-1144049-1",
-   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m94.249.*.*[0m[4mhttps://github.com/ningyvu/HardwareQuali",
+   "title": "有用 Sub2 反代 Plus / Team 日抛的佬吗？你们速度咋样？",
+   "url": "https://www.nodeseek.com/post-1144105-1",
+   "summary": "最近折腾了一下Sub2，接的都是Plus和Team的日抛号，但是用起来感觉特别慢本地部署试过了，自己VPS上搭的也试过了，两边都很慢，体验属实有点难受想问问各位佬：日抛号本身就这么慢吗？长期号会好点吗跟服务器线路、出口ip质量关系大不大还是说Sub2有什么配置需要调优有没有同样玩法的佬，分享一下你们的实际使用体验，",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -52,32 +52,8 @@
    "media": []
   },
   {
-   "title": "有什么办法 lighsail提额",
-   "url": "https://www.nodeseek.com/post-1144047-1",
-   "summary": "买一个4c16gb也买不了cpu是够了还是买不了",
-   "published": "Sun, 20 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "是去找gptpro拼车，还是在上两个gpt team的号呢",
-   "url": "https://www.nodeseek.com/post-1144046-1",
-   "summary": "兄弟们，在纠结上200的4人车，还是再整两个gptteam的号用着算了。p.s手上已经有一个499里拉的plus了",
-   "published": "Sun, 20 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "看到个有意思的",
-   "url": "https://www.nodeseek.com/post-1144045-1",
+   "title": "气的牙痒 ChatGPT 牺牲睡觉的时间",
+   "url": "https://www.nodeseek.com/post-1144104-1",
    "summary": "",
    "published": "Sun, 20 Dec 2026",
    "author": "",
@@ -88,9 +64,9 @@
    "media": []
   },
   {
-   "title": "alibabacloud的注册 我过不了这个验证 太奇葩了",
-   "url": "https://www.nodeseek.com/post-1144044-1",
-   "summary": "就是拖鼠标按顺序选（填手机号之后）我按正确顺序连线10多次没过服了求经验",
+   "title": "很多人\"感觉\"Codex额度变少，",
+   "url": "https://www.nodeseek.com/post-1144103-1",
+   "summary": "如果觉得额度明显有变化，可以下载个查看用量的工具，或者让AI自己看本地日志，Plusteam5小时额度大概是17刀左右，周额度120刀左右，pro10x是plus的10倍也就是1200刀，pro20x50x也是各自倍数的额度，大家可以对照一下，这里说的额度都是6.3astra",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -100,9 +76,9 @@
    "media": []
   },
   {
-   "title": "用1password/自建的人，有什么好？不如apple自带的密码管理，或者google好像也有",
-   "url": "https://www.nodeseek.com/post-1144043-1",
-   "summary": "至于自建的我觉得更是纯无聊这东西主要就是安全性和稳定性，你自建我不知道你咋想的",
+   "title": "这样是不是能减少A/封号",
+   "url": "https://www.nodeseek.com/post-1144102-1",
+   "summary": "Claude帮助页8461763那张支持地区名单里，没有内地、香港、澳门。绑卡秒封那种，再对一下付款这头：卡的发行国、账单地址最好都落在名单里，两边同一个国家（帮助页9402418）。",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -112,9 +88,9 @@
    "media": []
   },
   {
-   "title": "esim推荐",
-   "url": "https://www.nodeseek.com/post-1144042-1",
-   "summary": "有没有好用的esim推荐，用来接码",
+   "title": "什么ChatGPT 神经错乱一样 翻来覆去的",
+   "url": "https://www.nodeseek.com/post-1144101-1",
+   "summary": "",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -124,9 +100,9 @@
    "media": []
   },
   {
-   "title": "wawo的v6 晚高峰会被QOS吗？或者 所有网络的v6 会被QOS吗",
-   "url": "https://www.nodeseek.com/post-1144041-1",
-   "summary": "v6的白天和晚高峰是不是一样的，不会被QOS",
+   "title": "我发现只要骂ChatGPT 他就装死了 或者真是沙比了",
+   "url": "https://www.nodeseek.com/post-1144100-1",
+   "summary": "逻辑差的不行，一个简单问题解决不了把我绕死骂了一句故意给你绕路",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -136,9 +112,9 @@
    "media": []
   },
   {
-   "title": "出学生认证号 已过反重力",
-   "url": "https://www.nodeseek.com/post-1144039-1",
-   "summary": "90认证成功成品号保首登保反重力首登",
+   "title": "需要购买，有没有便宜",
+   "url": "https://www.nodeseek.com/post-1144099-1",
+   "summary": "选套餐→付款周期选Monthly（月付）→机房选Tokyo/Osaka（日本）→系统选Debian12或Ubuntu24.04",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -148,9 +124,9 @@
    "media": []
   },
   {
-   "title": "dmit大妈最近怎么样了。要跑路了吗",
-   "url": "https://www.nodeseek.com/post-1144038-1",
-   "summary": "先是LAX.AN4.EB.WEE电信丢包成狗，说是联通电信跨网问题，快2个月还没好，然后是154强制清退179段IP，现在又是LAX区域I/O异常，约12%客户受影响大妈最近几个月频繁出问题，要跑路了吗",
+   "title": "【收】深夜随缘在线收台美西落地机，预算100R月付",
+   "url": "https://www.nodeseek.com/post-1144098-1",
+   "summary": "要求IP干净一点，不能谷歌送中和meta送中，各大网站别老弹盾纯个人美西方向日常使用，拼车就算了哈美西方向目前有瓦工和大妈，有好的方案也可以给详细讲下，有干货可以给发🧧哈哈",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -160,9 +136,9 @@
    "media": []
   },
   {
-   "title": "Sheerid学生优惠认证依旧拿下【4】账号",
-   "url": "https://www.nodeseek.com/post-1144037-1",
-   "summary": "上一贴（连过6个Sheerid）发的很多人问，但是我不代过认证。因为我每天时间有限，没法随时联系提取Sheerid链接，而且高权重Gmail账号更容易过认证，所以只做成品号。不卷低价，没意思。美区学生认证成品号110R（不含订阅）。你得到的：账号---密码---2FA",
+   "title": "求PT盒子推荐",
+   "url": "https://www.nodeseek.com/post-1144097-1",
+   "summary": "玩PT，上行被玩废了，现在宽带注销换号重装。不敢用家里云玩PT了。求推荐个盒子。",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -172,9 +148,9 @@
    "media": []
   },
   {
-   "title": "招行万事达套GOOGLEPAY订阅GPTPLUS时拒付",
-   "url": "https://www.nodeseek.com/post-1144036-1",
-   "summary": "我看论坛好多都可以支付是风控突然变严了吗？后面还是用了苹果礼品卡订阅",
+   "title": "[NQ] ppflight global s1",
+   "url": "https://www.nodeseek.com/post-1144096-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m140.235.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",
@@ -184,9 +160,69 @@
    "media": []
   },
   {
-   "title": "新版搜狗输入法这个候选拼音怎么取消啊！！！",
-   "url": "https://www.nodeseek.com/post-1144035-1",
-   "summary": "例如这种，开启模糊音后打字就会出现zhuzai这种拼音，就好像拼音纠正一样，但是新版没有这个什么纠正的选项！！！！！！真的不知道搜狗在做什么，为此换了微信输入法，但确实有些功能还是搜狗好用，又换回来了，真的好烦！",
+   "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+   "url": "https://www.nodeseek.com/post-1144095-1",
+   "summary": "BerkeleyRDI以PHP2Shell（2026年10月披露的两个PHP关键漏洞之一CVE-2026-109619）为案例，测试AI智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。全文：https://aicove.net/news/20261220-f1661eb787eb更多资讯请访",
+   "published": "Sun, 20 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "感觉gpt额度缩水了",
+   "url": "https://www.nodeseek.com/post-1144093-1",
+   "summary": "6.3刚上的时候pro100开xhigh猛猛登可以用三天，昨天重置之后开中推理并发才两三个一天就搞掉50%，难顶啊",
+   "published": "Sun, 20 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "有没有手套推荐",
+   "url": "https://www.nodeseek.com/post-1144091-1",
+   "summary": "主要用来打电脑用的，手太冷了，有没有推荐的款式，比如说那个半指手套适合吗，哪家做的比较好?",
+   "published": "Sun, 20 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "实测gpt降智了",
+   "url": "https://www.nodeseek.com/post-1144089-1",
+   "summary": "",
+   "published": "Sun, 20 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "[测评] Google Flow 创作台实测：Veo 3.1 原生4K音画同轨 + Nano Banana 3 14图锁脸横向对比 Muse 2 与可灵即梦",
+   "url": "https://www.nodeseek.com/post-1144088-1",
+   "summary": "最近用手头写代码的GoogleAIUltra订阅深度测了一轮谷歌的GoogleFlow综合创作台（Veo3.1+NanoBanana3+Lyria4），顺手把实测体感和市面几家主流方案（MetaMuse2、可灵/即梦、GPT生图）做个横向记录，给平时折腾AIGC视频和图像工作流的佬做个参考。1.视频生成：Veo3.",
+   "published": "Sun, 20 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "[NQ] 干杯云 AT&T商业宽带PRO · 网关升级版 · CORONA-5 轻量版 ip质量复测",
+   "url": "https://www.nodeseek.com/post-1144087-1",
+   "summary": "💻基本信息[31;1m未检测基本信息[33;0m\\:..:/\\``._________.''/\\/.--.--,/.':..':.\\/__:/|'::'.'::'|//|`.._..'|//|.''.|/___-_-,|.\\\\//.|//|''\\.;;,/'|`==|:==:|`..':-._____.-:`''",
    "published": "Sun, 20 Dec 2026",
    "author": "",
    "source": "a09",

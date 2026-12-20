@@ -1,13 +1,49 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-20 02:18",
+ "fetched_at": "2026-12-21 06:26",
  "items": [
   {
-   "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
-   "url": "https://www.appinn.com/motrix-2-7-1/",
-   "summary": "今年 8 月，在时隔三年后，老牌开源下载工具 Motrix 发布了 2.0 测试版。带来了重构的界面，还加入了 Server、CLI、插件系统，以及跨设备任务管理能力。当时的版本号还是 2.0.0-b",
-   "published": "2026-12-19 21:52",
+   "title": "多所高校开始允许访问 Google、Gmail、维基百科、YouTube",
+   "url": "https://www.appinn.com/cn-universities-allow-google-wikipedia-youtube/",
+   "summary": "从2026年5、6月份起，陆续有高校发布《关于开通国际学术资源访问专用通道的通知》： 以上两张图是 AI 整理，青小蛙逐一访问了一下，基本属于通稿，区别不大。 具体为： 师生在校园网（教育网）环境下完",
+   "published": "2026-12-20 18:23",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "1Password 被曝自动填充信息泄露漏洞，升级后还需手动关闭一项设置",
+   "url": "https://www.appinn.com/1password-autofill-leak/",
+   "summary": "这次泄露的信息中，不包括密码。 2026 年 12 月 17 日，安全研究机构 Terra Security 公开了一个名为 1Leak 的 1Password 浏览器扩展漏洞。恶意网页可以在用户毫无",
+   "published": "2026-12-20 17:08",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "「大家都在用清华、中科大源」：重庆邮电大学开源镜像站面临停摆，出口带宽已被限制至 100Mbps",
+   "url": "https://www.appinn.com/cqupt-mirror-shutdown-crisis/",
+   "summary": "重庆邮电大学开源软件镜像站近日发布了一则紧急求助公告：由于学校相关部门对镜像站的实际价值产生质疑，其出口带宽已被限制至 100Mbps，并面临彻底停摆的风险。 镜像站维护团队正在向校内外用户征集能够证",
+   "published": "2026-12-20 12:51",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "每日赛博领鸡蛋（2026 圣诞特别版）",
+   "url": "https://www.appinn.com/eggs-christmas-2026/",
+   "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
+   "published": "2026-12-20 11:15",
    "author": "",
    "source": "a07",
    "tags": [
