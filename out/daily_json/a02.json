@@ -1,24 +1,11 @@
 {
  "id": "a02",
  "name": "linux.do 福利版",
- "fetched_at": "2026-12-22 03:02",
+ "fetched_at": "2026-12-22 09:28",
  "items": [
   {
-   "title": "[过12个月team方法](https://linux.do/t/topic/3404096)",
-   "url": "https://linux.do/t/topic/3404096",
-   "summary": "[普通] 教程/方法",
-   "published": "2026-12-22 02:00",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "教程/方法",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[Kiro 12月31日前订阅赠送10000积分](https://linux.do/t/topic/3404078)",
-   "url": "https://linux.do/t/topic/3404078",
+   "title": "[kiro又送10000积分](https://linux.do/t/topic/3404382)",
+   "url": "https://linux.do/t/topic/3404382",
    "summary": "[强相关] 羊毛/优惠",
    "published": "",
    "author": "",
@@ -30,21 +17,8 @@
    "media": []
   },
   {
-   "title": "[大家都是怎么注册多个muse的，感觉太好用了想多搞几个](https://linux.do/t/topic/3404077)",
-   "url": "https://linux.do/t/topic/3404077",
-   "summary": "[普通] 教程/方法",
-   "published": "2026-12-22 01:49",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "教程/方法",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[【已无】送几张GLM的编程体验卡](https://linux.do/t/topic/3404051)",
-   "url": "https://linux.do/t/topic/3404051",
+   "title": "[Google one优惠价格，你们有吗？](https://linux.do/t/topic/3404358)",
+   "url": "https://linux.do/t/topic/3404358",
    "summary": "[强相关] 羊毛/优惠",
    "published": "",
    "author": "",
@@ -56,21 +30,8 @@
    "media": []
   },
   {
-   "title": "[折腾了一晚上支付，终于拿下了](https://linux.do/t/topic/3404010)",
-   "url": "https://linux.do/t/topic/3404010",
-   "summary": "[普通] 教程/方法",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "教程/方法",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[EPIC喜+1 | 假日特卖第6款免费领取《我在地府打麻将》【仅24小时】【截止至12月23日0点】](https://linux.do/t/topic/3404009)",
-   "url": "https://linux.do/t/topic/3404009",
+   "title": "[隐藏福利？Claude 送 Holiday Sticker (只要订阅用户都有，包括试用）](https://linux.do/t/topic/3404335)",
+   "url": "https://linux.do/t/topic/3404335",
    "summary": "[强相关] 羊毛/优惠",
    "published": "",
    "author": "",
@@ -82,8 +43,8 @@
    "media": []
   },
   {
-   "title": "[HubSpot gpt 晚上8点40上的车也收到码了。](https://linux.do/t/topic/3404000)",
-   "url": "https://linux.do/t/topic/3404000",
+   "title": "[中转站掺水，防不胜防](https://linux.do/t/topic/3404305)",
+   "url": "https://linux.do/t/topic/3404305",
    "summary": "[普通] 其他",
    "published": "",
    "author": "",
@@ -95,8 +56,21 @@
    "media": []
   },
   {
-   "title": "[昨夜用了大佬的喵萌邮箱，有感而发，于是连夜搓了一个邮局，用自建邮箱搓了几个muse,抽五个送了，可以长久持有，非日抛号，咋没人评论呢](https://linux.do/t/topic/3403994)",
-   "url": "https://linux.do/t/topic/3403994",
+   "title": "[kiro 圣诞1w积分到账](https://linux.do/t/topic/3404240)",
+   "url": "https://linux.do/t/topic/3404240",
+   "summary": "[普通] 其他",
+   "published": "",
+   "author": "",
+   "source": "a02",
+   "tags": [
+    "其他",
+    "普通"
+   ],
+   "media": []
+  },
+  {
+   "title": "[光速翻脸 GPT Team7元年订优惠码无效](https://linux.do/t/topic/3404237)",
+   "url": "https://linux.do/t/topic/3404237",
    "summary": "[强相关] 羊毛/优惠",
    "published": "",
    "author": "",
@@ -108,47 +82,8 @@
    "media": []
   },
   {
-   "title": "[gpt team 大概率要订阅过才能绑卡过](https://linux.do/t/topic/3403889)",
-   "url": "https://linux.do/t/topic/3403889",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[【已关闭】抽5个muse31b账号](https://linux.do/t/topic/3403885)",
-   "url": "https://linux.do/t/topic/3403885",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[10刀席位applepay怎么可以支付成功啊](https://linux.do/t/topic/3403801)",
-   "url": "https://linux.do/t/topic/3403801",
-   "summary": "[普通] 教程/方法",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "教程/方法",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[华为云的羊毛以后不好薅了？](https://linux.do/t/topic/3403701)",
-   "url": "https://linux.do/t/topic/3403701",
+   "title": "[gpt team 优惠码 失效, 什么情况](https://linux.do/t/topic/3404191)",
+   "url": "https://linux.do/t/topic/3404191",
    "summary": "[强相关] 羊毛/优惠",
    "published": "",
    "author": "",
@@ -160,164 +95,8 @@
    "media": []
   },
   {
-   "title": "[0元5席位GPT team标准席位速通教程](https://linux.do/t/topic/3403636)",
-   "url": "https://linux.do/t/topic/3403636",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[10刀一年的gpt team还能拿么？](https://linux.do/t/topic/3403602)",
-   "url": "https://linux.do/t/topic/3403602",
-   "summary": "[普通] 其他",
-   "published": "2026-12-21 23:45",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[华为云开发者成长中心恢复](https://linux.do/t/topic/3403529)",
-   "url": "https://linux.do/t/topic/3403529",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[Oracle免费服务器](https://linux.do/t/topic/3403475)",
-   "url": "https://linux.do/t/topic/3403475",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[GPT business 有过了的大神吗](https://linux.do/t/topic/3403349)",
-   "url": "https://linux.do/t/topic/3403349",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[HubSpot 0刀business已拉闸，人工客服确认](https://linux.do/t/topic/3403319)",
-   "url": "https://linux.do/t/topic/3403319",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[没收到邮件的佬们不要慌，有方法补救](https://linux.do/t/topic/3403227)",
-   "url": "https://linux.do/t/topic/3403227",
-   "summary": "[普通] 教程/方法",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "教程/方法",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[七牛 云Conatus每天1亿token可以使用deepseek以及glm模型](https://linux.do/t/topic/3403105)",
-   "url": "https://linux.do/t/topic/3403105",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[HubSpot 的一年 business 成了！](https://linux.do/t/topic/3403073)",
-   "url": "https://linux.do/t/topic/3403073",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[ChatGPT Business 12 months free 用Muse绑bybit秒过](https://linux.do/t/topic/3403066)",
-   "url": "https://linux.do/t/topic/3403066",
-   "summary": "[普通] 其他",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "其他",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[Gemini Team 标准版 正规使用怎么也被杀了，账号都被封禁了](https://linux.do/t/topic/3403045)",
-   "url": "https://linux.do/t/topic/3403045",
-   "summary": "[普通] 教程/方法",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "教程/方法",
-    "普通"
-   ],
-   "media": []
-  },
-  {
-   "title": "[0元gemini-team（未升级5x）疑似开杀了](https://linux.do/t/topic/3403022)",
-   "url": "https://linux.do/t/topic/3403022",
-   "summary": "[强相关] 羊毛/优惠",
-   "published": "",
-   "author": "",
-   "source": "a02",
-   "tags": [
-    "羊毛/优惠",
-    "强相关"
-   ],
-   "media": []
-  },
-  {
-   "title": "[【鸟站】500000刀腾讯混元4flash和mimoV3](https://linux.do/t/topic/3403006)",
-   "url": "https://linux.do/t/topic/3403006",
+   "title": "[终于成功搞到10刀的business了](https://linux.do/t/topic/3404180)",
+   "url": "https://linux.do/t/topic/3404180",
    "summary": "[普通] 其他",
    "published": "",
    "author": "",

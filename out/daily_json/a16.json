@@ -1,29 +1,57 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-21 06:26",
+ "fetched_at": "2026-12-22 09:29",
  "items": [
   {
-   "title": "datasette.io（以及 Datasette 降临日历）如何构建在 Datasette 之上（降临日 19）",
-   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-   "summary": "技术博客：Datasette.io（以及 Datasette 降临日历）如何构建在 Datasette 之上（Advent Day 19）幕后花絮，了解 datasette.io 如何在 Datasette 之上运行，如何在 Datasette 之上构建",
-   "published": "2026-12-20 07:56",
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "summary": "技术博客：Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Tas",
+   "published": "2026-12-22 07:59",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "引用 Maciej Cegłowski 的话",
-   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-   "summary": "技术博客：在工作中使用人工智能编码助手的参与者和仅通过文本与其交互的参与者之间存在明显的分歧。任何编写代码或按摩的人",
-   "published": "2026-12-20 05:53",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "summary": "技术博客：Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but ",
+   "published": "2026-12-22 07:47",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "summary": "技术博客：Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesy",
+   "published": "2026-12-22 04:27",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "summary": "技术博客：The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video",
+   "published": "2026-12-21 06:50",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   }

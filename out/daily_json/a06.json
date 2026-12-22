@@ -1,101 +1,70 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-21 06:26",
+ "fetched_at": "2026-12-22 09:28",
  "items": [
   {
-   "title": "谷歌/GNM",
-   "url": "https://github.com/google/GNM",
-   "summary": "开源项目：一个开放的参数化人体模型和感知堆栈生态系统，从 GNM Head 开始。 https://google.github.io/GNM/ GNM：生成人体测量模型和生态系统 [",
+   "title": "ag-ui-protocol/ag-ui",
+   "url": "https://github.com/ag-ui-protocol/ag-ui",
+   "summary": "开源项目：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. https://ag-ui.com The open protocol that connects any agent to any app. Docs · Examples · ",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "病态的33/特工-真棒-技能",
-   "url": "https://github.com/sickn33/agentic-awesome-skills",
-   "summary": "开源项目：3,823+可重用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件",
+   "title": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "summary": "开源项目：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows https://jcode.sh jcode High-performance coding agents. Run agents in parallel ",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "HiveForensics-AI/knolo-core",
-   "url": "https://github.com/HiveForensics-AI/knolo-core",
-   "summary": "开源项目：人工智能代理用于相互共享知识的开放框架。将知识打包到可移植的、可验证的知识图像中，通过摘要固定它，通过 MCP 将其安装在本地，",
+   "title": "google-research/harness2",
+   "url": "https://github.com/google-research/harness2",
+   "summary": "开源项目：Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "安蒂雷兹/ds4",
-   "url": "https://github.com/antirez/ds4",
-   "summary": "开源项目：DeepSeek 4 Flash 和 PRO 本地推理引擎，适用于 Metal、CUDA 和 ROCm DwarfStar 旨在成为在消费类硬件（t",
+   "title": "SnailSploit/Claude-Red",
+   "url": "https://github.com/SnailSploit/Claude-Red",
+   "summary": "开源项目：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-lev",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "0x4m4/hexstrike-ai",
-   "url": "https://github.com/0x4m4/hexstrike-ai",
-   "summary": "开源项目：HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Claude、GPT、Copilot 等）自主运行 150 多个网络安全工具，用于自动化渗透测试、漏洞测试",
+   "title": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "summary": "开源项目：The #1 Open Source Pentest Harness https://openhack.com OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are auth",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
-   ],
-   "media": []
-  },
-  {
-   "title": "seemoo 实验室/openhaystack",
-   "url": "https://github.com/seemoo-lab/openhaystack",
-   "summary": "开源项目：立即构建您自己的“AirTags”🏷！通过 Apple 庞大的“查找我的”网络跟踪个人蓝牙设备的框架。 https://owlink.org OpenHaystack OpenHaystack 是一个框架",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源"
-   ],
-   "media": []
-  },
-  {
-   "title": "伊米奇应用程序/伊米奇",
-   "url": "https://github.com/immich-app/immich",
-   "summary": "开源项目：高性能自托管照片和视频管理解决方案。 https://immich.app 高性能自托管照片和视频管理解决方案 Català Español Français I",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源"
-   ],
-   "media": []
-  },
-  {
-   "title": "HKUDS/Vibe-Trading",
-   "url": "https://github.com/HKUDS/Vibe-Trading",
-   "summary": "开源项目：\"Vibe-Trading: Your Personal Trading Agent\" https://vibetrading.wiki/ English | 中文 | 日本语 | 한국어 | العربية | Español | Bahasa Indonesia Vibe-Trading: Your Personal Trading Agent",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   }

@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-21 06:26",
+ "fetched_at": "2026-12-22 09:28",
  "items": [
   {
-   "title": "多所高校开始允许访问 Google、Gmail、维基百科、YouTube",
-   "url": "https://www.appinn.com/cn-universities-allow-google-wikipedia-youtube/",
-   "summary": "从2026年5、6月份起，陆续有高校发布《关于开通国际学术资源访问专用通道的通知》： 以上两张图是 AI 整理，青小蛙逐一访问了一下，基本属于通稿，区别不大。 具体为： 师生在校园网（教育网）环境下完",
-   "published": "2026-12-20 18:23",
+   "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
+   "url": "https://www.appinn.com/idyoma/",
+   "summary": "Idyoma 是一款语言交换应用。比如你想学英语，恰好有一位英国人想学中文，那么你们就可以互相当老师，聊聊天，顺便练习口语。 12 月 21 日至 22 日，原价 99.99 美元的终身高级会员限时免",
+   "published": "2026-12-21 22:40",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "1Password 被曝自动填充信息泄露漏洞，升级后还需手动关闭一项设置",
-   "url": "https://www.appinn.com/1password-autofill-leak/",
-   "summary": "这次泄露的信息中，不包括密码。 2026 年 12 月 17 日，安全研究机构 Terra Security 公开了一个名为 1Leak 的 1Password 浏览器扩展漏洞。恶意网页可以在用户毫无",
-   "published": "2026-12-20 17:08",
+   "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
+   "url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
+   "summary": "2026 年 12 月 17 日，Broadcom 发布了两款免费虚拟机软件 VMware Workstation Pro（Windows、Linux）和 VMware Fusion Pro（macO",
+   "published": "2026-12-21 17:22",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "「大家都在用清华、中科大源」：重庆邮电大学开源镜像站面临停摆，出口带宽已被限制至 100Mbps",
-   "url": "https://www.appinn.com/cqupt-mirror-shutdown-crisis/",
-   "summary": "重庆邮电大学开源软件镜像站近日发布了一则紧急求助公告：由于学校相关部门对镜像站的实际价值产生质疑，其出口带宽已被限制至 100Mbps，并面临彻底停摆的风险。 镜像站维护团队正在向校内外用户征集能够证",
-   "published": "2026-12-20 12:51",
+   "title": "眼睛有散光，看不清代码？一位程序员给自己定制了一款散光专用字体：Astigmo",
+   "url": "https://www.appinn.com/astigmo-astigmatism-coding-font/",
+   "summary": "程序员 Andrew Healey 有一个特别的工作习惯：侧躺在沙发旁，歪着笔记本电脑写代码。 这个姿势有一个问题，不方便戴眼镜。而 Andrew 恰好患有轻度散光，不戴眼镜长时间阅读代码，眼睛就容易",
+   "published": "2026-12-21 16:36",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,10 @@
    "media": []
   },
   {
-   "title": "每日赛博领鸡蛋（2026 圣诞特别版）",
-   "url": "https://www.appinn.com/eggs-christmas-2026/",
-   "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
-   "published": "2026-12-20 11:15",
+   "title": "发现频道：10款大家发现的好评软件[2026年第51期]",
+   "url": "https://www.appinn.com/faxian-top10-2651/",
+   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 看电视·长辈版（TvBox 适老化改造版 / watch-tv） 一款专为中老年人定制的 TvBox 电视 T",
+   "published": "2026-12-21 09:02",
    "author": "",
    "source": "a07",
    "tags": [

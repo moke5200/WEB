@@ -1,317 +1,551 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-21 06:26",
+ "fetched_at": "2026-12-22 09:29",
  "items": [
   {
-   "title": "我收到了每个人的双子座聊天标题的实时动态",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "summary": "HN 热帖：165 分 · 我收到了每个人的双子座聊天标题的实时动态",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "summary": "HN 热帖：641 分 · Opus 5.6 can't write a tokenizer",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "3FS：高性能分布式文件系统",
-   "url": "https://github.com/deepseek-ai/3fs",
-   "summary": "HN 热帖：211 分 · 3FS：高性能分布式文件系统",
+   "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+   "summary": "HN 热帖：136 分 · Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "一个 17 年前的 macOS bug",
-   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-   "summary": "HN 热帖：106 分 · 一个 17 年前的 macOS bug",
+   "title": "Starship Flight 16",
+   "url": "https://www.spacex.com/launches/starship-flight-16",
+   "summary": "HN 热帖：211 分 · Starship Flight 16",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "吃蓝莓会增加流向与认知相关的大脑区域的血流量",
-   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-   "summary": "HN 热帖：162 分 · 吃蓝莓会增加流向与认知相关的大脑区域的血流量",
+   "title": "Portugal's largest bank shuts website and app after cyberattack",
+   "url": "https://www.cgd.pt/",
+   "summary": "HN 热帖：194 分 · Portugal's largest bank shuts website and app after cyberattack",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "已经太晚了",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "summary": "HN 热帖：648 分 · 已经太晚了",
+   "title": "macOS Golden Gate 27.3.1 Released",
+   "url": "https://support.apple.com/en-us/150285",
+   "summary": "HN 热帖：98 分 · macOS Golden Gate 27.3.1 Released",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "问 HN：您对 2027 年有何预测？",
-   "url": "https://news.ycombinator.com/item?id=50977627",
-   "summary": "HN 热帖：265 分 · 问 HN：您对 2027 年有何预测？",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "summary": "HN 热帖：604 分 · Don't cancel your subscriptions, open-source your traces",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Show HN：打开51个直接取消链接列表和退款纠纷脚本",
-   "url": "https://github.com/hitxueliang/cancel-without-pain",
-   "summary": "HN 热帖：128 分 · Show HN：打开51个直接取消链接列表和退款纠纷脚本",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "summary": "HN 热帖：414 分 · Upload your agent logs to accelerate open-source LLM research",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "问 HN：人工智能的未来？",
-   "url": "https://news.ycombinator.com/item?id=50977135",
-   "summary": "HN 热帖：144 分 · 问 HN：人工智能的未来？",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "summary": "HN 热帖：969 分 · Opus 5.6 and Sonnet 5.6",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "阻止来自您网站的人为流量",
-   "url": "https://github.com/LEXUGE/robotic",
-   "summary": "HN 热帖：1306 分 · 阻止来自您网站的人为流量",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "summary": "HN 热帖：175 分 · Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Cloudflare 会阻止试图避免被指纹识别的用户",
-   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-   "summary": "HN 热帖：601 分 · Cloudflare 会阻止试图避免被指纹识别的用户",
+   "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "summary": "HN 热帖：108 分 · Nvidia and SpaceXSI Join the Frontier Model Forum",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "美国在牛奶、牛肉中发现永久化学物质、污水污泥；淡化风险",
-   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-   "summary": "HN 热帖：323 分 · 美国在牛奶、牛肉中发现永久化学物质、污水污泥；淡化风险",
+   "title": "Claude sabotaged latest Strata release?",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "summary": "HN 热帖：395 分 · Claude sabotaged latest Strata release?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "40C3 – 日程日历",
-   "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-   "summary": "HN 热帖：194 分 · 40C3 – 日程日历",
+   "title": "Git 2.98",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "summary": "HN 热帖：109 分 · Git 2.98",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "谷歌确认广泛搜索结果需要登录",
-   "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
-   "summary": "HN 热帖：123 分 · 谷歌确认广泛搜索结果需要登录",
+   "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+   "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+   "summary": "HN 热帖：102 分 · Lost John le Carré novella featuring George Smiley discovered in Oxford",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Show HN：一个可以深入兔子洞的网络浏览器",
-   "url": "https://news.ycombinator.com/item?id=50975131",
-   "summary": "HN 热帖：377 分 · Show HN：一个可以深入兔子洞的网络浏览器",
+   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+   "summary": "HN 热帖：604 分 · There's currently no reason to use Fable 5.2 or Opus 5.5",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "TypeScript 的新 Content Mapper API 意义重大",
-   "url": "https://colinhacks.com/essays/typescript-content-mappers",
-   "summary": "HN 热帖：510 分 · TypeScript 的新 Content Mapper API 意义重大",
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "summary": "HN 热帖：372 分 · Google Antigravity on Android and iOS",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "AMD 的 Venice SoC：畅游数据运河",
-   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-   "summary": "HN 热帖：98 分 · AMD 的 Venice SoC：畅游数据运河",
+   "title": "Ask HN: So, where is all the improvement?",
+   "url": "https://news.ycombinator.com/item?id=50993690",
+   "summary": "HN 热帖：289 分 · Ask HN: So, where is all the improvement?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
-   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-   "summary": "HN 热帖：467 分 · 最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "summary": "HN 热帖：695 分 · Pi Roam",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Show HN：ESP-DECT，5 美元 ESP32-S3 上的 DECT 基站，无 DECT 芯片",
-   "url": "https://github.com/gianklug/esp-dect",
-   "summary": "HN 热帖：148 分 · Show HN：ESP-DECT，5 美元 ESP32-S3 上的 DECT 基站，无 DECT 芯片",
+   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "summary": "HN 热帖：272 分 · 4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Claudnt：拒绝所有请求的聊天机器人",
-   "url": "https://www.daniellitt.com/research-preview/",
-   "summary": "HN 热帖：382 分 · Claudnt：拒绝所有请求的聊天机器人",
+   "title": "The Anti-Singularity",
+   "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+   "summary": "HN 热帖：218 分 · The Anti-Singularity",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
-   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-   "summary": "HN 热帖：86 分 · OpenAI 对 Birch 和 Swinnerton-Dyer 对 EC 的秩猜想的证明 ℚ",
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "summary": "HN 热帖：863 分 · I hope Anthropic don’t bring an end to our luck",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Birch 和 Swinnerton-Dyer 对于 Q 上的椭圆曲线的秩猜想",
-   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "summary": "HN 热帖：373 分 · Birch 和 Swinnerton-Dyer 对于 Q 上的椭圆曲线的秩猜想",
+   "title": "A protein-folding expert would like a word with mathematicians",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "summary": "HN 热帖：214 分 · A protein-folding expert would like a word with mathematicians",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "他妈的达里奥阿莫代",
-   "url": "https://fuckdarioamodei.com",
-   "summary": "HN 热帖：186 分 · 他妈的达里奥阿莫代",
+   "title": "Darktable 5.8",
+   "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+   "summary": "HN 热帖：268 分 · Darktable 5.8",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "不支付 Claude API 费率",
-   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "summary": "HN 热帖：948 分 · 不支付 Claude API 费率",
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "summary": "HN 热帖：536 分 · OpenAI Voyager",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "SSHush – 策略感知的 SSH 代理",
-   "url": "https://sshu.sh/",
-   "summary": "HN 热帖：92 分 · SSHush – 策略感知的 SSH 代理",
+   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "summary": "HN 热帖：331 分 · GPT‑Ada helps physicists make progress on decades-old problems",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "summary": "HN 热帖：320 分 · Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "I am not afraid for the future of mathematics",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "summary": "HN 热帖：217 分 · I am not afraid for the future of mathematics",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Meta Spies on Muse Conversations",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "summary": "HN 热帖：465 分 · Meta Spies on Muse Conversations",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+   "url": "https://actionmeshv2.rsabathier.com/",
+   "summary": "HN 热帖：137 分 · ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Working on Servo and improving the web platform for everyone",
+   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+   "summary": "HN 热帖：419 分 · Working on Servo and improving the web platform for everyone",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Not a great way for paying back what you learned from others",
+   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "summary": "HN 热帖：1309 分 · Not a great way for paying back what you learned from others",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+   "url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
+   "summary": "HN 热帖：174 分 · We Investigated Modern Slavery for 4 Years. It's Worse [video]",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Free the Firmware",
+   "url": "https://freethefirmware.org/",
+   "summary": "HN 热帖：211 分 · Free the Firmware",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "7,500 GitHub repos adopted MITNC in 48 hours",
+   "url": "https://mitncpulse.dev/",
+   "summary": "HN 热帖：144 分 · 7,500 GitHub repos adopted MITNC in 48 hours",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+   "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+   "summary": "HN 热帖：164 分 · Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "summary": "HN 热帖：301 分 · Anthropic designed Rattle to prevent ML research",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "summary": "HN 热帖：218 分 · Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "summary": "HN 热帖：317 分 · EY study finds AI value is lost where work hasn’t been redesigned",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "summary": "HN 热帖：190 分 · OpenAI halts AI experiment after agents begin pursuing own goals",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "summary": "HN 热帖：564 分 · Anthropic to block Claude from being used to pretrain new AI models",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   }
