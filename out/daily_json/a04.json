@@ -1,13 +1,25 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-22 09:28",
+ "fetched_at": "2026-12-22 16:55",
  "items": [
   {
-   "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-   "url": "https://sspai.com/post/121210",
-   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
-   "published": "2026-12-22 08:17",
+   "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+   "url": "https://sspai.com/post/120416",
+   "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+   "published": "2026-12-22 14:31",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+   "url": "https://sspai.com/post/121051",
+   "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+   "published": "2026-12-22 11:04",
    "author": "",
    "source": "a04",
    "tags": [
