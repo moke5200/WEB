@@ -1,6 +1,19 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-23 05:52",
- "items": []
+ "fetched_at": "2026-12-23 10:08",
+ "items": [
+  {
+   "title": "派早报：《塞尔达传说》真人电影预告公布等",
+   "url": "https://sspai.com/post/121293",
+   "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文",
+   "published": "2026-12-23 08:18",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  }
+ ]
 }

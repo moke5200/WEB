@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-22 09:28",
+ "fetched_at": "2026-12-23 10:08",
  "items": [
   {
-   "title": "推荐下自己写的两个软件",
-   "url": "https://www.v2ex.com/t/1266510",
-   "summary": "V2EX create · 失业之后，想着做点啥，就把很久以前写的软件，没有维护的一些项目维护起来了。\r\n\r\n## LWNetwork  \r\nLWNetwork 是 macOS 上的透明代理与流量分流工具。它通过系统网络扩展接管",
-   "published": "2026-12-22 09:27",
+   "title": "分享一个 DSH 插件：让模型的回答变成可交互的界面（Intelligent UI）",
+   "url": "https://www.v2ex.com/t/1266841",
+   "summary": "V2EX create · ",
+   "published": "2026-12-23 09:54",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "《灯影归舟》GPT-6.3 Astra",
-   "url": "https://www.v2ex.com/t/1266505",
-   "summary": "V2EX create · 如果春节回家之旅变成了一场穿越光影交错、充满古老传统的奇幻冒险，那会是怎样一番景象？\r\n\r\n欢迎来到《灯影归舟》渡口，一个灵感源自中国传统剪纸艺术之美的奇妙世界。\r\n航行于梦幻般的风景之中，邂逅神话生",
-   "published": "2026-12-22 09:20",
+   "title": "学 last country 写了个 first touchdown，欢迎大家来玩啊",
+   "url": "https://www.v2ex.com/t/1266840",
+   "summary": "V2EX create · https://mars-vote.fabled-mole-6066.chatgpt.site/\r\n人类要做火星移民，30 轮全球投票推演火星文明进程。",
+   "published": "2026-12-23 09:48",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,10 +30,23 @@
    "media": []
   },
   {
-   "title": "把全站缓存命中率也挂公网监控了，刚上同 Key 联网搜索+生图 MCP，回帖送¥10",
-   "url": "https://www.v2ex.com/t/1266500",
-   "summary": "V2EX promotions · 写代码接第三方接口，最容易踩的坑其实是掉缓存，同样的单价，缓存命中的高低实际花销能差好几倍。索性把真实多轮对话的缓存命中率也搬到了公网监控上，跟着首字延迟和吐字速度每 5 分钟同步一次。刚截了张图，这",
-   "published": "2026-12-22 09:09",
+   "title": "搞了一套家庭网络流量监控与分析，终于可以知道哪台设备跟我抢带宽了",
+   "url": "https://www.v2ex.com/t/1266839",
+   "summary": "V2EX create · 不足时有几台连主网关 wifi 的设备绕过了镜像端口。\r\n\r\n![](https://i.v2ex.co/N6vUCyKm.png)",
+   "published": "2026-12-23 09:47",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "羊毛继续 圣诞折上折 高质量性价比家宽",
+   "url": "https://www.v2ex.com/t/1266838",
+   "summary": "V2EX promotions · 圣诞最后一波补货，放几个自用体验码。原生 ISP 家宽，静态长效真不限流不限速，动态住宅流量不过期，拿来跑 AI、做隔离、采集都合适。\r\n\r\n📦 体验码，先到先得：\r\n\r\n```text\r\n2FPS-",
+   "published": "2026-12-23 09:46",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,10 +56,23 @@
    "media": []
   },
   {
-   "title": "极搜没有了,整理了几个 TG 搜索 Bot 和资源平台",
-   "url": "https://www.v2ex.com/t/1266498",
-   "summary": "V2EX promotions · 整理了几个比较好用的 有需要的可以收藏下\r\n- [微搜](https://t.me/weiso?start=a_7015597948)｜资源量大，批量筛选频道好用\r\n- [蚂蚁搜索](https://",
-   "published": "2026-12-22 09:07",
+   "title": "做了个纯浏览器本地跑的图片元数据清理工具：删掉 AI 标签、C2PA、EXIF、GPS（文件不上传）",
+   "url": "https://www.v2ex.com/t/1266837",
+   "summary": "V2EX create · 先说清楚：这是我自己做的站，来蹭点意见。\r\n\r\n背景是发图前的一个自己的需求：现在手机拍的、编辑软件导出的、AI 生成的图片，文件里往往带着一堆看不见的东西——EXIF（相机型号、GPS 坐标、拍摄时",
+   "published": "2026-12-23 09:46",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "一鲸落万物生！ [极搜] 已正式关停！ TG 找群、找频道、查找资料平替入口建议收藏",
+   "url": "https://www.v2ex.com/t/1266835",
+   "summary": "V2EX promotions · 极搜宣布关闭！Telegram 搜索机器人替代方案来了，建议收藏\r\n\r\n以前常用的中文搜索老大「极搜」已经宣布关闭业务并进入清算阶段。对于平时撸毛、寻找跨境金融群组、空投项目和各类资源的 TG 用户来",
+   "published": "2026-12-23 09:41",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +82,10 @@
    "media": []
   },
   {
-   "title": "做了个祛痘的 3D 网页游戏，想请大家试试手机上的长按手感",
-   "url": "https://www.v2ex.com/t/1266496",
-   "summary": "V2EX create · 做了个祛痘的 3D 网页游戏，想请大家试试手机上的长按手感\r\n\r\n最近做了个叫 Pop Clinic 3D 的小游戏。画面是陶土风，玩法是转动小人的脸，用热毛巾、按压器、镊子和鼻贴清掉小点。按压器不是",
-   "published": "2026-12-22 08:57",
+   "title": "可能是最好用的连 Mac 高性能桌面共享的全平台软件了 uTerminal 0.2.2,依旧免费码",
+   "url": "https://www.v2ex.com/t/1266829",
+   "summary": "V2EX create · 前面已经把 ssh,vnc,rdp，串口做的差不多了，这次主要做的是 Mac 的高性能屏幕共享.\r\nMac 系统自带的屏幕共享,比 VNC 清楚也流畅很多,但是苹果只让 Mac 连 Mac，\r\n用 W",
+   "published": "2026-12-23 09:31",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,10 +95,10 @@
    "media": []
   },
   {
-   "title": "Daydreamer 白日梦想家：把小说自动变成短剧的 AI 视频创作工作台",
-   "url": "https://www.v2ex.com/t/1266495",
-   "summary": "V2EX create · 各位大佬好🫡，小弟 Nico。分享一个最近在做的项目：**Daydreamer（白日梦想家）**——面向视频创作者的 AI 视频创作工作台，目标是把「小说 → 分集剧本 → 美术资产 → 分镜 → 逐",
-   "published": "2026-12-22 08:54",
+   "title": "给爸妈做了个血压记录 App：拍一下血压计自动记，1.1.0 把识别速度提上来了",
+   "url": "https://www.v2ex.com/t/1266826",
+   "summary": "V2EX create · 利益相关：我是开发者，来 V2EX 自荐一下。\r\n\r\n先说为什么做：爸妈量完血压习惯把数字抄在纸上，过几天纸就找不到了；复诊时医生问最近怎么样，也只能凭印象。我做过几个小工具，最后决定自己写一个只做记",
+   "published": "2026-12-23 09:19",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,10 +108,10 @@
    "media": []
   },
   {
-   "title": "还在一个人盯十几个 agent 会话？让一个会话去管它们，卡住了它会打电话叫你",
-   "url": "https://www.v2ex.com/t/1266492",
-   "summary": "V2EX create · 同时开十几个 Claude Code / Codex 会话的人，大概都遇到过这两件事：\r\n\r\n1. **注意力被切碎。** 前端一个窗口、后端一个、测试一个……每个都在等你回一句。你在十几个窗口之间来",
-   "published": "2026-12-22 08:47",
+   "title": "[开源分享] Homebase，一个支持自由布局和多工作空间切换的浏览器主页",
+   "url": "https://www.v2ex.com/t/1266820",
+   "summary": "V2EX create · 最近在开发一个浏览器新标签页插件 Homebase。\r\n\r\n平时工作和生活用到的网站、工具不太一样，希望能有不同的主页布局，根据使用场景随时切换，同时也能自由调整页面上的组件和样式。\r\n\r\n![Hom",
+   "published": "2026-12-23 09:06",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,10 +121,23 @@
    "media": []
   },
   {
-   "title": "EVA」AI 视频 API 全新升级！最低 ¥0.0268/秒，15 秒仅需 0.3 元，Seedance 2.6 / 可灵 4.5 / 海螺 H3 / Muse 2 全面接入！",
-   "url": "https://www.v2ex.com/t/1266490",
-   "summary": "V2EX promotions · # 「EVA」AI 视频 API 全新升级！最低 ¥0.0268/秒，15 秒仅需 0.3 元，Seedance 2.6 / 可灵 4.5 / 海螺 H3 / Muse 2 全面接入！\r\n\r\n大家好，",
-   "published": "2026-12-22 08:44",
+   "title": "写了个 10 秒离线扫描器：查一下 Cursor / Claude Code / Codex 本地日志里到底漏了多少真实密钥",
+   "url": "https://www.v2ex.com/t/1266818",
+   "summary": "V2EX create · ",
+   "published": "2026-12-23 08:58",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "ChatGPT Plus/Pro 稳定个人账户充值🎁",
+   "url": "https://www.v2ex.com/t/1266816",
+   "summary": "V2EX promotions · # ChatGPT Plus/Pro 长期稳定个人账户充值🎁 \r\n\r\n- ChatGPT Plus 125\r\n- ChatGPT 5x 670\r\n- ChatGPT 10x 1150\r\n\r\n欢迎 v ",
+   "published": "2026-12-23 08:44",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,23 +147,10 @@
    "media": []
   },
   {
-   "title": "去年送马币，今年送羊币！｜老倔驴大 A 开户巨靠谱赞助播出",
-   "url": "https://www.v2ex.com/t/1266485",
-   "summary": "V2EX promotions · 去年马币上了 500 楼，今年羊币继续～～\r\n\r\nhttps://i.imgur.com/ACC7dVT.png\r\n\r\n🎁 回帖参与，每 100 楼抽 10 枚，上限 30 枚，30 日 12 点开奖",
-   "published": "2026-12-22 08:24",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "邀请 100 个在做有品味敢创新产品的种树人入谷",
-   "url": "https://www.v2ex.com/t/1266482",
-   "summary": "V2EX create · 现在用 AI 做一个小工具、小网站或者小游戏，门槛越来越低。但也正因为太容易了，满屏都是换皮套壳和流量焦虑，反而很难安静地找到几个真正把产品当作品打磨的人。\r\n\r\n前几天我搭了个很小、没广告、邀请制的",
-   "published": "2026-12-22 08:09",
+   "title": "V2EX 安卓原生客户端更新",
+   "url": "https://www.v2ex.com/t/1266811",
+   "summary": "V2EX create · 添加了如下更新。\n- 启动后台静默检查更新(github 源)，有新版本时「检查更新」瓦片标红点。可以主动检查更新\n- 添加活跃条\n- 小表情修复\n- 楼中楼回复，可以快速查看他回复的是哪条信息\n- ",
+   "published": "2026-12-23 08:14",
    "author": "",
    "source": "a10",
    "tags": [
@@ -134,10 +160,10 @@
    "media": []
   },
   {
-   "title": "V2EX 安卓原生客户端(全程 qwen4-35b-a3b)",
-   "url": "https://www.v2ex.com/t/1266481",
-   "summary": "V2EX create · 全程用 qwen4-35b-a3b-cyber-gsq-rco-iq3xxs 这个模型搭配 DSH 开发。\n从建项目，开发，测试，代码提交，release 发布，都是模型干的。\n花了 10 亿左右的 ",
-   "published": "2026-12-22 08:08",
+   "title": "不用采集卡，靠 iPad 的麦克风给 GTA 6 的电台配上中文字幕",
+   "url": "https://www.v2ex.com/t/1266810",
+   "summary": "V2EX create · 大家好，我是 ViceFrequency 的开发者。ViceFrequency 是一款为 GTA 6 设计的双语字幕应用，通过设备内置麦克风识别游戏声音，为电台节目、歌曲和警用通讯提供中英文双语字幕。",
+   "published": "2026-12-23 08:13",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,10 +173,10 @@
    "media": []
   },
   {
-   "title": "背单词实在太枯燥了，于是我用 AI+Godot 做了个背单词打怪的游戏",
-   "url": "https://www.v2ex.com/t/1266476",
-   "summary": "V2EX create · 之前一直想好好背背英语单词，百词斩、不背单词这些 App 也都用过。\r\n\r\n刚开始还挺有动力的，每天坚持打卡，过几天就不想打开了。可能也是我自己比较懒，总觉得每天翻来覆去地背单词，实在是有点枯燥。\r\n",
-   "published": "2026-12-22 06:25",
+   "title": "Vision Pro 的 MVD 老卡？我写了个 agent 技能来辅助排查",
+   "url": "https://www.v2ex.com/t/1266807",
+   "summary": "V2EX create · 只想解决卡顿的话，把这个技能丢给你 Mac 上的 coding agent：\r\nhttps://github.com/TheClooneyCollection/skills/tree/main/ski",
+   "published": "2026-12-23 03:20",
    "author": "",
    "source": "a10",
    "tags": [
@@ -160,10 +186,10 @@
    "media": []
   },
   {
-   "title": "[开源] 顺手避个坑：为什么有的 Claude 体检把 Clash 198.18.0.1 误报成泄漏？我补了真实分流直测与 DNS 排查",
-   "url": "https://www.v2ex.com/t/1266475",
-   "summary": "V2EX create · 这两天排查代理分流时踩到一个挺有意思的坑，顺手分享出来：\r\n\r\n很多朋友开着 Clash / Mihomo Tun 模式去第三方检测站跑 Claude 环境自检，经常看到一条红色告警：**`198.1",
-   "published": "2026-12-22 06:15",
+   "title": "DeskFolder - 用任意文件夹当 Mac 桌面（摆脱 iCloud，用其他云盘同步 Mac 桌面）",
+   "url": "https://www.v2ex.com/t/1266806",
+   "summary": "V2EX create · # 从买了 Mac 开始，我的桌面就一直是空的。\r\n\r\n我想用 iCloud 同步「文稿」，但 macOS 把「桌面」和「文稿」绑在一起，设置里没法只关掉桌面同步。一方面是 iCloud 空间比较贵，",
+   "published": "2026-12-23 03:17",
    "author": "",
    "source": "a10",
    "tags": [
@@ -173,36 +199,10 @@
    "media": []
   },
   {
-   "title": "Pink Card 的第二帖：会不会跑路？到底贵不贵？",
-   "url": "https://www.v2ex.com/t/1266473",
-   "summary": "V2EX promotions · 这号注册这么多年，第一次在 V2EX 发帖，没想到评论热度还挺高，指出了我很多不足。也有网友说让我该去推广节点，那我现在来推广节点试一试。\r\n\r\n上一帖主要是说我作为产品经理加入了一家公司做 Pink",
-   "published": "2026-12-22 04:58",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "[台灣站長不跑路] 評論送 5 刀，不降智 GPT 6.3，高穩定 Claude 中轉，1 元=1 刀",
-   "url": "https://www.v2ex.com/t/1266472",
-   "summary": "V2EX promotions · ## 前字節開發的中轉\r\n- 台灣站長\r\n- https://shenwenai.com/\r\n\r\n## 收費：\r\n- 1 cny = 1 usd 。\r\n\r\n## 領 5 刀試用：\r\n- 註冊 http",
-   "published": "2026-12-22 02:13",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "即页，AI 时代，不定义页面，只定义工作",
-   "url": "https://www.v2ex.com/t/1266471",
-   "summary": "V2EX create · ![即页 Instant Page MCP｜AI 时代，不定义页面，只定义工作](https://joinwell52-ai.github.io/joinwell52/assets/ipm-archi",
-   "published": "2026-12-22 01:33",
+   "title": "轻截 airsnip 1.2.2 发布",
+   "url": "https://www.v2ex.com/t/1266801",
+   "summary": "V2EX create · ![](https://cdn3.ldstatic.com/original/4X/8/9/c/89c5f63846f32d260ca0dcdd968c77d8ea13ddc3.jpeg)\r\n\r\n距离",
+   "published": "2026-12-23 01:55",
    "author": "",
    "source": "a10",
    "tags": [
@@ -212,75 +212,10 @@
    "media": []
   },
   {
-   "title": "越南胡志明市 Claude 实地直击！",
-   "url": "https://www.v2ex.com/t/1266470",
-   "summary": "V2EX promotions · 越南胡志明市 Claude 实地直击！。越南胡志明市实地直击！这才是真正稳到离谱的 Claude 远程号 🇻🇳\r\n还在天天担心封号、卡顿、弹人机验证？ 我们直接把环境搬到了海外——物理原生节点 + 独",
-   "published": "2026-12-22 01:28",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "Live Face Swap 网页端实时换脸",
-   "url": "https://www.v2ex.com/t/1266469",
-   "summary": "V2EX create · 网页实时小工具，打开网页就能用的摄像头实时换脸\r\n\r\n[Live Face Swap](https://live-faceswap.com/)",
-   "published": "2026-12-22 01:13",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "终于找到了不封号的 claude！省心又增效！",
-   "url": "https://www.v2ex.com/t/1266468",
-   "summary": "V2EX promotions · 🚀 Mac Claude 小时租赁正式开启公测！\r\n\r\n佬们好，我是皮特！\r\n\r\n针对目前 Mac 租赁价格高、强制包月、虚拟机冒充等问题，我们推出了全新的 Mac 小时租赁服务！\r\n\r\n💻 真实 M",
-   "published": "2026-12-22 00:41",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个能抄平底锅砸人和垫底掀桌的 3D 网页立直麻将「雀拳」（Three.js + WebSocket 好友房）",
-   "url": "https://www.v2ex.com/t/1266467",
-   "summary": "V2EX create · 平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。\r\n\r\n在线试玩（免",
-   "published": "2026-12-22 00:18",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个专门把文字和漫画分镜做成动漫短片的小工具",
-   "url": "https://www.v2ex.com/t/1266464",
-   "summary": "V2EX create · 大家好，最近顺手做了一个垂直做 AI 动漫视频的小站。\r\n\r\n最近在测 Kling 4.5 的动漫效果，发现做漫画转动画和自带音效已经挺可用了。但综合大站模型太杂，大多还强制月付订阅，就自己做了个只聚",
-   "published": "2026-12-21 23:55",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "自己写了一套可以私有部署的云手机系统，支持多开、群控、可视化自动化，源码已公开",
-   "url": "https://www.v2ex.com/t/1266463",
-   "summary": "V2EX create · 最近自己折腾了一套云手机系统，叫 KILORAY（千曜）。\r\n\r\n只需要一台 Linux 服务器，就可以搭建属于自己的云手机平台，闲置的电脑也可以利用起来。\r\n\r\n目前支持：\r\n- x86 和 ARM",
-   "published": "2026-12-21 23:52",
+   "title": "开源的 EasyConnect 客户端",
+   "url": "https://www.v2ex.com/t/1266800",
+   "summary": "V2EX create · 桌面版 + 命令行版，三平台支持。\r\n\r\nhttps://nemoalex.github.io/UnEasyConnect/",
+   "published": "2026-12-23 01:16",
    "author": "",
    "source": "a10",
    "tags": [

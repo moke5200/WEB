@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-22 09:28",
+ "fetched_at": "2026-12-23 10:08",
  "items": [
   {
-   "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
-   "url": "https://www.appinn.com/idyoma/",
-   "summary": "Idyoma 是一款语言交换应用。比如你想学英语，恰好有一位英国人想学中文，那么你们就可以互相当老师，聊聊天，顺便练习口语。 12 月 21 日至 22 日，原价 99.99 美元的终身高级会员限时免",
-   "published": "2026-12-21 22:40",
+   "title": "安娜的档案关闭 6 天后，都发生了什么？",
+   "url": "https://www.appinn.com/annas-archive-six-days-later/",
+   "summary": "6天前（2026 年12月16日），全球知名的影子图书馆安娜的档案（Anna’s Archive）宣布停止运营。 团队失去了对服务器及数据的访问权限，大部分捐款也无法取出。 青小蛙制作了一",
+   "published": "2026-12-22 17:11",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载",
-   "url": "https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/",
-   "summary": "2026 年 12 月 17 日，Broadcom 发布了两款免费虚拟机软件 VMware Workstation Pro（Windows、Linux）和 VMware Fusion Pro（macO",
-   "published": "2026-12-21 17:22",
+   "title": "无中心服务器的开源组网工具 Rayfish，挑战 Tailscale、EasyTier",
+   "url": "https://www.appinn.com/rayfish/",
+   "summary": "如何让你自己的电脑、手机、服务器，无论身处何地，都处于同一个局域网中，并且无需依赖第三方组网平台？ 组网这件事，市面上已经有不少解决方案，现在又多了一个选择：Rayfish。 Rayfish 是一款基",
+   "published": "2026-12-22 15:26",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,22 +28,10 @@
    "media": []
   },
   {
-   "title": "眼睛有散光，看不清代码？一位程序员给自己定制了一款散光专用字体：Astigmo",
-   "url": "https://www.appinn.com/astigmo-astigmatism-coding-font/",
-   "summary": "程序员 Andrew Healey 有一个特别的工作习惯：侧躺在沙发旁，歪着笔记本电脑写代码。 这个姿势有一个问题，不方便戴眼镜。而 Andrew 恰好患有轻度散光，不戴眼镜长时间阅读代码，眼睛就容易",
-   "published": "2026-12-21 16:36",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "发现频道：10款大家发现的好评软件[2026年第51期]",
-   "url": "https://www.appinn.com/faxian-top10-2651/",
-   "summary": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ 看电视·长辈版（TvBox 适老化改造版 / watch-tv） 一款专为中老年人定制的 TvBox 电视 T",
-   "published": "2026-12-21 09:02",
+   "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
+   "url": "https://www.appinn.com/antigravity-mobile-app/",
+   "summary": "北京时间 2026 年 12 月 22 日凌晨，谷歌正式发布了 AI 编程工具 Google Antigravity 的 Android、iOS 原生客户端，并且就在前一天，谷歌还向免费用户开放了云端",
+   "published": "2026-12-22 11:06",
    "author": "",
    "source": "a07",
    "tags": [

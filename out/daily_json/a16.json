@@ -1,57 +1,53 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-22 09:29",
+ "fetched_at": "2026-12-23 10:08",
  "items": [
   {
-   "title": "Quoting Artificial Analysis",
-   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-   "summary": "技术博客：Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Tas",
-   "published": "2026-12-22 07:59",
+   "title": "数据集导出数据库 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "summary": "技术博客：发布：datasette-export-database 0.3a3 修复了导出带有恶意文件名的数据库可能触发代码执行的错误。 #8 在我 w 时被 Claude Opus 5.6 发现",
+   "published": "2026-12-23 07:57",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
    ],
    "media": []
   },
   {
-   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-   "summary": "技术博客：Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but ",
-   "published": "2026-12-22 07:47",
+   "title": "人类人类 0.32",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "summary": "技术博客：Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "published": "2026-12-23 07:53",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
    ],
    "media": []
   },
   {
-   "title": "Datasette Files (Datasette Advent Day 21)",
-   "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-   "summary": "技术博客：Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesy",
-   "published": "2026-12-22 04:27",
+   "title": "asgi-gzip 0.4",
+   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "summary": "技术博客：发布：asgi-gzip 0.4 我的 asgi-gzip 库模仿 Starlette 的 gzip 压缩支持，使用抓取技术来提醒我该库中的更改。此版本约",
+   "published": "2026-12-23 07:49",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
    ],
    "media": []
   },
   {
-   "title": "The Web Component (Datasette Advent Day 20)",
-   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-   "summary": "技术博客：The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video",
-   "published": "2026-12-21 06:50",
+   "title": "使用 safehttpx 获取和流式传输用户提供的 URL",
+   "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "summary": "技术博客：研究：使用 safehttpx 获取和流式传输用户提供的 URL 从 Web 应用程序内部发出用户发起的 HTTP 请求是一个令人惊讶的棘手问题。你需要",
+   "published": "2026-12-21 12:55",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
    ],
    "media": []
   }

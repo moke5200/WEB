@@ -1,70 +1,101 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-22 09:28",
+ "fetched_at": "2026-12-23 10:08",
  "items": [
   {
-   "title": "ag-ui-protocol/ag-ui",
-   "url": "https://github.com/ag-ui-protocol/ag-ui",
-   "summary": "开源项目：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. https://ag-ui.com The open protocol that connects any agent to any app. Docs · Examples · ",
+   "title": "英伟达/伽拉克",
+   "url": "https://github.com/NVIDIA/garak",
+   "summary": "开源项目：LLM 漏洞扫描器 https://discord.gg/uVch4puUCs garak，LLM 漏洞扫描器 Generative AI Red-teaming & Assessment Kit garak 检查 LLM 支持的应用程序是否",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "1jehuang/jcode",
-   "url": "https://github.com/1jehuang/jcode",
-   "summary": "开源项目：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows https://jcode.sh jcode High-performance coding agents. Run agents in parallel ",
+   "title": "场景实验室/技能",
+   "url": "https://github.com/scenario-labs/skills",
+   "summary": "开源项目：从任何 AI 代理处获取可用于生产的图像、视频、音频和 3D：在消费前选择正确型号、价格的技能，并通过以下方式保持角色和品牌一致：",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "google-research/harness2",
-   "url": "https://github.com/google-research/harness2",
-   "summary": "开源项目：Recursive Agent Harnessing for an Open World A harness is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more",
+   "title": "口-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "summary": "开源项目：代理线束性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。哈特",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "SnailSploit/Claude-Red",
-   "url": "https://github.com/SnailSploit/Claude-Red",
-   "summary": "开源项目：claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-lev",
+   "title": "HuskerMinion/techo5",
+   "url": "https://github.com/HuskerMinion/techo5",
+   "summary": "开源项目：为 Echo Show 5、第一代和第二代开放固件：Alpine Linux 而不是 Android，没有 Alexa。本地家庭助理语音卫星，带有自己的触摸屏、设备唤醒功能",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   },
   {
-   "title": "openhackai/OpenHack",
-   "url": "https://github.com/openhackai/OpenHack",
-   "summary": "开源项目：The #1 Open Source Pentest Harness https://openhack.com OpenHack OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are auth",
+   "title": "异常/符文",
+   "url": "https://github.com/anomalyco/rune",
+   "summary": "开源项目：Rune：原生 UI 框架 Rune 一个原生 GPU 渲染的 Rust UI 框架，适用于 macOS、Windows、Linux、iOS、Android 和 Web，具有自己的渲染器、文本、布局和弹簧。埃夫",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "summary": "开源项目：一个高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。 Fire-Flyer 文件系统 (3FS) 注意 与 main 、 th 相比",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "朱林森/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "summary": "开源项目：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated n",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "萌图/技能",
+   "url": "https://github.com/MengTo/Skills",
+   "summary": "开源项目：为设计师和构建者使用 Codex、Claude、Cursor 和其他 AI 编码代理提供代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。 http",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
    ],
    "media": []
   }
