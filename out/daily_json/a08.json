@@ -1,6 +1,19 @@
 {
  "id": "a08",
  "name": "异次元",
- "fetched_at": "2026-12-24 01:10",
- "items": []
+ "fetched_at": "2026-12-24 06:47",
+ "items": [
+  {
+   "title": "Rustyfiles - 速度吊打系统自带的开源文件管理器！飞快不卡顿、提升10倍+",
+   "url": "https://www.iplaysoft.com/rustyfiles.html",
+   "summary": "如果你经常 整理 文件，那么 Windows 自带的资源管理器或 Mac 的访达大概都让你吐过血了。打开大量文件的文件夹老是转圈圈；复制一堆小文件，进度条来回跳，也不知是否卡死。 Rustyfiles 是一款号称性能“吊打”系统自带的高效开源免费 文件管理器 ，用 Rust 开发，支持 Win/Mac/Linux，目标是彻底解决卡顿，用 10 倍以上的速度替",
+   "published": "2026-12-24 01:33",
+   "author": "",
+   "source": "a08",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  }
+ ]
 }
