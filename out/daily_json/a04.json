@@ -1,13 +1,37 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-24 11:07",
+ "fetched_at": "2026-12-24 19:23",
  "items": [
   {
-   "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-   "url": "https://sspai.com/post/121384",
-   "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-   "published": "2026-12-24 08:33",
+   "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+   "url": "https://sspai.com/post/121231",
+   "summary": "我想了半天，觉得无论如何，得能自己上厕所。 查看全文",
+   "published": "2026-12-24 17:30",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+   "url": "https://sspai.com/post/121329",
+   "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文",
+   "published": "2026-12-24 15:00",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+   "url": "https://sspai.com/post/121024",
+   "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
+   "published": "2026-12-24 11:08",
    "author": "",
    "source": "a04",
    "tags": [
