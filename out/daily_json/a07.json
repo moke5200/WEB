@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-23 10:08",
+ "fetched_at": "2026-12-24 11:07",
  "items": [
   {
-   "title": "安娜的档案关闭 6 天后，都发生了什么？",
-   "url": "https://www.appinn.com/annas-archive-six-days-later/",
-   "summary": "6天前（2026 年12月16日），全球知名的影子图书馆安娜的档案（Anna’s Archive）宣布停止运营。 团队失去了对服务器及数据的访问权限，大部分捐款也无法取出。 青小蛙制作了一",
-   "published": "2026-12-22 17:11",
+   "title": "PVE 曝出5项严重安全漏洞：仅有控制台权限，就可能接管宿主机",
+   "url": "https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/",
+   "summary": "使用 Proxmox VE（PVE）搭建家庭服务器、软路由、NAS 的同学，记得升级了。 （2026年度词汇，就是四个字：记得升级！） 2026 年 12 月 21 日至 22 日，开源虚拟化平台 P",
+   "published": "2026-12-23 17:01",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "无中心服务器的开源组网工具 Rayfish，挑战 Tailscale、EasyTier",
-   "url": "https://www.appinn.com/rayfish/",
-   "summary": "如何让你自己的电脑、手机、服务器，无论身处何地，都处于同一个局域网中，并且无需依赖第三方组网平台？ 组网这件事，市面上已经有不少解决方案，现在又多了一个选择：Rayfish。 Rayfish 是一款基",
-   "published": "2026-12-22 15:26",
+   "title": "PowerToys 终于开始减负：按需加载，启动耗时减少 42%[v0.103.3551]",
+   "url": "https://www.appinn.com/powertoys-v0-103-3551/",
+   "summary": "微软有一款堪称一绝的免费效率小工具集 PowerToys，它自带几十种小工具，当你第一眼看到工具列表的时候，肯定会睁大眼睛，感到惊艳： 但不能看第二眼，因为其安装后体积已经快到到 2GB 尺寸了",
+   "published": "2026-12-23 16:38",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,22 @@
    "media": []
   },
   {
-   "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
-   "url": "https://www.appinn.com/antigravity-mobile-app/",
-   "summary": "北京时间 2026 年 12 月 22 日凌晨，谷歌正式发布了 AI 编程工具 Google Antigravity 的 Android、iOS 原生客户端，并且就在前一天，谷歌还向免费用户开放了云端",
-   "published": "2026-12-22 11:06",
+   "title": "苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？",
+   "url": "https://www.appinn.com/apple-container-1-8-0/",
+   "summary": "2025 年 6 月，苹果在 WWDC 上开源了自己的 Linux 容器工具 container 0.1.0，让 Mac 用户无需安装 Docker Desktop，就能运行常见的 Docker 镜像",
+   "published": "2026-12-23 15:46",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "潜伏 13 年：开源路由器系统 OpenWrt 曝出 9.8 分严重漏洞，无需密码即可控制路由器，请尽快升级",
+   "url": "https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/",
+   "summary": "OpenWrt 25.12.7 修复了一个代码可追溯至 2013 年的 9.8 分严重安全漏洞。能够访问受影响 Web 管理服务的攻击者无需登录即可获得 root 权限，建议尽快升级。",
+   "published": "2026-12-23 10:24",
    "author": "",
    "source": "a07",
    "tags": [

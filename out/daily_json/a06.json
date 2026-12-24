@@ -1,101 +1,122 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-23 10:08",
+ "fetched_at": "2026-12-24 11:07",
  "items": [
   {
-   "title": "英伟达/伽拉克",
-   "url": "https://github.com/NVIDIA/garak",
-   "summary": "开源项目：LLM 漏洞扫描器 https://discord.gg/uVch4puUCs garak，LLM 漏洞扫描器 Generative AI Red-teaming & Assessment Kit garak 检查 LLM 支持的应用程序是否",
+   "title": "NVIDIA/NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "summary": "开源项目：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. https://docs.nvidia.com/noca/docs/ove",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "场景实验室/技能",
-   "url": "https://github.com/scenario-labs/skills",
-   "summary": "开源项目：从任何 AI 代理处获取可用于生产的图像、视频、音频和 3D：在消费前选择正确型号、价格的技能，并通过以下方式保持角色和品牌一致：",
+   "title": "google/skills",
+   "url": "https://github.com/google/skills",
+   "summary": "开源项目：Agent Skills for Google products and technologies Agent Skills This repository contains Agent Skills for Google products and technologies, including Google Cloud . Installatio",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "口-m/ECC",
-   "url": "https://github.com/affaan-m/ECC",
-   "summary": "开源项目：代理线束性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。哈特",
+   "title": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "summary": "开源项目：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in mul",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "HuskerMinion/techo5",
-   "url": "https://github.com/HuskerMinion/techo5",
-   "summary": "开源项目：为 Echo Show 5、第一代和第二代开放固件：Alpine Linux 而不是 Android，没有 Alexa。本地家庭助理语音卫星，带有自己的触摸屏、设备唤醒功能",
+   "title": "twbs/bootstrap",
+   "url": "https://github.com/twbs/bootstrap",
+   "summary": "开源项目：The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web. https://getbootstrap.com Bootstrap Sleek, intuitive, and powe",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "异常/符文",
-   "url": "https://github.com/anomalyco/rune",
-   "summary": "开源项目：Rune：原生 UI 框架 Rune 一个原生 GPU 渲染的 Rust UI 框架，适用于 macOS、Windows、Linux、iOS、Android 和 Web，具有自己的渲染器、文本、布局和弹簧。埃夫",
+   "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "summary": "开源项目：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. https://www.uupm.cc/ UI UX Pro Max 🇦🇿 Azərbaycanca | 🇸🇦 العربية | 🇮🇩 B",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "deepseek-ai/3FS",
-   "url": "https://github.com/deepseek-ai/3FS",
-   "summary": "开源项目：一个高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。 Fire-Flyer 文件系统 (3FS) 注意 与 main 、 th 相比",
+   "title": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "summary": "开源项目：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "朱林森/daily_stock_analysis",
-   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-   "summary": "开源项目：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated n",
+   "title": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "summary": "开源项目：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. https://transitions.dev/ Transitions.dev Transitions.dev is an interactive collection o",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "萌图/技能",
-   "url": "https://github.com/MengTo/Skills",
-   "summary": "开源项目：为设计师和构建者使用 Codex、Claude、Cursor 和其他 AI 编码代理提供代理技能。在 DesignCode，我教授有关使用 AI 工具构建应用程序和游戏的课程。 http",
+   "title": "vitejs/vite",
+   "url": "https://github.com/vitejs/vite",
+   "summary": "开源项目：Next generation frontend tooling. It's fast! http://vite.dev Vite ⚡ Next Generation Frontend Tooling 💡 Instant Server Start ⚡️ Lightning Fast HMR 🛠️ Rich Features 📦 Optimized ",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源"
+    "开源",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "summary": "开源项目：real time face swap and one-click video deepfake with only a single image https://deeplivecam.net/ Deep-Live-Cam 2.2 Real-time face swap and video deepfake with a single click",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源",
+    "未翻译"
    ],
    "media": []
   }

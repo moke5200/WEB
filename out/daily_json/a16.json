@@ -1,53 +1,44 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-23 10:08",
+ "fetched_at": "2026-12-24 11:08",
  "items": [
   {
-   "title": "数据集导出数据库 0.3a3",
-   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-   "summary": "技术博客：发布：datasette-export-database 0.3a3 修复了导出带有恶意文件名的数据库可能触发代码执行的错误。 #8 在我 w 时被 Claude Opus 5.6 发现",
-   "published": "2026-12-23 07:57",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "summary": "技术博客：Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite da",
+   "published": "2026-12-24 07:55",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "人类人类 0.32",
-   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-   "summary": "技术博客：Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-   "published": "2026-12-23 07:53",
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "summary": "技术博客：When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’",
+   "published": "2026-12-23 18:29",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "asgi-gzip 0.4",
-   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-   "summary": "技术博客：发布：asgi-gzip 0.4 我的 asgi-gzip 库模仿 Starlette 的 gzip 压缩支持，使用抓取技术来提醒我该库中的更改。此版本约",
-   "published": "2026-12-23 07:49",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "summary": "技术博客：Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette ",
+   "published": "2026-12-23 07:58",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "使用 safehttpx 获取和流式传输用户提供的 URL",
-   "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-   "summary": "技术博客：研究：使用 safehttpx 获取和流式传输用户提供的 URL 从 Web 应用程序内部发出用户发起的 HTTP 请求是一个令人惊讶的棘手问题。你需要",
-   "published": "2026-12-21 12:55",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   }
