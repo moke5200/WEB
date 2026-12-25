@@ -1,85 +1,13 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-12-25 07:24",
+ "fetched_at": "2026-12-25 13:40",
  "items": [
   {
-   "title": "反重力重置了",
-   "url": "https://www.nodeseek.com/post-1154491-1",
-   "summary": "而且是不改变下一次重置日期的，速蹬！",
-   "published": "Thu, 24 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "圣诞不快乐，谷歌学生订阅翻车了",
-   "url": "https://www.nodeseek.com/post-1154490-1",
-   "summary": "用习惯了，掉了有点小遗憾",
-   "published": "Thu, 24 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "谷歌学生重新认证",
-   "url": "https://www.nodeseek.com/post-1154489-1",
-   "summary": "前两天还在开心谷歌又送了我一年会员才没过几天就来制裁我了，这个有办法解决吗",
-   "published": "Thu, 24 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "DMIT大妈圣诞都没上货，普通的货都没上，到底怎么了，啥时可以上",
-   "url": "https://www.nodeseek.com/post-1154487-1",
-   "summary": "鸡荒呀",
-   "published": "Thu, 24 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "原价20出 Taxi.LA Premium 3美刀/月 还剩一个月",
-   "url": "https://www.nodeseek.com/post-1154486-1",
-   "summary": "官方push给你等级高的我先push都行",
-   "published": "Thu, 24 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "Antigravity重置额度",
-   "url": "https://www.nodeseek.com/post-1154484-1",
-   "summary": "如题",
-   "published": "Thu, 24 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "合着不是灰测，是bug吗？",
-   "url": "https://www.nodeseek.com/post-1154483-1",
+   "title": "infini 收10刀",
+   "url": "https://www.nodeseek.com/post-1155292-1",
    "summary": "",
-   "published": "Thu, 24 Dec 2026",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -88,10 +16,10 @@
    "media": []
   },
   {
-   "title": "腾讯正式发布并开源 Hy4.1 flash模型，同时开放模型权重",
-   "url": "https://www.nodeseek.com/post-1154482-1",
-   "summary": "腾讯表示，模型以每百万输入$0.07、每百万输出$0.281的价格，带来Hy4级别的性能它专为快速、高频的工作而打造，全面升级日常办公任务、前端代码与计算机操作，在OSWorld2.1上达到74.9%，同时token效率更高。BF16与INT4权重自发布首日起即支持vLLM和SGLang，并通过OpenRouter",
-   "published": "Thu, 24 Dec 2026",
+   "title": "求推荐一线大牌🐔场",
+   "url": "https://www.nodeseek.com/post-1155291-1",
+   "summary": "",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -100,10 +28,10 @@
    "media": []
   },
   {
-   "title": "Google即将发布Gemini 4 Neon 2",
-   "url": "https://www.nodeseek.com/post-1154481-1",
-   "summary": "Gemini-4-neon-2-qcd已在GoogleVertexAI中被发现，Google将在近期更新Neon2模型。",
-   "published": "Thu, 24 Dec 2026",
+   "title": "为什么我和所有AI的对话，都是以对方回话为结束？ 最后一句话都是AI说的",
+   "url": "https://www.nodeseek.com/post-1155290-1",
+   "summary": "你们和AI对话也是吗？感觉这样很奇怪啊。",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -112,10 +40,10 @@
    "media": []
   },
   {
-   "title": "谷歌Antigravity 反重力官方推送中文界面了",
-   "url": "https://www.nodeseek.com/post-1154480-1",
-   "summary": "之前一直英文用到现在有点不习惯了",
-   "published": "Thu, 24 Dec 2026",
+   "title": "【圣诞节发福利】CF 自动过盾 帮你点击 CloudFlare 和谷歌人机验证打钩 前 30 名评论送鸡腿",
+   "url": "https://www.nodeseek.com/post-1155289-1",
+   "summary": "这是一个帮你自动点击CloudFlare/Google人机验证的浏览器插件，安装之后即可自动工作。圣诞节福利，免费安装链接在图片下方，且前30名评论送鸡腿如果你平常访问一些网站出现CloudFlare人机验证框，点击即可通过，那这个工具非常适合你，懒人必备。谷歌扩展商店安装链接测试URL：https://sergi",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -124,10 +52,10 @@
    "media": []
   },
   {
-   "title": "快讯：Antigravity已推送重置",
-   "url": "https://www.nodeseek.com/post-1154479-1",
-   "summary": "并且以后重置将不会同时重置周额度刷新日期太棒了",
-   "published": "Thu, 24 Dec 2026",
+   "title": "【NQ】干杯 Cloud：AT&T 家宽 10 号线，2026-12-25",
+   "url": "https://www.nodeseek.com/post-1155288-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m108.199.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -136,10 +64,10 @@
    "media": []
   },
   {
-   "title": "（收）总价200收个VMISS的TRI core",
-   "url": "https://www.nodeseek.com/post-1154478-1",
-   "summary": "直接私就行！",
-   "published": "Thu, 24 Dec 2026",
+   "title": "当时总看到广告JTTI的日本，当时觉得价格有点小贵，但还是买了，现在只能说不后悔不，至少自己用的舒服，TQ",
+   "url": "https://www.nodeseek.com/post-1155287-1",
+   "summary": "IPv4回程UDP回程教育网回程国际互联单线程测速报告链接：https://tcpquality.ibsgss.uk/r/Kdz3AIKbIo基本没有卡过，我当时年付的，好像100美金不到吧，200M，一个月流量800G，但是一点都不卡，基本看视频啥的全秒开。",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -148,10 +76,10 @@
    "media": []
   },
   {
-   "title": "【google】现在谷歌pro正价哪个区便宜呢？",
-   "url": "https://www.nodeseek.com/post-1154476-1",
-   "summary": "求问，不得不正价开了。。",
-   "published": "Thu, 24 Dec 2026",
+   "title": "🎄圣诞快乐🎄",
+   "url": "https://www.nodeseek.com/post-1155286-1",
+   "summary": "三个gmail邮箱(来源28号店)轻微封控可能需要手机验证1.AzlinaJerita152@gmail.com----kj8viaibrk1----AzlinaJerita15244104@elgien.shop----h77alqzotdl7fpiuk6c3xveuzkqegnw6----http://umlm",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -160,10 +88,10 @@
    "media": []
   },
   {
-   "title": "反重力重置了",
-   "url": "https://www.nodeseek.com/post-1154475-1",
-   "summary": "重置之后自然重置时间没有变，比gpt好啊，要是给卡就更好了",
-   "published": "Thu, 24 Dec 2026",
+   "title": "shandun US Premium 补货了，怎么还没有买的了",
+   "url": "https://www.nodeseek.com/post-1155285-1",
+   "summary": "shandunUSPremium补货了，怎么还没有买的了，前几天不是还有人嗷嗷的收30M的吗",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -172,10 +100,10 @@
    "media": []
   },
   {
-   "title": "之前搞muse号的是不是用的esim",
-   "url": "https://www.nodeseek.com/post-1154474-1",
-   "summary": "电信UK的esim双十一没上车有点后悔流量真多真便宜啊",
-   "published": "Thu, 24 Dec 2026",
+   "title": "75出 Taxi LA IPv6 Only Mini 年付6刀 带v4出口",
+   "url": "https://www.nodeseek.com/post-1155284-1",
+   "summary": "官方push",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -184,10 +112,10 @@
    "media": []
   },
   {
-   "title": "google pro有没有优惠的活动",
-   "url": "https://www.nodeseek.com/post-1154473-1",
-   "summary": "正价入的黑五土区googlepro掉了，现在还有性价比高的方式吗",
-   "published": "Thu, 24 Dec 2026",
+   "title": "【人找车】google 20x ultra的flow独享",
+   "url": "https://www.nodeseek.com/post-1155283-1",
+   "summary": "想回血的，价格合适的dd",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -196,10 +124,10 @@
    "media": []
   },
   {
-   "title": "回归6.3Astra",
-   "url": "https://www.nodeseek.com/post-1154472-1",
-   "summary": "找朋友的20x直接high开蹬用着不烧心。Neon酱汁看来不是少数，已经看到很多人反馈了。",
-   "published": "Thu, 24 Dec 2026",
+   "title": "[TQ] nextoure 2c2g-15G-2T $21.9/year",
+   "url": "https://www.nodeseek.com/post-1155282-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m169.40.*.*[0m[4mhttps://github.com/xykt/HardwareQuality[",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [
@@ -208,10 +136,106 @@
    "media": []
   },
   {
-   "title": "哈基米重置，而且重置日不延后了",
-   "url": "https://www.nodeseek.com/post-1154471-1",
-   "summary": "Santaisintownwithgifts,resettingGeminiquotaonAntigravity🎅We’vechangedtheresetsystemsoyourweeklyrefreshtimeisunchanged.Soifyourquotawassupposedtoresetinacoupl",
-   "published": "Thu, 24 Dec 2026",
+   "title": "GPT Business 首月 0 刀，有成功案例吗？",
+   "url": "https://www.nodeseek.com/post-1155281-1",
+   "summary": "入口：https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H有没有已经成功的，分享一下用的什么支付组合？",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "为什么我的Claude扣完款之后，让我自己去取消订阅呢",
+   "url": "https://www.nodeseek.com/post-1155280-1",
+   "summary": "有没有佬知道是什么原因",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "甲骨文现在哪个区对三网比较友好？东京、德国感觉都不太行",
+   "url": "https://www.nodeseek.com/post-1155279-1",
+   "summary": "现在是用的春城drg拉的东京，感觉效果也不行东京德国",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "情报！PPFlight已完成节点扩容升级，V6马上成为优化线路，27年第一季度全部完成",
+   "url": "https://www.nodeseek.com/post-1155277-1",
+   "summary": "现在这家真越来越靠近瓦工水准了？",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "阿里云CDT都推荐哪些地区呢,这是不是现在性价比最高的办法了",
+   "url": "https://www.nodeseek.com/post-1155276-1",
+   "summary": "电信用户日本香港用上Tsubasa后,晚高峰也很好用,日常用比美西cn2gia舒服,AI下载什么的分流日本或者美西大盘鸡话说这东西能组内网吗有什么提升吗内网能白嫖200GB吗新加坡首尔硅谷马来西亚泰国德国英国法国,这几个还有哪些值得开呢白名单之后还会风控吗",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "[vps.taxi] LA Premium IPv6 Only：新增共享 IPv4 出口",
+   "url": "https://www.nodeseek.com/post-1155275-1",
+   "summary": "LAPremiumIPv6Only服务器现在可以启用共享IPv4出口，用来访问只有IPv4的网站（例如GitHub）。它默认关闭；需要时在客户区打开服务器页面，进入「网络与地区」，阅读使用规则后启用，一般不到1分钟，不用重启，随时可以关闭。它和CloudflareWARP选用一个即可。启用后，我们会记录经共享IPv",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "GPT免费领team，Business标准席位首月0刀，自己解决绑卡",
+   "url": "https://www.nodeseek.com/post-1155274-1",
+   "summary": "",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "佬们，这对对对对吗？",
+   "url": "https://www.nodeseek.com/post-1155273-1",
+   "summary": "{\"success\":false,\"message\":\"每天最多使用站内搜索200次\"}到上限了？还是别的地方出了问题",
+   "published": "Fri, 25 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【NQ】Ciallo 凤凰城 - Standard",
+   "url": "https://www.nodeseek.com/post-1155272-1",
+   "summary": "💻基本信息[H[J[3J++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m198.134.*.*[0m[4mhttps://github.com/xykt/Hardware",
+   "published": "Fri, 25 Dec 2026",
    "author": "",
    "source": "a09",
    "tags": [

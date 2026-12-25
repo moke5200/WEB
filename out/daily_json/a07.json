@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-24 11:07",
+ "fetched_at": "2026-12-25 13:40",
  "items": [
   {
-   "title": "PVE 曝出5项严重安全漏洞：仅有控制台权限，就可能接管宿主机",
-   "url": "https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/",
-   "summary": "使用 Proxmox VE（PVE）搭建家庭服务器、软路由、NAS 的同学，记得升级了。 （2026年度词汇，就是四个字：记得升级！） 2026 年 12 月 21 日至 22 日，开源虚拟化平台 P",
-   "published": "2026-12-23 17:01",
+   "title": "微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布",
+   "url": "https://www.appinn.com/microsoft-edit-v2-1/",
+   "summary": "距离上一次大版本更新已经过去了近 8 个月，微软终于在平安夜发布了开源命令行文本编辑器 Microsoft Edit 2.1。 青小蛙还以为这个项目被微软忘记了。 结果，开发者将这次更新称为「史上最重",
+   "published": "2026-12-24 21:42",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "PowerToys 终于开始减负：按需加载，启动耗时减少 42%[v0.103.3551]",
-   "url": "https://www.appinn.com/powertoys-v0-103-3551/",
-   "summary": "微软有一款堪称一绝的免费效率小工具集 PowerToys，它自带几十种小工具，当你第一眼看到工具列表的时候，肯定会睁大眼睛，感到惊艳： 但不能看第二眼，因为其安装后体积已经快到到 2GB 尺寸了",
-   "published": "2026-12-23 16:38",
+   "title": "还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统",
+   "url": "https://www.appinn.com/getutm-app/",
+   "summary": "还记得以前网吧里的电脑吗？无论你安装了什么软件、删除了什么文件，甚至把系统搞坏了，只要重新启动，又是一台干干净净的电脑。 如今，你也可以在 Mac 上拥有这样一台电脑，而且里面运行的还是 macOS。",
+   "published": "2026-12-24 17:22",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,22 +28,10 @@
    "media": []
   },
   {
-   "title": "苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？",
-   "url": "https://www.appinn.com/apple-container-1-8-0/",
-   "summary": "2025 年 6 月，苹果在 WWDC 上开源了自己的 Linux 容器工具 container 0.1.0，让 Mac 用户无需安装 Docker Desktop，就能运行常见的 Docker 镜像",
-   "published": "2026-12-23 15:46",
-   "author": "",
-   "source": "a07",
-   "tags": [
-    "软件"
-   ],
-   "media": []
-  },
-  {
-   "title": "潜伏 13 年：开源路由器系统 OpenWrt 曝出 9.8 分严重漏洞，无需密码即可控制路由器，请尽快升级",
-   "url": "https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/",
-   "summary": "OpenWrt 25.12.7 修复了一个代码可追溯至 2013 年的 9.8 分严重安全漏洞。能够访问受影响 Web 管理服务的攻击者无需登录即可获得 root 权限，建议尽快升级。",
-   "published": "2026-12-23 10:24",
+   "title": "我受够了鼠标在游戏中途没电，所以把电池电量百分比放到了任务栏上、屏幕右上角｜BatteryHub",
+   "url": "https://www.appinn.com/batteryhub/",
+   "summary": "正在打游戏，鼠标突然不动了，才发现没电了。 开源开发者 krisgfx9 受够了这件事，于是开发了一款名为 BatteryHub（原名 Wireless Battery） 的小工具，直接在 Windo",
+   "published": "2026-12-24 16:47",
    "author": "",
    "source": "a07",
    "tags": [

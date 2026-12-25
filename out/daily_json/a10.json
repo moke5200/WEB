@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-24 11:07",
+ "fetched_at": "2026-12-25 13:40",
  "items": [
   {
-   "title": "开源了一个 WSL2 远程 MCP 桥接方案：让 Gemini 桌面端/手机端零 API 费直连本机 WSL2 与内网软路由",
-   "url": "https://www.v2ex.com/t/1267191",
-   "summary": "V2EX create · 最近在 Windows 上重度用 Gemini 桌面端做开发，踩了一堆痛点：\r\n1. 很多工具链原生是 Linux 的，PowerShell 语法和路径转义天天报错；\r\n2. Gemini 桌面端没法",
-   "published": "2026-12-24 11:01",
+   "title": "[圣诞送码] 自己做了个 AI 生图站，几分钱一张，给 V 友发点兑换码",
+   "url": "https://www.v2ex.com/t/1267563",
+   "summary": "V2EX create · 最近一直在折腾一个 AI 生图站，叫优米生图，来 V 站分享一下。\r\n\r\n目前支持 GPT Image 2 和 Nano Banana，几分钱一张，不用包月。也做了无限画布和一些生图小工具。\r\n\r\n有",
+   "published": "2026-12-25 13:36",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,10 @@
    "media": []
   },
   {
-   "title": "我用剪纸做了一本能玩的《山海图》",
-   "url": "https://www.v2ex.com/t/1267187",
-   "summary": "V2EX create · 不用下载，手机、平板、电脑打开浏览器就能玩：\r\nmuselabs.co/papercut-myths\r\n\r\nhttps://i.imgur.com/fTHFVk0.jpeg\r\n\r\n盘古一斧头劈开大鸡蛋",
-   "published": "2026-12-24 10:56",
+   "title": "为醋包了盘饺子：不想写正则切小说章节，干脆自己训了个 880 万参数的端侧小模型 WTV5（附免上传 TXT 转 EPUB / 分章网页工具）",
+   "url": "https://www.v2ex.com/t/1267560",
+   "summary": "V2EX create · 太有意思了，咱们也能训练自己的模型了。\r\n\r\n仅有 **880 万参数量**（INT8 量化后约 9 MB）的首款端侧小模型 **WTV5** 研发成功，跑下来看效果还挺不错。\r\n\r\n### 出发点有",
+   "published": "2026-12-25 13:32",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,23 +30,10 @@
    "media": []
   },
   {
-   "title": "把 Gemini 送的 Colab 额度拿来读旧报，攒了一千多万字，开放下载",
-   "url": "https://www.v2ex.com/t/1267186",
-   "summary": "V2EX create · 又给「百年前的今天」补了一些东西。这次主要是让大家能翻到更多旧报，也能把资料下载回去用。\r\n\r\n**不只看百年前的当天，也能查其他年份了。**\r\n\r\n网站新增了[报海回溯](https://baini",
-   "published": "2026-12-24 10:56",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "智友社上新啦：Kling Ai Standard 稳定特殊渠道月卡独享成品号（726 积分，快手视频图像 Ai，质保 24h），稳定 18 天+，价格 38.88，欢迎您的试用反馈！",
-   "url": "https://www.v2ex.com/t/1267184",
-   "summary": "V2EX promotions · 智友社上新啦\r\n\r\nKling Ai Standard 稳定特殊渠道月卡独享成品号（726 积分，快手视频图像 Ai，质保 24h），稳定 18 天+，价格 38.88，欢迎您的试用反馈！\r\n\r\n商品",
-   "published": "2026-12-24 10:51",
+   "title": "Shirone 白音圣诞活动，送点 API 额度 🎄",
+   "url": "https://www.v2ex.com/t/1267559",
+   "summary": "V2EX promotions · 大家好，圣诞快乐。\r\n\r\nShirone（白音）是我们做的一个 AI API 中转平台，统一接口接大部分主流模型，OpenAI / Claude / Gemini 协议都兼容，平时给自己和一些朋友在用",
+   "published": "2026-12-25 13:28",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +43,10 @@
    "media": []
   },
   {
-   "title": "写了个 Chrome 插件：选中文字点一下，人看得懂，关键词过滤不太认得出",
-   "url": "https://www.v2ex.com/t/1267183",
-   "summary": "V2EX create · 在网上写点东西，有时候就因为带了某个词，发不出去，还不告诉你是哪个词。手动改谐音、塞表情能绕过去，就是麻烦，所以写了个插件来干这事，叫「白字」。\r\n\r\n在输入框里选中刚打的字，旁边会冒出一个「转化」：",
-   "published": "2026-12-24 10:45",
+   "title": "使用 muse 蹬了一个抽塔罗牌的网站 ，登录送积分 ，欢迎提意见",
+   "url": "https://www.v2ex.com/t/1267556",
+   "summary": "V2EX create · https://noctura-2fa.pages.dev/",
+   "published": "2026-12-25 13:24",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,10 +56,10 @@
    "media": []
   },
   {
-   "title": "我用 Go 做了一个酷站收藏箱：提交 URL 后，如何自动抓取和用 AI 整理？",
-   "url": "https://www.v2ex.com/t/1267181",
-   "summary": "V2EX create · 平时写代码、查资料，经常会遇到一些很好用的小网站。比如在线 JSON 格式化、接口调试、图片处理，还有各种 AI 工具。发现的时候顺手收藏，真正想用的时候，却往往记不清网站叫什么、当初为什么要收藏它。",
-   "published": "2026-12-24 10:41",
+   "title": "一个神奇的网站，只有不上班的人才用的上",
+   "url": "https://www.v2ex.com/t/1267555",
+   "summary": "V2EX create · 大家好，我是 Bug 票雷达的开发者，想自荐一个帮大家发现超低价机票的小网站。\r\n\r\nhttps://errorfareradar.com/\r\n\r\n我平时会关注一些机票优惠，经常遇到这样的情况：晚上突",
+   "published": "2026-12-25 13:23",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,10 +69,10 @@
    "media": []
   },
   {
-   "title": "快餐时代还有人愿意玩“慢”游戏吗？",
-   "url": "https://www.v2ex.com/t/1267174",
-   "summary": "V2EX create · 我做了个沉浸式模拟的徒步游戏，折多山的小场景，4 公里，全程走完约 1 小时。\r\n\r\n网页 Demo 很简单，正式版用游戏引擎开发，完整的线路，增加故事情节、体力等。 XDM 有没有搞头？\r\n\r\n体验",
-   "published": "2026-12-24 10:28",
+   "title": "嫌传统数字标牌方案太重，写了个零数据库的开源远程大屏播控系统 ScreenCast，一条 Docker 命令部署",
+   "url": "https://www.v2ex.com/t/1267553",
+   "summary": "V2EX create · 做会议室门口屏、大堂迎宾屏，或者想把吃灰旧 iPad / 安卓平板改造成电子看板时，市面上的方案要么按屏收费，要么部署非常重（MySQL + Redis + 专用客户端）。\r\n\r\n所以用 Vue 3 ",
+   "published": "2026-12-25 13:18",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,23 +82,10 @@
    "media": []
   },
   {
-   "title": "在手机上给 Claude Code 点 Allow，放行的是哪一步？用 Anycon 修个小 bug",
-   "url": "https://www.v2ex.com/t/1267173",
-   "summary": "V2EX create · 我是 Anycon 的作者。[上次发帖](https://www.v2ex.com/t/1262648)时，有位朋友问，能不能在批准之前先看到要执行的内容？如果电脑上的用户权限很大，点一次允许也能改配",
-   "published": "2026-12-24 10:26",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "智友社补库存啦：Grok Premium 4X 稳定特殊渠道 14 天独享成品号 1（支持 Grok Bot、Cursor，质保 24 小时），价格 59.88，欢迎您的试用反馈！",
-   "url": "https://www.v2ex.com/t/1267167",
-   "summary": "V2EX promotions · 智友社补库存啦\r\n\r\nGrok Premium 4X 稳定特殊渠道 14 天独享成品号 1（支持 Grok Bot、Cursor，质保 24 小时），价格 59.88，欢迎您的试用反馈！\r\n\r\n目前订",
-   "published": "2026-12-24 10:17",
+   "title": "[出租] 泰国实体 Mac mini M4 16GB，整机独享，600 元/月",
+   "url": "https://www.v2ex.com/t/1267547",
+   "summary": "V2EX promotions · 手上有一台闲置的 Mac mini M4，放在泰国，准备出租给有需要的朋友。\r\n\r\nM4 芯片、16GB 内存\r\n\r\n泰国本地实体设备\r\n\r\n整机独享，不多人共享\r\n\r\n住宅宽带，支持远程桌面和 SS",
+   "published": "2026-12-25 12:51",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,15 +95,80 @@
    "media": []
   },
   {
-   "title": "开源一个类 Folo 的 RSS 阅读器，前后端齐全，Cloudflare 即可部署",
-   "url": "https://www.v2ex.com/t/1267152",
-   "summary": "V2EX create · 用了挺久的 Folo，整体交互我很喜欢，但有两点一直不太爽：时间线上总有 AI 摘要和翻译刷存在感，想用自己的 API Key（BYOK）还得开付费档。\r\n\r\n期间也在 GitHub 上找了一圈开源替",
-   "published": "2026-12-24 09:51",
+   "title": "星盘分析",
+   "url": "https://www.v2ex.com/t/1267546",
+   "summary": "V2EX create · 简介：\r\n输入自己的信息进行星盘分析，填入自己的 key 就行，纯前端，隐私安全，欢迎来试试，哈哈哈\r\n\r\n\r\n网站地址：\r\nhttps://bf25d13b.pinme.dev/",
+   "published": "2026-12-25 12:48",
    "author": "",
    "source": "a10",
    "tags": [
     "独立开发",
     "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[开源] 不用部署服务器的安卓离线外呼工具（也支持自建 Web CRM）",
+   "url": "https://www.v2ex.com/t/1267543",
+   "summary": "V2EX create · 之前为企业内部合规外呼场景写了一套开源项目 Project Call Center。原本是完整的 Web CRM + API + PostgreSQL + Android 坐席端架构，但在实际使用中发",
+   "published": "2026-12-25 12:34",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "全民制作人们大家好，运行时长两年半的个人图床「兔兔图床」刚破 10 万张图，来 V 站汇报了",
+   "url": "https://www.v2ex.com/t/1267539",
+   "summary": "V2EX create · 各位 V 站的全民制作人们大家好，我是 兔兔图床 (https://tutu.to) ，一个上线时长两年半的个人图床，平时喜欢存图、外链、CDN、防盗刷。\r\n\r\n不知不觉已经稳稳跑了两年半，今天后台总",
+   "published": "2026-12-25 12:26",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[藕片 API] 可以小额充值的中转，充多少用多少，新用户充值还送额外额度，欢迎来蹬",
+   "url": "https://www.v2ex.com/t/1267532",
+   "summary": "V2EX promotions · 想用 Claude，但官方订阅有支付门槛，找代充又要考虑账号安全和封号风险。或者说只是想体验一下，平时用量不大，这种情况下没必要一开始就买月度套餐。\r\n\r\n我们自己做了一个 API 中转服务，有这样几",
+   "published": "2026-12-25 12:02",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "解决一些痛点和痒点，开源一个本地优先的多 Agent 管理平台",
+   "url": "https://www.v2ex.com/t/1267527",
+   "summary": "V2EX create · 平时写代码会同时跑 Claude Code、Codex、DeepSeek Harness 、Pi 、Antigravity 等等\r\n在多 Agent 的使用体验下，有很多难受的地方：\r\n\r\n1. 多开",
+   "published": "2026-12-25 11:55",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[送 3 个无限 deepseek 1214] Familiar：你本地的 personal AI",
+   "url": "https://www.v2ex.com/t/1267523",
+   "summary": "V2EX promotions · ![Familiar：你本地的 personal AI。今天替你办了三件事。](https://files.catbox.moe/35ilo5.png)\r\n\r\n大家好，我们最近开源了 Familiar",
+   "published": "2026-12-25 11:49",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
    ],
    "media": []
   }

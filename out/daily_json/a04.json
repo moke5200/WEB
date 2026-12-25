@@ -1,6 +1,31 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-25 07:24",
- "items": []
+ "fetched_at": "2026-12-25 13:40",
+ "items": [
+  {
+   "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+   "url": "https://sspai.com/post/119962",
+   "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
+   "published": "2026-12-25 10:24",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+   "url": "https://sspai.com/post/121513",
+   "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+   "published": "2026-12-25 08:49",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  }
+ ]
 }
