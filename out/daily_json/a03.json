@@ -1,264 +1,12 @@
 {
  "id": "a03",
  "name": "什么值得买",
- "fetched_at": "2026-12-27 01:59",
+ "fetched_at": "2026-12-27 05:41",
  "items": [
   {
-   "title": "[蕉内 凉皮 男士 10A抗菌 棉短筒袜 331CA 4双](https://www.smzdm.com/p/188482597/)",
-   "url": "https://www.smzdm.com/p/188482597/",
-   "summary": "[普通] ¥30 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "服饰鞋包/家居内衣/袜子/男袜"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/26/6b2faa08b303c9972.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[西昊 B100se 人体工学电脑椅 云白](https://www.smzdm.com/p/188487323/)",
-   "url": "https://www.smzdm.com/p/188487323/",
-   "summary": "[普通] ¥389 · 天猫精选 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "家居家装/住宅家具/书房家具/电脑椅"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/27/6b2feb7a9e3e84403.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[蕉内 3系男士棉10A抗菌防臭透气船袜四季薄款4双](https://www.smzdm.com/p/188487317/)",
-   "url": "https://www.smzdm.com/p/188487317/",
-   "summary": "[普通] ¥30 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "服饰鞋包/家居内衣/袜子/男袜"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/27/6b2feb6892f0a3822.png_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[蕉内 10代热皮301+ 7A抗菌 男女同款保暖内衣套装](https://www.smzdm.com/p/188487312/)",
-   "url": "https://www.smzdm.com/p/188487312/",
-   "summary": "[普通] ¥110 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "服饰鞋包/家居内衣/内衣/保暖内衣"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202311/13/6551a80da82169457.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[iQOO 15 第五代骁龙8至尊版 16GB+512GB 凌云 游戏电竞手机](https://www.smzdm.com/p/188487308/)",
-   "url": "https://www.smzdm.com/p/188487308/",
-   "summary": "[普通] ¥4572 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "电脑数码/手机通讯/手机/无"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/27/6b2feb62641717362.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[蕉内 3系女士薄款棉抗菌防臭透气四季短筒船袜 4双](https://www.smzdm.com/p/188487272/)",
-   "url": "https://www.smzdm.com/p/188487272/",
-   "summary": "[普通] ¥30 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "服饰鞋包/家居内衣/袜子/女袜"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/27/6b2feb1ac07a88216.png_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[乐至宝 欢乐颂 686C 电动零靠墙零重力半青皮沙发](https://www.smzdm.com/p/188487261/)",
-   "url": "https://www.smzdm.com/p/188487261/",
-   "summary": "[普通] ¥8099 · 天猫精选 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "家居家装/住宅家具/客厅家具/沙发"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202609/16/6aaa2d951c18f3214.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[君乐宝 遇见奶牛纯牛奶 200mL×24盒](https://www.smzdm.com/p/188487242/)",
-   "url": "https://www.smzdm.com/p/188487242/",
-   "summary": "[普通] ¥25 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "食品生鲜/水饮冲调/奶类制品/常温牛奶"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/05/6b12edb47be579428.png_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[木马人 现代简约带门防尘格子柜组合窄柜落地靠墙](https://www.smzdm.com/p/188487231/)",
-   "url": "https://www.smzdm.com/p/188487231/",
-   "summary": "[普通] ¥72 · 天猫精选 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "家居家装/住宅家具/书房家具/书柜"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202607/02/6a4634d58f5fa5145.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[斐乐 慕斯鞋 女款老爹鞋](https://www.smzdm.com/p/188487204/)",
-   "url": "https://www.smzdm.com/p/188487204/",
-   "summary": "[普通] ¥399 · 天猫精选 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "运动户外/运动鞋袜/休闲运动鞋/无"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/27/6b2fea6eadece2525.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[VVC 男女款登山棉服 100%美丽奴羊毛内胆 加厚防风 ZT 姜黄](https://www.smzdm.com/p/188487122/)",
-   "url": "https://www.smzdm.com/p/188487122/",
-   "summary": "[普通] ¥158 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "服饰鞋包/女装/女外套/女士棉服"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/27/6b2fe9b2b6cba6651.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[霸王茶姬 大果片冷泡调味茶 4口味 苹果蜜桃乌龙](https://www.smzdm.com/p/188485467/)",
-   "url": "https://www.smzdm.com/p/188485467/",
-   "summary": "[普通] ¥20 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "食品生鲜/健康营养品/基础健康/其他滋补养生"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/26/6b2fe1d38536b5070.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[美年大健康 瑞慈体检 尊享CT体检C套餐 高阶版2人](https://www.smzdm.com/p/188484873/)",
-   "url": "https://www.smzdm.com/p/188484873/",
-   "summary": "[普通] ¥1118 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "医疗健康/体检/中青年体检/无"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202612/26/6b2fd97b088f39454.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[快勤 真昆虫琥珀吊坠化石标本](https://www.smzdm.com/p/188482427/)",
-   "url": "https://www.smzdm.com/p/188482427/",
-   "summary": "[普通] ¥10 · 京东 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "艺术收藏/拍卖/工艺品/无"
-   ],
-   "media": [
-    [
-     "photo",
-     "https://y.zdmimg.com/202611/28/6b0acc0e58d8b2585.jpg_a320.jpg"
-    ]
-   ]
-  },
-  {
-   "title": "[蕉内 非常502Relax男士秋冬空气棉宽松休闲运动卫裤](https://www.smzdm.com/p/188487379/)",
-   "url": "https://www.smzdm.com/p/188487379/",
-   "summary": "[普通] ¥150 · 京东 · 普通好价",
+   "title": "[罗蒙 加绒加厚灯芯绒直筒休闲裤](https://www.smzdm.com/p/188431054/)",
+   "url": "https://www.smzdm.com/p/188431054/",
+   "summary": "[普通] ¥35 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
@@ -269,189 +17,626 @@
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2febf4377796152.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/25/6b2e62b19270e9340.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[苹果 iPhone 17 Pro 256GB 深蓝色](https://www.smzdm.com/p/188487073/)",
-   "url": "https://www.smzdm.com/p/188487073/",
-   "summary": "[普通] ¥7160 · 京东 · 普通好价",
+   "title": "[广州酒家 蛋黄酥（红豆味）450g](https://www.smzdm.com/p/188429372/)",
+   "url": "https://www.smzdm.com/p/188429372/",
+   "summary": "[普通] ¥20 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "电脑数码/手机通讯/手机/iPhone"
+    "食品生鲜/休闲食品/饼干糕点/常温蛋糕"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202601/29/697b6ac281db59084.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/25/6b2e583c4d5a53477.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[喜临门 缓缓Pro 中古复古风真皮主卧大床](https://www.smzdm.com/p/188487063/)",
-   "url": "https://www.smzdm.com/p/188487063/",
-   "summary": "[普通] ¥2499 · 天猫精选 · 普通好价",
+   "title": "[京东 洗衣服务衣鞋任洗6件上门取送 干洗服务水洗去渍熨烫杀菌](https://www.smzdm.com/p/188433167/)",
+   "url": "https://www.smzdm.com/p/188433167/",
+   "summary": "[普通] ¥77 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "家居家装/住宅家具/卧室家具/床类"
+    "本地生活/到家服务/清洗保洁/家电清洗"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202511/17/691a4c3bc1de5370.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/24/6b2ccc3a23b4a6689.png_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[苹果 Watch Series 12 MJF34CH/B 智能手表 GPS款 42毫米 深古铜色铝金属表壳 橄榄色运动型表带S/M](https://www.smzdm.com/p/188487055/)",
-   "url": "https://www.smzdm.com/p/188487055/",
-   "summary": "[普通] ¥2238 · 京东 · 普通好价",
+   "title": "[麦卡伦 12年 单一麦芽威士忌 40%vol 700ml](https://www.smzdm.com/p/188426522/)",
+   "url": "https://www.smzdm.com/p/188426522/",
+   "summary": "[普通] ¥449 · 京东全球购 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "电脑数码/智能设备/智能手表/无"
+    "食品生鲜/酒类/洋酒/威士忌"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202609/10/6aa1e74b050196932.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/07/6b16308e8eb10769.png_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[象印 玻璃按压式热水瓶 3.0升 无内塞 不锈钢保温保冷](https://www.smzdm.com/p/188490133/)",
-   "url": "https://www.smzdm.com/p/188490133/",
-   "summary": "[普通] ¥409 · 亚马逊中国 · 普通好价",
+   "title": "[摩可纳 8号 黑咖咖啡礼盒 赠浮雕陶瓷杯](https://www.smzdm.com/p/188444119/)",
+   "url": "https://www.smzdm.com/p/188444119/",
+   "summary": "[普通] ¥148 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "日用百货/厨房用具/水具酒具/保温杯"
+    "食品生鲜/水饮冲调/咖啡/速溶咖啡"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2ffffa7c5785280.jpg_a320.jpg"
+     "https://y.zdmimg.com/202511/17/691ab177b73d11053.png_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[雅兰 轻奢牛皮主卧双人床 1.8米](https://www.smzdm.com/p/188490136/)",
-   "url": "https://www.smzdm.com/p/188490136/",
-   "summary": "[普通] ¥3059 · 天猫精选 · 普通好价",
+   "title": "[公牛 新国标 4位分控开关 GN-B3043 全长1.2米](https://www.smzdm.com/p/188430772/)",
+   "url": "https://www.smzdm.com/p/188430772/",
+   "summary": "[普通] ¥27 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "家居家装/住宅家具/卧室家具/床类"
+    "家居家装/五金电工/电气开关/插排"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202607/01/6a44af3bc3aaf2874.png_a320.jpg"
+     "https://y.zdmimg.com/202511/29/692a8518f78cb4749.png_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[美津浓 男款厚底缓震透气慢跑休闲鞋 ASTRO PLUS II](https://www.smzdm.com/p/188490132/)",
-   "url": "https://www.smzdm.com/p/188490132/",
-   "summary": "[普通] ¥358 · 唯品会 · 普通好价",
+   "title": "[得宝 衫青果木味有芯卷纸 4层 160g/卷×16卷](https://www.smzdm.com/p/188467420/)",
+   "url": "https://www.smzdm.com/p/188467420/",
+   "summary": "[普通] ¥27 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "运动户外/运动鞋袜/跑鞋/无"
+    "日用百货/家居清洁/纸品湿巾/卷纸"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202505/20/682c8ba2259f64187.jpg_a320.jpg"
+     "https://y.zdmimg.com/202511/08/690e272eaaf5c8076.png_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[罗技 K98M Plus 琥珀 无线三模机械键盘](https://www.smzdm.com/p/188490129/)",
-   "url": "https://www.smzdm.com/p/188490129/",
-   "summary": "[普通] ¥267 · 天猫精选 · 普通好价",
+   "title": "[五粮液 2020年 68度 普五 浓香型白酒 500mL×6瓶 原箱](https://www.smzdm.com/p/188455520/)",
+   "url": "https://www.smzdm.com/p/188455520/",
+   "summary": "[普通] ¥4410 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "电脑数码/电脑外设/键盘/无线键盘"
+    "食品生鲜/酒类/白酒/无"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fffb9c05739836.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/04/6b125cb6afc257575.png_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[屈臣氏 蜜桃味茶饮料](https://www.smzdm.com/p/188490131/)",
-   "url": "https://www.smzdm.com/p/188490131/",
-   "summary": "[普通] ¥13 · 京东 · 普通好价",
+   "title": "[华为 Mate 90 手机 麒麟9030 12GB+256GB 零度白](https://www.smzdm.com/p/188478087/)",
+   "url": "https://www.smzdm.com/p/188478087/",
+   "summary": "[普通] ¥5499 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "食品生鲜/水饮冲调/饮料/无"
+    "电脑数码/手机通讯/手机/安卓手机"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fffb8ca6b08606.png_a320.jpg"
+     "https://y.zdmimg.com/202612/26/6b2fab5c3724e1644.png_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[ecco Sartorelle 25 女士切尔西靴 貂色](https://www.smzdm.com/p/188490128/)",
-   "url": "https://www.smzdm.com/p/188490128/",
-   "summary": "[普通] ¥899 · 亚马逊中国 · 普通好价",
+   "title": "[美的 可爱多系列 MR-508WUFPZEA 风冷法式门双系统冰箱 503L 星尘黛](https://www.smzdm.com/p/188421856/)",
+   "url": "https://www.smzdm.com/p/188421856/",
+   "summary": "[普通] ¥2668 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "服饰鞋包/女鞋/女靴/短靴"
-   ],
-   "media": []
-  },
-  {
-   "title": "[大行 A32 伸缩教鞭翻页笔 教师用ppt遥控激光笔](https://www.smzdm.com/p/188489903/)",
-   "url": "https://www.smzdm.com/p/188489903/",
-   "summary": "[普通] ¥199 · 天猫精选 · 普通好价",
-   "published": "",
-   "author": "",
-   "source": "a03",
-   "tags": [
-    "普通",
-    "办公设备/办公仪器/投影设备/激光笔"
+    "家用电器/大家电/冰箱/多门冰箱"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fff603dbb01937.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/16/6b225731496682522.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[蕉内 热皮502++ 男女士 7A抗菌加厚保暖内衣套装](https://www.smzdm.com/p/188490101/)",
-   "url": "https://www.smzdm.com/p/188490101/",
-   "summary": "[普通] ¥211 · 京东 · 普通好价",
+   "title": "[饭光光2.0 IH电饭煲 不易粘 4-5人 4升 SR-HNS152-W](https://www.smzdm.com/p/188445833/)",
+   "url": "https://www.smzdm.com/p/188445833/",
+   "summary": "[普通] ¥1203 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家用电器/厨房小电/电饭煲/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/15/6b20d18e014985295.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[美的 497/541 十字四开门电冰箱 480L](https://www.smzdm.com/p/188434536/)",
+   "url": "https://www.smzdm.com/p/188434536/",
+   "summary": "[普通] ¥1874 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家用电器/大家电/冰箱/对开门冰箱"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202606/30/6a434c354a8b18209.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[三星 Galaxy S25 Ultra 手机 12GB+256GB](https://www.smzdm.com/p/188476518/)",
+   "url": "https://www.smzdm.com/p/188476518/",
+   "summary": "[普通] ¥6099 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/手机通讯/手机/安卓手机"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202507/25/6882f42bda9f38683.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[可爱多系列 MR-508WUFPZE 风冷法式门双系统冰箱 503L 星尘](https://www.smzdm.com/p/188448076/)",
+   "url": "https://www.smzdm.com/p/188448076/",
+   "summary": "[普通] ¥2660 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家用电器/大家电/冰箱/多门冰箱"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202604/15/69df468ef9ae03307.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[美的 熊墩墩系列 BCD-600WUFJDIZ(E) 风冷法式多门零双系统冰箱 600L 流光黛](https://www.smzdm.com/p/188473228/)",
+   "url": "https://www.smzdm.com/p/188473228/",
+   "summary": "[普通] ¥4645 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家用电器/大家电/冰箱/多门冰箱"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202608/11/6a7b1a883cc235315.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[京鲜生 云南花香蓝莓 18mm+ 100g/盒 8盒装](https://www.smzdm.com/p/188491779/)",
+   "url": "https://www.smzdm.com/p/188491779/",
+   "summary": "[普通] ¥46 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/生鲜食品/新鲜水果/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/25/6b2e098fd48192776.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[冷酸灵 海洋薄荷泵式直立式抗敏感牙膏（送漱口水+牙刷） 500g×1套](https://www.smzdm.com/p/188492921/)",
+   "url": "https://www.smzdm.com/p/188492921/",
+   "summary": "[普通] ¥17 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "个护化妆/口腔护理/牙膏/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202508/19/68a4122d7494c1710.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[骆驼 火山速热版男青少年冬季连帽加厚面包羽绒服](https://www.smzdm.com/p/188492920/)",
+   "url": "https://www.smzdm.com/p/188492920/",
+   "summary": "[普通] ¥569 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "服饰鞋包/男装/男外套/男士羽绒服"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b30343846c184911.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[珠江 加厚成人塑料高方凳](https://www.smzdm.com/p/188492919/)",
+   "url": "https://www.smzdm.com/p/188492919/",
+   "summary": "[普通] ¥30 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家居家装/住宅家具/客厅家具/凳子椅子"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b30338e7a0873187.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[珠江 红色加厚防滑塑料餐椅高凳](https://www.smzdm.com/p/188492917/)",
+   "url": "https://www.smzdm.com/p/188492917/",
+   "summary": "[普通] ¥36 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家居家装/住宅家具/餐厅家具/餐椅"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b30334d1d8b75584.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[LILY 零压感双排扣气质通勤驼色毛呢大衣](https://www.smzdm.com/p/188492906/)",
+   "url": "https://www.smzdm.com/p/188492906/",
+   "summary": "[普通] ¥328 · 唯品会 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "服饰鞋包/女装/女外套/女士大衣"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202601/13/6965aea5ff8c81659.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[来酷 MINI PRO Agent 商务迷你主机 (U5 228V 32G 1TB SSD) 单主机](https://www.smzdm.com/p/188492431/)",
+   "url": "https://www.smzdm.com/p/188492431/",
+   "summary": "[普通] ¥3144 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/电脑整机/台式机/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302098213ad4361.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[慢严舒柠 草本糖](https://www.smzdm.com/p/188477878/)",
+   "url": "https://www.smzdm.com/p/188477878/",
+   "summary": "[普通] ¥2 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/休闲食品/糖果巧克力/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202507/19/687abc78b8d2a1603.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[蒙牛 纯牛奶全脂灭菌乳 200mL×24包×2箱](https://www.smzdm.com/p/188430317/)",
+   "url": "https://www.smzdm.com/p/188430317/",
+   "summary": "[普通] ¥60 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/水饮冲调/奶类制品/常温牛奶"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/25/6b2e5c7b4ffcd3155.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[华太电池 智能门锁 5号碱性电池 LR6/AA 8粒盒装](https://www.smzdm.com/p/188492905/)",
+   "url": "https://www.smzdm.com/p/188492905/",
+   "summary": "[普通] ¥9 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/数码配件/电池/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302e70be7987258.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[汉默拉 笔记本电脑内胆包保护套 多功能支架可手提 适用于苹果macbookair13/华为matebook14/16/联想小新/荣耀](https://www.smzdm.com/p/188492904/)",
+   "url": "https://www.smzdm.com/p/188492904/",
+   "summary": "[普通] ¥29 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/电脑数码包/电脑包/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302e6a527128112.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[创维 壁纸电视 A7H 75英寸 4+64大内存 MiniLED平板电视](https://www.smzdm.com/p/188485222/)",
+   "url": "https://www.smzdm.com/p/188485222/",
+   "summary": "[普通] ¥4473 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家用电器/大家电/电视/液晶电视"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202512/24/694bb955285e39244.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[闪迪 迷你可外接TypeC U盘 适用车载行车记录仪哨兵](https://www.smzdm.com/p/188492902/)",
+   "url": "https://www.smzdm.com/p/188492902/",
+   "summary": "[普通] ¥90 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/存储设备/移动硬盘/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302df2a74152349.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[铁威马 私有云 F2-425 Plus NAS网络存储](https://www.smzdm.com/p/188492901/)",
+   "url": "https://www.smzdm.com/p/188492901/",
+   "summary": "[普通] ¥2469 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/存储设备/网络存储/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302d7ba72927504.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[希捷 DH4300PLUS 家庭存储NAS个人云硬盘服务器 希捷酷狼4T 8T 16T](https://www.smzdm.com/p/188492900/)",
+   "url": "https://www.smzdm.com/p/188492900/",
+   "summary": "[普通] ¥1599 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/电脑配件/硬盘/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302d7a36e268015.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[极空间 Z425轻享版 四盘位 NAS 网络存储](https://www.smzdm.com/p/188492899/)",
+   "url": "https://www.smzdm.com/p/188492899/",
+   "summary": "[普通] ¥6299 · 天猫精选 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "电脑数码/存储设备/网络存储/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/24/6b2c80ba1a4c31986.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[美的 晶钛0涂层 MB-40HB2 花瓣IH电饭锅 4升 316L不锈钢内胆](https://www.smzdm.com/p/188492895/)",
+   "url": "https://www.smzdm.com/p/188492895/",
+   "summary": "[普通] ¥332 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "家用电器/厨房小电/电饭煲/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302c404c3677786.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[海澜之家 极光 男款三防95绒羽绒服 充绒量113-144g](https://www.smzdm.com/p/188492894/)",
+   "url": "https://www.smzdm.com/p/188492894/",
+   "summary": "[普通] ¥360 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "服饰鞋包/男装/男外套/男士羽绒服"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302c41eadef6328.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[星巴克 0脂纯黑速溶咖啡 中烘 2.3g×10条](https://www.smzdm.com/p/188492898/)",
+   "url": "https://www.smzdm.com/p/188492898/",
+   "summary": "[普通] ¥26 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/水饮冲调/咖啡/速溶咖啡"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302c414f4d06328.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[mastergold 非转基因一级物理压榨玉米油 6.2L](https://www.smzdm.com/p/188492896/)",
+   "url": "https://www.smzdm.com/p/188492896/",
+   "summary": "[普通] ¥61 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/粮油调味/食用油/玉米油"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302c40436927786.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[优衣库 HEATTECH 男装紧身裤保暖内衣秋裤 486927 黑色](https://www.smzdm.com/p/188492880/)",
+   "url": "https://www.smzdm.com/p/188492880/",
+   "summary": "[普通] ¥75 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
@@ -462,151 +647,241 @@
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/08/6b1824e246e5f2036.png_a320.jpg"
+     "https://y.zdmimg.com/202612/17/6b237ef996e3c7711.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[舒达 班芙 乳胶凝胶记忆棉独立袋弹簧家用床垫](https://www.smzdm.com/p/188490079/)",
-   "url": "https://www.smzdm.com/p/188490079/",
-   "summary": "[普通] ¥8754 · 天猫精选 · 普通好价",
+   "title": "[雪中飞 男女同款 高充绒连帽羽绒服面包服](https://www.smzdm.com/p/188492890/)",
+   "url": "https://www.smzdm.com/p/188492890/",
+   "summary": "[普通] ¥189 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "家居家装/住宅家具/卧室家具/床垫"
+    "服饰鞋包/男装/男外套/男士羽绒服"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202511/17/691a696968e173744.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/26/6b2fc6134d12c832.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[skycolor 多功能充电激光翻页笔 ppt教师演讲红外线遥控笔](https://www.smzdm.com/p/188490120/)",
-   "url": "https://www.smzdm.com/p/188490120/",
-   "summary": "[普通] ¥14 · 天猫精选 · 普通好价",
+   "title": "[迪卡侬 MH100 男式山地徒步摇粒绒保暖夹克灰色 4094327](https://www.smzdm.com/p/188492879/)",
+   "url": "https://www.smzdm.com/p/188492879/",
+   "summary": "[普通] ¥70 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "办公设备/办公仪器/投影设备/激光笔"
+    "运动户外/户外服饰/抓绒衣裤/无"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fffa6ec1e58065.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/27/6b302c06c3dc72818.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[软毛牙刷 成人情侣 独立包装](https://www.smzdm.com/p/188490019/)",
-   "url": "https://www.smzdm.com/p/188490019/",
-   "summary": "[普通] ¥2 · 天猫精选 · 普通好价",
+   "title": "[京东 PLUS京典年卡（连续包年）](https://www.smzdm.com/p/188492885/)",
+   "url": "https://www.smzdm.com/p/188492885/",
+   "summary": "[普通] ¥99 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "个护化妆/口腔护理/无/无"
+    "金融服务/消费金融/支付/电商会员"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fff6e3d023969.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/27/6b302c06842632818.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[慕思 明芯 乳胶床垫 0胶水独立筒弹簧分区可拆可调](https://www.smzdm.com/p/188490106/)",
-   "url": "https://www.smzdm.com/p/188490106/",
-   "summary": "[普通] ¥5899 · 天猫精选 · 普通好价",
+   "title": "[特仑苏 梦幻盖 有机纯牛奶 250mL×24瓶/箱](https://www.smzdm.com/p/188492881/)",
+   "url": "https://www.smzdm.com/p/188492881/",
+   "summary": "[普通] ¥96 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "家居家装/住宅家具/卧室家具/床垫"
+    "食品生鲜/水饮冲调/无/无"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fff93f36a340.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/27/6b302c0612ed22818.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[蒂罗尔 硅胶多功能擦玻璃手持刮条刷子](https://www.smzdm.com/p/188490098/)",
-   "url": "https://www.smzdm.com/p/188490098/",
-   "summary": "[普通] ¥128 · 天猫精选 · 普通好价",
+   "title": "[舒适达 基础护理系列 抗敏感牙膏 牙龈护理 180g×3](https://www.smzdm.com/p/188492884/)",
+   "url": "https://www.smzdm.com/p/188492884/",
+   "summary": "[普通] ¥89 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "日用百货/家居清洁/清洁工具/无"
+    "个护化妆/口腔护理/牙膏/无"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fff883063a447.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/27/6b302c06fe3e42818.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[优衣库 摇粒绒内里立领茄克 487517 青绿色](https://www.smzdm.com/p/188490094/)",
-   "url": "https://www.smzdm.com/p/188490094/",
-   "summary": "[普通] ¥224 · 京东 · 普通好价",
+   "title": "[得力 珊瑚海 ZF369 A4打印纸 75g 500张×5包 整箱2500张](https://www.smzdm.com/p/188492889/)",
+   "url": "https://www.smzdm.com/p/188492889/",
+   "summary": "[普通] ¥96 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "服饰鞋包/女装/女外套/无"
+    "办公设备/办公仪器/办公耗材/无"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2fef16dc8745397.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/27/6b302c0ef0dc12544.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[木具格 实木中古风客厅餐边柜](https://www.smzdm.com/p/188490103/)",
-   "url": "https://www.smzdm.com/p/188490103/",
-   "summary": "[普通] ¥2403 · 天猫精选 · 普通好价",
+   "title": "[安佳 3.6g蛋白质 全脂牛奶 250ml×24盒 新西兰原装进口草饲](https://www.smzdm.com/p/188492886/)",
+   "url": "https://www.smzdm.com/p/188492886/",
+   "summary": "[普通] ¥86 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "家居家装/住宅家具/餐厅家具/餐边柜"
+    "食品生鲜/水饮冲调/无/无"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2ff69ca4eae6870.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/27/6b302c064c1452818.jpg_a320.jpg"
     ]
    ]
   },
   {
-   "title": "[木具格 现代简约原木实木电视柜组合收纳储物一体落地茶几](https://www.smzdm.com/p/188490119/)",
-   "url": "https://www.smzdm.com/p/188490119/",
-   "summary": "[普通] ¥1086 · 天猫精选 · 普通好价",
+   "title": "[Ubras 倍暖亲肤 女款 含羊毛发热抗静电保暖裤 漆黑色](https://www.smzdm.com/p/188492871/)",
+   "url": "https://www.smzdm.com/p/188492871/",
+   "summary": "[普通] ¥51 · 京东 · 普通好价",
    "published": "",
    "author": "",
    "source": "a03",
    "tags": [
     "普通",
-    "家居家装/住宅家具/客厅家具/无"
+    "服饰鞋包/家居内衣/内衣/保暖内衣"
    ],
    "media": [
     [
      "photo",
-     "https://y.zdmimg.com/202612/27/6b2ff69ca4eae6870.jpg_a320.jpg"
+     "https://y.zdmimg.com/202612/27/6b302bc94c52a2573.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[光明 有机高钙低脂纯牛奶 200ml×20盒 3.6g蛋白](https://www.smzdm.com/p/188492876/)",
+   "url": "https://www.smzdm.com/p/188492876/",
+   "summary": "[普通] ¥48 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/水饮冲调/奶类制品/常温牛奶"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/25/6b2e518247b3f191.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[MZPLOI 巨无霸 四川 特大果春见耙耙柑 净重4.25斤 果径80mm+](https://www.smzdm.com/p/188492865/)",
+   "url": "https://www.smzdm.com/p/188492865/",
+   "summary": "[普通] ¥22 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/生鲜食品/新鲜水果/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/21/6b289acd5a8e46794.png_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[沱牌 特级T68 升级版 浓香型白酒 42度 480ml 单瓶装](https://www.smzdm.com/p/188492872/)",
+   "url": "https://www.smzdm.com/p/188492872/",
+   "summary": "[普通] ¥60 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/酒类/白酒/无"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302bc9998c02573.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[鹰金钱 金装豆豉鲮鱼罐头 227g×6](https://www.smzdm.com/p/188492864/)",
+   "url": "https://www.smzdm.com/p/188492864/",
+   "summary": "[普通] ¥68 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/生鲜食品/方便食品/肉类罐头"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302bc87bab19483.jpg_a320.jpg"
+    ]
+   ]
+  },
+  {
+   "title": "[桂格 即食燕麦片 1478g](https://www.smzdm.com/p/188492870/)",
+   "url": "https://www.smzdm.com/p/188492870/",
+   "summary": "[普通] ¥18 · 京东 · 普通好价",
+   "published": "",
+   "author": "",
+   "source": "a03",
+   "tags": [
+    "普通",
+    "食品生鲜/水饮冲调/冲调饮品/麦片"
+   ],
+   "media": [
+    [
+     "photo",
+     "https://y.zdmimg.com/202612/27/6b302bc973b012573.jpg_a320.jpg"
     ]
    ]
   }
