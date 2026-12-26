@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-25 13:40",
+ "fetched_at": "2026-12-26 20:49",
  "items": [
   {
-   "title": "微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布",
-   "url": "https://www.appinn.com/microsoft-edit-v2-1/",
-   "summary": "距离上一次大版本更新已经过去了近 8 个月，微软终于在平安夜发布了开源命令行文本编辑器 Microsoft Edit 2.1。 青小蛙还以为这个项目被微软忘记了。 结果，开发者将这次更新称为「史上最重",
-   "published": "2026-12-24 21:42",
+   "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+   "url": "https://www.appinn.com/viewrs/",
+   "summary": "如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者 pandaJS404 自荐的这款 ViewRS 值得立刻换上试试。@Appinn 现在，不",
+   "published": "2026-12-26 15:46",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统",
-   "url": "https://www.appinn.com/getutm-app/",
-   "summary": "还记得以前网吧里的电脑吗？无论你安装了什么软件、删除了什么文件，甚至把系统搞坏了，只要重新启动，又是一台干干净净的电脑。 如今，你也可以在 Mac 上拥有这样一台电脑，而且里面运行的还是 macOS。",
-   "published": "2026-12-24 17:22",
+   "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+   "url": "https://www.appinn.com/gog-memoria-free/",
+   "summary": "GOG 冬季促销期间又来赛博领鸡蛋了。这次限时免费的是奇幻点击式解谜冒险游戏 《黑暗之眼：记忆 / Memoria》，领取后永久入库，而且是 GOG 一贯的 DRM-free（无数字版权加密） 版本。",
+   "published": "2026-12-26 15:26",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,34 @@
    "media": []
   },
   {
-   "title": "我受够了鼠标在游戏中途没电，所以把电池电量百分比放到了任务栏上、屏幕右上角｜BatteryHub",
-   "url": "https://www.appinn.com/batteryhub/",
-   "summary": "正在打游戏，鼠标突然不动了，才发现没电了。 开源开发者 krisgfx9 受够了这件事，于是开发了一款名为 BatteryHub（原名 Wireless Battery） 的小工具，直接在 Windo",
-   "published": "2026-12-24 16:47",
+   "title": "34 年后，Windows 3.1 源代码突然现身互联网",
+   "url": "https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/",
+   "summary": "2026 年圣诞节，有人在互联网档案馆（Internet Archive）上传了一张古老的光盘镜像，里面保存着一份 34 年前的 Windows 3.1 源代码，这张光盘来自 IBM。 这背后，还有一",
+   "published": "2026-12-26 14:14",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "老牌磁盘空间分析工具 WizTree，14年后终于凑齐了 Windows、macOS 和 Linux 版本",
+   "url": "https://www.appinn.com/wiztree-26/",
+   "summary": "硬盘快满了，如何快速找到被谁占用了？在 Windows 下，WizTree 是青小蛙非常推荐的一款磁盘空间分析工具，老牌、稳定。它最大的特点就是快，通常只需要几秒钟，就能找出整个 NTFS 硬盘中最占",
+   "published": "2026-12-25 15:55",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "紧急！ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络",
+   "url": "https://www.appinn.com/zerotier-security-breach-2026/",
+   "summary": "如果你正在使用 ZeroTier 组网，远程访问家里的电脑、NAS，或者公司的内部网络，那么这个圣诞节，你可能需要重新配置所有设备了。 2026 年 12 月 25 日（今日早9点），知名虚拟组网工具",
+   "published": "2026-12-25 14:23",
    "author": "",
    "source": "a07",
    "tags": [

@@ -1,6 +1,139 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-25 13:40",
- "items": []
+ "fetched_at": "2026-12-26 20:49",
+ "items": [
+  {
+   "title": "ccch1mint/dsh-Go",
+   "url": "https://github.com/ccch1mneyyy/dsh-Go",
+   "summary": "开源项目：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 https://go.chimneys.ai English · 简体中文 · 日本语 · Русский · 한국어 · Español A community client for",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "谷歌双子座/demolab",
+   "url": "https://github.com/google-gemini/demolab",
+   "summary": "开源项目：用于构建和重现 Gemini 模型演示的技能、提示和脚本 Gemini DemoLab 来自 Gemini 团队的创意、前端和实验代理技能库。",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "毫升流量/毫升流量",
+   "url": "https://github.com/mlflow/mlflow",
+   "summary": "开源项目：面向代理、法学硕士和机器学习模型的开源人工智能工程平台。 MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "kalil0321/逆向 api 工程师",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "summary": "开源项目：将任何网站逆向工程为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。 https://reverseapi.dev 反向 API 工程师 将网站转换为 API。",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "Gamer92000/回声点辅助",
+   "url": "https://github.com/Gamer92000/echo-dot-assist",
+   "summary": "开源项目：将 Amazon Echos（Echo Dot 3、Echo Dot 2、Echo 2）变成本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个小型的 Alexa 取代",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "ccch1mining/dsh-TUI",
+   "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+   "summary": "开源项目：DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "皮丹蒂克/蒙蒂",
+   "url": "https://github.com/pydantic/monty",
+   "summary": "开源项目：一个安全的Python沙箱，用Rust编写，用于AI编写的代码。 https://pydantic.dev/docs/monty/ Monty 一个安全的 Python 沙箱，用 Rust 编写，用于 AI 编写的代码。蒙",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "Armanlife/arman-VPN-客户端",
+   "url": "https://github.com/armanlife/arman-vpn-client",
+   "summary": "开源项目：Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account. https://t.me/ArmanVPNClient 🇺🇸 English / 🇨🇳 简体中文 / 🇷🇺 Русский / 🇮🇷 فارسی",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "summary": "开源项目：最快、最小的AI网关。 Rust 核心与 Python SDK。以 OpenAI（或本机）格式调用 100 多个 LLM API，具有成本跟踪、护栏、负载平衡和日志记录 [Bedrock",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "0x0funky/代理精灵锻造",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "summary": "开源项目：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Agent Sprite Forge Languages: English | 繁体中文 | 简体中",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "summary": "开源项目：从任何计算机或手机控制 Claude Code、Codex 等的最佳方式 https://t3.codes T3 Code 编码代理的开源控制平面。下载·iOS·安卓",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  }
+ ]
 }

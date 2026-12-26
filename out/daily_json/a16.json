@@ -1,18 +1,41 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-25 13:41",
+ "fetched_at": "2026-12-26 20:50",
  "items": [
   {
-   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-   "summary": "技术博客：Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Pro",
-   "published": "2026-12-25 06:58",
+   "title": "引用肖尔托·道格拉斯（Sholto Douglas），《人类》",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "summary": "技术博客：5.6 是尖锐的 - 它是可用的最聪明的模型，但它对规则、法律和护栏也过于偏执。这种痴迷是阻碍我们前进的最大因素",
+   "published": "2026-12-26 13:10",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯",
-    "未翻译"
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "鹈鹕铜管乐队圣诞颂歌",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "summary": "技术博客：在圣诞节那天，我让克劳德（Opus 5.6）创作了这个动画场景，鹈鹕铜管乐队向一群棒棒糖的海豹表演经典的圣诞颂歌。",
+   "published": "2026-12-25 23:45",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "我如何构建和发布 Datasette 插件（Datasette Advent Day 25）",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "summary": "技术博客：我如何构建和发布 Datasette 插件（Datasette Advent Day 25）我使用 datasette-plugin cookiecutter 构建和发布新 Datasette 插件的完整过程",
+   "published": "2026-12-25 19:31",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
    ],
    "media": []
   }

@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-25 13:40",
+ "fetched_at": "2026-12-26 20:49",
  "items": [
   {
-   "title": "[圣诞送码] 自己做了个 AI 生图站，几分钱一张，给 V 友发点兑换码",
-   "url": "https://www.v2ex.com/t/1267563",
-   "summary": "V2EX create · 最近一直在折腾一个 AI 生图站，叫优米生图，来 V 站分享一下。\r\n\r\n目前支持 GPT Image 2 和 Nano Banana，几分钱一张，不用包月。也做了无限画布和一些生图小工具。\r\n\r\n有",
-   "published": "2026-12-25 13:36",
+   "title": "做多端开发，嫌截图录屏来回切 IDE 太麻烦，自己写了个插件",
+   "url": "https://www.v2ex.com/t/1267843",
+   "summary": "V2EX create · 之前主要做 Android 开发，截图、录屏这些事情，在 Android Studio 里面就可以搞定。\r\n\r\n现在有了 AI 的加持，慢慢开始做多端开发了，Android、iOS、鸿蒙都要接触一下。",
+   "published": "2026-12-26 20:30",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,23 +17,10 @@
    "media": []
   },
   {
-   "title": "为醋包了盘饺子：不想写正则切小说章节，干脆自己训了个 880 万参数的端侧小模型 WTV5（附免上传 TXT 转 EPUB / 分章网页工具）",
-   "url": "https://www.v2ex.com/t/1267560",
-   "summary": "V2EX create · 太有意思了，咱们也能训练自己的模型了。\r\n\r\n仅有 **880 万参数量**（INT8 量化后约 9 MB）的首款端侧小模型 **WTV5** 研发成功，跑下来看效果还挺不错。\r\n\r\n### 出发点有",
-   "published": "2026-12-25 13:32",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "Shirone 白音圣诞活动，送点 API 额度 🎄",
-   "url": "https://www.v2ex.com/t/1267559",
-   "summary": "V2EX promotions · 大家好，圣诞快乐。\r\n\r\nShirone（白音）是我们做的一个 AI API 中转平台，统一接口接大部分主流模型，OpenAI / Claude / Gemini 协议都兼容，平时给自己和一些朋友在用",
-   "published": "2026-12-25 13:28",
+   "title": "做 Videodance 这半年：从自己剪素材到搭了个 Unlimited 视频图片工作台",
+   "url": "https://www.v2ex.com/t/1267842",
+   "summary": "V2EX promotions · https://videodance.cc\r\n\r\nVideodance 做的事情很简单，就是把目前能打的 AI 视频和图片模型放到同一个工作台里，让做视频素材的人少开几个浏览器标签页，也少交几份冤枉钱",
+   "published": "2026-12-26 20:27",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,49 +30,10 @@
    "media": []
   },
   {
-   "title": "使用 muse 蹬了一个抽塔罗牌的网站 ，登录送积分 ，欢迎提意见",
-   "url": "https://www.v2ex.com/t/1267556",
-   "summary": "V2EX create · https://noctura-2fa.pages.dev/",
-   "published": "2026-12-25 13:24",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "一个神奇的网站，只有不上班的人才用的上",
-   "url": "https://www.v2ex.com/t/1267555",
-   "summary": "V2EX create · 大家好，我是 Bug 票雷达的开发者，想自荐一个帮大家发现超低价机票的小网站。\r\n\r\nhttps://errorfareradar.com/\r\n\r\n我平时会关注一些机票优惠，经常遇到这样的情况：晚上突",
-   "published": "2026-12-25 13:23",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "嫌传统数字标牌方案太重，写了个零数据库的开源远程大屏播控系统 ScreenCast，一条 Docker 命令部署",
-   "url": "https://www.v2ex.com/t/1267553",
-   "summary": "V2EX create · 做会议室门口屏、大堂迎宾屏，或者想把吃灰旧 iPad / 安卓平板改造成电子看板时，市面上的方案要么按屏收费，要么部署非常重（MySQL + Redis + 专用客户端）。\r\n\r\n所以用 Vue 3 ",
-   "published": "2026-12-25 13:18",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[出租] 泰国实体 Mac mini M4 16GB，整机独享，600 元/月",
-   "url": "https://www.v2ex.com/t/1267547",
-   "summary": "V2EX promotions · 手上有一台闲置的 Mac mini M4，放在泰国，准备出租给有需要的朋友。\r\n\r\nM4 芯片、16GB 内存\r\n\r\n泰国本地实体设备\r\n\r\n整机独享，不多人共享\r\n\r\n住宅宽带，支持远程桌面和 SS",
-   "published": "2026-12-25 12:51",
+   "title": "阿里云国际对象存储 OSS 与 CDN 海外加速配置 24 小时自助开户充值续费",
+   "url": "https://www.v2ex.com/t/1267838",
+   "summary": "V2EX promotions · 最近帮公司重构海外静态资源分发架构，把原本分散在多个小厂的图床和安装包统一迁移到了 **阿里云国际的对象存储 OSS + 全球 CDN** 上，整体延迟和回源带宽成本降了不少。\r\n\r\n## 架构搭配思",
+   "published": "2026-12-26 19:46",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,10 +43,10 @@
    "media": []
   },
   {
-   "title": "星盘分析",
-   "url": "https://www.v2ex.com/t/1267546",
-   "summary": "V2EX create · 简介：\r\n输入自己的信息进行星盘分析，填入自己的 key 就行，纯前端，隐私安全，欢迎来试试，哈哈哈\r\n\r\n\r\n网站地址：\r\nhttps://bf25d13b.pinme.dev/",
-   "published": "2026-12-25 12:48",
+   "title": "[开源自荐] 原版 mpv_PlayKit 半归档了，于是我决定自己接着维护，顺便做了 Linux 版和 Windows 触控支持",
+   "url": "https://www.v2ex.com/t/1267834",
+   "summary": "V2EX create · 之前一直在用 hooke007 大佬的 mpv_PlayKit，算是我个人非常喜欢的一个 mpv 整合包了。\r\n\r\n但是今年 8 月份的时候，原作者由于重心转移，宣布项目进入半归档状态，后续可能也不再",
+   "published": "2026-12-26 19:39",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,10 +56,10 @@
    "media": []
   },
   {
-   "title": "[开源] 不用部署服务器的安卓离线外呼工具（也支持自建 Web CRM）",
-   "url": "https://www.v2ex.com/t/1267543",
-   "summary": "V2EX create · 之前为企业内部合规外呼场景写了一套开源项目 Project Call Center。原本是完整的 Web CRM + API + PostgreSQL + Android 坐席端架构，但在实际使用中发",
-   "published": "2026-12-25 12:34",
+   "title": "开源了一个 AI 地图智能体工作台 AgentScopeMap：查地点、画路线、改地图风格",
+   "url": "https://www.v2ex.com/t/1267830",
+   "summary": "V2EX create · 用 **Java 21 + Spring Boot 3.5 + AgentScope 2.1 + MapLibre GL v5** 重构并开源了一个地图 AI 智能体工作台 **AgentScopeM",
+   "published": "2026-12-26 19:35",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,10 +69,10 @@
    "media": []
   },
   {
-   "title": "全民制作人们大家好，运行时长两年半的个人图床「兔兔图床」刚破 10 万张图，来 V 站汇报了",
-   "url": "https://www.v2ex.com/t/1267539",
-   "summary": "V2EX create · 各位 V 站的全民制作人们大家好，我是 兔兔图床 (https://tutu.to) ，一个上线时长两年半的个人图床，平时喜欢存图、外链、CDN、防盗刷。\r\n\r\n不知不觉已经稳稳跑了两年半，今天后台总",
-   "published": "2026-12-25 12:26",
+   "title": "做了个转录播客的产品",
+   "url": "https://www.v2ex.com/t/1267828",
+   "summary": "V2EX create · https://transcribepod.app/\r\n\r\n可以转录各大平台的播客，适合一站式学习各种播客、学习英语",
+   "published": "2026-12-26 19:07",
    "author": "",
    "source": "a10",
    "tags": [
@@ -134,10 +82,49 @@
    "media": []
   },
   {
-   "title": "[藕片 API] 可以小额充值的中转，充多少用多少，新用户充值还送额外额度，欢迎来蹬",
-   "url": "https://www.v2ex.com/t/1267532",
-   "summary": "V2EX promotions · 想用 Claude，但官方订阅有支付门槛，找代充又要考虑账号安全和封号风险。或者说只是想体验一下，平时用量不大，这种情况下没必要一开始就买月度套餐。\r\n\r\n我们自己做了一个 API 中转服务，有这样几",
-   "published": "2026-12-25 12:02",
+   "title": "由于 youtube 自带的自动翻译质量比较差，自己开发了一个字幕翻译的小插件",
+   "url": "https://www.v2ex.com/t/1267826",
+   "summary": "V2EX create · 这个主要是自己在看一些教程类，历史类的一些讲座的时候发现的，youtube 自带的翻译经常把人名地名弄错。如果是英文的视频还好一些，自己还懂点，直到最近研究三菱重工的历史发现很多日语博主的视频，才发现",
+   "published": "2026-12-26 19:02",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质",
+   "url": "https://www.v2ex.com/t/1267821",
+   "summary": "V2EX create · 用 AI 撸了一个免费听歌的音乐网站，支持无损音质。\r\n\r\n访问链接：[云音乐 https://kian-ruan.github.io/cloud-music/ ](https://kian-ruan",
+   "published": "2026-12-26 18:46",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个可以接力装饰的生日蛋糕，朋友各放一份礼物，生日当天再拆",
+   "url": "https://www.v2ex.com/t/1267820",
+   "summary": "V2EX create · 想给不在一个城市的朋友过生日，约齐一群人开视频挺难的。于是试着把一起做蛋糕这件事拆成几分钟一个人就能完成的小动作。\r\n\r\n发起人选好名字、日期和口味，把链接私下发给朋友。大家不用注册，挑个时间放点装饰",
+   "published": "2026-12-26 18:44",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "LLMlux 电脑版：让 AI 在你的电脑上直接干活（求反馈）",
+   "url": "https://www.v2ex.com/t/1267819",
+   "summary": "V2EX promotions · 做了个 LLMlux 电脑版（Windows 10 / 11），让 AI 直接在你的电脑上干活：读代码、改文件、跑命令。发出来想听听大家的看法。\r\n\r\n## 它能做什么\r\n\r\n在对话框里说一句需求，它",
+   "published": "2026-12-26 18:38",
    "author": "",
    "source": "a10",
    "tags": [
@@ -147,10 +134,10 @@
    "media": []
   },
   {
-   "title": "解决一些痛点和痒点，开源一个本地优先的多 Agent 管理平台",
-   "url": "https://www.v2ex.com/t/1267527",
-   "summary": "V2EX create · 平时写代码会同时跑 Claude Code、Codex、DeepSeek Harness 、Pi 、Antigravity 等等\r\n在多 Agent 的使用体验下，有很多难受的地方：\r\n\r\n1. 多开",
-   "published": "2026-12-25 11:55",
+   "title": "做了一个免登录在线图片/视频工具站：浏览器本地批量压图、改 MD5、AI 去角标与多清晰度解析",
+   "url": "https://www.v2ex.com/t/1267816",
+   "summary": "V2EX create · 平时自己做内容和写教程时，经常被几件小事烦到：\r\n1. 发公众号/小红书/博客前要批量压图、转 WebP，网上很多压图站要么限 3 张，要么得把原图传到别人服务器；\r\n2. 想给图片去个 AI 生成角",
+   "published": "2026-12-26 18:26",
    "author": "",
    "source": "a10",
    "tags": [
@@ -160,10 +147,88 @@
    "media": []
   },
   {
-   "title": "[送 3 个无限 deepseek 1214] Familiar：你本地的 personal AI",
-   "url": "https://www.v2ex.com/t/1267523",
-   "summary": "V2EX promotions · ![Familiar：你本地的 personal AI。今天替你办了三件事。](https://files.catbox.moe/35ilo5.png)\r\n\r\n大家好，我们最近开源了 Familiar",
-   "published": "2026-12-25 11:49",
+   "title": "因为怕额度蹬不完浪费，做了个 skill，swarm-it！",
+   "url": "https://www.v2ex.com/t/1267812",
+   "summary": "V2EX create · Codex 最近超高频重置，实在是蹬不完了，瓶颈在自己的思考速度上了。要想哪些任务是高优先级、高价值的，然后先去干掉。\r\nSo. Introducing swarm-it! \r\n这个 skill 会分",
+   "published": "2026-12-26 17:45",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个 mac 桌面小小猫的应用，希望大家喜欢",
+   "url": "https://www.v2ex.com/t/1267811",
+   "summary": "V2EX promotions · https://i.imgur.com/BmUaPpo.png \r\n\r\nmac 桌面版本，网址 https://007pua.com/pawyarn ，下载链接在网站上。\r\n可以在线更新，有什么需求我",
+   "published": "2026-12-26 17:44",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "GitLike 正式上线独立域名 gitlike.app：实时聚合 X 中文圈热门 GitHub 开源项目（已收录 2,200+）",
+   "url": "https://www.v2ex.com/t/1267810",
+   "summary": "V2EX promotions · 平时刷 X 时经常能看到中文开发者分享很有意思的 GitHub 开源项目，但混在信息流里刷过去就找不到了，翻点赞和收藏也不方便按分类或热度筛选。\r\n\r\n于是做了 **GitLike**，把 X 中文圈",
+   "published": "2026-12-26 17:36",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "用 Go 开发了一款极速、有趣的 Git 客户端",
+   "url": "https://www.v2ex.com/t/1267809",
+   "summary": "V2EX create · 最初目标是为了给各种超大企业级项目提供一个极速、低占用的 Git 客户端，后来陆续补充了更多功能进去。\r\n支持全中文！共有 7 种语言界面。\r\n下载包～20MB，全桌面平台支持，Windows, Ma",
+   "published": "2026-12-26 17:27",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个免费的表情与徽章缩放工具 EmoteCut，支持 Twitch / Discord / Kick / 7TV / BTTV，纯浏览器本地处理",
+   "url": "https://www.v2ex.com/t/1267807",
+   "summary": "V2EX create · 分享一个我这边做的 EmoteCut：https://emotecut.com/\r\n\r\n做它的起因很具体：准备 Twitch 表情时，经常要给同一个画面导出 112×112、56×56、28×28，还",
+   "published": "2026-12-26 17:03",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个武侠九宫格自走棋《九宫论剑》，打开浏览器就能玩",
+   "url": "https://www.v2ex.com/t/1267803",
+   "summary": "V2EX create · 花了三个半月的业余时间，写了个叫《九宫论剑》的小游戏，发到 V 站给大家玩玩。网页版不用登录，没有广告和内购。\r\n\r\n玩法有点像自走棋，只不过往棋盘上摆的是刀剑、心法、阵法这些东西。\r\n\r\n- 开局有",
+   "published": "2026-12-26 16:01",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "GPT plus139 月",
+   "url": "https://www.v2ex.com/t/1267795",
+   "summary": "V2EX promotions · ChatGPT Plus / Pro 订阅服务 支持网站自助下单\r\n\r\n直充个人账号 无需 ID\r\n\r\n充值不成功 即刻退款 订单出现异常 客服及时跟进处理 网站提供 18 小时在线客服\r\n\r\n网站地",
+   "published": "2026-12-26 15:21",
    "author": "",
    "source": "a10",
    "tags": [
