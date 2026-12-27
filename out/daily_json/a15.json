@@ -1,460 +1,369 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-26 20:50",
+ "fetched_at": "2026-12-28 00:00",
  "items": [
   {
-   "title": "Firefox 中的快乐眼球 v3",
-   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-   "summary": "HN 热帖：91 分 · Firefox 中的快乐眼球 v3",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "summary": "HN 热帖：108 分 · Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "法学硕士在患者抵制下放弃安全医疗建议",
-   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "summary": "HN 热帖：89 分 · 法学硕士在患者抵制下放弃安全医疗建议",
+   "title": "\"Goodbye, World \" A funeral for coding",
+   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+   "summary": "HN 热帖：93 分 · \"Goodbye, World \" A funeral for coding",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "再见，独立黑客",
-   "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
-   "summary": "HN 热帖：102 分 · 再见，独立黑客",
+   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "summary": "HN 热帖：287 分 · New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Claude Opus 5.6 在人工智能分析智能指数中排名第一",
-   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-   "summary": "HN 热帖：90 分 · Claude Opus 5.6 在人工智能分析智能指数中排名第一",
+   "title": "He was one of the World's most wanted men. So he bought a west African country",
+   "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+   "summary": "HN 热帖：111 分 · He was one of the World's most wanted men. So he bought a west African country",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "在计算机芯片中，细 NbP 线的性能优于铜",
-   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-   "summary": "HN 热帖：99 分 · 在计算机芯片中，细 NbP 线的性能优于铜",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "summary": "HN 热帖：238 分 · Asahi Linux Progress Linux 7.4",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "海豚进度发布 2612",
-   "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-   "summary": "HN 热帖：123 分 · 海豚进度发布 2612",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "summary": "HN 热帖：298 分 · Japan's word of the year is 'gyurareru', a term for losing your job to AI",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Bash 是编码代理所需的唯一工具",
-   "url": "https://ytimesy.com/blog/bash-only",
-   "summary": "HN 热帖：105 分 · Bash 是编码代理所需的唯一工具",
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "summary": "HN 热帖：207 分 · Dav1d 1.6.0 Concorde",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "法学硕士中的邪恶吸引子状态",
-   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "summary": "HN 热帖：222 分 · 法学硕士中的邪恶吸引子状态",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "summary": "HN 热帖：94 分 · Intel GPU D270: Software Ready for Evolving AI Models",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "电话 150 年",
-   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "summary": "HN 热帖：112 分 · 电话 150 年",
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "summary": "HN 热帖：97 分 · WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "一个时代的结束",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "summary": "HN 热帖：552 分 · 一个时代的结束",
+   "title": "OSAI Defense",
+   "url": "https://osaidefense.org/",
+   "summary": "HN 热帖：152 分 · OSAI Defense",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "/visualize（可视化任何东西的开源技能）",
-   "url": "https://aaryan1524.github.io/Visualize/",
-   "summary": "HN 热帖：85 分 · /visualize（可视化任何东西的开源技能）",
+   "title": "Dither is a programming language for creative coding",
+   "url": "https://dither-lang.netlify.app/",
+   "summary": "HN 热帖：146 分 · Dither is a programming language for creative coding",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Daedlock/hyperbox：超快速电子邮件客户端。 Linux、macOS 和 Windows",
-   "url": "https://github.com/daedlock/hyperbox",
-   "summary": "HN 热帖：196 分 · Daedlock/hyperbox：超快速电子邮件客户端。 Linux、macOS 和 Windows",
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "summary": "HN 热帖：153 分 · Meta-review identifies what works and what doesn't, to reduce crime and violence",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "我构建了一个 Ruby 编译器",
-   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-   "summary": "HN 热帖：165 分 · 我构建了一个 Ruby 编译器",
+   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+   "summary": "HN 热帖：118 分 · Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "summary": "HN 热帖：410 分 · Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
+   "title": "US bill would require identity checks to download certain AI models",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "summary": "HN 热帖：132 分 · US bill would require identity checks to download certain AI models",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "问 HN：2026 年您读了哪些小说？",
-   "url": "https://news.ycombinator.com/item?id=51053147",
-   "summary": "HN 热帖：474 分 · 问 HN：2026 年您读了哪些小说？",
+   "title": "State of Obsidian 2026",
+   "url": "https://obsidian.md/2026/",
+   "summary": "HN 热帖：216 分 · State of Obsidian 2026",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Hy4.1闪存",
-   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "summary": "HN 热帖：180 分 · Hy4.1闪存",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "summary": "HN 热帖：188 分 · Is buffer overflow detection already clean in Qwen3-32B?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "现象1.16",
-   "url": "https://typesafe.ai/blog/jev-1-16",
-   "summary": "HN 热帖：172 分 · 现象1.16",
+   "title": "Embrace the suck",
+   "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
+   "summary": "HN 热帖：85 分 · Embrace the suck",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "宇航员进行平安夜太空行走以修复国际空间站",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "summary": "HN 热帖：190 分 · 宇航员进行平安夜太空行走以修复国际空间站",
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "summary": "HN 热帖：215 分 · UK Pirate Radio – Archive of British pirate radio stations",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "每个程序员都应该尝试的具有挑战性的项目 (2019)",
-   "url": "https://austinhenley.com/blog/challengingprojects.html",
-   "summary": "HN 热帖：215 分 · 每个程序员都应该尝试的具有挑战性的项目 (2019)",
+   "title": "C/C++: Faster Than Light Compiler",
+   "url": "https://rysana.com/ftlc",
+   "summary": "HN 热帖：191 分 · C/C++: Faster Than Light Compiler",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "自由网1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
-   "summary": "HN 热帖：1226 分 · 自由网1.0",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "summary": "HN 热帖：463 分 · Filling arbitrary shapes with non-overlapping procedural floral patterns",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "世界上最大的望远镜圆顶完成首次半转",
-   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-   "summary": "HN 热帖：135 分 · 世界上最大的望远镜圆顶完成首次半转",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "summary": "HN 热帖：211 分 · Proxmox VE flaw lets container console users run commands as root on the host",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Show HN: Rogue – 编辑开放权重语言模型而不使用拒绝向量",
-   "url": "https://github.com/italianconcerto/roguelm",
-   "summary": "HN 热帖：83 分 · Show HN: Rogue – 编辑开放权重语言模型而不使用拒绝向量",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "summary": "HN 热帖：200 分 · Ask HN: How are you hoping to build a business in the AI era?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "伦纳德·伯恩斯坦 – 什么是旋律？ [视频]",
-   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-   "summary": "HN 热帖：140 分 · 伦纳德·伯恩斯坦 – 什么是旋律？ [视频]",
+   "title": "My blog does not have DNSSEC any more",
+   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+   "summary": "HN 热帖：102 分 · My blog does not have DNSSEC any more",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "显示 HN：Rejigged - 来自您已拥有的 Technic 套装的新设计",
-   "url": "https://rejigged.app/",
-   "summary": "HN 热帖：85 分 · 显示 HN：Rejigged - 来自您已拥有的 Technic 套装的新设计",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "summary": "HN 热帖：327 分 · Ask HN: What is with the whole stop reading code posts?",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "问HN：圣诞HN版？",
-   "url": "https://news.ycombinator.com/item?id=51050983",
-   "summary": "HN 热帖：155 分 · 问HN：圣诞HN版？",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "summary": "HN 热帖：1120 分 · Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "推理合作社",
-   "url": "https://docs.inference.coop/",
-   "summary": "HN 热帖：388 分 · 推理合作社",
+   "title": "Global Blackboard service outage due to security incident",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "summary": "HN 热帖：110 分 · Global Blackboard service outage due to security incident",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 RL 环境？",
-   "url": "https://news.ycombinator.com/item?id=51050528",
-   "summary": "HN 热帖：326 分 · 询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 RL 环境？",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "询问 HN：网络攻击和数据泄露 – 您会做什么？",
-   "url": "https://news.ycombinator.com/item?id=51050386",
-   "summary": "HN 热帖：122 分 · 询问 HN：网络攻击和数据泄露 – 您会做什么？",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "在我的 NixOS 笔记本电脑上发现后门",
-   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "summary": "HN 热帖：611 分 · 在我的 NixOS 笔记本电脑上发现后门",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Coinbase 黑客攻击 – 价值 8000 万美元以上被盗",
-   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-   "summary": "HN 热帖：293 分 · Coinbase 黑客攻击 – 价值 8000 万美元以上被盗",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "后千年问题 1",
-   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-   "summary": "HN 热帖：157 分 · 后千年问题 1",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "瓢虫 2026.52.0（alpha）；密码管理器的改进等",
-   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-   "summary": "HN 热帖：197 分 · 瓢虫 2026.52.0（alpha）；密码管理器的改进等",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "脑洞大开的开发者 (2022)",
-   "url": "https://grugbrain.dev/",
-   "summary": "HN 热帖：683 分 · 脑洞大开的开发者 (2022)",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Ruby 4.1.0 发布",
-   "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-   "summary": "HN 热帖：137 分 · Ruby 4.1.0 发布",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "ANSSI 确认妥协后法国暂停在线罚款支付",
-   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-   "summary": "HN 热帖：162 分 · ANSSI 确认妥协后法国暂停在线罚款支付",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译"
+    "已翻译",
+    "未翻译"
    ],
    "media": []
   }

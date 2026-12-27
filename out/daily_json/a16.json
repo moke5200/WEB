@@ -1,41 +1,57 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-26 20:50",
+ "fetched_at": "2026-12-28 00:00",
  "items": [
   {
-   "title": "引用肖尔托·道格拉斯（Sholto Douglas），《人类》",
-   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-   "summary": "技术博客：5.6 是尖锐的 - 它是可用的最聪明的模型，但它对规则、法律和护栏也过于偏执。这种痴迷是阻碍我们前进的最大因素",
-   "published": "2026-12-26 13:10",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "summary": "技术博客：Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advan",
+   "published": "2026-12-27 20:25",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "鹈鹕铜管乐队圣诞颂歌",
-   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-   "summary": "技术博客：在圣诞节那天，我让克劳德（Opus 5.6）创作了这个动画场景，鹈鹕铜管乐队向一群棒棒糖的海豹表演经典的圣诞颂歌。",
-   "published": "2026-12-25 23:45",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "summary": "技术博客：Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I",
+   "published": "2026-12-27 19:54",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "我如何构建和发布 Datasette 插件（Datasette Advent Day 25）",
-   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-   "summary": "技术博客：我如何构建和发布 Datasette 插件（Datasette Advent Day 25）我使用 datasette-plugin cookiecutter 构建和发布新 Datasette 插件的完整过程",
-   "published": "2026-12-25 19:31",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "summary": "技术博客：My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tol",
+   "published": "2026-12-27 18:05",
    "author": "",
    "source": "a16",
    "tags": [
-    "英文资讯"
+    "英文资讯",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "datasette-sparklines 0.1",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "summary": "技术博客：Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+   "published": "2026-12-25 16:57",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯",
+    "未翻译"
    ],
    "media": []
   }
