@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-28 00:00",
+ "fetched_at": "2026-12-29 02:54",
  "items": [
   {
-   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-   "url": "https://news.ycombinator.com/item?id=51073273",
-   "summary": "HN 热帖：108 分 · Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "title": "Dozens of new Polymarket accounts won well-timed bets on us attacking Cuba",
+   "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
+   "summary": "HN 热帖：81 分 · Dozens of new Polymarket accounts won well-timed bets on us attacking Cuba",
    "published": "",
    "author": "",
    "source": "a15",
@@ -18,9 +18,9 @@
    "media": []
   },
   {
-   "title": "\"Goodbye, World \" A funeral for coding",
-   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
-   "summary": "HN 热帖：93 分 · \"Goodbye, World \" A funeral for coding",
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "summary": "HN 热帖：114 分 · Major breach of Ansible's official registry",
    "published": "",
    "author": "",
    "source": "a15",
@@ -32,9 +32,9 @@
    "media": []
   },
   {
-   "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-   "url": "https://eprint.iacr.org/2026/3595",
-   "summary": "HN 热帖：287 分 · New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "summary": "HN 热帖：250 分 · Claymation with Three.js",
    "published": "",
    "author": "",
    "source": "a15",
@@ -46,9 +46,9 @@
    "media": []
   },
   {
-   "title": "He was one of the World's most wanted men. So he bought a west African country",
-   "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-   "summary": "HN 热帖：111 分 · He was one of the World's most wanted men. So he bought a west African country",
+   "title": "Magic the Gathering and D&D staff have unionized",
+   "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+   "summary": "HN 热帖：227 分 · Magic the Gathering and D&D staff have unionized",
    "published": "",
    "author": "",
    "source": "a15",
@@ -60,9 +60,9 @@
    "media": []
   },
   {
-   "title": "Asahi Linux Progress Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "summary": "HN 热帖：238 分 · Asahi Linux Progress Linux 7.4",
+   "title": "QBasically",
+   "url": "https://www.qbasically.com/",
+   "summary": "HN 热帖：100 分 · QBasically",
    "published": "",
    "author": "",
    "source": "a15",
@@ -74,9 +74,9 @@
    "media": []
   },
   {
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "summary": "HN 热帖：298 分 · Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "summary": "HN 热帖：388 分 · OpenSSH 10.7",
    "published": "",
    "author": "",
    "source": "a15",
@@ -88,9 +88,9 @@
    "media": []
   },
   {
-   "title": "Dav1d 1.6.0 Concorde",
-   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-   "summary": "HN 热帖：207 分 · Dav1d 1.6.0 Concorde",
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "summary": "HN 热帖：194 分 · A SpaceX Odyssey: Hacking the Starlink User Terminal",
    "published": "",
    "author": "",
    "source": "a15",
@@ -102,9 +102,9 @@
    "media": []
   },
   {
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "summary": "HN 热帖：94 分 · Intel GPU D270: Software Ready for Evolving AI Models",
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "summary": "HN 热帖：130 分 · FastAPI now supports MCP (powered by FastMCP)",
    "published": "",
    "author": "",
    "source": "a15",
@@ -116,9 +116,9 @@
    "media": []
   },
   {
-   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-   "summary": "HN 热帖：97 分 · WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "summary": "HN 热帖：340 分 · SomebodyGPT – Humans Replace AI",
    "published": "",
    "author": "",
    "source": "a15",
@@ -130,9 +130,9 @@
    "media": []
   },
   {
-   "title": "OSAI Defense",
-   "url": "https://osaidefense.org/",
-   "summary": "HN 热帖：152 分 · OSAI Defense",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "summary": "HN 热帖：1228 分 · Anthropic is stealing researchers' work and banning their accounts?",
    "published": "",
    "author": "",
    "source": "a15",
@@ -144,9 +144,9 @@
    "media": []
   },
   {
-   "title": "Dither is a programming language for creative coding",
-   "url": "https://dither-lang.netlify.app/",
-   "summary": "HN 热帖：146 分 · Dither is a programming language for creative coding",
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "summary": "HN 热帖：316 分 · Scientists found the missing nutrients bees need, boosting colonies up to 15x",
    "published": "",
    "author": "",
    "source": "a15",
@@ -158,9 +158,9 @@
    "media": []
   },
   {
-   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "summary": "HN 热帖：153 分 · Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "summary": "HN 热帖：163 分 · Insecure RSA Keys in China's Passport-Issuing Certificates",
    "published": "",
    "author": "",
    "source": "a15",
@@ -172,9 +172,9 @@
    "media": []
   },
   {
-   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-   "summary": "HN 热帖：118 分 · Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+   "title": "I Give Up on Games",
+   "url": "https://ivysly.com/blog/i-give-up-on-games",
+   "summary": "HN 热帖：416 分 · I Give Up on Games",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +186,9 @@
    "media": []
   },
   {
-   "title": "US bill would require identity checks to download certain AI models",
-   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-   "summary": "HN 热帖：132 分 · US bill would require identity checks to download certain AI models",
+   "title": "NetHack 5.0.1",
+   "url": "https://www.nethack.org/common/index.html",
+   "summary": "HN 热帖：180 分 · NetHack 5.0.1",
    "published": "",
    "author": "",
    "source": "a15",
@@ -200,9 +200,9 @@
    "media": []
   },
   {
-   "title": "State of Obsidian 2026",
-   "url": "https://obsidian.md/2026/",
-   "summary": "HN 热帖：216 分 · State of Obsidian 2026",
+   "title": "U.S. has launched military strike on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "summary": "HN 热帖：871 分 · U.S. has launched military strike on Cuba",
    "published": "",
    "author": "",
    "source": "a15",
@@ -214,9 +214,9 @@
    "media": []
   },
   {
-   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-   "summary": "HN 热帖：188 分 · Is buffer overflow detection already clean in Qwen3-32B?",
+   "title": "Joining Thinking Machines",
+   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+   "summary": "HN 热帖：164 分 · Joining Thinking Machines",
    "published": "",
    "author": "",
    "source": "a15",
@@ -228,9 +228,9 @@
    "media": []
   },
   {
-   "title": "Embrace the suck",
-   "url": "https://arslan.io/2026/12/25/embrace-the-suck/",
-   "summary": "HN 热帖：85 分 · Embrace the suck",
+   "title": "Playing chess with Astra and Fable",
+   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+   "summary": "HN 热帖：130 分 · Playing chess with Astra and Fable",
    "published": "",
    "author": "",
    "source": "a15",
@@ -242,9 +242,9 @@
    "media": []
   },
   {
-   "title": "UK Pirate Radio – Archive of British pirate radio stations",
-   "url": "https://ukpirateradio.co.uk/",
-   "summary": "HN 热帖：215 分 · UK Pirate Radio – Archive of British pirate radio stations",
+   "title": "US launches airstrikes on Cuba",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "summary": "HN 热帖：473 分 · US launches airstrikes on Cuba",
    "published": "",
    "author": "",
    "source": "a15",
@@ -256,9 +256,9 @@
    "media": []
   },
   {
-   "title": "C/C++: Faster Than Light Compiler",
-   "url": "https://rysana.com/ftlc",
-   "summary": "HN 热帖：191 分 · C/C++: Faster Than Light Compiler",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "summary": "HN 热帖：1921 分 · I'm Exhausted",
    "published": "",
    "author": "",
    "source": "a15",
@@ -270,9 +270,9 @@
    "media": []
   },
   {
-   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "summary": "HN 热帖：463 分 · Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "title": "FM Radio Cartridge for Game Boy",
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+   "summary": "HN 热帖：154 分 · FM Radio Cartridge for Game Boy",
    "published": "",
    "author": "",
    "source": "a15",
@@ -284,9 +284,9 @@
    "media": []
   },
   {
-   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-   "summary": "HN 热帖：211 分 · Proxmox VE flaw lets container console users run commands as root on the host",
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "url": "https://it.arizona.edu/incident",
+   "summary": "HN 热帖：209 分 · University of Arizona Systems Down After Cybersecurity Incident",
    "published": "",
    "author": "",
    "source": "a15",
@@ -298,9 +298,9 @@
    "media": []
   },
   {
-   "title": "Ask HN: How are you hoping to build a business in the AI era?",
-   "url": "https://news.ycombinator.com/item?id=51063812",
-   "summary": "HN 热帖：200 分 · Ask HN: How are you hoping to build a business in the AI era?",
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "summary": "HN 热帖：733 分 · Writing Leads to Thinking",
    "published": "",
    "author": "",
    "source": "a15",
@@ -312,9 +312,9 @@
    "media": []
   },
   {
-   "title": "My blog does not have DNSSEC any more",
-   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-   "summary": "HN 热帖：102 分 · My blog does not have DNSSEC any more",
+   "title": "My Little Software Factory",
+   "url": "https://obryant.dev/p/little-software-factory/",
+   "summary": "HN 热帖：139 分 · My Little Software Factory",
    "published": "",
    "author": "",
    "source": "a15",
@@ -326,9 +326,9 @@
    "media": []
   },
   {
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "url": "https://news.ycombinator.com/item?id=51063238",
-   "summary": "HN 热帖：327 分 · Ask HN: What is with the whole stop reading code posts?",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "summary": "HN 热帖：326 分 · Anthropic trying to hide submissions on HN wrt kill authority for Claude",
    "published": "",
    "author": "",
    "source": "a15",
@@ -340,9 +340,9 @@
    "media": []
   },
   {
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "summary": "HN 热帖：1120 分 · Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "summary": "HN 热帖：2379 分 · Anthropic engineer confirms putting a trojan in Claude Desktop",
    "published": "",
    "author": "",
    "source": "a15",
@@ -354,9 +354,191 @@
    "media": []
   },
   {
-   "title": "Global Blackboard service outage due to security incident",
-   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-   "summary": "HN 热帖：110 分 · Global Blackboard service outage due to security incident",
+   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "url": "https://arxiv.org/abs/2612.32252",
+   "summary": "HN 热帖：157 分 · Researchers use RH lean formalization to leap frog Qwens's math abilities",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "summary": "HN 热帖：229 分 · Ask HN: What are you building in your Christmas holidays?",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Why people don't use RSS readers",
+   "url": "https://dynomight.net/feed-readers/",
+   "summary": "HN 热帖：206 分 · Why people don't use RSS readers",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "summary": "HN 热帖：157 分 · Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "summary": "HN 热帖：723 分 · M4 Max on Linux: up to 2.8× the battery life",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "url": "https://status.ansible.community",
+   "summary": "HN 热帖：226 分 · Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "url": "https://echo.ls/smb1-ace/",
+   "summary": "HN 热帖：108 分 · Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "summary": "HN 热帖：176 分 · AI in 2050: Three obsessions and a utopia",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "summary": "HN 热帖：154 分 · Anthropic engineer argues Claude should have conditional lethal authority",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "summary": "HN 热帖：556 分 · Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "The anime girl blocking bots from websites",
+   "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+   "summary": "HN 热帖：141 分 · The anime girl blocking bots from websites",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "summary": "HN 热帖：234 分 · AI debt insurance cost surges to record level",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "summary": "HN 热帖：115 分 · Things AI won't do in 2027",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译",
+    "未翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+   "summary": "HN 热帖：100 分 · Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
    "published": "",
    "author": "",
    "source": "a15",

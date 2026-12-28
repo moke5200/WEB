@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-28 00:00",
+ "fetched_at": "2026-12-29 02:53",
  "items": [
   {
-   "title": "我把 TanStack Query 写进了 Go 语言，开源了一个零依赖的查询库 soroi",
-   "url": "https://www.v2ex.com/t/1268016",
-   "summary": "V2EX create · GitHub：https://github.com/Waterkyuu/soroi\r\n\r\n之前在用 Go 写一个本地 AI Agent 桌面应用，需要获取 Codex、OpenCode 等本地 Age",
-   "published": "2026-12-27 23:23",
+   "title": "从零开始做了一个《AI 狼人杀》，harness 已经调教得有真人桌感",
+   "url": "https://www.v2ex.com/t/1268329",
+   "summary": "V2EX create · 基于 lopda 平台开发，纯开源，纯前端，无广告，无登陆。 接上自己的 API Key 就能玩，deepseek v4.1 flash 级别就能有很强真人感。\r\n\r\n为什么不玩真人狼人杀：\r\n\r\n1",
+   "published": "2026-12-29 01:39",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,49 @@
    "media": []
   },
   {
-   "title": "出 Claude 成品号，开通时使用海外实体卡（一机一卡一 IP），支持 Pro / Max / Team",
-   "url": "https://www.v2ex.com/t/1268013",
-   "summary": "V2EX promotions · 出 **Claude 成品号**，可选 **Pro、Max、Team** 三种套餐，开通后交付账号。\r\n\r\n- **开通方式**　用海外实体银行卡开通，每个账号独立绑卡，目前免 KYC。\r\n- **开",
-   "published": "2026-12-27 22:51",
+   "title": "我做了个 Mac 视频翻译 App，正在外测，欢迎大家体验",
+   "url": "https://www.v2ex.com/t/1268323",
+   "summary": "V2EX create · 大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。\r\n\r\n现在从导入、翻译配音，到逐句校对、",
+   "published": "2026-12-29 00:08",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "把 Squoosh 做成了本地 MCP，可以直接跟 Agent 说「保留尺寸，把截图压到 100 KB 以内」",
+   "url": "https://www.v2ex.com/t/1268321",
+   "summary": "V2EX create · 上传表单写着「图片不能超过 100 KB」，压缩工具却让我选「质量 75」。到底该填多少，得试过才知道。\r\n\r\n我把 Google 开源的 Squoosh 编码器接到了 MCP，做了个小工具叫 Squ",
+   "published": "2026-12-28 23:37",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "用 EVEngine+AI 写游戏，迭代轻松，调试轻松",
+   "url": "https://www.v2ex.com/t/1268320",
+   "summary": "V2EX create · 我从头设计了给 AI 使用的游戏引擎\r\nGodot MCP 写游戏不香吗？\r\n简单游戏没问题，但遇到 bug 就麻爪。\r\n\r\nEVEngine 通过 MCP，向 AI 暴露了一系列 debug 接口，",
+   "published": "2026-12-28 23:35",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[7 天免费试用] Acestes Cloud 全新 UI：$20/月含 $50 额度 (Opus 5.6 / GPT 6.3 Astra / Gemini Neon) + 2 核 4G 云电脑",
+   "url": "https://www.v2ex.com/t/1268316",
+   "summary": "V2EX promotions · 最近把 **Acestes Cloud**（开源项目 Acestes Agent 的云端托管版）的整体界面做了一轮大改版，换成了全新的无边框哑光暗色 UI，同时开放了 **Pro 套餐 7 天免费试用",
+   "published": "2026-12-28 22:33",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,10 +69,10 @@
    "media": []
   },
   {
-   "title": "我做了一个免注册的陌生人聊天网页 500 Miles，切到后台 45 秒就算离线吗？",
-   "url": "https://www.v2ex.com/t/1268010",
-   "summary": "V2EX create · 我自己做了个小网站 [500 Miles](https://500miles.app/zh-cn/?utm_source=v2ex)。取个化名，写一句想聊的事，比如「你最近在单曲循环哪首歌？」\r\n\r\n",
-   "published": "2026-12-27 22:36",
+   "title": "上次搞了个在线道观，这次把 MCP 接上了，你的 AI 也可以来上香了",
+   "url": "https://www.v2ex.com/t/1268313",
+   "summary": "V2EX create · 正文\r\n之前在 V 站发过一个帖子，闲着没事搞了个 3D 在线道观，叫天游观。\r\n\r\n又折腾了一下，给道观接了 MCP，现在你的 AI Agent 也可以来上香了 😂\r\n\r\n比如你可以跟你的 Code",
+   "published": "2026-12-28 22:28",
    "author": "",
    "source": "a10",
    "tags": [
@@ -43,10 +82,10 @@
    "media": []
   },
   {
-   "title": "[开源] 电脑上的 AI 说文件发了，微信里却没收到，怎么取回原件？",
-   "url": "https://www.v2ex.com/t/1268008",
-   "summary": "V2EX create · [微信桥 GitHub 源码](https://github.com/joinwell52-AI/weixin-bridge)\r\n\r\n我在微信里让电脑上的 AI 发一部短片。它回了片名、时长、大小，聊",
-   "published": "2026-12-27 22:31",
+   "title": "做了一个本地 BYOK 双语 EPUB 电子书翻译工具（保留公式/代码块/脚注，支持断点续传）",
+   "url": "https://www.v2ex.com/t/1268308",
+   "summary": "V2EX create · 平时啃英文技术书和论文合集，市面上的电子书翻译要么按月收订阅费再加价卖 token，要么把 EPUB 3 里的 MathML 公式、`<pre><code>` 代码块和脚注全部翻碎。\r\n\r\n自己撸了一",
+   "published": "2026-12-28 22:08",
    "author": "",
    "source": "a10",
    "tags": [
@@ -56,10 +95,10 @@
    "media": []
   },
   {
-   "title": "有些话，想说给已经离开的人听.... To You, From Here 每一份情感，都应有出处",
-   "url": "https://www.v2ex.com/t/1268006",
-   "summary": "V2EX create · 今年，我做了一个对我自己来说很特别的网站。\r\n\r\n起因是我很想念一位已经离世的亲人。\r\n\r\n人离开了，可我们对他的感情并不会随着他的离开而消失。生活中还是会有新的事情发生，还是会有开心、委屈、想要诉说",
-   "published": "2026-12-27 22:23",
+   "title": "送买断激活码 - 「果冻魔方」Android 封测",
+   "url": "https://www.v2ex.com/t/1268303",
+   "summary": "V2EX create · 利益相关：我是开发者本人。「果冻魔方」iOS 版已经上线 App Store，这次是新增 Android 平台，目前正在 Google Play 做封闭测试，来 V2EX 招一批测试者，也收一点真实反",
+   "published": "2026-12-28 21:32",
    "author": "",
    "source": "a10",
    "tags": [
@@ -69,10 +108,36 @@
    "media": []
   },
   {
-   "title": "发现百度搭子竟然偷偷上了 GPT-6-2-astra 模型，赶紧白嫖起来，注册就有送会员现在",
-   "url": "https://www.v2ex.com/t/1268003",
-   "summary": "V2EX promotions · 今天闲着没事干我去 N 了一下百度搭子客户端发现她偷偷上了一些新模型\r\nGPT\tgpt-5-6-sol、gpt-5-6-terra、gpt-6-1-sol、gpt-6-2-astra、gpt-6-as",
-   "published": "2026-12-27 22:05",
+   "title": "gpt 一直重置，token 用不完，我让 AI 参考 Defilade 部分玩法两天做了一个游戏，孩子玩的津津有味",
+   "url": "https://www.v2ex.com/t/1268302",
+   "summary": "V2EX create · 最近 gpt 总是重置，token 压根用不完，感觉 Defilade 玩法挺有意思的，周末两天我让 AI 参考 Defilade 部分玩法做了一个战争类游戏，最近 gpt 新出了生成音频，效果挺好的",
+   "published": "2026-12-28 21:29",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "拼读猫, 又一款给小学生用的英语学习工具!",
+   "url": "https://www.v2ex.com/t/1268299",
+   "summary": "V2EX create · [拼读猫](https://pindumao.com/) 是我开发的一个英语学习网站，适合给小学生英语磨耳朵,练口语, 记单词, 课后听写. 还有几款免费好玩的游戏! 包含了剑桥 KET 级别的 17",
+   "published": "2026-12-28 21:27",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "AnySearch vs Context7 vs Algolia DocSearch：编程 Agent 查官方文档实测对比",
+   "url": "https://www.v2ex.com/t/1268293",
+   "summary": "V2EX promotions · 在 **Claude Code**、**Cursor**、**Windsurf**、**Cline** 等编程 Agent 中接入外部检索时，开发者经常遇到一个选型问题：**查框架官方文档，到底该配哪",
+   "published": "2026-12-28 20:45",
    "author": "",
    "source": "a10",
    "tags": [
@@ -82,10 +147,10 @@
    "media": []
   },
   {
-   "title": "开源一个 macOS 原生密码管理器：Account Native",
-   "url": "https://www.v2ex.com/t/1268002",
-   "summary": "V2EX create · 想把密码主要留在自己的 Mac 上，又不想放弃浏览器填充和可控的备份？\r\n\r\n做了一个开源的 macOS 原生密码管理器 Account Native，面向 Apple Silicon Mac，采用 ",
-   "published": "2026-12-27 21:54",
+   "title": "我重新设计了 Apple Music 年度总结",
+   "url": "https://www.v2ex.com/t/1268291",
+   "summary": "V2EX create · 今年 Apple Music Replay 的雷霆 emoji 吓到我，完全没有分享欲。为了延续我一年一度的露音环节，我自己 vibe 了一个我喜欢的设计。\r\n\r\n[https://replay.qn",
+   "published": "2026-12-28 20:39",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,10 +160,10 @@
    "media": []
   },
   {
-   "title": "写了一套零依赖的本地 AI 编程工具箱：用第二个 AI 当「监军」盯梢验收，顺手解决多 Agent 配置同步",
-   "url": "https://www.v2ex.com/t/1268001",
-   "summary": "V2EX create · 平时同时用 Claude Code、Codex、Cursor、Antigravity 干活，最头疼的两件事：\r\n\r\n1. 把复杂需求交给干活 AI，它经常漏掉一两条细节或没真测就说「已完成」；自己写 ",
-   "published": "2026-12-27 21:48",
+   "title": "开源了一个 V8 JIT 性能诊断与优化 Agent Skill：在重写 Rust/WASM 前先修掉隐藏的 V8 deopt",
+   "url": "https://www.v2ex.com/t/1268290",
+   "summary": "V2EX create · 在做 @deepkolos/three.wasm（Three.js WebGL2 / WASM 渲染器宿主桥接）时，踩过不少隐蔽的 V8 JIT 性能坑——比如一个共享的读取循环导致场景里 964 个",
+   "published": "2026-12-28 20:37",
    "author": "",
    "source": "a10",
    "tags": [
@@ -108,10 +173,10 @@
    "media": []
   },
   {
-   "title": "给微信补上了一套个人开发者 API",
-   "url": "https://www.v2ex.com/t/1267998",
-   "summary": "V2EX create · 放在最前面，不修改日常使用的客户端原件，不逆向客户端协议\r\n\r\n这几天圣诞节有点疯狂，额度用不完，花了几十亿 token 优化了一下。\r\n\r\n1. 将微信里面所有消息都统一成了结构化数据，基本上包含 ",
-   "published": "2026-12-27 21:15",
+   "title": "用 TrendRadar 做了个新闻聚合页面",
+   "url": "https://www.v2ex.com/t/1268289",
+   "summary": "V2EX create · 平时各个 App 看新闻，总觉得太杂乱了，信噪比很低，于是研究了一下，发现有个开源工具 TrendRadar，可以聚合每天的热点新闻（集成了 DeepSeek 的 API 来做分析），很不错，部署了一",
+   "published": "2026-12-28 20:29",
    "author": "",
    "source": "a10",
    "tags": [
@@ -121,88 +186,10 @@
    "media": []
   },
   {
-   "title": "[开源] 在 Windows 上运行完整的 iOS！",
-   "url": "https://www.v2ex.com/t/1267991",
-   "summary": "V2EX create · ![GcVwfNbZyfCTchj1pbfr0FtEn7TjH4g7.webp](https://cdn.nodeimage.com/i/GcVwfNbZyfCTchj1pbfr0FtEn7TjH4g",
-   "published": "2026-12-27 20:28",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "我把我的简历变成了游戏！",
-   "url": "https://www.v2ex.com/t/1267990",
-   "summary": "V2EX create · https://ztboxs.github.io/\r\n\r\n在我很小的时候，看过一个动画光碟，给我带来极其震撼的世界观，那部动画叫做《哈尔的移动城堡》，那时候我还小，我不理解为什么一个动画片里面会同时出",
-   "published": "2026-12-27 20:21",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "一句话直出 8K 图！WorkBuddy 安装香蕉 3 生图技能教程",
-   "url": "https://www.v2ex.com/t/1267980",
-   "summary": "V2EX promotions · ## 准备工作\r\n- WorkBuddy 客户端、浏览器\r\n## 第 1 步：装技能\r\n\r\n**方式 A：图形界面（视频里的做法）**\r\n\r\n1. 打开 WorkBuddy，进「专家技能 → 技能」，",
-   "published": "2026-12-27 19:30",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "一次社死经历带来的 App",
-   "url": "https://www.v2ex.com/t/1267976",
-   "summary": "V2EX create · 先交代背景，几年前我做过一个社交产品，上线前得给用户发的图片做违规检测（就是俗称的鉴黄 + 暴力图拦截）。为了测风控护栏灵不灵，我测试机相册里存了一堆不同尺度的违规测试图。因为每次发版要跑一遍看看，所",
-   "published": "2026-12-27 19:03",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "网页游戏：像孙宇晨一样免费的体验一把太空旅行",
-   "url": "https://www.v2ex.com/t/1267975",
-   "summary": "V2EX create · 我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。\r\n使用了大约 1.935 亿 token。\r\n可以体验神舟飞船和 SpaceX 两",
-   "published": "2026-12-27 18:39",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "分享个跨 Agent 传消息的小工具，解放我双手",
-   "url": "https://www.v2ex.com/t/1267974",
-   "summary": "V2EX create · 最近同时开好几个 claude code / codex，家里电脑和远端机器上也各挂着几个，现在让云端的干活，但是有时候需要本地机器配合连接设备测试。\r\n\r\n以前我都是手动复制粘贴上下文，最近实在受不",
-   "published": "2026-12-27 18:35",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "独立开发出海 2 周实测：做了 98 个 GEO 页面，今天用 ChatGPT 测了 20 个问题，为什么只有 1 个拿了全屏独占推荐卡？（附真实数据复盘）",
-   "url": "https://www.v2ex.com/t/1267970",
-   "summary": "V2EX create · 做了一个面向 Claude / ChatGPT / Cursor / Bolt.new 的远程托管创意 MCP 服务 **Idea Grasp**（一个 URL 接入 83 个 AI 视频/生图/配音",
-   "published": "2026-12-27 17:48",
+   "title": "给网页游戏做了个 JS SDK，能看完局率、在结算页收反馈，还能和其他游戏互荐",
+   "url": "https://www.v2ex.com/t/1268286",
+   "summary": "V2EX create · [上次发帖](https://www.v2ex.com/t/1266292)时，我还在想，玩家玩完一局，愿意回到 JoyShuffle 留一句话吗？后来我们把反馈框放进了游戏自己的结算页。比如玩家刚输",
+   "published": "2026-12-28 19:37",
    "author": "",
    "source": "a10",
    "tags": [
