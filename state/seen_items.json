@@ -19943,6 +19943,104 @@
    "source": "a02",
    "url": "https://linux.do/t/topic/3450375"
   },
+  "linux.do:3450658": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3450658",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3450658"
+  },
+  "linux.do:3450702": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3450702",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3450702"
+  },
+  "linux.do:3450733": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3450733",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3450733"
+  },
+  "linux.do:3450980": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3450980",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3450980"
+  },
+  "linux.do:3451050": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451050",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451050"
+  },
+  "linux.do:3451103": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451103",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451103"
+  },
+  "linux.do:3451246": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451246",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451246"
+  },
+  "linux.do:3451269": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451269",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451269"
+  },
+  "linux.do:3451376": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451376",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451376"
+  },
+  "linux.do:3451400": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451400",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451400"
+  },
+  "linux.do:3451530": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451530",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451530"
+  },
+  "linux.do:3451907": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451907",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451907"
+  },
+  "linux.do:3451928": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3451928",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3451928"
+  },
+  "linux.do:3452131": {
+   "first_seen": "2026-12-30",
+   "platform": "linux.do",
+   "post_id": "3452131",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3452131"
+  },
   "nodeseek:https://www.nodeseek.com/post-1086417-1": {
    "first_seen": "2026-11-27",
    "platform": "nodeseek",
@@ -31352,6 +31450,146 @@
    "post_id": "",
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1166241-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167126-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167126-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167127-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167127-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167128-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167128-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167129-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167129-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167130-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167130-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167131-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167131-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167132-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167132-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167133-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167133-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167134-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167134-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167135-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167135-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167136-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167136-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167137-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167137-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167138-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167138-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167139-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167139-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167140-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167140-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167141-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167141-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167142-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167142-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167144-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167144-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167145-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167145-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1167146-1": {
+   "first_seen": "2026-12-30",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1167146-1"
   },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
@@ -58864,6 +59102,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-29 18:43",
+ "updated": "2026-12-30 02:42",
  "version": 1
 }
