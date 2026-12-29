@@ -1,13 +1,37 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-29 10:18",
+ "fetched_at": "2026-12-29 18:43",
  "items": [
   {
-   "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
-   "url": "https://sspai.com/post/121835",
-   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
-   "published": "2026-12-29 08:26",
+   "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+   "url": "https://sspai.com/post/121846",
+   "summary": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon 查看全文",
+   "published": "2026-12-29 17:03",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+   "url": "https://sspai.com/post/121807",
+   "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
+   "published": "2026-12-29 14:23",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+   "url": "https://sspai.com/post/120982",
+   "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
+   "published": "2026-12-29 10:39",
    "author": "",
    "source": "a04",
    "tags": [
