@@ -1,6 +1,19 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-29 02:54",
- "items": []
+ "fetched_at": "2026-12-30 08:22",
+ "items": [
+  {
+   "title": "Datasette 视频降临日历回顾",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "summary": "技术博客：从 12 月 1 日到 25 日，我发布了一个每日简短视频，展示了我们在 2026 年期间添加到 Datasette 工具生态系统中的功能之一。我记录了",
+   "published": "2026-12-30 04:24",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  }
+ ]
 }

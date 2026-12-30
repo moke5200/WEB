@@ -1,31 +1,17 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-29 02:53",
+ "fetched_at": "2026-12-30 08:21",
  "items": [
   {
-   "title": "yushui2022/Moltskin-Browser",
-   "url": "https://github.com/yushui2022/Moltskin-Browser",
-   "summary": "开源项目：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). https:",
+   "title": "thisnick/代理微信",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "summary": "开源项目：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 https://thisnick.github.io/agent-wechat/ Agent WeChat English | 简体中文 Open source W",
    "published": "",
    "author": "",
    "source": "a06",
    "tags": [
-    "开源",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "agegr/pi-web",
-   "url": "https://github.com/agegr/pi-web",
-   "summary": "开源项目：Web UI for the pi coding agent https://agegr.github.io/pi-web/ Pi Web 中文文档 | 日本語 | Русский Local browser UI for the pi coding agent . Pi Web uses the same local configuration ",
-   "published": "",
-   "author": "",
-   "source": "a06",
-   "tags": [
-    "开源",
-    "未翻译"
+    "开源"
    ],
    "media": []
   }

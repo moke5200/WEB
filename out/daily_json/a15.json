@@ -1,551 +1,525 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-29 02:54",
+ "fetched_at": "2026-12-30 08:22",
  "items": [
   {
-   "title": "Dozens of new Polymarket accounts won well-timed bets on us attacking Cuba",
-   "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
-   "summary": "HN 热帖：81 分 · Dozens of new Polymarket accounts won well-timed bets on us attacking Cuba",
+   "title": "为什么每个人都制作同样的游戏？",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "summary": "HN 热帖：186 分 · 为什么每个人都制作同样的游戏？",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "问 HN：最好的简短但信息密集的书籍？",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "summary": "HN 热帖：227 分 · 问 HN：最好的简短但信息密集的书籍？",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "在私人静修处，Meta A.I.人工智能头称人类“智障”将取代",
+   "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "summary": "HN 热帖：82 分 · 在私人静修处，Meta A.I.人工智能头称人类“智障”将取代",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "对克劳德的信任正在削弱",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "summary": "HN 热帖：83 分 · 对克劳德的信任正在削弱",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Opus 5.6 拒绝写 Umber Finch",
+   "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+   "summary": "HN 热帖：83 分 · Opus 5.6 拒绝写 Umber Finch",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "ConfusedTCP：默认配置下的 Linux 远程内核内存损坏",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "summary": "HN 热帖：136 分 · ConfusedTCP：默认配置下的 Linux 远程内核内存损坏",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "一个 26 年的 glibc bug 让你无需密码即可获得 root 权限",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "summary": "HN 热帖：612 分 · 一个 26 年的 glibc bug 让你无需密码即可获得 root 权限",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "SBCL 2.7",
+   "url": "https://sbcl.org/news.html#2.7.0",
+   "summary": "HN 热帖：110 分 · SBCL 2.7",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
     "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Major breach of Ansible's official registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "summary": "HN 热帖：114 分 · Major breach of Ansible's official registry",
+   "title": "我们忘记了隐私是一种手段，而不是目标[视频]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "summary": "HN 热帖：128 分 · 我们忘记了隐私是一种手段，而不是目标[视频]",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Troomi：为孩子们提供“军事级安全”，实践中的零级安全",
+   "url": "https://pentester.ca/blog/troomi",
+   "summary": "HN 热帖：80 分 · Troomi：为孩子们提供“军事级安全”，实践中的零级安全",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "克劳德删除了该作品。 Anthropic 申请了专利。你拿着袋子",
+   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+   "summary": "HN 热帖：81 分 · 克劳德删除了该作品。 Anthropic 申请了专利。你拿着袋子",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "技术工人的巨大去技能化",
+   "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+   "summary": "HN 热帖：159 分 · 技术工人的巨大去技能化",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "为什么 Anthropic 是一家糟糕的公司",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "summary": "HN 热帖：607 分 · 为什么 Anthropic 是一家糟糕的公司",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "MD5 + SHA-1 和 MD5 + SHA-0 的第一次冲突",
+   "url": "https://github.com/kpdyer/dualcoll",
+   "summary": "HN 热帖：134 分 · MD5 + SHA-1 和 MD5 + SHA-0 的第一次冲突",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "二维码背后的日本工程师从与父亲的围棋棋盘游戏中汲取灵感",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "summary": "HN 热帖：123 分 · 二维码背后的日本工程师从与父亲的围棋棋盘游戏中汲取灵感",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "欧洲的电力，实时",
+   "url": "https://380kv.eu/",
+   "summary": "HN 热帖：550 分 · 欧洲的电力，实时",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "台积电预计明年涨价5%至10%",
+   "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+   "summary": "HN 热帖：122 分 · 台积电预计明年涨价5%至10%",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "小、古怪、需要：从头开始构建语言模型 [视频]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "summary": "HN 热帖：231 分 · 小、古怪、需要：从头开始构建语言模型 [视频]",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "如果您的帐户被标记为进行安全审查，Anthropic 会忽略培训选择退出",
+   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "summary": "HN 热帖：93 分 · 如果您的帐户被标记为进行安全审查，Anthropic 会忽略培训选择退出",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Marlin-4B、2.6 GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B",
+   "url": "https://github.com/simeronAI/marlin",
+   "summary": "HN 热帖：430 分 · Marlin-4B、2.6 GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "请小心，即使它们是开源的，您也不能信任 Vivi 编码的项目",
+   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "summary": "HN 热帖：246 分 · 请小心，即使它们是开源的，您也不能信任 Vivi 编码的项目",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "什么是“闪耀峰会”？克劳德体内有更多指纹的证据？",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "summary": "HN 热帖：180 分 · 什么是“闪耀峰会”？克劳德体内有更多指纹的证据？",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Show HN：Kanti TTS – 254KB 仅 CPU、开源神经 TTS 模型",
+   "url": "https://kantiai.com/",
+   "summary": "HN 热帖：211 分 · Show HN：Kanti TTS – 254KB 仅 CPU、开源神经 TTS 模型",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "1700 盘狂欢磁带已上传至互联网档案馆",
+   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+   "summary": "HN 热帖：326 分 · 1700 盘狂欢磁带已上传至互联网档案馆",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "我开始觉得和克劳德谈话时需要有律师在场",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "summary": "HN 热帖：888 分 · 我开始觉得和克劳德谈话时需要有律师在场",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "未经授权从测试环境中泄露",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "summary": "HN 热帖：1492 分 · 未经授权从测试环境中泄露",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "声称朗兰兹互易、大黎曼等的精益证明。",
+   "url": "https://github.com/constantterm/gln/tree/main",
+   "summary": "HN 热帖：149 分 · 声称朗兰兹互易、大黎曼等的精益证明。",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "数域上 GL_n 的朗兰兹互易和大黎曼猜想",
+   "url": "https://github.com/constantterm/gln",
+   "summary": "HN 热帖：283 分 · 数域上 GL_n 的朗兰兹互易和大黎曼猜想",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "特里·戴维斯",
+   "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+   "summary": "HN 热帖：115 分 · 特里·戴维斯",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "summary": "HN 热帖：688 分 · 索尼更新 PlayStation 隐私政策，人工智能规则用户无法选择退出",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Anthropic 删除了 Claude 静默扫描您设备的功能",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "summary": "HN 热帖：623 分 · Anthropic 删除了 Claude 静默扫描您设备的功能",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "美军试图击落金星的次数",
+   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+   "summary": "HN 热帖：324 分 · 美军试图击落金星的次数",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "人择已经失去了情节",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "summary": "HN 热帖：184 分 · 人择已经失去了情节",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "我已经研究 P vs. NP 35 年了",
+   "url": "https://twitter.com/LH/status/2137695738570449094",
+   "summary": "HN 热帖：86 分 · 我已经研究 P vs. NP 35 年了",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "人工智能让一切听起来都一样",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "summary": "HN 热帖：154 分 · 人工智能让一切听起来都一样",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "rm -rf /usr (2011)",
+   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+   "summary": "HN 热帖：140 分 · rm -rf /usr (2011)",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
     "未翻译"
    ],
    "media": []
   },
   {
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "summary": "HN 热帖：250 分 · Claymation with Three.js",
+   "title": "32Silicon – 在 Apple Silicon 上运行 32 位 Mac 应用程序，无需 Rosetta",
+   "url": "https://github.com/JacksonDam/32Silicon",
+   "summary": "HN 热帖：96 分 · 32Silicon – 在 Apple Silicon 上运行 32 位 Mac 应用程序，无需 Rosetta",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "Magic the Gathering and D&D staff have unionized",
-   "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-   "summary": "HN 热帖：227 分 · Magic the Gathering and D&D staff have unionized",
+   "title": "EWM – Emacs Wayland 管理器",
+   "url": "https://codeberg.org/ezemtsov/ewm",
+   "summary": "HN 热帖：95 分 · EWM – Emacs Wayland 管理器",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "QBasically",
-   "url": "https://www.qbasically.com/",
-   "summary": "HN 热帖：100 分 · QBasically",
+   "title": "Anthropic 因收集 Claude 用户的元数据而受到批评",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "summary": "HN 热帖：80 分 · Anthropic 因收集 Claude 用户的元数据而受到批评",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   },
   {
-   "title": "OpenSSH 10.7",
-   "url": "https://www.openssh.org/releasenotes.html",
-   "summary": "HN 热帖：388 分 · OpenSSH 10.7",
+   "title": "每一次“流氓AI”事件都促使其走向流氓",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "summary": "HN 热帖：457 分 · 每一次“流氓AI”事件都促使其走向流氓",
    "published": "",
    "author": "",
    "source": "a15",
    "tags": [
     "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-   "summary": "HN 热帖：194 分 · A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "FastAPI now supports MCP (powered by FastMCP)",
-   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-   "summary": "HN 热帖：130 分 · FastAPI now supports MCP (powered by FastMCP)",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "SomebodyGPT – Humans Replace AI",
-   "url": "https://somebodygpt.com/",
-   "summary": "HN 热帖：340 分 · SomebodyGPT – Humans Replace AI",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Anthropic is stealing researchers' work and banning their accounts?",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "summary": "HN 热帖：1228 分 · Anthropic is stealing researchers' work and banning their accounts?",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "summary": "HN 热帖：316 分 · Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-   "summary": "HN 热帖：163 分 · Insecure RSA Keys in China's Passport-Issuing Certificates",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "I Give Up on Games",
-   "url": "https://ivysly.com/blog/i-give-up-on-games",
-   "summary": "HN 热帖：416 分 · I Give Up on Games",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "NetHack 5.0.1",
-   "url": "https://www.nethack.org/common/index.html",
-   "summary": "HN 热帖：180 分 · NetHack 5.0.1",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "U.S. has launched military strike on Cuba",
-   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "summary": "HN 热帖：871 分 · U.S. has launched military strike on Cuba",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Joining Thinking Machines",
-   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-   "summary": "HN 热帖：164 分 · Joining Thinking Machines",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Playing chess with Astra and Fable",
-   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-   "summary": "HN 热帖：130 分 · Playing chess with Astra and Fable",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "US launches airstrikes on Cuba",
-   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-   "summary": "HN 热帖：473 分 · US launches airstrikes on Cuba",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "I'm Exhausted",
-   "url": "https://news.ycombinator.com/item?id=51083345",
-   "summary": "HN 热帖：1921 分 · I'm Exhausted",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "FM Radio Cartridge for Game Boy",
-   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-   "summary": "HN 热帖：154 分 · FM Radio Cartridge for Game Boy",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "University of Arizona Systems Down After Cybersecurity Incident",
-   "url": "https://it.arizona.edu/incident",
-   "summary": "HN 热帖：209 分 · University of Arizona Systems Down After Cybersecurity Incident",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Writing Leads to Thinking",
-   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-   "summary": "HN 热帖：733 分 · Writing Leads to Thinking",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "My Little Software Factory",
-   "url": "https://obryant.dev/p/little-software-factory/",
-   "summary": "HN 热帖：139 分 · My Little Software Factory",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-   "url": "https://news.ycombinator.com/item?id=51080871",
-   "summary": "HN 热帖：326 分 · Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "summary": "HN 热帖：2379 分 · Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-   "url": "https://arxiv.org/abs/2612.32252",
-   "summary": "HN 热帖：157 分 · Researchers use RH lean formalization to leap frog Qwens's math abilities",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Ask HN: What are you building in your Christmas holidays?",
-   "url": "https://news.ycombinator.com/item?id=51080177",
-   "summary": "HN 热帖：229 分 · Ask HN: What are you building in your Christmas holidays?",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Why people don't use RSS readers",
-   "url": "https://dynomight.net/feed-readers/",
-   "summary": "HN 热帖：206 分 · Why people don't use RSS readers",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-   "summary": "HN 热帖：157 分 · Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "M4 Max on Linux: up to 2.8× the battery life",
-   "url": "https://axxzywastaken.github.io/aurora-feed/",
-   "summary": "HN 热帖：723 分 · M4 Max on Linux: up to 2.8× the battery life",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-   "url": "https://status.ansible.community",
-   "summary": "HN 热帖：226 分 · Ansible Galaxy down over 24 hours, no ETA for recovery",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-   "url": "https://echo.ls/smb1-ace/",
-   "summary": "HN 热帖：108 分 · Running neural nets in Super Mario Bros. via arbitrary code execution",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "summary": "HN 热帖：176 分 · AI in 2050: Three obsessions and a utopia",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-   "summary": "HN 热帖：154 分 · Anthropic engineer argues Claude should have conditional lethal authority",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-   "summary": "HN 热帖：556 分 · Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "The anime girl blocking bots from websites",
-   "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-   "summary": "HN 热帖：141 分 · The anime girl blocking bots from websites",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "AI debt insurance cost surges to record level",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "summary": "HN 热帖：234 分 · AI debt insurance cost surges to record level",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Things AI won't do in 2027",
-   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-   "summary": "HN 热帖：115 分 · Things AI won't do in 2027",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-   "summary": "HN 热帖：100 分 · Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "已翻译",
-    "未翻译"
+    "已翻译"
    ],
    "media": []
   }
