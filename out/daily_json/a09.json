@@ -1,83 +1,11 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2026-12-31 10:30",
+ "fetched_at": "2026-12-31 18:30",
  "items": [
   {
-   "title": "你们用1password遇到过totp/2fa码失效的情况吗",
-   "url": "https://www.nodeseek.com/post-1170047-1",
-   "summary": "我遇到有的机商面板可能不兼容，导致记录的totp是错的还好我截图保存了。这个问题应该引起注意，如果其他重要服务被锁就麻烦了。问了下AI问题比较普遍（看起来不完全是因为bug）",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "MUSE最近又降额度了",
-   "url": "https://www.nodeseek.com/post-1170046-1",
-   "summary": "这次降的是定时额度，降到每天200次了！",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "求助贴：nodeimage.com 上传图片后 有4个链接，哪个颜色按钮能正常显示贴图？？",
-   "url": "https://www.nodeseek.com/post-1170045-1",
-   "summary": "小伙伴们，我傻了有点笨拙（因为熊大）。我用nodeimage.com上传图片后有4个链接，对应的按钮显示绿色黄色蓝色红色，哪个颜色的按钮能正常显示贴图？？",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "其实还是不要给自己硬制造需求比较好",
-   "url": "https://www.nodeseek.com/post-1170044-1",
-   "summary": "机子其实用不到那么多够用就行AI其实也用不到开这么多家会员一两个就行本来想上家宽的后来想想家宽其实也是伪需求也防不住Claude被封这是我的体会感觉这两年挣钱不容易当然有钱人随意造",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "nextifynow 加州 Unwired Broadband 商宽 $3.95/月",
-   "url": "https://www.nodeseek.com/post-1170043-1",
-   "summary": "500G单向计费，只计算公网出站流量,实测到LA延迟10ms左右,低价美西家宽比较少目标协议最低平均最高丢包LA·SolidVPSIPv45.559.9215.320%LA·SolidVPSIPv69.5410.6715.900%IP质量,看起来是非常的新阿,小众商宽V4V6带AFF的直达链接",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "[出租] netcup RS1000 G9.5 NUE 硬盘翻倍版",
-   "url": "https://www.nodeseek.com/post-1170042-1",
-   "summary": "上个兄弟刷PT刷够了,再次出租.https://www.nodeseek.com/post-1057665-1ProcessorAMDEPYC™7702CPUcores4dedicatedMainmemoryDDR4ECC8GBHarddisk:320GBSSD(insteadof160GB)Networktraf",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "特斯拉最新300.12系统 已经被黑客ROOT？！",
-   "url": "https://www.nodeseek.com/post-1170041-1",
+   "title": "【出】DMIT HKG.AS3.T1.WEE",
+   "url": "https://www.nodeseek.com/post-1171171-1",
    "summary": "",
    "published": "Thu, 31 Dec 2026",
    "author": "",
@@ -88,20 +16,8 @@
    "media": []
   },
   {
-   "title": "【快讯】workbuddy限免模型增加，12月1日–1月31日，Hy、DeepSeek、GLM 最新 Flash 模型限时免费随心用",
-   "url": "https://www.nodeseek.com/post-1170039-1",
-   "summary": "如题：12月1日–1月31日，Hy、DeepSeek、GLM最新Flash模型限时免费随心用。虽然hy的falsh是依托，不过deepseek和glm的都还不错。还没注册的朋友可以走我的链接注册一下（aff），通过邀请注册可以获得更多积分：https://www.workbuddy.cn/events/invite",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "求推荐亚太大🐔",
-   "url": "https://www.nodeseek.com/post-1170038-1",
+   "title": "[出] 140出一个missionhost 4刀",
+   "url": "https://www.nodeseek.com/post-1171170-1",
    "summary": "",
    "published": "Thu, 31 Dec 2026",
    "author": "",
@@ -112,68 +28,8 @@
    "media": []
   },
   {
-   "title": "老马又放话出grok5部分测试",
-   "url": "https://www.nodeseek.com/post-1170037-1",
-   "summary": "4.8又是怎么个事了",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "有没有靠谱、便宜的vps",
-   "url": "https://www.nodeseek.com/post-1170036-1",
-   "summary": "RT",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "有没有便宜的香港落地小鸡推荐",
-   "url": "https://www.nodeseek.com/post-1170035-1",
-   "summary": "有没有便宜的香港小鸡推荐，有深港专线可以中转，所以小鸡线路保证港内就行",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "gpt 6.3astra 真这么神吗？",
-   "url": "https://www.nodeseek.com/post-1170034-1",
-   "summary": "6.2用的时候味太大了，不是而是不代表不等于让我血压拉满，换成咕咕嘎嘎20x，gemini情绪价值给的太足了，干活还可以，neon最近降智，在纠结是否换回gptpro100",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "收u，6.7收30u",
-   "url": "https://www.nodeseek.com/post-1170033-1",
-   "summary": "有的联系",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "（帮出）60包push出大大怪五折软银pro日本家宽1",
-   "url": "https://www.nodeseek.com/post-1170032-1",
+   "title": "【NQ】阴间密苏里州家宽",
+   "url": "https://www.nodeseek.com/post-1171169-1",
    "summary": "",
    "published": "Thu, 31 Dec 2026",
    "author": "",
@@ -184,9 +40,189 @@
    "media": []
   },
   {
-   "title": "总价90出DMIT LAX.AS3.Pro.TINY 月付11.9刀",
-   "url": "https://www.nodeseek.com/post-1170029-1",
-   "summary": "V4三网电信CN2GIAv6电信163pp，联通9929，移动CMIN21-18到期ip正常64.186段不包中介，可以直接口令给我自备未注册过的dmit的邮箱",
+   "title": "元旦快乐🎉",
+   "url": "https://www.nodeseek.com/post-1171167-1",
+   "summary": "祝各位快乐，希望新的一年饥荒不再",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "ether fi礼物码还有没有100$的",
+   "url": "https://www.nodeseek.com/post-1171166-1",
+   "summary": "来个，想得吃一下",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "有没有推荐动态家宽推荐。",
+   "url": "https://www.nodeseek.com/post-1171165-1",
+   "summary": "性价比一点的。之前一直用的懒猫云，最近这懒猫云操作太多，而且使用体感也差太多了。该换家了",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "今晚咋说？",
+   "url": "https://www.nodeseek.com/post-1171164-1",
+   "summary": "nsapp://vote?id=3819",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "termius汉化",
+   "url": "https://www.nodeseek.com/post-1171163-1",
+   "summary": "平时用termius比较多，这个玩意还不支持简体中文，能推荐个termius的汉化脚本或者插件吗，ios端，谢谢各位大佬",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "抽5台 4C8G小鸡",
+   "url": "https://www.nodeseek.com/post-1171162-1",
+   "summary": "元旦准备抽5台小鸡，有需要的吗配置E5-2690v24C8G20GSSD200G流量(流量为单向计费最大带宽100M)10个端口支持双栈网络NAT机(由于程序原因，可能会象征性收取0.01元)参与方式任意留言即可参与UTC12/31/202615:58开奖如果没抽中也可看看我们的免费服无需抽奖人人有份安慰奖抽奖与开",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【 DMIT TYO.AS3.Pro.Shinagawa 品川 NQ 年终体检 】",
+   "url": "https://www.nodeseek.com/post-1171161-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m191.222.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "连放三天然后下周调休还是只放两天？",
+   "url": "https://www.nodeseek.com/post-1171160-1",
+   "summary": "RT我小组的lender和我说让我们自己选。。。A连放三天下周日上班B周六回来上班",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【收】2K2收1个claude解封号",
+   "url": "https://www.nodeseek.com/post-1171159-1",
+   "summary": "要能视频验证的，由于不经常发帖等级低，私信不了，pm联系方式，我加你。",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "GPT Team Free Fast 和 Double 是什么时候结束",
+   "url": "https://www.nodeseek.com/post-1171158-1",
+   "summary": "只知道是12月31号，但好像没有说具体时间，默认是什么时区",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "收个gpt 非盈利自己用。8折或6折 炸弹车不要",
+   "url": "https://www.nodeseek.com/post-1171156-1",
+   "summary": "rt",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【DMIT LAX.AN4.EB.CORONA NQ 测试存档】",
+   "url": "https://www.nodeseek.com/post-1171155-1",
+   "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m179.255.*.*[0m[4mhttps://github.com/xykt/HardwareQuality",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "智谱本周鸡蛋",
+   "url": "https://www.nodeseek.com/post-1171154-1",
+   "summary": "还是1亿glm5.4token。9点可领。5.5还是跳票了",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【出】明盘180出懒猫云0.1折日本东京 BIGLOBE 家宽",
+   "url": "https://www.nodeseek.com/post-1171153-1",
+   "summary": "因精简手头亚太线路，日本家宽落地闲置，明盘¥180出。基本配置商家/产品：懒猫云日本东京BIGLOBE家宽（NATLXC）配置：1C/512M内存(+256MSwap)/1.3G硬盘流量：1TB/月（双向）/1000Mbps网络：NATIPv4入站（面板自助开端口）+东京BIGLOBE原生家宽IPv4出站（纯IPv",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "特价🐔疑问",
+   "url": "https://www.nodeseek.com/post-1171152-1",
+   "summary": "dedirock有没有祖传特价🐔",
+   "published": "Thu, 31 Dec 2026",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "出英国 7777尾号",
+   "url": "https://www.nodeseek.com/post-1171151-1",
+   "summary": "+447xx3327777245xx无4给pac保号规则根据你的运营商tg联系@UKNumber别搁哪说+44不是4？我说的是xx无4，睁大眼睛看清楚了在评论",
    "published": "Thu, 31 Dec 2026",
    "author": "",
    "source": "a09",
