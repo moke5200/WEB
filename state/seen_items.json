@@ -2331,6 +2331,13 @@
    "source": "a06",
    "url": "https://github.com/immich-app/immich"
   },
+  "github:https://github.com/infiniflow/ragflow": {
+   "first_seen": "2026-12-31",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/infiniflow/ragflow"
+  },
   "github:https://github.com/jamwithai/production-agentic-rag-course": {
    "first_seen": "2026-12-17",
    "platform": "github",
@@ -2499,6 +2506,13 @@
    "source": "a06",
    "url": "https://github.com/openvinotoolkit/openvino"
   },
+  "github:https://github.com/pbakaus/impeccable": {
+   "first_seen": "2026-12-31",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/pbakaus/impeccable"
+  },
   "github:https://github.com/php/php-src": {
    "first_seen": "2026-12-20",
    "platform": "github",
@@ -2568,6 +2582,13 @@
    "post_id": "",
    "source": "a06",
    "url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  "github:https://github.com/shinyobjectz/raea": {
+   "first_seen": "2026-12-31",
+   "platform": "github",
+   "post_id": "",
+   "source": "a06",
+   "url": "https://github.com/shinyobjectz/raea"
   },
   "github:https://github.com/shiyu-coder/Kronos": {
    "first_seen": "2026-12-16",
@@ -8784,6 +8805,237 @@
    "post_id": "51110905",
    "source": "a15",
    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game"
+  },
+  "hn:51113632": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51113632",
+   "source": "a15",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+  },
+  "hn:51114179": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51114179",
+   "source": "a15",
+   "url": "https://www.assemblee-nationale.fr/"
+  },
+  "hn:51114459": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51114459",
+   "source": "a15",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
+  },
+  "hn:51114644": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51114644",
+   "source": "a15",
+   "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros"
+  },
+  "hn:51115249": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51115249",
+   "source": "a15",
+   "url": "https://trinkle23897.github.io/beating-neural-nets"
+  },
+  "hn:51115743": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51115743",
+   "source": "a15",
+   "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south"
+  },
+  "hn:51115843": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51115843",
+   "source": "a15",
+   "url": "https://arxiv.org/abs/2612.42643"
+  },
+  "hn:51117176": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51117176",
+   "source": "a15",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns"
+  },
+  "hn:51117896": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51117896",
+   "source": "a15",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  },
+  "hn:51118740": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51118740",
+   "source": "a15",
+   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color"
+  },
+  "hn:51119124": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51119124",
+   "source": "a15",
+   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human"
+  },
+  "hn:51119282": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51119282",
+   "source": "a15",
+   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth"
+  },
+  "hn:51120843": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51120843",
+   "source": "a15",
+   "url": "https://github.com/xraymemory/shrooms.md"
+  },
+  "hn:51120884": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51120884",
+   "source": "a15",
+   "url": "https://www.jonathanlhuang.com/llms"
+  },
+  "hn:51120890": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51120890",
+   "source": "a15",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html"
+  },
+  "hn:51120999": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51120999",
+   "source": "a15",
+   "url": "https://ladybird.org/posts/windows-alpha"
+  },
+  "hn:51121362": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51121362",
+   "source": "a15",
+   "url": "https://chuck.is/usb-c"
+  },
+  "hn:51121469": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51121469",
+   "source": "a15",
+   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
+  },
+  "hn:51121539": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51121539",
+   "source": "a15",
+   "url": "https://www.gq.com/story/artificial-movie-the-social-network"
+  },
+  "hn:51121682": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51121682",
+   "source": "a15",
+   "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is"
+  },
+  "hn:51121758": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51121758",
+   "source": "a15",
+   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+  },
+  "hn:51121955": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51121955",
+   "source": "a15",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+  },
+  "hn:51121966": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51121966",
+   "source": "a15",
+   "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy"
+  },
+  "hn:51122825": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51122825",
+   "source": "a15",
+   "url": "https://imgur.com/a/3YQon9a"
+  },
+  "hn:51123175": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51123175",
+   "source": "a15",
+   "url": "https://massr.net/maths/two-synthetic-rh"
+  },
+  "hn:51123381": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51123381",
+   "source": "a15",
+   "url": "https://www.tgk.dev/"
+  },
+  "hn:51123718": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51123718",
+   "source": "a15",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+  },
+  "hn:51123733": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51123733",
+   "source": "a15",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+  },
+  "hn:51125003": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51125003",
+   "source": "a15",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+  },
+  "hn:51125212": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51125212",
+   "source": "a15",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html"
+  },
+  "hn:51125217": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51125217",
+   "source": "a15",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography"
+  },
+  "hn:51125566": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51125566",
+   "source": "a15",
+   "url": "https://arxiv.org/abs/2612.40127"
+  },
+  "hn:51125724": {
+   "first_seen": "2026-12-31",
+   "platform": "hn",
+   "post_id": "51125724",
+   "source": "a15",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions"
   },
   "iplaysoft:https://www.iplaysoft.com/1111.html": {
    "first_seen": "2026-11-27",
@@ -20698,6 +20950,20 @@
    "post_id": "3457740",
    "source": "a02",
    "url": "https://linux.do/t/topic/3457740"
+  },
+  "linux.do:3457832": {
+   "first_seen": "2026-12-31",
+   "platform": "linux.do",
+   "post_id": "3457832",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3457832"
+  },
+  "linux.do:3457988": {
+   "first_seen": "2026-12-31",
+   "platform": "linux.do",
+   "post_id": "3457988",
+   "source": "a02",
+   "url": "https://linux.do/t/topic/3457988"
   },
   "nodeseek:https://www.nodeseek.com/post-1086417-1": {
    "first_seen": "2026-11-27",
@@ -32739,6 +33005,118 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1169706-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1170029-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170029-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170032-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170032-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170033-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170033-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170034-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170034-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170035-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170035-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170036-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170036-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170037-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170037-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170038-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170038-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170039-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170039-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170041-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170041-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170042-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170042-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170043-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170043-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170044-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170044-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170045-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170045-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170046-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170046-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1170047-1": {
+   "first_seen": "2026-12-31",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1170047-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -33221,6 +33599,27 @@
    "post_id": "",
    "source": "a16",
    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/30/amos-wenger": {
+   "first_seen": "2026-12-31",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/30/helen-toner": {
+   "first_seen": "2026-12-31",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner"
+  },
+  "simonw:https://simonwillison.net/2026/Dec/30/jarvis": {
+   "first_seen": "2026-12-31",
+   "platform": "simonw",
+   "post_id": "",
+   "source": "a16",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis"
   },
   "simonw:https://simonwillison.net/2026/Dec/4/datasette-lite": {
    "first_seen": "2026-12-05",
@@ -56581,6 +56980,13 @@
    "source": "a04",
    "url": "https://sspai.com/post/121914"
   },
+  "sspai:121983": {
+   "first_seen": "2026-12-31",
+   "platform": "sspai",
+   "post_id": "121983",
+   "source": "a04",
+   "url": "https://sspai.com/post/121983"
+  },
   "sspai:84574": {
    "first_seen": "2026-12-03",
    "platform": "sspai",
@@ -59598,6 +60004,62 @@
    "source": "a10",
    "url": "https://www.v2ex.com/t/1268629"
   },
+  "v2ex:1268924": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268924",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268924"
+  },
+  "v2ex:1268928": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268928",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268928"
+  },
+  "v2ex:1268938": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268938",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268938"
+  },
+  "v2ex:1268954": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268954",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268954"
+  },
+  "v2ex:1268958": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268958",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268958"
+  },
+  "v2ex:1268959": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268959",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268959"
+  },
+  "v2ex:1268967": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268967",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268967"
+  },
+  "v2ex:1268970": {
+   "first_seen": "2026-12-31",
+   "platform": "v2ex",
+   "post_id": "1268970",
+   "source": "a10",
+   "url": "https://www.v2ex.com/t/1268970"
+  },
   "xiaozhong:https://www.appinn.com/123pan-free-upload-download-restrictions": {
    "first_seen": "2026-12-01",
    "platform": "xiaozhong",
@@ -59885,6 +60347,13 @@
    "source": "a07",
    "url": "https://www.appinn.com/getutm-app"
   },
+  "xiaozhong:https://www.appinn.com/glibc-cve-2026-136270": {
+   "first_seen": "2026-12-31",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/glibc-cve-2026-136270"
+  },
   "xiaozhong:https://www.appinn.com/gog-memoria-free": {
    "first_seen": "2026-12-26",
    "platform": "xiaozhong",
@@ -59997,6 +60466,13 @@
    "source": "a07",
    "url": "https://www.appinn.com/maghue-macbook-magsafe-led-light"
   },
+  "xiaozhong:https://www.appinn.com/maskable": {
+   "first_seen": "2026-12-31",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/maskable"
+  },
   "xiaozhong:https://www.appinn.com/mediaryscout": {
    "first_seen": "2026-12-03",
    "platform": "xiaozhong",
@@ -60031,6 +60507,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/nodewarden-update-1"
+  },
+  "xiaozhong:https://www.appinn.com/nv-uefi-unlocker": {
+   "first_seen": "2026-12-31",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/nv-uefi-unlocker"
   },
   "xiaozhong:https://www.appinn.com/obsidian-2026": {
    "first_seen": "2026-12-28",
@@ -60178,6 +60661,13 @@
    "post_id": "",
    "source": "a07",
    "url": "https://www.appinn.com/sculta"
+  },
+  "xiaozhong:https://www.appinn.com/smartisanos-cloud-albums": {
+   "first_seen": "2026-12-31",
+   "platform": "xiaozhong",
+   "post_id": "",
+   "source": "a07",
+   "url": "https://www.appinn.com/smartisanos-cloud-albums"
   },
   "xiaozhong:https://www.appinn.com/snapfind": {
    "first_seen": "2026-11-27",
@@ -60425,6 +60915,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-31 05:59",
+ "updated": "2026-12-31 10:30",
  "version": 1
 }

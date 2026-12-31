@@ -1,13 +1,37 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-30 08:22",
+ "fetched_at": "2026-12-31 10:30",
  "items": [
   {
-   "title": "Datasette 视频降临日历回顾",
-   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-   "summary": "技术博客：从 12 月 1 日到 25 日，我发布了一个每日简短视频，展示了我们在 2026 年期间添加到 Datasette 工具生态系统中的功能之一。我记录了",
-   "published": "2026-12-30 04:24",
+   "title": "引用海伦·托纳的话",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "summary": "技术博客：如果谷歌的模型权重没有被盗，他们应该立即澄清这一点。目前的公告听起来好像权重确实已经被采取了",
+   "published": "2026-12-30 20:44",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "贾维斯",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "summary": "技术博客：在我的 Mac 上使用 OpenAI 的 Skydive 语音控制 Bambu Studio，大声描述一个简单的 3D 对象，然后对其进行建模并发送到打印机，这是托尼·斯塔克 J",
+   "published": "2026-12-30 09:28",
+   "author": "",
+   "source": "a16",
+   "tags": [
+    "英文资讯"
+   ],
+   "media": []
+  },
+  {
+   "title": "引用阿莫斯·温格的话",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "summary": "技术博客：我确实喜欢手工编写代码，就像我二十多岁时喜欢争论从零开始的索引相对于从一开始的索引的优点一样。您的里程可能会有所不同：您已进入",
+   "published": "2026-12-30 09:19",
    "author": "",
    "source": "a16",
    "tags": [

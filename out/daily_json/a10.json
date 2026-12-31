@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-30 08:21",
+ "fetched_at": "2026-12-31 10:30",
  "items": [
   {
-   "title": "做了个交互式 Nonogram（数织）新手入门与练习小站：Nonogram Study",
-   "url": "https://www.v2ex.com/t/1268629",
-   "summary": "V2EX create · 最近在学习做游戏站，顺手做了一个教新手玩 Nonogram（数织 / Picross） 的小站练手：\r\n\r\n👉 https://nonogramstudy.com/\r\n\r\n很多新手第一次看数织规则会有",
-   "published": "2026-12-30 01:07",
+   "title": "[送码]DeskToys：给 Mac 桌面加点治愈系桌宠和复古小组件",
+   "url": "https://www.v2ex.com/t/1268970",
+   "summary": "V2EX create · 一直觉得对着光秃秃的桌面干活有点无聊，前阵子就自己动手搓了个 Mac 原生小应用 DeskToys，也顺便送几个买断码求真实反馈。\r\n\r\n主要塞了这些好玩又不碍事的小东西：\r\n￼摸鱼和跟打：跟着敲键盘",
+   "published": "2026-12-31 10:24",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,10 +17,75 @@
    "media": []
   },
   {
-   "title": "9 家厂商，8 次工程实测，16 款模型，国产 AI 大模型到底怎么样了？",
-   "url": "https://www.v2ex.com/t/1268626",
-   "summary": "V2EX promotions · ![国产 AI 大模型发展现状调查报告](https://i.v2ex.co/F0urVwh2.png)\r\n\r\n我整理了一份《国产 AI 大模型发展现状调查报告》，作为自己的 2026 年度观察。有三",
-   "published": "2026-12-30 00:03",
+   "title": "跨年夜，怎么用一部手机让一桌人放下手机？跨年派对游戏玩起来~",
+   "url": "https://www.v2ex.com/t/1268967",
+   "summary": "V2EX create · 跨年夜零点吃大餐，还是元旦一早去野餐看日出？\r\n\r\n先别说答案。拿手机的人先猜哪边票多，其他人同时出手，一根手指选大餐，两根选日出。猜对了，全桌加一分。\r\n\r\n这是 [BopDome 的跨年派对游戏 ",
+   "published": "2026-12-31 10:21",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "用 AI 跑了个垃圾工具站，被惩罚",
+   "url": "https://www.v2ex.com/t/1268959",
+   "summary": "V2EX create · 都知道 AI 建站容易，告诉它逻辑分分钟给你抛出一个各种评分都是 100 的站点！\r\n\r\n但是问题也在这，Pseo，模板技术型 SEO， 以及多语言，就是一套模板批量生产内容，还各种翻译多语言，反正简",
+   "published": "2026-12-31 10:08",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个视频扩展的产品",
+   "url": "https://www.v2ex.com/t/1268958",
+   "summary": "V2EX create · 平时用 AI 生成视频或者剪短视频的时候，大家应该都遇到过一个挺头疼的问题：生成的片段往往只有 3-5 秒，刚觉得画面不错，结果就戛然而止了，卡点或者做背景素材都差口气。\r\n\r\n市面上的大平台虽然也陆",
+   "published": "2026-12-31 10:08",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个纯浏览器本地运行的图片转换工具站 TurnImageInto：8 个免登录无水印小工具（去白底 / 像素画 / 十字绣图纸等）",
+   "url": "https://www.v2ex.com/t/1268954",
+   "summary": "V2EX create · 平时自己偶尔要处理些简单的图片需求（比如把白底 Logo 抠成透明 PNG、把图片转像素画、给画画参考加网格线，或者帮家人把照片转成带 DMC 绣线色号的十字绣图纸），搜出来的大部分在线工具要么强制登",
+   "published": "2026-12-31 10:03",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了个 BOSS RC-505 Loop Station 的模拟器",
+   "url": "https://www.v2ex.com/t/1268938",
+   "summary": "V2EX create · 在线体验：[https://loopstation.top](https://loopstation.top)\r\n\r\n平时喜欢看 Beatbox Loopstation 的内容，但真机价格不低，于是做",
+   "published": "2026-12-31 09:39",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）",
+   "url": "https://www.v2ex.com/t/1268928",
+   "summary": "V2EX promotions · 各位好，自己独立做的 iOS 小工具「慢一格」（海外叫 BestStill）刚过完 App 备案正式在国区 App Store 上架。赶着元旦，开了 48 小时终身买断限免（原价 ¥88，国区与海外全",
+   "published": "2026-12-31 08:52",
    "author": "",
    "source": "a10",
    "tags": [
@@ -30,197 +95,15 @@
    "media": []
   },
   {
-   "title": "MAGI-2.5 刚出，顺手把在线页接好了：4-30 秒 1080p 原生音画 + 最多 50 图 10 视频 10 音频参考",
-   "url": "https://www.v2ex.com/t/1268623",
-   "summary": "V2EX promotions · 昨天看 482B 的 MAGI-2 开源权重放出来了，顺手翻了下 [开源权重仓库](https://huggingface.co/sand-ai/MAGI-2) 的硬件说明：光是 BF16 权重就有 ",
-   "published": "2026-12-29 23:47",
+   "title": "2026 年最后一天，手里的算力没用完，要被扣工资，有没有人帮我正常使用掉？",
+   "url": "https://www.v2ex.com/t/1268924",
+   "summary": "V2EX promotions · 2026 年最后一天，手里的算力没用完，要被扣工资，**有没有人帮我正常使用掉**？\r\n\r\n**API 端点**：https://aiask.me\r\n`密钥`：sk-cbbec09c07bbdb9c8",
+   "published": "2026-12-31 08:32",
    "author": "",
    "source": "a10",
    "tags": [
     "独立开发",
     "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "你的 Vibe Coding 年度报告，请查收",
-   "url": "https://www.v2ex.com/t/1268618",
-   "summary": "V2EX create · AI 写了 1,284,632 行代码。你认真读了 3 行。\r\n\r\n因为那 3 行标红了。\r\n\r\n给今年用 AI 做过东西的人，做了一个不太正经的年度报告：**Vibe Coding Review 2",
-   "published": "2026-12-29 23:24",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
-   "url": "https://www.v2ex.com/t/1268615",
-   "summary": "V2EX create · 我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com](https://seatingchartly.com/)），用来排婚礼、宴会、教室和公司活动的座",
-   "published": "2026-12-29 22:56",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "(支持测试)CDN3900U/P Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折（匹配最优方案）",
-   "url": "https://www.v2ex.com/t/1268614",
-   "summary": "V2EX promotions · 阿里云 7 折 腾讯云 7 折 华为云 7 折\r\n\r\n阿里 CDN 3900U/P 腾讯 CDN 3900U/P 火山 CDN 3900U/P\r\n\r\n谷歌云 GCP65 折 亚马逊云 AWS 新号 6",
-   "published": "2026-12-29 22:55",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "我用 AI 建了一座游戏之城，也是我的个人网站世界",
-   "url": "https://www.v2ex.com/t/1268613",
-   "summary": "V2EX create · 大家好，我是山丘。最近用 AI 给自己做了个个人网站，把导航画成了一座城。\r\n\r\n[进城逛逛](https://richard.zqscreen.cn/)\r\n\r\n![山丘城全景](https://ri",
-   "published": "2026-12-29 22:55",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个 Mac 休息提醒 App，可以用自己的 AI 工具生成喜欢的休息场景",
-   "url": "https://www.v2ex.com/t/1268612",
-   "summary": "V2EX create · 官网地址：[https://rushhush.app](https://rushhush.app)\r\n\r\n主要功能就是常规的休息提醒、番茄钟，在这个基础上折腾了下休息场景。\r\n\r\n想着每次休息的时候，",
-   "published": "2026-12-29 22:51",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "Marbaze：一个网页版的迷宫 Daily Game",
-   "url": "https://www.v2ex.com/t/1268608",
-   "summary": "V2EX create · 就是某一天想起来以前很小的时候玩过的一个类似的东西，然后想着，弄成在线版本的 DLE 游戏，感兴趣的可以玩一下。\r\n\r\n[Marbaze — Daily Maze Game](https://marb",
-   "published": "2026-12-29 22:24",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "帮朋友做烘焙小店的营养标签，结果顺手做了个网站",
-   "url": "https://www.v2ex.com/t/1268605",
-   "summary": "V2EX promotions · 去年朋友开了家小烘焙工作室，想把燕麦饼干放到超市和电商上卖，结果第一关就卡住了：包装上要印 Nutrition Facts 营养标签。\r\n\r\n一开始我们用 Excel 硬算。查 USDA 数据库、把每",
-   "published": "2026-12-29 22:16",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了一个音视频转文字的小工具，想找几位平时剪视频、用语音备忘录的朋友试试",
-   "url": "https://www.v2ex.com/t/1268603",
-   "summary": "V2EX create · 最近做了一个在线转录工具 DictoText，目前还在公开 Beta 阶段。\r\n\r\n起因是想把手机里的录音整理成文字，或者把视频里的讲话内容导出成字幕，不用专门安装软件。\r\n\r\n目前支持音视频转文字、",
-   "published": "2026-12-29 22:07",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "代购美区苹果礼品卡、ChatGPT 礼品卡",
-   "url": "https://www.v2ex.com/t/1268602",
-   "summary": "V2EX promotions · 可长期代购美区 Apple Gift Card，ChatGPT 礼品卡\r\n\r\n本人信用卡代购，安全可靠，失败全额退款\r\n\r\n价格：\r\n\r\n|面额|汇率|\r\n|---|---|\r\n|< $50|7.2 ",
-   "published": "2026-12-29 22:06",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）",
-   "url": "https://www.v2ex.com/t/1268601",
-   "summary": "V2EX create · ios 版入口：https://apps.apple.com/cn/app/id6843831021\r\n\r\n本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄",
-   "published": "2026-12-29 22:05",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "rust 开源项目音视频流媒体项目 xiu 新版本发布 v0.18.0：替换 webrtc 库；日志支持跨协程全链路追踪",
-   "url": "https://www.v2ex.com/t/1268597",
-   "summary": "V2EX promotions · 核心亮点\r\n\r\nv0.18.0 是一个重大的架构与可观测性更新版本 (#209)：\r\n• 单 UDP 端口 Sans-IO WebRTC：将 xwebrtc 从 webrtc 0.17 迁移至 San",
-   "published": "2026-12-29 21:42",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "promotions"
-   ],
-   "media": []
-  },
-  {
-   "title": "受够了每天切三个后台 + 苹果 365 天报表过期，开源了个零 SDK 的自托管应用看板（附免部署 2026 年度成绩单）",
-   "url": "https://www.v2ex.com/t/1268589",
-   "summary": "V2EX create · 同时维护几款独立 App 和开源项目，每天看数据其实挺折磨的：\n\n1. 早上得在 App Store Connect、Google Play Console 和 GitHub 之间来回切；\n2. 每次",
-   "published": "2026-12-29 20:39",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "写了个原生 macOS 小工具 BudsPop，让 OPPO / 一加 / 真我耳机也有 AirPods 级开盒弹窗和环形三电顶栏",
-   "url": "https://www.v2ex.com/t/1268587",
-   "summary": "V2EX create · 前阵子入了副 OPPO Enco Free4（丹拿版）配 Mac 干活，音质和降噪都挺满意，唯一难受的是在 macOS 上既没有开盒弹窗，也看不到充电盒和左右耳精确电量，切降噪深度、空间音频还得掏手机",
-   "published": "2026-12-29 20:31",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[独立开发] 做了个 Windows 11 原生白噪音 + 动态氛围软件 Calmio（WinUI 3 / Win2D），来 V 站送 20 个兑换码",
-   "url": "https://www.v2ex.com/t/1268585",
-   "summary": "V2EX create · 平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。\r\n\r\n",
-   "published": "2026-12-29 20:19",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
    ],
    "media": []
   }

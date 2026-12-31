@@ -1,12 +1,36 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2026-12-30 08:21",
+ "fetched_at": "2026-12-31 10:30",
  "items": [
   {
-   "title": "thisnick/代理微信",
-   "url": "https://github.com/thisnick/agent-wechat",
-   "summary": "开源项目：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 https://thisnick.github.io/agent-wechat/ Agent WeChat English | 简体中文 Open source W",
+   "title": "闪亮物体/raea",
+   "url": "https://github.com/shinyobjectz/raea",
+   "summary": "开源项目：Render Anything Engine：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Win",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "无限流/拉格流",
+   "url": "https://github.com/infiniflow/ragflow",
+   "summary": "开源项目：RAGFlow 是一个代理原生数据库：一个已发展成为上下文基础设施的检索增强生成（RAG）引擎。 https://ragflow.io 云 |文档 |路线图 |",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "普巴考斯/无可挑剔",
+   "url": "https://github.com/pbakaus/impeccable",
+   "summary": "开源项目：编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。 https://impeccable.style 完美 T",
    "published": "",
    "author": "",
    "source": "a06",

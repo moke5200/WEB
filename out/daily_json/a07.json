@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-30 08:21",
+ "fetched_at": "2026-12-31 10:30",
  "items": [
   {
-   "title": "14MB，3.9GB 文件秒开：开源编辑器 Winc 0.4 发布",
-   "url": "https://www.appinn.com/winc/",
-   "summary": "Winc 大概是 2026 年底的一个惊喜。青小蛙已经不止一次听到有同学评价这款编辑器了：快、快、快。 而且，我也已经用它替代了记事本、VS Code，在 Windows 与 macOS 都用上了。",
-   "published": "2026-12-29 17:27",
+   "title": "glibc 曝出潜伏 26 年的漏洞，我的 5 套 Linux 系统竟然都已修复完成｜CVE-2026-136270",
+   "url": "https://www.appinn.com/glibc-cve-2026-136270/",
+   "summary": "昨天，安全研究团队 Wakefield 公布了一个 Linux 高危漏洞（CVE-2026-136270），普通用户有可能在不知道 root 密码的情况下，直接获得系统最高权限。 漏洞出现在 Linu",
+   "published": "2026-12-30 17:04",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,34 @@
    "media": []
   },
   {
-   "title": "《仙剑奇侠传 98 柔情版》第三方高清重制版｜Windows",
-   "url": "https://www.appinn.com/pal98-hd-windows/",
-   "summary": "前几天推荐的《28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩》之后，意料之中大家反馈最多的就是：为什么一款 PC 游戏的高清重制版不支持 Windows？ 但是啊，",
-   "published": "2026-12-29 14:55",
+   "title": "微信聊天截图打码新方式：给每个人换上专属头像｜ Maskable 送码",
+   "url": "https://www.appinn.com/maskable/",
+   "summary": "在分享微信聊天截图之前，隐去大家的头像和姓名，是保护隐私的小技巧。但问题也很明显：所有人的头像都被模糊了，你就没有办法区分同一个人说的话了，有时候还会引起误会。 这里有一种新的打码方式：自动为微信聊天",
+   "published": "2026-12-30 15:46",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "12 年以后，锤子手机喊你回去取照片",
+   "url": "https://www.appinn.com/smartisanos-cloud-albums/",
+   "summary": "你还记得自己用锤子手机的时候，拍过哪些照片吗？ 是时候回去看看了。 多年以后，锤子手机发来了一条通知，提醒那些可能早已换了好几部手机的老用户：我们这里，可能还有你的照片。 2026 年 12 月 29",
+   "published": "2026-12-30 14:57",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "破解 RTX 20 和 40 系显卡，不刷 VBIOS 就能开核，提升算力｜nv-uefi-unlocker",
+   "url": "https://www.appinn.com/nv-uefi-unlocker/",
+   "summary": "一直以来，英伟达都会对部分消费级显卡人为设置算力限制，一些 AI 运算的理论吞吐量，甚至只有硬件所能达到的一半。而你花钱买回来的显卡里，可能还藏着一些被屏蔽、却能正常工作的 CUDA 核心。 最近，开",
+   "published": "2026-12-30 14:36",
    "author": "",
    "source": "a07",
    "tags": [

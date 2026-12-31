@@ -1,6 +1,19 @@
 {
  "id": "a04",
  "name": "少数派",
- "fetched_at": "2026-12-31 05:59",
- "items": []
+ "fetched_at": "2026-12-31 10:30",
+ "items": [
+  {
+   "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+   "url": "https://sspai.com/post/121983",
+   "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
+   "published": "2026-12-31 08:41",
+   "author": "",
+   "source": "a04",
+   "tags": [
+    "资讯"
+   ],
+   "media": []
+  }
+ ]
 }
