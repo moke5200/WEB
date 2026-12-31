@@ -1743,6 +1743,13 @@
    "source": "a18",
    "url": "https://store.epicgames.com/zh-CN/p/my-time-at-sandrock"
   },
+  "epic:bc46e442de0b4d2aaf317a947e1c0ce1": {
+   "first_seen": "2027-01-01",
+   "platform": "epic",
+   "post_id": "bc46e442de0b4d2aaf317a947e1c0ce1",
+   "source": "a18",
+   "url": "https://store.epicgames.com/zh-CN/p/payday-3"
+  },
   "github:https://github.com/0x0funky/agent-sprite-forge": {
    "first_seen": "2026-12-26",
    "platform": "github",
@@ -9309,6 +9316,13 @@
    "post_id": "",
    "source": "a08",
    "url": "https://www.iplaysoft.com/totk-recomp.html"
+  },
+  "iplaysoft:https://www.iplaysoft.com/viewrs.html": {
+   "first_seen": "2027-01-01",
+   "platform": "iplaysoft",
+   "post_id": "",
+   "source": "a08",
+   "url": "https://www.iplaysoft.com/viewrs.html"
   },
   "iplaysoft:https://www.iplaysoft.com/vmware-fusion.html": {
    "first_seen": "2026-12-22",
@@ -33250,6 +33264,125 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1171171-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1172360-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172360-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172361-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172361-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172362-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172362-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172363-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172363-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172364-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172364-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172365-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172365-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172366-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172366-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172367-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172367-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172368-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172368-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172369-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172369-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172370-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172370-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172371-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172371-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172375-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172375-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172376-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172376-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172377-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172377-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172378-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172378-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1172379-1": {
+   "first_seen": "2027-01-01",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1172379-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -57134,6 +57267,13 @@
    "source": "a04",
    "url": "https://sspai.com/post/121983"
   },
+  "sspai:122084": {
+   "first_seen": "2027-01-01",
+   "platform": "sspai",
+   "post_id": "122084",
+   "source": "a04",
+   "url": "https://sspai.com/post/122084"
+  },
   "sspai:84574": {
    "first_seen": "2026-12-03",
    "platform": "sspai",
@@ -61062,6 +61202,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2026-12-31 18:31",
+ "updated": "2027-01-01 02:35",
  "version": 1
 }
