@@ -1,12 +1,12 @@
 {
  "id": "a09",
  "name": "NodeSeek",
- "fetched_at": "2027-01-01 16:01",
+ "fetched_at": "2027-01-02 01:15",
  "items": [
   {
-   "title": "这是哪个商家？怎么找不到测评贴",
-   "url": "https://www.nodeseek.com/post-1173338-1",
-   "summary": "有点不敢买",
+   "title": "推荐Emby",
+   "url": "https://www.nodeseek.com/post-1174387-1",
+   "summary": "RT，可有mjj推荐几个服给我，性价比高的付费和公益服都可以，谢谢🙏⁠​‌⁠",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a09",
@@ -16,8 +16,188 @@
    "media": []
   },
   {
-   "title": "12月阿里cdt账单",
-   "url": "https://www.nodeseek.com/post-1173337-1",
+   "title": "【情报】MissionHost 最新政策与价格确认：允许个人自用代理/中转，老用户 $4/月 暂不涨价",
+   "url": "https://www.nodeseek.com/post-1174386-1",
+   "summary": "近期就大家比较关心的两个问题（个人自用政策和老套餐价格），通过工单系统跟MissionHost商家进行了沟通，这里给手头有鸡的老哥同步一下官方答复：1.个人自用代理/中转是否合规自用允许：按新条款第8.7条，搭建代理或VPN仅供本人自用是允许的，通过自己的私人中转服务器转发流量也不违规。红线明确：严禁转售、出租或以",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "佬友们都部署的哪个探针",
+   "url": "https://www.nodeseek.com/post-1174385-1",
+   "summary": "如题，哪吒，还是其他",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "DMIT 大妈什么情况",
+   "url": "https://www.nodeseek.com/post-1174384-1",
+   "summary": "目前移动丢包40%电信联通0%",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "最近LAX.AS3.Pro.TINY 10.9us的多钱？",
+   "url": "https://www.nodeseek.com/post-1174383-1",
+   "summary": "想搞个试试",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "大妈被打，会不会是这次扩容太大。这样其他商家正价鸡会滞销？",
+   "url": "https://www.nodeseek.com/post-1174382-1",
+   "summary": "大妈被打，是不是这次扩容大。这样其他商家正价鸡会滞销？",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "emby服为什么要养号？",
+   "url": "https://www.nodeseek.com/post-1174381-1",
+   "summary": "玩了几个emby服看电影,我现在玩这个好像不用养号",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "你们觉得几条宽带好",
+   "url": "https://www.nodeseek.com/post-1174380-1",
+   "summary": "目前我是1条电信，1条联通，康奈信n1006口软路由，想在整个移动但是一直找不到移动便宜渠道，但是看很多人说移动宽带都不花钱有没有大佬说一下什么渠道来的",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "错过了守候 emby 开注，有没有大佬多的",
+   "url": "https://www.nodeseek.com/post-1174379-1",
+   "summary": "真的没看见，会好好养号的",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "发多了，请看老帖",
+   "url": "https://www.nodeseek.com/post-1174378-1",
+   "summary": "如题",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "[NQ] AstraCloud Nano 乌克兰",
+   "url": "https://www.nodeseek.com/post-1174376-1",
+   "summary": "💻基本信息🎬IP质量🌐网络质量📍回程路由报告链接：https://nodequality.org/r/8d05ce2f86ac8e65fa40a867c8bf3957",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "关于甲骨文，钓鱼佬钓鱼是为了吃鱼吗？",
+   "url": "https://www.nodeseek.com/post-1174375-1",
+   "summary": "甲骨文的的真正意义其实是“拥有”以及不停拥有。",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "出2台10g母鸡 ionswitch",
+   "url": "https://www.nodeseek.com/post-1174374-1",
+   "summary": "64g16thhd2001.8到期64g12thhd1501.3到期39刀/月ns邮箱转10g网络，面板有流量限制，但实测不限速，不限流，目前测试流量2pb也没停机，暂定无限流量💻基本信息+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "【已收】nodeseek邀请码现在是个什么价位",
+   "url": "https://www.nodeseek.com/post-1174373-1",
+   "summary": "有个朋友想进来。帮他问问",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "大妈被打成这样，会上特价吗",
+   "url": "https://www.nodeseek.com/post-1174372-1",
+   "summary": "看推特上说以前遇到这种情况都会上",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "yunyoo是死了吗",
+   "url": "https://www.nodeseek.com/post-1174371-1",
+   "summary": "工单发了7天了，完全不理人，不会是灵车驾驶了吧",
+   "published": "Fri, 01 Jan 2027",
+   "author": "",
+   "source": "a09",
+   "tags": [
+    "羊毛"
+   ],
+   "media": []
+  },
+  {
+   "title": "大妈的pro tiny 怎么了 移动延迟50%",
+   "url": "https://www.nodeseek.com/post-1174370-1",
    "summary": "",
    "published": "Fri, 01 Jan 2027",
    "author": "",
@@ -28,8 +208,8 @@
    "media": []
   },
   {
-   "title": "6.7收小红卡15U",
-   "url": "https://www.nodeseek.com/post-1173336-1",
+   "title": "有人想要 picix 的邀请码吗？",
+   "url": "https://www.nodeseek.com/post-1174369-1",
    "summary": "",
    "published": "Fri, 01 Jan 2027",
    "author": "",
@@ -40,176 +220,8 @@
    "media": []
   },
   {
-   "title": "等了四个月终于等到infinitycloud了",
-   "url": "https://www.nodeseek.com/post-1173335-1",
-   "summary": "本来六月份注册过一次，八月才等到，但那时候忘记点链接过期了😭，这次等了四个月等到过年终于过了",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "jtti这商家怎么样，看了ns论坛里的测评，看着是联通快乐鸡，jp线路还不错，使用过的佬有什么观后感么",
-   "url": "https://www.nodeseek.com/post-1173334-1",
-   "summary": "联通网络，jp线路",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "推荐大家用用aws的cloudfront",
-   "url": "https://www.nodeseek.com/post-1173332-1",
-   "summary": "绑卡升级之后，免费额度还挺高的比tecentcloud好",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "原来gemini没被盗模型啊",
-   "url": "https://www.nodeseek.com/post-1173331-1",
-   "summary": "论坛怎么那么多造谣的都没实锤说的跟多有信息似的",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "求一个无审查的破限模型的站点",
-   "url": "https://www.nodeseek.com/post-1173330-1",
-   "summary": "之前用了一个，一段时间之后发现计费好像有点问题，似乎是5倍的计费额度。5美金只能支持100m的输入输出，感觉不太对，想换一家",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "网易云 ncm 转 mp3，这个带界面的小工具就够了",
-   "url": "https://www.nodeseek.com/post-1173328-1",
-   "summary": "文末有福利：读完记得滑到底。用网易云音乐下载的歌，文件结尾往往是一串.ncm。这种加密格式只有网易云自己认得，拷到车载U盘、MP3播放器或者其他播放器里，一律打不开。想把它变成通用的mp3或flac，有个在GitHub上口碑不错的开源小工具值得一试——ncmdump，而且它自带图形界面，不用敲一行命令。它是什么项目",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "原来是花了鸡腿直接掉等级吗",
-   "url": "https://www.nodeseek.com/post-1173324-1",
-   "summary": "买了个邀请码直接掉的0级了我去，私信不了才发现",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "Aws的机器拿去托管可以吗？",
-   "url": "https://www.nodeseek.com/post-1173323-1",
-   "summary": "最近搞vps烧了不少money，还搞了AWS3台新加坡地区2U2G的，每台托管3个名额，还能回点血。想想都挺好的！",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "谷歌 play 开 gemini 付款取消后就弹出 3 个月免费了",
-   "url": "https://www.nodeseek.com/post-1173322-1",
-   "summary": "新号是都会送三个月吗？我两个号都弹了，这个号先开3个月，然后下个号再开三个月，那不是免费半年！",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "FreakHosting 产品 -30% 活动",
-   "url": "https://www.nodeseek.com/post-1173321-1",
-   "summary": "促销代码是LETNY2027前100台可以循环-30%买了一台他们洛杉矶的BVPS-3小鸡#####################################Yet-Another-Bench-Script##v2026-12-28##https://github.com/masonr/yet-another",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "VMISS TRI BASIC和已组内网的RAK 1.81+4.99 留那个？",
-   "url": "https://www.nodeseek.com/post-1173320-1",
-   "summary": "",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "小车朝阳轮胎性价比如何？",
-   "url": "https://www.nodeseek.com/post-1173319-1",
-   "summary": "车配不上米其林，朝阳轮胎耐磨吗？性价比如何？",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "特斯拉凌晨发布Optimus 三代机器人",
-   "url": "https://www.nodeseek.com/post-1173318-1",
-   "summary": "特斯拉凌晨发的Optimus三代，会踢球、会抬沙发，苹果掉地上还会自己蹲下去捡，官方说全程没人遥控。那我小时候看的超智能足球再过五年是不是就快能实现了https://x.com/tesla/status/2138675713834365309/video/1?Ob=q1m1Hl8obfwRPcZC7ks&s",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "六六云这波操作大气",
-   "url": "https://www.nodeseek.com/post-1173317-1",
-   "summary": "美国家宽AT&T节点恢复说明及补偿通知（延8天+清零流量+赠CN2GIA）",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a09",
-   "tags": [
-    "羊毛"
-   ],
-   "media": []
-  },
-  {
-   "title": "新年快乐, 抽一个越南ISP家宽, 到SG延迟30ms, 到HK延迟40ms",
-   "url": "https://www.nodeseek.com/post-1173316-1",
+   "title": "现在都脚本抢小鸡了？",
+   "url": "https://www.nodeseek.com/post-1174368-1",
    "summary": "",
    "published": "Fri, 01 Jan 2027",
    "author": "",

@@ -392,6 +392,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/analyze-large-data-files-and-clean-up-spreadsheets"
   },
+  "auc:https://agentusecases.ai/use-case/analyze-pomodoro-sessions-and-research-standing-desks": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/analyze-pomodoro-sessions-and-research-standing-desks"
+  },
   "auc:https://agentusecases.ai/use-case/analyze-rental-deals-with-live-market-data": {
    "first_seen": "2026-12-02",
    "platform": "auc",
@@ -560,6 +567,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-a-competitor-intelligence-tool-for-evidence-search"
   },
+  "auc:https://agentusecases.ai/use-case/build-a-desktop-video-editor-with-an-agent": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-desktop-video-editor-with-an-agent"
+  },
   "auc:https://agentusecases.ai/use-case/build-a-film-industry-networking-platform-with-codex": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -615,6 +629,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-a-streamlining-app-with-ui-from-simple-prompts"
+  },
+  "auc:https://agentusecases.ai/use-case/build-a-swiftui-like-cross-platform-framework-for-ios-and-an": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-swiftui-like-cross-platform-framework-for-ios-and-an"
   },
   "auc:https://agentusecases.ai/use-case/build-an-android-app-to-a-working-apk-in-two-prompts": {
    "first_seen": "2026-11-29",
@@ -679,6 +700,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-software-and-continue-browser-tasks-on-a-cloud-compute"
   },
+  "auc:https://agentusecases.ai/use-case/build-whole-tickets-with-a-developer-agent-that-hands-off-to": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-whole-tickets-with-a-developer-agent-that-hands-off-to"
+  },
   "auc:https://agentusecases.ai/use-case/buy-business-supplies-and-launch-ad-campaigns": {
    "first_seen": "2026-11-30",
    "platform": "auc",
@@ -699,6 +727,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/cancel-a-meal-subscription-and-get-a-refund-via-support-agen"
+  },
+  "auc:https://agentusecases.ai/use-case/catch-planted-bugs-with-a-qa-agent": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/catch-planted-bugs-with-a-qa-agent"
   },
   "auc:https://agentusecases.ai/use-case/check-unused-credit-card-benefits-monthly": {
    "first_seen": "2026-12-04",
@@ -756,6 +791,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/create-blender-animations"
   },
+  "auc:https://agentusecases.ai/use-case/draft-a-retention-call-script-and-build-a-data-extraction-to": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/draft-a-retention-call-script-and-build-a-data-extraction-to"
+  },
   "auc:https://agentusecases.ai/use-case/draft-and-schedule-client-social-posts-through-a-chatbot-wit": {
    "first_seen": "2026-12-07",
    "platform": "auc",
@@ -769,6 +811,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/edit-launch-videos-by-directing-an-agent"
+  },
+  "auc:https://agentusecases.ai/use-case/email-car-dealerships-to-negotiate-quotes": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/email-car-dealerships-to-negotiate-quotes"
   },
   "auc:https://agentusecases.ai/use-case/evaluate-tool-using-agents-on-refund-and-itsm-tickets-under-": {
    "first_seen": "2026-12-07",
@@ -896,6 +945,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/find-vendor-invoices-and-ask-wholesalers-to-beat-pricing"
   },
+  "auc:https://agentusecases.ai/use-case/flag-important-unanswered-emails-on-a-schedule": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/flag-important-unanswered-emails-on-a-schedule"
+  },
   "auc:https://agentusecases.ai/use-case/generate-a-project-explainer-website-with-an-agent": {
    "first_seen": "2026-12-02",
    "platform": "auc",
@@ -980,6 +1036,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/import-and-enrich-ecommerce-product-listings-with-agents"
   },
+  "auc:https://agentusecases.ai/use-case/import-live-scan-data-and-build-a-landing-page": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/import-live-scan-data-and-build-a-landing-page"
+  },
   "auc:https://agentusecases.ai/use-case/keep-an-assistant-s-long-term-memory-in-obsidian": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -1036,6 +1099,20 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/let-codex-operate-an-android-phone-locally"
   },
+  "auc:https://agentusecases.ai/use-case/let-coding-agents-make-decisions-and-review-them-afterwards": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/let-coding-agents-make-decisions-and-review-them-afterwards"
+  },
+  "auc:https://agentusecases.ai/use-case/let-coding-agents-read-and-update-the-product-plan-via-mcp": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/let-coding-agents-read-and-update-the-product-plan-via-mcp"
+  },
   "auc:https://agentusecases.ai/use-case/let-two-codex-agents-coordinate-a-task-and-report-back": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -1050,12 +1127,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/list-a-broken-ipad-for-sale-with-optimal-pricing"
   },
+  "auc:https://agentusecases.ai/use-case/manage-an-ai-gateway-from-claude-via-mcp": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/manage-an-ai-gateway-from-claude-via-mcp"
+  },
   "auc:https://agentusecases.ai/use-case/manage-homelab-calendar-and-job-search-with-an-agent": {
    "first_seen": "2026-12-03",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/manage-homelab-calendar-and-job-search-with-an-agent"
+  },
+  "auc:https://agentusecases.ai/use-case/manage-multiple-gmail-accounts-with-claude-or-codex-drafting": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/manage-multiple-gmail-accounts-with-claude-or-codex-drafting"
   },
   "auc:https://agentusecases.ai/use-case/manage-sandboxed-coding-agents-like-tickets": {
    "first_seen": "2026-12-01",
@@ -1127,6 +1218,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/parse-order-emails-and-update-purchase-orders-automatically"
   },
+  "auc:https://agentusecases.ai/use-case/pentest-your-own-production-server-with-deepseek": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/pentest-your-own-production-server-with-deepseek"
+  },
   "auc:https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent": {
    "first_seen": "2026-11-30",
    "platform": "auc",
@@ -1134,12 +1232,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/pick-and-read-markdown-files-with-an-n8n-agent"
   },
+  "auc:https://agentusecases.ai/use-case/pit-two-claude-instances-against-each-other-at-chess": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/pit-two-claude-instances-against-each-other-at-chess"
+  },
   "auc:https://agentusecases.ai/use-case/plan-execute-and-review-coding-agent-work-as-files": {
    "first_seen": "2026-12-02",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/plan-execute-and-review-coding-agent-work-as-files"
+  },
+  "auc:https://agentusecases.ai/use-case/plan-weekly-menus-and-build-a-quilt-fabric-tester": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/plan-weekly-menus-and-build-a-quilt-fabric-tester"
   },
   "auc:https://agentusecases.ai/use-case/prepare-and-schedule-approved-social-media-posts-with-an-age": {
    "first_seen": "2026-12-02",
@@ -1204,12 +1316,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/qa-your-app-and-check-failed-deployments-from-your-phone"
   },
+  "auc:https://agentusecases.ai/use-case/re-record-web-app-demos-from-a-json-timeline": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/re-record-web-app-demos-from-a-json-timeline"
+  },
   "auc:https://agentusecases.ai/use-case/rebook-flights-from-a-war-zone-with-a-browser-agent": {
    "first_seen": "2026-11-30",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/rebook-flights-from-a-war-zone-with-a-browser-agent"
+  },
+  "auc:https://agentusecases.ai/use-case/rebuild-an-openclaw-assistant-setup-on-a-mac-mini": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/rebuild-an-openclaw-assistant-setup-on-a-mac-mini"
   },
   "auc:https://agentusecases.ai/use-case/rebuild-dune-2000-as-an-open-source-game-with-claude-code": {
    "first_seen": "2026-12-01",
@@ -1232,6 +1358,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/request-congressional-help-with-uscis-case-using-chatgpt"
   },
+  "auc:https://agentusecases.ai/use-case/research-data-from-sites-that-need-logins": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/research-data-from-sites-that-need-logins"
+  },
   "auc:https://agentusecases.ai/use-case/research-stocks-and-rebalance-portfolios-with-agents": {
    "first_seen": "2026-12-06",
    "platform": "auc",
@@ -1252,6 +1385,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/research-whether-to-buy-a-product"
+  },
+  "auc:https://agentusecases.ai/use-case/resolve-a-ticket-with-a-multi-agent-team-instead-of-a-single": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/resolve-a-ticket-with-a-multi-agent-team-instead-of-a-single"
   },
   "auc:https://agentusecases.ai/use-case/resolve-an-it-ticket-start-to-finish-in-the-browser": {
    "first_seen": "2026-12-04",
@@ -1315,6 +1455,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-a-personal-ops-assistant-for-servers-email-and-notes"
+  },
+  "auc:https://agentusecases.ai/use-case/run-a-qa-agent-that-reviews-tests-with-a-range-rule": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-a-qa-agent-that-reviews-tests-with-a-range-rule"
   },
   "auc:https://agentusecases.ai/use-case/run-a-shopify-store-autonomously-from-design-to-fulfillment": {
    "first_seen": "2026-12-07",
@@ -1449,6 +1596,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/run-spoken-instructions-from-telegram-voice-notes"
   },
+  "auc:https://agentusecases.ai/use-case/run-the-full-ml-lifecycle-autonomously-from-data-prep-to-dep": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-the-full-ml-lifecycle-autonomously-from-data-prep-to-dep"
+  },
   "auc:https://agentusecases.ai/use-case/run-two-businesses-workflows-from-telegram": {
    "first_seen": "2026-12-08",
    "platform": "auc",
@@ -1483,6 +1637,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/score-and-route-inbound-sales-leads-automatically"
+  },
+  "auc:https://agentusecases.ai/use-case/score-freelance-jobs-against-my-profile": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/score-freelance-jobs-against-my-profile"
   },
   "auc:https://agentusecases.ai/use-case/screen-stocks-with-an-ai-agent-in-a-paper-trading-account": {
    "first_seen": "2026-12-02",
@@ -1645,6 +1806,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/turn-a-dream-into-a-playable-web-game"
   },
+  "auc:https://agentusecases.ai/use-case/turn-agent-written-pull-requests-into-interactive-visual-wal": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/turn-agent-written-pull-requests-into-interactive-visual-wal"
+  },
   "auc:https://agentusecases.ai/use-case/turn-client-emails-into-asana-tasks-on-a-schedule": {
    "first_seen": "2026-12-04",
    "platform": "auc",
@@ -1693,6 +1861,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/update-client-crm-and-booking-calendar-from-emailed-requests"
+  },
+  "auc:https://agentusecases.ai/use-case/use-claude-computer-use-as-a-browsing-assistant": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/use-claude-computer-use-as-a-browsing-assistant"
   },
   "auc:https://agentusecases.ai/use-case/use-claude-for-computer-cleanup-budgeting-and-scheduling-cli": {
    "first_seen": "2026-12-03",
@@ -33957,6 +34132,139 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1173338-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1174368-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174368-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174369-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174369-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174370-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174370-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174371-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174371-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174372-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174372-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174373-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174373-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174374-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174374-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174375-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174375-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174376-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174376-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174378-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174378-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174379-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174379-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174380-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174380-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174381-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174381-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174382-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174382-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174383-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174383-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174384-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174384-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174385-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174385-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174386-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174386-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1174387-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1174387-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -57855,6 +58163,13 @@
    "source": "a04",
    "url": "https://sspai.com/post/121983"
   },
+  "sspai:122079": {
+   "first_seen": "2027-01-02",
+   "platform": "sspai",
+   "post_id": "122079",
+   "source": "a04",
+   "url": "https://sspai.com/post/122079"
+  },
   "sspai:122084": {
    "first_seen": "2027-01-01",
    "platform": "sspai",
@@ -61965,6 +62280,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2027-01-01 16:01",
+ "updated": "2027-01-02 01:17",
  "version": 1
 }
