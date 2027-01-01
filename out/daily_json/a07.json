@@ -1,13 +1,13 @@
 {
  "id": "a07",
  "name": "小众软件",
- "fetched_at": "2026-12-31 10:30",
+ "fetched_at": "2027-01-01 16:01",
  "items": [
   {
-   "title": "glibc 曝出潜伏 26 年的漏洞，我的 5 套 Linux 系统竟然都已修复完成｜CVE-2026-136270",
-   "url": "https://www.appinn.com/glibc-cve-2026-136270/",
-   "summary": "昨天，安全研究团队 Wakefield 公布了一个 Linux 高危漏洞（CVE-2026-136270），普通用户有可能在不知道 root 密码的情况下，直接获得系统最高权限。 漏洞出现在 Linu",
-   "published": "2026-12-30 17:04",
+   "title": "Unsloth 推出本地 AI 创作工作台：生成图片、视频、音乐，还能克隆声音",
+   "url": "https://www.appinn.com/unsloth-creative-studio/",
+   "summary": "如果你经常在自己的电脑上运行大模型，那么大概率见过 Unsloth 这个名字。 Unsloth 是一个知名的开源 AI 项目，以大模型量化、低显存微调和推理优化著称。我们经常见到的 UD-Q4_K_X",
+   "published": "2027-01-01 13:47",
    "author": "",
    "source": "a07",
    "tags": [
@@ -16,10 +16,10 @@
    "media": []
   },
   {
-   "title": "微信聊天截图打码新方式：给每个人换上专属头像｜ Maskable 送码",
-   "url": "https://www.appinn.com/maskable/",
-   "summary": "在分享微信聊天截图之前，隐去大家的头像和姓名，是保护隐私的小技巧。但问题也很明显：所有人的头像都被模糊了，你就没有办法区分同一个人说的话了，有时候还会引起误会。 这里有一种新的打码方式：自动为微信聊天",
-   "published": "2026-12-30 15:46",
+   "title": "Ladybird（瓢虫）- 不用 Chromium，独立内核的开源浏览器：只开发网页浏览器，别的什么都不做。",
+   "url": "https://www.appinn.com/ladybird-browser/",
+   "summary": "2026 年 12 月 31 日更新：Ladybird 的 Windows 版来了！ 12 月 30 日，Ladybird 提前发布了 Windows Alpha 测试版（2026.53.0），目前仅",
+   "published": "2026-12-31 17:09",
    "author": "",
    "source": "a07",
    "tags": [
@@ -28,10 +28,10 @@
    "media": []
   },
   {
-   "title": "12 年以后，锤子手机喊你回去取照片",
-   "url": "https://www.appinn.com/smartisanos-cloud-albums/",
-   "summary": "你还记得自己用锤子手机的时候，拍过哪些照片吗？ 是时候回去看看了。 多年以后，锤子手机发来了一条通知，提醒那些可能早已换了好几部手机的老用户：我们这里，可能还有你的照片。 2026 年 12 月 29",
-   "published": "2026-12-30 14:57",
+   "title": "紧急更新：网络硬件厂商 Ubiquiti 修复 10 个 UniFi OS 安全漏洞｜UBNT",
+   "url": "https://www.appinn.com/unifi-os-security-update-10-vulnerabilities/",
+   "summary": "使用 UniFi 网络设备的同学，注意检查一下管理后台的版本。 12 月 30 日，知名网络硬件厂商 Ubiquiti 发布第 075 号安全公告，一次性修复旗下 UniFi OS 系统的 10 个安",
+   "published": "2026-12-31 17:01",
    "author": "",
    "source": "a07",
    "tags": [
@@ -40,10 +40,34 @@
    "media": []
   },
   {
-   "title": "破解 RTX 20 和 40 系显卡，不刷 VBIOS 就能开核，提升算力｜nv-uefi-unlocker",
-   "url": "https://www.appinn.com/nv-uefi-unlocker/",
-   "summary": "一直以来，英伟达都会对部分消费级显卡人为设置算力限制，一些 AI 运算的理论吞吐量，甚至只有硬件所能达到的一半。而你花钱买回来的显卡里，可能还藏着一些被屏蔽、却能正常工作的 CUDA 核心。 最近，开",
-   "published": "2026-12-30 14:36",
+   "title": "Strata 0.2.47 发布，8GB 显卡也能用 GPU 读图了｜但我可能要叛变了",
+   "url": "https://www.appinn.com/strata-0-2-47/",
+   "summary": "叛变了、叛变了！这可能是青小蛙最后一次追着写 Strata 了。 上次还在说，Qwen4-35B-A3B 在青小蛙的电脑上能跑到 200 Token/s，是真的快。 但，在换上了 Basalt 之后，",
+   "published": "2026-12-31 16:51",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "影子图书馆追踪：安娜的档案、Z-Library、Sci-Hub 等",
+   "url": "https://www.appinn.com/shadow-library-uptime-monitor/",
+   "summary": "在安娜的档案关闭之后，遇到了一个新的问题：如何追踪影子图书馆的状态？ 他们还活着？还是已经挂了很久了？ 这个时候，有一个专门的网站：Shadow Library Uptime Monitor，就看这一",
+   "published": "2026-12-31 16:03",
+   "author": "",
+   "source": "a07",
+   "tags": [
+    "软件"
+   ],
+   "media": []
+  },
+  {
+   "title": "AI 到底破解了什么？P-256、Ed25519 等加密算法首次被点名，敦促尽快迁移",
+   "url": "https://www.appinn.com/ai-cryptography-p256-ed25519-migration/",
+   "summary": "加密算法可能被 AI 破解这件事，有新进展了。 12 月 30 日，美国国家安全局（NSA）网站发布了《美国政府关于后量子密码学的后续联合声明》 这一次，终于有了具体的算法名单。 P-256 在列，E",
+   "published": "2026-12-31 11:59",
    "author": "",
    "source": "a07",
    "tags": [

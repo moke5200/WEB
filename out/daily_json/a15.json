@@ -1,12 +1,12 @@
 {
  "id": "a15",
  "name": "HackerNews",
- "fetched_at": "2026-12-31 10:30",
+ "fetched_at": "2027-01-01 16:01",
  "items": [
   {
-   "title": "NIST – 密码算法转换",
-   "url": "https://csrc.nist.gov/projects/crypto-transitions",
-   "summary": "HN 热帖：314 分 · NIST – 密码算法转换",
+   "title": "告诉HN：今天我对编程有了一些希望",
+   "url": "https://news.ycombinator.com/item?id=51142125",
+   "summary": "HN 热帖：109 分 · 告诉HN：今天我对编程有了一些希望",
    "published": "",
    "author": "",
    "source": "a15",
@@ -17,9 +17,9 @@
    "media": []
   },
   {
-   "title": "当模型更喜欢人类强烈拒绝的东西时：开放领域的修订",
-   "url": "https://arxiv.org/abs/2612.40127",
-   "summary": "HN 热帖：105 分 · 当模型更喜欢人类强烈拒绝的东西时：开放领域的修订",
+   "title": "聊天标题和位置数据错误地与欺诈预防提供商共享",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "summary": "HN 热帖：94 分 · 聊天标题和位置数据错误地与欺诈预防提供商共享",
    "published": "",
    "author": "",
    "source": "a15",
@@ -30,9 +30,9 @@
    "media": []
   },
   {
-   "title": "USG 关于后量子密码学的后续联合声明",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-   "summary": "HN 热帖：157 分 · USG 关于后量子密码学的后续联合声明",
+   "title": "人工智能并没有失控。其首席执行官是",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "summary": "HN 热帖：162 分 · 人工智能并没有失控。其首席执行官是",
    "published": "",
    "author": "",
    "source": "a15",
@@ -43,22 +43,9 @@
    "media": []
   },
   {
-   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-   "summary": "HN 热帖：107 分 · BBB(3, 3) > 10 ↑↑↑ 3",
-   "published": "",
-   "author": "",
-   "source": "a15",
-   "tags": [
-    "英文资讯",
-    "未翻译"
-   ],
-   "media": []
-  },
-  {
-   "title": "密码学的主要特征综合症问题",
-   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-   "summary": "HN 热帖：148 分 · 密码学的主要特征综合症问题",
+   "title": "让 SSH 密钥远离我的笔记本电脑",
+   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+   "summary": "HN 热帖：86 分 · 让 SSH 密钥远离我的笔记本电脑",
    "published": "",
    "author": "",
    "source": "a15",
@@ -69,9 +56,9 @@
    "media": []
   },
   {
-   "title": "没有人要求人工智能的未来",
-   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-   "summary": "HN 热帖：176 分 · 没有人要求人工智能的未来",
+   "title": "$25B 特征向量 (2006) [pdf]",
+   "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+   "summary": "HN 热帖：88 分 · $25B 特征向量 (2006) [pdf]",
    "published": "",
    "author": "",
    "source": "a15",
@@ -82,9 +69,9 @@
    "media": []
   },
   {
-   "title": "RSS 是最好的社交媒体网络/平台/协议，原因如下",
-   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-   "summary": "HN 热帖：333 分 · RSS 是最好的社交媒体网络/平台/协议，原因如下",
+   "title": "问 HN：如何解释 Anthropic 最近一系列不受欢迎的决定？",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "summary": "HN 热帖：124 分 · 问 HN：如何解释 Anthropic 最近一系列不受欢迎的决定？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -95,9 +82,9 @@
    "media": []
   },
   {
-   "title": "终端图形套件",
-   "url": "https://www.tgk.dev/",
-   "summary": "HN 热帖：117 分 · 终端图形套件",
+   "title": "人们整天都在做什么？",
+   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "summary": "HN 热帖：316 分 · 人们整天都在做什么？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -108,9 +95,9 @@
    "media": []
   },
   {
-   "title": "Constantterm/gln 中的两个不相交的黎曼猜想证明，无 Challenge.lean",
-   "url": "https://massr.net/maths/two-synthetic-rh/",
-   "summary": "HN 热帖：94 分 · Constantterm/gln 中的两个不相交的黎曼猜想证明，无 Challenge.lean",
+   "title": "Grok 5 和 River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "summary": "HN 热帖：113 分 · Grok 5 和 River-1-Base",
    "published": "",
    "author": "",
    "source": "a15",
@@ -121,9 +108,9 @@
    "media": []
   },
   {
-   "title": "克劳德5.6现在禁止家谱研究？",
-   "url": "https://imgur.com/a/3YQon9a",
-   "summary": "HN 热帖：113 分 · 克劳德5.6现在禁止家谱研究？",
+   "title": "告诉 HN：Opus 5.5 正在积极检查许可证",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "summary": "HN 热帖：507 分 · 告诉 HN：Opus 5.5 正在积极检查许可证",
    "published": "",
    "author": "",
    "source": "a15",
@@ -134,9 +121,9 @@
    "media": []
   },
   {
-   "title": "掏空整个社会和经济",
-   "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-   "summary": "HN 热帖：121 分 · 掏空整个社会和经济",
+   "title": "历史上的未决问题",
+   "url": "https://historyproblems.com/about",
+   "summary": "HN 热帖：153 分 · 历史上的未决问题",
    "published": "",
    "author": "",
    "source": "a15",
@@ -147,9 +134,9 @@
    "media": []
   },
   {
-   "title": "SpaceX 使用 Anthropic AI 训练 Grok",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "summary": "HN 热帖：455 分 · SpaceX 使用 Anthropic AI 训练 Grok",
+   "title": "中本聪的矿工、PS3，以及 17 年前的内存泄漏",
+   "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+   "summary": "HN 热帖：93 分 · 中本聪的矿工、PS3，以及 17 年前的内存泄漏",
    "published": "",
    "author": "",
    "source": "a15",
@@ -160,9 +147,9 @@
    "media": []
   },
   {
-   "title": "IBM 终止对其咨询部门大多数职位的美国签证赞助",
-   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-   "summary": "HN 热帖：258 分 · IBM 终止对其咨询部门大多数职位的美国签证赞助",
+   "title": "诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "summary": "HN 热帖：184 分 · 诚实的错误还是欺诈？人工智能对科学论文的审核提出了许多问题",
    "published": "",
    "author": "",
    "source": "a15",
@@ -173,9 +160,9 @@
    "media": []
   },
   {
-   "title": "软件没有卷土重来。网络安全是",
-   "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
-   "summary": "HN 热帖：94 分 · 软件没有卷土重来。网络安全是",
+   "title": "问 HN：克劳德的好替代品吗？",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "summary": "HN 热帖：303 分 · 问 HN：克劳德的好替代品吗？",
    "published": "",
    "author": "",
    "source": "a15",
@@ -186,9 +173,9 @@
    "media": []
   },
   {
-   "title": "“人造”是“社交网络”真实而可怕的续集",
-   "url": "https://www.gq.com/story/artificial-movie-the-social-network",
-   "summary": "HN 热帖：82 分 · “人造”是“社交网络”真实而可怕的续集",
+   "title": "Fil-C 叉子",
+   "url": "https://fil-c.org/forks",
+   "summary": "HN 热帖：126 分 · Fil-C 叉子",
    "published": "",
    "author": "",
    "source": "a15",
@@ -199,9 +186,9 @@
    "media": []
   },
   {
-   "title": "Withings 在压力下撤销了对 GrapheneOS 的禁令",
-   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-   "summary": "HN 热帖：234 分 · Withings 在压力下撤销了对 GrapheneOS 的禁令",
+   "title": "Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "summary": "HN 热帖：385 分 · Opus 5.6 拒绝开有关 Anthropic 或 Dario 的玩笑",
    "published": "",
    "author": "",
    "source": "a15",
@@ -212,9 +199,9 @@
    "media": []
   },
   {
-   "title": "深入 USB-C 兔子洞",
-   "url": "https://chuck.is/usb-c/",
-   "summary": "HN 热帖：325 分 · 深入 USB-C 兔子洞",
+   "title": "没有人知道会发生什么",
+   "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+   "summary": "HN 热帖：160 分 · 没有人知道会发生什么",
    "published": "",
    "author": "",
    "source": "a15",
@@ -225,9 +212,9 @@
    "media": []
   },
   {
-   "title": "Ladybird 现在可用于 Windows",
-   "url": "https://ladybird.org/posts/windows-alpha/",
-   "summary": "HN 热帖：945 分 · Ladybird 现在可用于 Windows",
+   "title": "格罗克 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "summary": "HN 热帖：928 分 · 格罗克 5",
    "published": "",
    "author": "",
    "source": "a15",
@@ -238,9 +225,9 @@
    "media": []
   },
   {
-   "title": "现在蔬菜的营养成分是 60 年前的一半",
-   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-   "summary": "HN 热帖：154 分 · 现在蔬菜的营养成分是 60 年前的一半",
+   "title": "谷歌将同意视为人工智能竞赛中的“减速带”——10 亿美元的误算",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "summary": "HN 热帖：98 分 · 谷歌将同意视为人工智能竞赛中的“减速带”——10 亿美元的误算",
    "published": "",
    "author": "",
    "source": "a15",
@@ -251,9 +238,9 @@
    "media": []
   },
   {
-   "title": "法学硕士如何运作，直观且直观的指南",
-   "url": "https://www.jonathanlhuang.com/llms/",
-   "summary": "HN 热帖：765 分 · 法学硕士如何运作，直观且直观的指南",
+   "title": "HS2完成前人类将再次登上月球",
+   "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+   "summary": "HN 热帖：85 分 · HS2完成前人类将再次登上月球",
    "published": "",
    "author": "",
    "source": "a15",
@@ -264,9 +251,9 @@
    "media": []
   },
   {
-   "title": "Shrooms.md – 为您的代理人提供消遣性毒品",
-   "url": "https://github.com/xraymemory/shrooms.md",
-   "summary": "HN 热帖：412 分 · Shrooms.md – 为您的代理人提供消遣性毒品",
+   "title": "锚排序：简单稳定的就地 O(n log n) 排序",
+   "url": "https://orlp.net/blog/anchorsort/",
+   "summary": "HN 热帖：103 分 · 锚排序：简单稳定的就地 O(n log n) 排序",
    "published": "",
    "author": "",
    "source": "a15",
@@ -277,9 +264,9 @@
    "media": []
   },
   {
-   "title": "揭穿猫与蛇反应时间的神话",
-   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-   "summary": "HN 热帖：107 分 · 揭穿猫与蛇反应时间的神话",
+   "title": "最后一个架子——安娜档案去中心化项目",
+   "url": "https://thelastshelf.org/",
+   "summary": "HN 热帖：347 分 · 最后一个架子——安娜档案去中心化项目",
    "published": "",
    "author": "",
    "source": "a15",
@@ -290,9 +277,9 @@
    "media": []
   },
   {
-   "title": "“我想和一个人说话。”在加利福尼亚州，这很快就会成为一项权利",
-   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-   "summary": "HN 热帖：531 分 · “我想和一个人说话。”在加利福尼亚州，这很快就会成为一项权利",
+   "title": "众议院的每位新民主党人都从 Anthropic 的人那里获得了竞选资金",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "summary": "HN 热帖：317 分 · 众议院的每位新民主党人都从 Anthropic 的人那里获得了竞选资金",
    "published": "",
    "author": "",
    "source": "a15",
@@ -303,9 +290,9 @@
    "media": []
   },
   {
-   "title": "对终端在线进行指纹识别：谎言、该死的谎言和 Term=Xterm-256color [视频]",
-   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-   "summary": "HN 热帖：182 分 · 对终端在线进行指纹识别：谎言、该死的谎言和 Term=Xterm-256color [视频]",
+   "title": "Optimus Gen 3 踢足球 [视频]",
+   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+   "summary": "HN 热帖：96 分 · Optimus Gen 3 踢足球 [视频]",
    "published": "",
    "author": "",
    "source": "a15",
@@ -316,9 +303,9 @@
    "media": []
   },
   {
-   "title": "克劳德现在拒绝做大量数学题",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "summary": "HN 热帖：88 分 · 克劳德现在拒绝做大量数学题",
+   "title": "幸福就在无聊的另一边",
+   "url": "https://www.henrikkarlsson.xyz/p/boredom",
+   "summary": "HN 热帖：85 分 · 幸福就在无聊的另一边",
    "published": "",
    "author": "",
    "source": "a15",
@@ -329,9 +316,9 @@
    "media": []
   },
   {
-   "title": "假期关闭的网站列表",
-   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-   "summary": "HN 热帖：373 分 · 假期关闭的网站列表",
+   "title": "River-1-Base：2.66T参数开放重量模型",
+   "url": "https://river.ai/river-1-base",
+   "summary": "HN 热帖：802 分 · River-1-Base：2.66T参数开放重量模型",
    "published": "",
    "author": "",
    "source": "a15",
@@ -342,9 +329,9 @@
    "media": []
   },
   {
-   "title": "快速、经过正式验证且值得信赖的 Wasm 编译器",
-   "url": "https://arxiv.org/abs/2612.42643",
-   "summary": "HN 热帖：199 分 · 快速、经过正式验证且值得信赖的 Wasm 编译器",
+   "title": "Packages.ubuntu.com 证书已于 2026 年 12 月 30 日过期",
+   "url": "https://packages.ubuntu.com/",
+   "summary": "HN 热帖：143 分 · Packages.ubuntu.com 证书已于 2026 年 12 月 30 日过期",
    "published": "",
    "author": "",
    "source": "a15",
@@ -355,9 +342,9 @@
    "media": []
   },
   {
-   "title": "电力投资的激增正在改变南半球国家的生活",
-   "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-   "summary": "HN 热帖：112 分 · 电力投资的激增正在改变南半球国家的生活",
+   "title": "大多数前沿实验室都在追踪你，你无法阻止他们",
+   "url": "https://awfulaitools.com/blog",
+   "summary": "HN 热帖：453 分 · 大多数前沿实验室都在追踪你，你无法阻止他们",
    "published": "",
    "author": "",
    "source": "a15",
@@ -368,9 +355,9 @@
    "media": []
   },
   {
-   "title": "用代码击败神经网络",
-   "url": "https://trinkle23897.github.io/beating-neural-nets/",
-   "summary": "HN 热帖：315 分 · 用代码击败神经网络",
+   "title": "Nimony 6.0.0 – Nim 的最终进化",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "summary": "HN 热帖：161 分 · Nimony 6.0.0 – Nim 的最终进化",
    "published": "",
    "author": "",
    "source": "a15",
@@ -381,9 +368,9 @@
    "media": []
   },
   {
-   "title": "在 1 分钟内击败超级马里奥兄弟",
-   "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-   "summary": "HN 热帖：115 分 · 在 1 分钟内击败超级马里奥兄弟",
+   "title": "克劳德·西夫特 灯塔证据",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "summary": "HN 热帖：861 分 · 克劳德·西夫特 灯塔证据",
    "published": "",
    "author": "",
    "source": "a15",
@@ -394,9 +381,9 @@
    "media": []
   },
   {
-   "title": "Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
-   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-   "summary": "HN 热帖：1373 分 · Claude Opus 5.6 因其自身的道德判断而默默破坏项目",
+   "title": "OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "summary": "HN 热帖：257 分 · OpenAI 在 3 个月内的损失比 Anthropic 历史上的损失还要多",
    "published": "",
    "author": "",
    "source": "a15",
@@ -407,9 +394,9 @@
    "media": []
   },
   {
-   "title": "法国国民议会网站遭污损",
-   "url": "https://www.assemblee-nationale.fr/",
-   "summary": "HN 热帖：148 分 · 法国国民议会网站遭污损",
+   "title": "ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "summary": "HN 热帖：1384 分 · ChatGPT Desktop 在关闭训练和分析的情况下上传本地代码",
    "published": "",
    "author": "",
    "source": "a15",
@@ -420,9 +407,113 @@
    "media": []
   },
   {
-   "title": "AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
-   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-   "summary": "HN 热帖：110 分 · AI 艺人崩溃：Spotify 最大的 AI 艺人在 6 个月内失去了 68% 的听众",
+   "title": "Niri 26.12 发布",
+   "url": "https://lwn.net/Articles/1117144/",
+   "summary": "HN 热帖：184 分 · Niri 26.12 发布",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "家庭助理，超越电灯开关",
+   "url": "https://dr-knz.net/ha/",
+   "summary": "HN 热帖：159 分 · 家庭助理，超越电灯开关",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "美国颁布第一部法律，禁止与战争、恐怖主义有关的预测市场合同",
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "summary": "HN 热帖：424 分 · 美国颁布第一部法律，禁止与战争、恐怖主义有关的预测市场合同",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "Mac 上的“足够好”本地推理",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "summary": "HN 热帖：264 分 · Mac 上的“足够好”本地推理",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "一个自复制循环中包含 9,502 种编程语言",
+   "url": "https://ghuntley.com/quine/",
+   "summary": "HN 热帖：170 分 · 一个自复制循环中包含 9,502 种编程语言",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "克劳德未经请求的“安全”改变",
+   "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+   "summary": "HN 热帖：123 分 · 克劳德未经请求的“安全”改变",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "基米3.2闪存(332B)",
+   "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+   "summary": "HN 热帖：142 分 · 基米3.2闪存(332B)",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "也许我们都有一点责任？",
+   "url": "https://leejo.github.io/2026/12/31/liability/",
+   "summary": "HN 热帖：112 分 · 也许我们都有一点责任？",
+   "published": "",
+   "author": "",
+   "source": "a15",
+   "tags": [
+    "英文资讯",
+    "已翻译"
+   ],
+   "media": []
+  },
+  {
+   "title": "再见 EC-256",
+   "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+   "summary": "HN 热帖：111 分 · 再见 EC-256",
    "published": "",
    "author": "",
    "source": "a15",

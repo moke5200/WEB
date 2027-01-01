@@ -1,13 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2026-12-31 10:30",
+ "fetched_at": "2027-01-01 16:01",
  "items": [
   {
-   "title": "引用海伦·托纳的话",
-   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-   "summary": "技术博客：如果谷歌的模型权重没有被盗，他们应该立即澄清这一点。目前的公告听起来好像权重确实已经被采取了",
-   "published": "2026-12-30 20:44",
+   "title": "引用本·柯林斯的话",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "summary": "技术博客：我做过的最好的新年决心是那一年，我发誓如果一篇文章、歌曲、笑话、绘画、电视节目、电影或任何东西以某种新的或真实的方式打动我，我就会做",
+   "published": "2027-01-01 09:39",
    "author": "",
    "source": "a16",
    "tags": [
@@ -16,22 +16,10 @@
    "media": []
   },
   {
-   "title": "贾维斯",
-   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-   "summary": "技术博客：在我的 Mac 上使用 OpenAI 的 Skydive 语音控制 Bambu Studio，大声描述一个简单的 3D 对象，然后对其进行建模并发送到打印机，这是托尼·斯塔克 J",
-   "published": "2026-12-30 09:28",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "引用阿莫斯·温格的话",
-   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-   "summary": "技术博客：我确实喜欢手工编写代码，就像我二十多岁时喜欢争论从零开始的索引相对于从一开始的索引的优点一样。您的里程可能会有所不同：您已进入",
-   "published": "2026-12-30 09:19",
+   "title": "下核",
+   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "summary": "技术博客：unkernel unkernel将自己描述为“一个真正的Linux内核，编译为WebAssembly”。这是来自 Pooya Parsa 的一个新项目，他拥有严格的开源证书来维护",
+   "published": "2027-01-01 07:47",
    "author": "",
    "source": "a16",
    "tags": [

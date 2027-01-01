@@ -1,13 +1,13 @@
 {
  "id": "a10",
  "name": "V2EX 推广",
- "fetched_at": "2026-12-31 10:30",
+ "fetched_at": "2027-01-01 16:01",
  "items": [
   {
-   "title": "[送码]DeskToys：给 Mac 桌面加点治愈系桌宠和复古小组件",
-   "url": "https://www.v2ex.com/t/1268970",
-   "summary": "V2EX create · 一直觉得对着光秃秃的桌面干活有点无聊，前阵子就自己动手搓了个 Mac 原生小应用 DeskToys，也顺便送几个买断码求真实反馈。\r\n\r\n主要塞了这些好玩又不碍事的小东西：\r\n￼摸鱼和跟打：跟着敲键盘",
-   "published": "2026-12-31 10:24",
+   "title": "做了个能直接放 NAS 视频的安卓播放器：暮映 Duskreel，免费无广告",
+   "url": "https://www.v2ex.com/t/1269265",
+   "summary": "V2EX create · 我是开发者。不想为了看几部片子专门架一套媒体服务器，就做了这个播放器：填上 SMB 或 WebDAV 地址，打开文件夹直接放；同一 Wi-Fi 下的 DLNA 服务器会自动发现。\r\n\r\n- 按文件夹连",
+   "published": "2027-01-01 15:24",
    "author": "",
    "source": "a10",
    "tags": [
@@ -17,75 +17,10 @@
    "media": []
   },
   {
-   "title": "跨年夜，怎么用一部手机让一桌人放下手机？跨年派对游戏玩起来~",
-   "url": "https://www.v2ex.com/t/1268967",
-   "summary": "V2EX create · 跨年夜零点吃大餐，还是元旦一早去野餐看日出？\r\n\r\n先别说答案。拿手机的人先猜哪边票多，其他人同时出手，一根手指选大餐，两根选日出。猜对了，全桌加一分。\r\n\r\n这是 [BopDome 的跨年派对游戏 ",
-   "published": "2026-12-31 10:21",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "用 AI 跑了个垃圾工具站，被惩罚",
-   "url": "https://www.v2ex.com/t/1268959",
-   "summary": "V2EX create · 都知道 AI 建站容易，告诉它逻辑分分钟给你抛出一个各种评分都是 100 的站点！\r\n\r\n但是问题也在这，Pseo，模板技术型 SEO， 以及多语言，就是一套模板批量生产内容，还各种翻译多语言，反正简",
-   "published": "2026-12-31 10:08",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个视频扩展的产品",
-   "url": "https://www.v2ex.com/t/1268958",
-   "summary": "V2EX create · 平时用 AI 生成视频或者剪短视频的时候，大家应该都遇到过一个挺头疼的问题：生成的片段往往只有 3-5 秒，刚觉得画面不错，结果就戛然而止了，卡点或者做背景素材都差口气。\r\n\r\n市面上的大平台虽然也陆",
-   "published": "2026-12-31 10:08",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个纯浏览器本地运行的图片转换工具站 TurnImageInto：8 个免登录无水印小工具（去白底 / 像素画 / 十字绣图纸等）",
-   "url": "https://www.v2ex.com/t/1268954",
-   "summary": "V2EX create · 平时自己偶尔要处理些简单的图片需求（比如把白底 Logo 抠成透明 PNG、把图片转像素画、给画画参考加网格线，或者帮家人把照片转成带 DMC 绣线色号的十字绣图纸），搜出来的大部分在线工具要么强制登",
-   "published": "2026-12-31 10:03",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "做了个 BOSS RC-505 Loop Station 的模拟器",
-   "url": "https://www.v2ex.com/t/1268938",
-   "summary": "V2EX create · 在线体验：[https://loopstation.top](https://loopstation.top)\r\n\r\n平时喜欢看 Beatbox Loopstation 的内容，但真机价格不低，于是做",
-   "published": "2026-12-31 09:39",
-   "author": "",
-   "source": "a10",
-   "tags": [
-    "独立开发",
-    "create"
-   ],
-   "media": []
-  },
-  {
-   "title": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）",
-   "url": "https://www.v2ex.com/t/1268928",
-   "summary": "V2EX promotions · 各位好，自己独立做的 iOS 小工具「慢一格」（海外叫 BestStill）刚过完 App 备案正式在国区 App Store 上架。赶着元旦，开了 48 小时终身买断限免（原价 ¥88，国区与海外全",
-   "published": "2026-12-31 08:52",
+   "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
+   "url": "https://www.v2ex.com/t/1269262",
+   "summary": "V2EX promotions · 感谢各位 V 友一直以来的支持！\r\n\r\n新年到来之际，为回馈社区，特意准备了一波元旦限时福利：\r\n\r\n🎁 元旦专属福利\r\n免费体验 Claude Opus 5.6\r\n回帖送 $100 Claude C",
+   "published": "2027-01-01 15:16",
    "author": "",
    "source": "a10",
    "tags": [
@@ -95,15 +30,223 @@
    "media": []
   },
   {
-   "title": "2026 年最后一天，手里的算力没用完，要被扣工资，有没有人帮我正常使用掉？",
-   "url": "https://www.v2ex.com/t/1268924",
-   "summary": "V2EX promotions · 2026 年最后一天，手里的算力没用完，要被扣工资，**有没有人帮我正常使用掉**？\r\n\r\n**API 端点**：https://aiask.me\r\n`密钥`：sk-cbbec09c07bbdb9c8",
-   "published": "2026-12-31 08:32",
+   "title": "[元旦限免 48h] 自己用 iOS 26 原生 AlarmKit + Vision 骨骼检测写的俯卧撑/深蹲闹钟 FitAlarm 2.0，永久 Pro（原价 ¥168）免费领",
+   "url": "https://www.v2ex.com/t/1269261",
+   "summary": "V2EX create · 各位 V 友 2027 新年快乐！\r\n\r\n我是一名独立开发者，平时自己特别爱按贪睡键，又受不了市面上很多闹钟动辄两三百一年、广告满屏、或者靠后台保活导致手机整晚发烫。于是自己用 SwiftUI + 原",
+   "published": "2027-01-01 15:13",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "得益于 TinyASR 的开源， 我把它做成了一个本地的语音输入工具， 飞鸟速记，流式/超快/本地推理",
+   "url": "https://www.v2ex.com/t/1269260",
+   "summary": "V2EX create · 平时写代码、跟 AI 改需求的时候老觉得打字慢，之前用的方案要么得走云端\r\n  API、要么包太大，就顺手用 Tauri 2 + Rust + TinyASR\r\n  重写了一个本地离线版本，今天整理了",
+   "published": "2027-01-01 15:10",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "[开源] Browser Station — 基于 Docker 的自托管远程浏览器工作站，支持多浏览器隔离、状态持久化和实时画面传输",
+   "url": "https://www.v2ex.com/t/1269259",
+   "summary": "V2EX create · ## 项目介绍\r\n它是一个基于 Docker 的自托管远程浏览器工作站，可以部署在自己的 NAS、家庭服务器或其他支持 Docker 的设备上，通过 Web 页面远程创建、管理和操作多个独立的浏览器实",
+   "published": "2027-01-01 15:08",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "换个 AI，又要重新介绍一遍自己？我做了一个开源的个人记忆库",
+   "url": "https://www.v2ex.com/t/1269255",
+   "summary": "V2EX create · 假如我让 AI 帮忙排个杭州三日游，拿到行程一看，第一天就有六个景点。我大概会把行程退回去，补一句“每天最多排两个景点，剩下的时间我想随便走走”。\r\n\r\n这句话跟杭州没什么关系。下次去成都，我多半还是",
+   "published": "2027-01-01 15:04",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "我用 WorkBuddy 做「三国带货」AI 视频教程",
+   "url": "https://www.v2ex.com/t/1269249",
+   "summary": "V2EX promotions · ## 一、先说效果\r\n\r\n我给这条视频定的提示词很简单：**「生成三国背景的带货卖手机的视频」**。\r\n\r\n出来的画面是三国军师造型的人物手持手机，配了一句挺有记忆点的口播：**「此机在手，胜过十万雄",
+   "published": "2027-01-01 14:44",
    "author": "",
    "source": "a10",
    "tags": [
     "独立开发",
     "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "Nauterm：紧跟 OpenSSH 10.7，支持后量子密码学的轻量级 SSH 客户端",
+   "url": "https://www.v2ex.com/t/1269244",
+   "summary": "V2EX create · GitHub：https://github.com/korvect/nauterm\r\n\r\nNauterm 的交互设计受到 Termius 启发。但和同类产品方向有所不同，我不打算把它做成一个大而全的远",
+   "published": "2027-01-01 14:01",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "我做了个 Mac 截图工具 MaxCap，内置画板，还能截几秒前的画面",
+   "url": "https://www.v2ex.com/t/1269243",
+   "summary": "V2EX create · 大家好，我是 MaxCap 的独立开发者。最近把它更新到了 0.12 版，来晒晒这段时间做的东西。\r\n\r\n有些截图的寿命只有几秒钟，往聊天框里一粘就完事了。还有些图，比如做网站时收集的配色和排版，过几",
+   "published": "2027-01-01 13:50",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "开源多协议支持投屏接收器，支持 Airplay,DLNA,乐播 Lelink",
+   "url": "https://www.v2ex.com/t/1269240",
+   "summary": "V2EX create · 地址：https://github.com/bjzhou/PureCast\r\n\r\n## 支持协议\r\nAirPlay\r\nDLNA / UPnP DMR\r\n乐播 Lelink v1\r\nMiracast （",
+   "published": "2027-01-01 13:42",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "给上个月做的 Mac 本地版本工具做了次大改（v0.7.0）：1 个文件夹装下每一版，附里程碑墙与多副本同步",
+   "url": "https://www.v2ex.com/t/1269236",
+   "summary": "V2EX create · 上个月在分享创造发过第一版 AgentFuse（t/1261800），隔了快一个月，把桌面端首屏和主流程彻底重做成了 v0.7.0。核心思路是 1 个项目只留 1 个文件夹，靠 macOS 原生 AP",
+   "published": "2027-01-01 13:07",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "智友社元旦特惠：ChatGPT PLUS 稳定特殊渠道独享月卡成品号 8 活动价 58.88，数量有限，售完即止（截止 1 月 3 日 24:00）",
+   "url": "https://www.v2ex.com/t/1269234",
+   "summary": "V2EX promotions · 元旦特惠\r\n\r\n辞旧迎新之际，特别为大家上线一期新年福利活动：\r\n促销商品：PLUS 稳定特殊渠道独享月卡成品号 8，活动价格：58.88，数量有限，售完即止。\r\n购买地址：https://wzyp.",
+   "published": "2027-01-01 12:42",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
+   "url": "https://www.v2ex.com/t/1269231",
+   "summary": "V2EX create · 用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。\r\n\r\n后来想明白了，网盘分享和",
+   "published": "2027-01-01 12:32",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "开源，一个查看 mmkv 数据库的工具",
+   "url": "https://www.v2ex.com/t/1269229",
+   "summary": "V2EX create · 移动端开发的朋友经常会和 mmkv 数据库打交道，用 go 开发了一个 cli 工具，可以查看数据库内容，支持加密数据库。\r\n\r\n同时提供 dbx 插件，插件商店搜索“mmkv”即可。\r\n\r\n地址：h",
+   "published": "2027-01-01 12:23",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "macOS 动态桌面应用- Lagoon Desktop",
+   "url": "https://www.v2ex.com/t/1269228",
+   "summary": "V2EX create · 大家好，最近做了一个 macOS 动态桌面应用，叫 **Lagoon Desktop**。\r\n\r\n最开始只是想在自己的 Mac 桌面上养几条锦鲤，写代码累了，切回桌面看看鱼，顺便喂点鱼食。\r\n\r\n后来",
+   "published": "2027-01-01 12:22",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "折腾了个给 Claude Code / Cursor 用的 3D 游戏资产 MCP（6 道引擎质检、自动绑骨动作和可破坏碎裂，失败 0 扣费）",
+   "url": "https://www.v2ex.com/t/1269225",
+   "summary": "V2EX create · 大家好，最近在做独立游戏和 AI 编程工作流时一直被一个问题折磨：\r\n\r\n现在 Claude Code / Codex / Cursor 写 Godot、Unity、Three.js 玩法代码已经很强",
+   "published": "2027-01-01 11:47",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "写了个蔚来的用车看板，数据存自己 NAS 上。",
+   "url": "https://www.v2ex.com/t/1269224",
+   "summary": "V2EX promotions · 之前那台 ES8 卖掉之后，以前的行程在蔚来那边就读不到了。现在的车不想再这样，就写了个看板，自己存一份。\r\n\r\nhttps://github.com/icekale/nio-mate\r\n截图和安装说",
+   "published": "2027-01-01 11:39",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "promotions"
+   ],
+   "media": []
+  },
+  {
+   "title": "为了找到合适自己水平的日语原版书，我写了个难度评估的算法，给 200 本书打了分",
+   "url": "https://www.v2ex.com/t/1269223",
+   "summary": "V2EX create · 很久没在 V2EX 发帖了，最近一直在找想看的日语原版书，但是又不知道自己能不能读下来\r\n\r\n网上找了一圈，natively 有难度打分的机制，但是依赖的是用户的数据，加上英语社区阅读的体感不太一样，",
+   "published": "2027-01-01 11:35",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
+   ],
+   "media": []
+  },
+  {
+   "title": "做了一个网站导航站 SiteRoam，想找回以前逛互联网的感觉，欢迎提交自己的作品",
+   "url": "https://www.v2ex.com/t/1269219",
+   "summary": "V2EX create · 不知道大家有没有这种感觉，现在互联网的内容越来越多，但自己每天打开的网站却越来越少。\r\n\r\n以前还会通过友情链接、个人博客、导航站，发现一些有趣的小众网站。现在大部分时间都在几个固定的 App 和网站",
+   "published": "2027-01-01 11:14",
+   "author": "",
+   "source": "a10",
+   "tags": [
+    "独立开发",
+    "create"
    ],
    "media": []
   }
