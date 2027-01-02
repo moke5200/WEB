@@ -1,96 +1,161 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2027-01-02 13:50",
+ "fetched_at": "2027-01-03 03:18",
  "items": [
   {
-   "title": "Turn a single video into an editable 3D Blender scene",
-   "url": "https://agentusecases.ai/use-case/turn-a-single-video-into-an-editable-3d-blender-scene",
-   "summary": "Agent 案例：NVIDIA's agentic framework converts one video into a Blender scene with editable objects, materials, lighting and animations.",
-   "published": "Fri, 01 Jan 2027",
+   "title": "从待办事项列表工具中编排范围内的编码代理",
+   "url": "https://agentusecases.ai/use-case/orchestrate-scoped-coding-agents-from-a-to-do-list-harness",
+   "summary": "代理案例：用ChatGPT完成。一名独立开发人员运行一个包装 Pi 和 Herdr 的 VPS Web 应用程序，该应用程序创建权限有限的代理，并使用规划器代理编排和调度任务",
+   "published": "Sat, 02 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Run a daily self-media agent that publishes to 7 platforms",
-   "url": "https://agentusecases.ai/use-case/run-a-daily-self-media-agent-that-publishes-to-7-platforms",
-   "summary": "Agent 案例：An agent runs at 4am daily, producing 182 articles over a month and publishing accepted ones to 7 platforms with stats and dashboard updates.",
-   "published": "Fri, 01 Jan 2027",
+   "title": "与潜在客户、电子邮件和发票代理一起经营自由职业业务",
+   "url": "https://agentusecases.ai/use-case/run-a-freelance-business-with-lead-email-and-invoice-agents",
+   "summary": "代理案例：用n8n完成。自由职业者使用 n8n 中的代理来过滤潜在客户、对电子邮件进行排序并检查发票状态，并使用 GPT-4o-mini 进行分类。",
+   "published": "Sat, 02 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Turn blog posts into Xiaohongshu image cards",
-   "url": "https://agentusecases.ai/use-case/turn-blog-posts-into-xiaohongshu-image-cards",
-   "summary": "Agent 案例：Done with Claude Code. Claude Code reads blog articles via MCP, splits them into Xiaohongshu posts, writes image prompts and batch-generates cards; the author publishes ma",
-   "published": "Fri, 01 Jan 2027",
+   "title": "通过 Telegram 代理协调癌症护理",
+   "url": "https://agentusecases.ai/use-case/coordinate-cancer-care-through-a-telegram-agent",
+   "summary": "代理案例：用n8n完成。用户在 Telegram 上构建了一个 n8n 主代理，调用概念、日历、电子邮件、研究和简报的子代理工作流程来协调妻子的工作",
+   "published": "Sat, 02 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Build a fantasy football draft assistant",
-   "url": "https://agentusecases.ai/use-case/build-a-fantasy-football-draft-assistant",
-   "summary": "Agent 案例：Done with Claude Code. A product manager used Claude Code to build a CrewAI-based draft assistant handling player ID mapping, Yahoo OAuth and live drafts.",
-   "published": "Fri, 01 Jan 2027",
+   "title": "将家庭生活管理权交给个人代理人",
+   "url": "https://agentusecases.ai/use-case/hand-off-family-life-admin-to-a-personal-agent",
+   "summary": "代理案例：Done with Dots、ChatGPT。一位作者给 Dot 布置了两周的个人任务：为欧洲住宿定价、提出停车罚单纠纷、争取以旧换新信用以及步行",
+   "published": "Sat, 02 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Migrate a Hugo blog to Astro",
-   "url": "https://agentusecases.ai/use-case/migrate-a-hugo-blog-to-astro",
-   "summary": "Agent 案例：Done with Codex. Codex CLI inspected both repos, wrote migration and route-validation scripts, and moved 125 posts in about 15 minutes after corrections.",
-   "published": "Fri, 01 Jan 2027",
+   "title": "建立24小时实习记者仪表板",
+   "url": "https://agentusecases.ai/use-case/build-a-24-hour-intern-reporter-dashboard",
+   "summary": "代理案例：Done with Dots、ChatGPT。一名记者让 Dot 建立了一个私人仪表板，用于跟踪竞争对手的独家新闻、新闻活动和旅行，提取活动名称、日期、地点和截止日期",
+   "published": "Sat, 02 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Migrate tools and data to a smaller server",
-   "url": "https://agentusecases.ai/use-case/migrate-tools-and-data-to-a-smaller-server",
-   "summary": "Agent 案例：Done with Codex. Codex CLI wrote a transfer plan, ran the migration on the new server and checked for errors; the author verified it in about 30 minutes.",
-   "published": "Fri, 01 Jan 2027",
+   "title": "与代理一起运行代理日历、跟进和 SEO 检查",
+   "url": "https://agentusecases.ai/use-case/run-agency-calendar-follow-ups-and-seo-checks-with-an-agent",
+   "summary": "代理案例：用点完成。一家机构负责人对 Dot 进行了五个小时的日历冲突、客户跟进、Slack 和 SEO 监控测试；电子邮件、私信和重新安排都失败了。",
+   "published": "Sat, 02 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
    ],
    "media": []
   },
   {
-   "title": "Order Chinese takeout via Gemini agent (failed)",
-   "url": "https://agentusecases.ai/use-case/order-chinese-takeout-via-gemini-agent-failed",
-   "summary": "Agent 案例：Done with Gemini. A user had Gemini agent place a takeout order while traveling, but the restaurant had no order on arrival, so it failed.",
-   "published": "Fri, 01 Jan 2027",
+   "title": "标记有风险的链接并简要介绍未来一周的情况",
+   "url": "https://agentusecases.ai/use-case/flag-risky-links-and-brief-the-week-ahead",
+   "summary": "代理案例：用点完成。首席执行官的 Dot 会标记电子邮件和邀请中的可疑链接，编写周一的每周计划，并提供有关会议和先前承诺的早间简报。",
+   "published": "Sat, 02 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例",
-    "未翻译"
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "将 HubSpot 警报和票证路由至 Slack 和 Linear",
+   "url": "https://agentusecases.ai/use-case/route-hubspot-alerts-and-tickets-to-slack-and-linear",
+   "summary": "代理案例：与 Zapier Agents 合作完成。两个 Zapier 代理：一个监视 HubSpot 并发布到 Slack，另一个监视工单并创建 Linear 任务。",
+   "published": "Sat, 02 Jan 2027",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "通过签到和笔记捕获来自动化日常工作",
+   "url": "https://agentusecases.ai/use-case/automate-a-daily-routine-with-check-ins-and-note-capture",
+   "summary": "代理案例：与 Make、Claude、Gemini 合作完成。协调 Claude API、Gemini 和 Telegram，以进行早上签到、夜间概念到表格同步和笔记捕获机器人。",
+   "published": "Sat, 02 Jan 2027",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "在一个队列中管理本地和云编码代理会话",
+   "url": "https://agentusecases.ai/use-case/manage-local-and-cloud-coding-agent-sessions-in-one-queue",
+   "summary": "代理案例：用 Codex、Claude Code 完成。开发人员让 Codex 从屏幕截图构建一个工具，通过批准队列管理本地 Codex 和云会话，从而避免了许多问题",
+   "published": "Sat, 02 Jan 2027",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "当每日花粉水平超过阈值时发出 Discord 警报",
+   "url": "https://agentusecases.ai/use-case/alert-on-discord-when-daily-pollen-levels-pass-a-threshold",
+   "summary": "代理案例：与爱马仕代理完成。作者让赫尔墨斯特工每天早上检查一个天气站点的花粉水平，并在高于阈值时向他发出不和谐警报，并刮掉他的",
+   "published": "Sat, 02 Jan 2027",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "作为助理购买航班价格",
+   "url": "https://agentusecases.ai/use-case/shop-flight-prices-as-an-assistant",
+   "summary": "代理案例：由 Claude 完成。评论者描述了告诉克劳德像助手一样寻找航班的方式，其中一位用户通过为单独的航段定价而比 Kayak 省钱。",
+   "published": "Sat, 02 Jan 2027",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
+   ],
+   "media": []
+  },
+  {
+   "title": "使用 ChatGPT 中的多代理后端预订和监控航班",
+   "url": "https://agentusecases.ai/use-case/book-and-monitor-flights-with-a-multi-agent-backend-in-chatg",
+   "summary": "代理案例：用ChatGPT完成。 Poster 构建了一个人工智能代理后端，可以导航航班网站、比较报价、监控航班并在航班变更时建议重新预订；他们说这是",
+   "published": "Sat, 02 Jan 2027",
+   "author": "",
+   "source": "a12",
+   "tags": [
+    "Agent 案例"
    ],
    "media": []
   }
