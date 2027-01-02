@@ -1,25 +1,13 @@
 {
  "id": "a16",
  "name": "Simon Willison",
- "fetched_at": "2027-01-01 16:01",
+ "fetched_at": "2027-01-02 21:28",
  "items": [
   {
-   "title": "引用本·柯林斯的话",
-   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-   "summary": "技术博客：我做过的最好的新年决心是那一年，我发誓如果一篇文章、歌曲、笑话、绘画、电视节目、电影或任何东西以某种新的或真实的方式打动我，我就会做",
-   "published": "2027-01-01 09:39",
-   "author": "",
-   "source": "a16",
-   "tags": [
-    "英文资讯"
-   ],
-   "media": []
-  },
-  {
-   "title": "下核",
-   "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-   "summary": "技术博客：unkernel unkernel将自己描述为“一个真正的Linux内核，编译为WebAssembly”。这是来自 Pooya Parsa 的一个新项目，他拥有严格的开源证书来维护",
-   "published": "2027-01-01 07:47",
+   "title": "不再有琐碎的问题",
+   "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "summary": "技术博客：我曾经开玩笑说，如果一个程序员说某件事是“琐碎的”，那就意味着他们知道如何构建它，而“非平凡”意味着他们不知道如何构建它。可惜那个笑话",
+   "published": "2027-01-02 17:01",
    "author": "",
    "source": "a16",
    "tags": [

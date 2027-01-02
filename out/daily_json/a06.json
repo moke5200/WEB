@@ -1,12 +1,12 @@
 {
  "id": "a06",
  "name": "GitHub Trending",
- "fetched_at": "2027-01-01 16:01",
+ "fetched_at": "2027-01-02 21:27",
  "items": [
   {
-   "title": "OpenBMB/VoxCPM",
-   "url": "https://github.com/OpenBMB/VoxCPM",
-   "summary": "开源项目：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning https://voxcpm.com VoxCPM2: Tokenizer-Free TTS for Multilingual",
+   "title": "t8y2/莫蒂",
+   "url": "https://github.com/t8y2/motty",
+   "summary": "开源项目：SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 在一个本机窗口中 — Viva 上的 Go 桌面应用程序，无 Web 视图。还通过 Docker 在浏览器中运行。 https://motty.page 英语",
    "published": "",
    "author": "",
    "source": "a06",
@@ -16,9 +16,9 @@
    "media": []
   },
   {
-   "title": "coreyhaines31/营销技巧",
-   "url": "https://github.com/coreyhaines31/marketingskills",
-   "summary": "开源项目：Marketing skills for Claude Code and AI agents. CRO、文案、SEO、分析和增长工程。 https://marketing-skills.com Marketing Skills for AI Agents A collect",
+   "title": "OpenBMB/MiniCPM-o",
+   "url": "https://github.com/OpenBMB/MiniCPM-o",
+   "summary": "开源项目：See, listen, and speak while thinking and acting. MiniCPM-o 5.5 MiniCPM-V 4.7 Blog · Try It Live · API · SKILL · Desktop APP | 中文 News 2026-12-29 🔥🔥🔥 We open source MiniCPM-o",
    "published": "",
    "author": "",
    "source": "a06",
@@ -28,9 +28,9 @@
    "media": []
   },
   {
-   "title": "物理海豚/nv-uefi-unlocker",
-   "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-   "summary": "开源项目：UEFI预驱动NVIDIA GPU解锁器（SS+rebar+GPC/TPC等）适用于Windows Linux Hackintosh和所有EFI可启动系统（Rust）：SEC2 scrapber -> FWSEC/WPR2 ->signed Booter -> g",
+   "title": "索索伊/梅格雷特",
+   "url": "https://github.com/soxoj/maigret",
+   "summary": "开源项目：🕵️‍♂️ Collect a dossier on a person by username from 30K websites https://maigret.app/gh Maigret English · 简体中文 · Français 📖 Documentation Maigret collects a dossier on a pers",
    "published": "",
    "author": "",
    "source": "a06",
@@ -40,9 +40,69 @@
    "media": []
   },
   {
-   "title": "togg53192-cmd/越狱",
-   "url": "https://github.com/togg53192-cmd/jailbreaks",
-   "summary": "开源项目：LIST OF ALL MY JAILBREAKS Jailbreaks 精选的系统提示、角色锁、工作区策略和代理操作规范，适用于前沿、开放式、",
+   "title": "谷歌/等扫描仪",
+   "url": "https://github.com/google/osv-scanner",
+   "summary": "开源项目：用 Go 编写的漏洞扫描器，使用 https://osv.dev https://google.github.io/osv-scanner/ 提供的数据 使用 OSV-Scanner 查找现有漏洞 affe",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "Ladybird浏览器/ladybird",
+   "url": "https://github.com/LadybirdBrowser/ladybird",
+   "summary": "开源项目：真正独立的网络浏览器 https://ladybird.org Ladybird Ladybird 是一个真正独立的网络浏览器，使用基于网络标准的新颖引擎。重要的瓢虫是 alp",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "拥抱脸/语音转语音",
+   "url": "https://github.com/huggingface/speech-to-speech",
+   "summary": "开源项目：使用开源模型构建语音代理 Speech To Speech：使用开源模型构建语音代理 完全运行在开放模型上的低延迟语音代理",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "斧头开发/斧头",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "summary": "开源项目：🪓 用于后台任务、AI 代理和持久工作流程的编排引擎 https://hatchet.run 用于后台任务、AI 代理和持久工作流程的编排引擎",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "NVIDIA/技能评估器",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "summary": "开源项目：用于评估人工智能代理技能和插件的多层框架，包括质量门、安全扫描、线束兼容性检查、语义重叠检测、综合评估",
+   "published": "",
+   "author": "",
+   "source": "a06",
+   "tags": [
+    "开源"
+   ],
+   "media": []
+  },
+  {
+   "title": "DavidHDev/react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "summary": "开源项目：最大的动画、交互式和可定制的 React 和 Next.js 组件开源库，用于构建出色的 Web 产品和体验。为人类和",
    "published": "",
    "author": "",
    "source": "a06",
