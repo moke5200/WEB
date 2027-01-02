@@ -574,6 +574,13 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/build-a-desktop-video-editor-with-an-agent"
   },
+  "auc:https://agentusecases.ai/use-case/build-a-fantasy-football-draft-assistant": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/build-a-fantasy-football-draft-assistant"
+  },
   "auc:https://agentusecases.ai/use-case/build-a-film-industry-networking-platform-with-codex": {
    "first_seen": "2026-11-29",
    "platform": "auc",
@@ -1155,12 +1162,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/manage-sandboxed-coding-agents-like-tickets"
   },
+  "auc:https://agentusecases.ai/use-case/migrate-a-hugo-blog-to-astro": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/migrate-a-hugo-blog-to-astro"
+  },
   "auc:https://agentusecases.ai/use-case/migrate-team-chat-channels-from-matrix-to-zulip": {
    "first_seen": "2026-12-06",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/migrate-team-chat-channels-from-matrix-to-zulip"
+  },
+  "auc:https://agentusecases.ai/use-case/migrate-tools-and-data-to-a-smaller-server": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/migrate-tools-and-data-to-a-smaller-server"
   },
   "auc:https://agentusecases.ai/use-case/negotiate-out-the-door-car-prices-with-dealers-anonymously": {
    "first_seen": "2026-12-04",
@@ -1189,6 +1210,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/orchestrate-claude-agent-runs-in-production-n8n-workflows"
+  },
+  "auc:https://agentusecases.ai/use-case/order-chinese-takeout-via-gemini-agent-failed": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/order-chinese-takeout-via-gemini-agent-failed"
   },
   "auc:https://agentusecases.ai/use-case/order-items-through-alexa-via-another-bot": {
    "first_seen": "2026-12-04",
@@ -1420,6 +1448,13 @@
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/route-emails-to-four-specialized-agents"
+  },
+  "auc:https://agentusecases.ai/use-case/run-a-daily-self-media-agent-that-publishes-to-7-platforms": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/run-a-daily-self-media-agent-that-publishes-to-7-platforms"
   },
   "auc:https://agentusecases.ai/use-case/run-a-local-coding-agent-on-qwen-4-for-real-projects": {
    "first_seen": "2026-12-07",
@@ -1806,12 +1841,26 @@
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/turn-a-dream-into-a-playable-web-game"
   },
+  "auc:https://agentusecases.ai/use-case/turn-a-single-video-into-an-editable-3d-blender-scene": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/turn-a-single-video-into-an-editable-3d-blender-scene"
+  },
   "auc:https://agentusecases.ai/use-case/turn-agent-written-pull-requests-into-interactive-visual-wal": {
    "first_seen": "2027-01-02",
    "platform": "auc",
    "post_id": "",
    "source": "a12",
    "url": "https://agentusecases.ai/use-case/turn-agent-written-pull-requests-into-interactive-visual-wal"
+  },
+  "auc:https://agentusecases.ai/use-case/turn-blog-posts-into-xiaohongshu-image-cards": {
+   "first_seen": "2027-01-02",
+   "platform": "auc",
+   "post_id": "",
+   "source": "a12",
+   "url": "https://agentusecases.ai/use-case/turn-blog-posts-into-xiaohongshu-image-cards"
   },
   "auc:https://agentusecases.ai/use-case/turn-client-emails-into-asana-tasks-on-a-schedule": {
    "first_seen": "2026-12-04",
@@ -34391,6 +34440,132 @@
    "source": "a09",
    "url": "https://www.nodeseek.com/post-1174544-1"
   },
+  "nodeseek:https://www.nodeseek.com/post-1175017-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175017-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175019-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175019-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175020-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175020-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175021-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175021-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175022-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175022-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175023-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175023-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175025-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175025-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175026-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175026-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175027-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175027-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175028-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175028-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175029-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175029-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175030-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175030-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175031-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175031-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175032-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175032-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175033-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175033-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175034-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175034-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175035-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175035-1"
+  },
+  "nodeseek:https://www.nodeseek.com/post-1175037-1": {
+   "first_seen": "2027-01-02",
+   "platform": "nodeseek",
+   "post_id": "",
+   "source": "a09",
+   "url": "https://www.nodeseek.com/post-1175037-1"
+  },
   "simonw:https://simonwillison.net/2026/Dec/1/at-protocol-spaces": {
    "first_seen": "2026-12-02",
    "platform": "simonw",
@@ -58170,6 +58345,13 @@
    "source": "a04",
    "url": "https://sspai.com/post/121442"
   },
+  "sspai:121503": {
+   "first_seen": "2027-01-02",
+   "platform": "sspai",
+   "post_id": "121503",
+   "source": "a04",
+   "url": "https://sspai.com/post/121503"
+  },
   "sspai:121513": {
    "first_seen": "2026-12-25",
    "platform": "sspai",
@@ -62406,6 +62588,6 @@
    "url": "https://www.youtube.com/watch?v=pQWyf4SnohI"
   }
  },
- "updated": "2027-01-02 07:27",
+ "updated": "2027-01-02 13:50",
  "version": 1
 }

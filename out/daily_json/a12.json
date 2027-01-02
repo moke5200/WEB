@@ -1,305 +1,96 @@
 {
  "id": "a12",
  "name": "AgentUseCases",
- "fetched_at": "2027-01-02 01:17",
+ "fetched_at": "2027-01-02 13:50",
  "items": [
   {
-   "title": "向汽车经销商发送电子邮件以协商报价",
-   "url": "https://agentusecases.ai/use-case/email-car-dealerships-to-negotiate-quotes",
-   "summary": "代理案例：用 Claude Code 完成。一位用户通过 Claude Code 向汽车经销商发送电子邮件询问报价，据报道节省了 2,000 多美元；其他人用它来调整路由器并读取汽车的 OBD-II 端口",
+   "title": "Turn a single video into an editable 3D Blender scene",
+   "url": "https://agentusecases.ai/use-case/turn-a-single-video-into-an-editable-3d-blender-scene",
+   "summary": "Agent 案例：NVIDIA's agentic framework converts one video into a Blender scene with editable objects, materials, lighting and animations.",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "计划每周菜单并构建被子面料测试仪",
-   "url": "https://agentusecases.ai/use-case/plan-weekly-menus-and-build-a-quilt-fabric-tester",
-   "summary": "代理案例：由 Claude 完成。用户使用 iPad 上的 Claude 根据过去的反馈、需求和食品储藏室的剩菜来计划每周菜单，并构建一个快速界面来测试被子面料。",
+   "title": "Run a daily self-media agent that publishes to 7 platforms",
+   "url": "https://agentusecases.ai/use-case/run-a-daily-self-media-agent-that-publishes-to-7-platforms",
+   "summary": "Agent 案例：An agent runs at 4am daily, producing 182 articles over a month and publishing accepted ones to 7 platforms with stats and dashboard updates.",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "使用克劳德电脑作为浏览助手",
-   "url": "https://agentusecases.ai/use-case/use-claude-computer-use-as-a-browsing-assistant",
-   "summary": "代理案例：用Claude电脑完成。一张海报为克劳德提供了一个用于个人浏览任务的计算机浏览器，但他花了更多时间观看它并担心帐户被禁止",
+   "title": "Turn blog posts into Xiaohongshu image cards",
+   "url": "https://agentusecases.ai/use-case/turn-blog-posts-into-xiaohongshu-image-cards",
+   "summary": "Agent 案例：Done with Claude Code. Claude Code reads blog articles via MCP, splits them into Xiaohongshu posts, writes image prompts and batch-generates cards; the author publishes ma",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "在 Mac mini 上重建 OpenClaw 助手设置",
-   "url": "https://agentusecases.ai/use-case/rebuild-an-openclaw-assistant-setup-on-a-mac-mini",
-   "summary": "代理案例：使用 Claude Code、OpenClaw 完成。一位评论者让 Claude Code 阅读了他们的 OpenClaw 设置，并在具有完全访问权限的 Mac mini 上构建了类似的代理设置；不完美但更好",
+   "title": "Build a fantasy football draft assistant",
+   "url": "https://agentusecases.ai/use-case/build-a-fantasy-football-draft-assistant",
+   "summary": "Agent 案例：Done with Claude Code. A product manager used Claude Code to build a CrewAI-based draft assistant handling player ID mapping, Yahoo OAuth and live drafts.",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "根据我的个人资料对自由职业进行评分",
-   "url": "https://agentusecases.ai/use-case/score-freelance-jobs-against-my-profile",
-   "summary": "代理案例：一个小代理读取作者的个人资料并对一批自由职业进行评分，尽管在一次运行中它在报告成功时提交了一份空列表。",
+   "title": "Migrate a Hugo blog to Astro",
+   "url": "https://agentusecases.ai/use-case/migrate-a-hugo-blog-to-astro",
+   "summary": "Agent 案例：Done with Codex. Codex CLI inspected both repos, wrote migration and route-validation scripts, and moved 125 posts in about 15 minutes after corrections.",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "与移交给 QA 的开发人员代理一起构建完整的票证",
-   "url": "https://agentusecases.ai/use-case/build-whole-tickets-with-a-developer-agent-that-hands-off-to",
-   "summary": "代理案例：开发代理构建完整的票证，检查其存根差异，将更改交给 QA 代理，并在重复相同的故障时以 BLOCKED 停止。",
+   "title": "Migrate tools and data to a smaller server",
+   "url": "https://agentusecases.ai/use-case/migrate-tools-and-data-to-a-smaller-server",
+   "summary": "Agent 案例：Done with Codex. Codex CLI wrote a transfer plan, ran the migration on the new server and checked for errors; the author verified it in about 30 minutes.",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   },
   {
-   "title": "通过多代理团队而不是单一聊天解决票证",
-   "url": "https://agentusecases.ai/use-case/resolve-a-ticket-with-a-multi-agent-team-instead-of-a-single",
-   "summary": "代理案例：由 Claude 完成。将代理团队与同一张票上的单个 Sonnet 聊天进行比较；团队成本更高（0.81 美元 vs 0.25 美元）并且花费了更长的时间，尽管两者都通过了隐藏",
+   "title": "Order Chinese takeout via Gemini agent (failed)",
+   "url": "https://agentusecases.ai/use-case/order-chinese-takeout-via-gemini-agent-failed",
+   "summary": "Agent 案例：Done with Gemini. A user had Gemini agent place a takeout order while traveling, but the restaurant had no order on arrival, so it failed.",
    "published": "Fri, 01 Jan 2027",
    "author": "",
    "source": "a12",
    "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "让两个克劳德实例在国际象棋中相互对战",
-   "url": "https://agentusecases.ai/use-case/pit-two-claude-instances-against-each-other-at-chess",
-   "summary": "代理案例：由 Claude 完成。作者让克劳德与克劳德下棋，其中一个实例最终困住了自己的国王。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "让编码代理做出决定并随后进行审查",
-   "url": "https://agentusecases.ai/use-case/let-coding-agents-make-decisions-and-review-them-afterwards",
-   "summary": "代理案例：作者让编码代理自行决定，然后对这些决定进行判断，拒绝其中一个。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "使用 QA 代理捕获已植入的错误",
-   "url": "https://agentusecases.ai/use-case/catch-planted-bugs-with-a-qa-agent",
-   "summary": "代理案例：由 Claude 完成。 Haiku QA 代理对 7 个植入的问题进行了测试，并对所有问题都给出了正确的判断，但在 3 次运行中有 2 次未通过干净的案例。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "运行使用范围规则审查测试的 QA 代理",
-   "url": "https://agentusecases.ai/use-case/run-a-qa-agent-that-reviews-tests-with-a-range-rule",
-   "summary": "代理案例：作者在 QA 代理上比较了审阅者模型，发现书面范围规则使其标记应该失败的测试，而价格更高的审阅者却不断通过它们。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "使用代理构建桌面视频编辑器",
-   "url": "https://agentusecases.ai/use-case/build-a-desktop-video-editor-with-an-agent",
-   "summary": "代理案例：用OpenClaw完成。作者为 OpenClaw 挑战赛构建了一个代理桌面视频编辑器，无需阅读代码。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "通过 MCP 从 Claude 管理 AI 网关",
-   "url": "https://agentusecases.ai/use-case/manage-an-ai-gateway-from-claude-via-mcp",
-   "summary": "代理案例：用Claude、Cursor、Claude Code完成。 Bifrost MCP 服务器允许 Claude 从 Cursor 或 Claude Code 管理 AI 网关。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "分析番茄工作法和研究站立式办公桌",
-   "url": "https://agentusecases.ai/use-case/analyze-pomodoro-sessions-and-research-standing-desks",
-   "summary": "代理案例：由 Claude 完成。一位记者让 Claude 的 Duet 代理人将上周的番茄工作法、笔记和研究站立式办公桌读成一份文件，花费了 97.20 美元的信用费",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "按计划标记重要的未回复电子邮件",
-   "url": "https://agentusecases.ai/use-case/flag-important-unanswered-emails-on-a-schedule",
-   "summary": "代理案例：用困惑彗星完成。用户让 Comet 定期在收件箱中查找未回复的重要电子邮件，这样他们就不会错过关键消息。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "导入实时扫描数据并构建登陆页面",
-   "url": "https://agentusecases.ai/use-case/import-live-scan-data-and-build-a-landing-page",
-   "summary": "代理案例：与Manus一起完成。一位评论者表示，Manus 尝试了实时扫描数据导入并构建登陆页面，尽管它没有完全执行这些任务。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "起草保留通话脚本并构建数据提取工具",
-   "url": "https://agentusecases.ai/use-case/draft-a-retention-call-script-and-build-a-data-extraction-to",
-   "summary": "代理案例：与Manus一起完成。评论者称 Manus 为 AT&T 保留通话编写了分步脚本，并构建了一个带有自己标签的结构化文档数据提取工具",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "研究需要登录的网站的数据",
-   "url": "https://agentusecases.ai/use-case/research-data-from-sites-that-need-logins",
-   "summary": "代理案例：与Manus完成，困惑彗星。一位评论者每隔一天使用 Manus 来研究 Perplexity 难以拉取的内容，在需要登录凭据的网站上进行操作。",
-   "published": "Fri, 01 Jan 2027",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "使用 Claude 或 Codex 起草和排序管理多个 Gmail 帐户",
-   "url": "https://agentusecases.ai/use-case/manage-multiple-gmail-accounts-with-claude-or-codex-drafting",
-   "summary": "代理案例：用 Claude Code、Claude、Codex 完成。本地电子邮件客户端，Claude CLI 可以在其中汇总、标记、起草和过滤垃圾邮件，Claude 或 Codex 可以在其中阅读、起草或发送邮件",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "为 iOS 和 Android 构建类似 SwiftUI 的跨平台框架",
-   "url": "https://agentusecases.ai/use-case/build-a-swiftui-like-cross-platform-framework-for-ios-and-an",
-   "summary": "代理案例：用 Claude Code 完成。 Claude Code 构建了一个概念验证框架，用于使用 React Native 的 Fabric 渲染器在 Swift 中编写 iOS 和 Android 应用程序，并支持热重载。",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "自主运行从数据准备到部署的完整机器学习生命周期",
-   "url": "https://agentusecases.ai/use-case/run-the-full-ml-lifecycle-autonomously-from-data-prep-to-dep",
-   "summary": "代理案例：使用 Claude Code、Codex 完成。 ML 工程师代理准备数据、训练和评估模型、将最佳模型部署为 API 端点，并对数据漂移进行重新训练（通过 MCP-c 使用）",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "将代理编写的拉取请求转变为交互式视觉演练",
-   "url": "https://agentusecases.ai/use-case/turn-agent-written-pull-requests-into-interactive-visual-wal",
-   "summary": "代理案例：代理通过 CLI 或 MCP 推送跟踪和验证证据，并构建图表和演练，以便审阅者可以理解人工智能生成的大型 PR。",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "让编码代理通过 MCP 读取并更新产品计划",
-   "url": "https://agentusecases.ai/use-case/let-coding-agents-read-and-update-the-product-plan-via-mcp",
-   "summary": "代理案例：用Claude Code、Codex、Cursor完成。一个轻量级的规划工具，Claude Code 等代理可以在会话开始时读取活动任务、发布和决策并更新它们",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "从 JSON 时间线重新录制 Web 应用程序演示",
-   "url": "https://agentusecases.ai/use-case/re-record-web-app-demos-from-a-json-timeline",
-   "summary": "代理案例：用 Codex、Claude Code 完成。一种工具通过 Playwright 和 FFmpeg 在真实浏览器中重播 Web 应用程序以重新录制演示，Codex 或 Claude Code 可以从一个森驱动它",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
-   ],
-   "media": []
-  },
-  {
-   "title": "使用 DeepSeek 对您自己的生产服务器进行渗透测试",
-   "url": "https://agentusecases.ai/use-case/pentest-your-own-production-server-with-deepseek",
-   "summary": "代理案例：由 Claude 完成，Codex。在 Claude 和 Codex 拒绝后，作者针对他们的产品服务器运行了具有代码库访问权限的 DeepSeek 工具；它发现了一个高度严重的漏洞",
-   "published": "Thu, 31 Dec 2026",
-   "author": "",
-   "source": "a12",
-   "tags": [
-    "Agent 案例"
+    "Agent 案例",
+    "未翻译"
    ],
    "media": []
   }
